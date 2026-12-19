@@ -7,7 +7,7 @@ md=(root/'article.md').read_text()
 assert re.findall(r'\]\((https:.*?)\)',en)==re.findall(r'\]\((https:.*?)\)',md)
 def names(src):return re.findall(r'^!.*?/([^/]+)\)$',src,re.M)
 assert names(en)==names(md) and len(names(md))==27
-body=subprocess.check_output(['pandoc','-f','markdown-smart','-t','html5','--wrap=none'],input=md.encode()).decode()
+body=subprocess.check_output(['pandoc','-f','markdown-smart+autolink_bare_uris','-t','html5','--wrap=none'],input=md.encode()).decode()
 parts=re.findall('<h2 id="(.*?)">(.*?)</h2>',body)
 assert len(parts)==3 and body.count('<h3 id=')==11
 nav='<nav aria-label="目录">'+''.join(f'<a href="#{k}">{v}</a>' for k,v in parts)+'</nav>'

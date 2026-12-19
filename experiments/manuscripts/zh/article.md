@@ -485,4 +485,4 @@ Astra 提醒我，如果把“能造出符合相对论的钟”当作筛选条�
 
 **一个宇宙究竟能在多大程度上认识自己？**
 
-[GitHub 上的实验代码和文档](https://github.com/bojieli/arithmetic-emergence) · [实验记录与待解的问题](https://github.com/bojieli/arithmetic-emergence/blob/main/experiments/manuscripts/open-questions.md)
+https://github.com/bojieli/arithmetic-emergence

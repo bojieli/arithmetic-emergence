@@ -3,7 +3,7 @@ import re,base64,subprocess,os,tempfile,html,sys,struct,textwrap
 os.chdir(Path(__file__).resolve().parent)
 chrome='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 def convert(md,kind):
- return subprocess.check_output(['pandoc','-f','markdown-smart','--math-method=mathml','-t',kind,'--wrap=none'],input=md.encode()).decode()
+ return subprocess.check_output(['pandoc','-f','markdown-smart+autolink_bare_uris','--math-method=mathml','-t',kind,'--wrap=none'],input=md.encode()).decode()
 def readable_table(match):
  rows=[[v.strip() for v in line.strip('|').split('|')] for line in match[0].strip().splitlines()]
  headings=rows[0]

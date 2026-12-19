@@ -475,4 +475,4 @@ Our universe gave rise to people who could study its laws. Now we’ve built an 
 
 **How much can a universe come to understand about itself?**
 
-[Experiment code and documentation on GitHub](https://github.com/bojieli/arithmetic-emergence) · [Research notes and open questions](https://github.com/bojieli/arithmetic-emergence/blob/main/experiments/manuscripts/open-questions.md)
+https://github.com/bojieli/arithmetic-emergence
