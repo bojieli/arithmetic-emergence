@@ -1,12 +1,14 @@
 # Is the Universe a Computation? I Simulated Several Universes with GPT-6.3 Astra and 32 GPUs
 
-If the universe evolves by computation, could we work out the rules of that computation by doing physics?
+If the universe is a computation, could we discover its rules by doing physics?
 
-I wanted to try this in a world where I could check the answer. I could write down the rules for how objects interact, set the code aside, then work only with measurements an observer inside that world could make.
+I wanted to try this somewhere I could check my answer. I’d write a simulation, put the code aside and see what I could work out using only the measurements available to someone living inside it.
 
 GPT-6.3 Astra and I spent two days on these experiments, using up to 32 GPUs at once. I chose the questions and analyzed the results. Astra worked through the math, wrote the code and ran the simulations.
 
-We tried several related models. We specified space, continuous time, real-valued fields and how neighboring values interact. To find out what someone inside could learn, we limited ourselves in some experiments to local measurements. In others we changed the model or the numerical resolution to see why a result held.
+In each model, we specified the space, a continuous time variable, real-valued fields and the interactions between neighbors.
+
+Sometimes we went back to the code. When a measurement disagreed with a prediction, we tried a finer grid to see if the gap narrowed. To find out which assumptions a law depended on, we changed the equations and checked whether the law still held.
 
 **Main findings**
 
@@ -26,7 +28,7 @@ We tried several related models. We specified space, continuous time, real-value
 
 ## Part I — Discovering mathematics through physics
 
-I wanted a world simple enough that I could work through each step by hand. It also had to give someone inside it something to measure.
+I usually start with the math and calculate how a wave will move. I wondered how much math I could recover by watching the wave.
 
 ### 1. How can simple arithmetic give us a physical world?
 
@@ -57,7 +59,7 @@ To see where the last term comes from, join two walks. The second walk now start
 
 #### How could we turn those moves into a physics experiment?
 
-I chose vibrations. Nudge one oscillator and its neighbors start to move. That gives the wiring a way to show up in a wave we can measure.
+One way to make the arithmetic measurable is to use it to wire up a set of oscillators. Nudge one and its neighbors start to move.
 
 Imagine a row of identical boxes. Each box marks one location in space and contains 125 dials, one for each triple. A dial can show any real number. We choose its starting reading and how fast that reading is changing.
 
@@ -181,7 +183,7 @@ Changing the number of oscillators changed the law we measured. If we went furth
 
 ### 4. Why is there a speed limit for signals?
 
-I send a signal from one end of a track. How soon can someone at the other end receive it? I could sharpen the pulse, shorten it or excite a different mode. Is there a speed I can’t beat, whatever signal I send?
+If I send a signal down a track, how soon can someone at the far end receive it? Could I get it there sooner with a shorter pulse or a different mode of vibration?
 
 Give every link the same stiffness and I’ve already supplied a common speed scale. Instead we used five kinds of links. The fastest could carry a wave more than three times as fast as the slowest.
 
@@ -223,7 +225,7 @@ Energy has to pass from link to link. That limits how fast a signal can travel. 
 
 ### 5. Why does time have a direction?
 
-Play a recording of a glass shattering backward and it’s obvious something is wrong. Would I notice if I watched a wave running backward?
+You can tell at a glance when someone plays a video of a glass shattering backward. Would it be as obvious if you were watching ripples on a pond?
 
 Until now we had used the simulation’s clock. Here are three equally spaced snapshots of a wave, shuffled and stripped of timestamps. Which one came in the middle? Can you tell which came first?
 
@@ -241,11 +243,11 @@ Swapping the first and last frames reverses the estimated velocity but leaves th
 
 A repeating oscillation also let us estimate uneven gaps between frames. We checked our answers against a much denser recording. On one schedule the error was only a few millionths of a time unit. On a more irregular schedule the method broke down.
 
-Go back to the three frames. We could identify the middle one and even use oscillations to estimate elapsed time. Reversing the sequence preserved both pieces of information. **To explain the arrow of time, we still need a physical reason to prefer one direction.**
+Play the recording backward. The crest travels just as far, and the wave goes through just as many cycles. **We can use the wave to measure elapsed time, but its equation of motion gives us no arrow of time.**
 
 ### 6. What keeps a particle stable?
 
-Suppose a particle is a localized wave. What keeps its energy in one place when waves usually spread out? Even after a long wait, how could I tell a stable particle from one that decays very slowly?
+Waves tend to spread out. If a particle is made of waves, what keeps it together? And how could we tell whether it was stable or just very slow to decay?
 
 Physicists have studied long-lived concentrations of oscillating fields called oscillons. [Fodor and colleagues](https://arxiv.org/abs/0906.4160), for example, calculated how slowly they can radiate energy. I wanted to see what our arithmetic connections would allow.
 
@@ -277,7 +279,7 @@ We calculated that bound for two rotating cores. Both had less energy than the m
 
 #### What happens to entropy as the core forms?
 
-The wave in our three snapshots could run backward and still obey the equations. Now we were watching energy gather into a core. If we looked for an arrow of time in the entropy, what should we count?
+I kept thinking about the wave that could run just as well backward. If increasing entropy marks the direction of time, what happens to entropy as energy gathers into a smaller and smaller space?
 
 In a separate experiment we tracked both the location of the energy and the way the kinetic energy was divided among internal patterns of motion.
 
@@ -285,15 +287,15 @@ In a separate experiment we tracked both the location of the energy and the way 
 
 The energy concentrated in space while the motion spread from one internal pattern to three. Many more arrangements of the individual momenta could give those new totals. Counting them gave us an increase in entropy. The answer depended on what we counted.
 
-It took a tenfold extension of the first simulation to see a seemingly stable core suddenly lose energy. In the model with exact charge conservation, we could rule out complete dispersal for certain cores before running the simulation at all.
+My first instinct had been to let the simulation run longer. That worked. We ran it ten times as long and caught the sudden loss of energy.
 
-**Watching a core survive gives us a lower bound on its lifetime. Asking what must escape with the waves can tell us why a particular decay is impossible.**
+In the model with exact charge conservation, we could ask a different question. **If the core dispersed, how much energy would the escaping waves need to carry away its charge?** For the two cores we tested, that was more energy than they had.
 
 ### 7. Why should different clocks agree?
 
 A mechanical watch counts swings of a balance wheel. An atomic clock uses an atomic transition. Why should taking them on the same trip affect such different mechanisms in exactly the same proportion?
 
-We could try this with two different oscillations inside one core. Calibrate both at rest, then take them on the same trip.
+We used two oscillations in a single core as our clocks. That way, both clocks took exactly the same path.
 
 Relativity tells me how much time an ideal clock should record along a path. The [clock hypothesis](https://iopscience.iop.org/article/10.1088/1742-6596/2482/1/012009) says the path suffices even during acceleration. How could the moving parts inside a clock know about that path?
 
@@ -353,9 +355,9 @@ With one clock, all I can count is how many times it oscillates. **When clocks b
 
 ### 8. Why does matter attract matter?
 
-Put two bodies at rest some distance apart in empty space. What makes each one start accelerating toward the other?
+Imagine a universe with just two bodies, initially at rest relative to each other. What makes them start moving closer together?
 
-If I put Newton’s law of gravity into the code, I’d have supplied the answer. Could the same field that changed the rate of a clock also draw two wave cores together?
+We already had a field that could change the rate of a clock. Could it pull two cores together without our adding a separate force of gravity?
 
 We placed two wave concentrations side by side and let go.
 
@@ -363,9 +365,9 @@ We placed two wave concentrations side by side and let go.
 
 They moved toward each other. Why attraction rather than repulsion?
 
-Start with one core. At each point, square the oscillator readings, add them and take the square root. That gives the field magnitude. Far from the core, this magnitude falls as you move closer to it.
+Look at the field around one core. To find its magnitude at a point, square the oscillator readings there, add them and take the square root. Far away, the magnitude approaches the background value. As you come closer, it decreases.
 
-Now add a small, slowly moving probe. In a static field its equation of motion makes it accelerate toward lower field magnitude. That explains why the probe moves toward the core.
+In a static field, the equation of motion tells us that a slow-moving probe accelerates toward smaller field magnitudes. Here that means toward the core.
 
 Far away, the departure from the background value falls approximately as the inverse of the distance. Acceleration depends on how rapidly that field changes with position. Doubling the distance should therefore cut the acceleration to about a quarter. We tested that prediction at seven initial separations.
 
@@ -377,7 +379,7 @@ What sets the strength of the attraction? For an object with periodic internal m
 
 #### Would the field that attracts matter also bend light?
 
-Why might light and matter follow different paths through the same field? Consider what the field does to rulers and clocks.
+What would happen to a beam of light passing close to one of the cores?
 
 In the smooth scalar model the field magnitude sets the scale of both rulers and clocks. [Girelli, Liberati and Sindoni](https://arxiv.org/abs/0806.4239) derived a related geometry.
 
@@ -393,7 +395,7 @@ I had supplied the detectors, the clocks and the computer that stored the readin
 
 ### 9. Why do we live in three spatial dimensions?
 
-When I write a simulation, I choose the number of spatial dimensions. I can enter two or four and still run the equations. Why do we find ourselves in three?
+In my simulations, switching from three spatial dimensions to two or four took a change of one parameter. What sets the number of dimensions in our universe?
 
 When we rescaled the gravity model, two terms scaled together in three spatial dimensions. That depended on choosing a fourth-power interaction. A sixth-power interaction picked out two dimensions instead.
 
@@ -419,7 +421,7 @@ Two dimensions were enough for a bit. To ask what dimensions an observer needs, 
 
 ### 10. What kind of world lets an observer do experiments?
 
-What else does it take to do an experiment besides remembering a bit? An observer needs to tell signals apart, order events and decide which of several possible laws fits the observations.
+Suppose you can keep a record of each experiment. How do you get from those records to a law of physics? In our wave experiments, that meant telling signals apart, working out the order of events and testing competing explanations for the motion.
 
 While we were discussing the article, I asked Astra whether these experiments had anything to do with the [anthropic principle](https://plato.stanford.edu/archives/sum2024/entries/fine-tuning/). Could the very existence of observers help explain why we see particular laws?
 
@@ -449,13 +451,13 @@ We restored frequent observations and added a second task. Could a detector tell
 
 Thirteen passed both tests. Some had nearly equal speeds. Others had gaps above 10%. Whether selecting these tracks raised or lowered the average speed gap depended on which families of tracks we included.
 
-These tasks could be done without a common wave speed. Why, then, did the speeds sometimes look more alike after we selected the successful worlds?
+An observer could do both tasks without a common wave speed. Whether the successful worlds tended to have more similar speeds was a different question.
 
-We had made two selections. First we decided which worlds to simulate. Then we picked the ones where an observer could complete the tasks. When I first asked what a typical observer would see, I had thought only about the second choice.
+I’d spent a lot of time thinking about how to select observers. I’d hardly noticed that I’d already made a selection when I chose which universes to simulate.
 
 ### 11. Can we infer the rules of a universe from its physical laws?
 
-If we could keep improving our instruments indefinitely, would we eventually uncover the rules underlying our universe?
+When two theories fit the same data, my first instinct is to ask whether a more precise measurement would tell them apart.
 
 In our first experiment we scrambled the labels on 125 detectors. The responses at a single frequency still gave away the multiplication rule. Later we calculated the limiting wave speed to several decimal places and couldn’t even tell whether multiplication was commutative.
 
@@ -479,7 +481,7 @@ The universe might be a computation. How could we find out from inside it?
 
 Suppose one day we find equations that explain every observation we’ve ever made. How would we know whether those equations are fundamental? Could many different underlying rules give us the very same laws at every scale we can observe?
 
-In a simulation I can change the multiplication rule, repeat the experiment and see what changes. I can’t do that with our universe. What I can do is design an experiment that makes two theories, equally good at explaining everything we’ve seen so far, predict different outcomes.
+In a simulation I can change the multiplication rule, repeat the experiment and see what changes. In our own universe, what I can change is the experiment. I need to find a measurement for which the theories predict different results.
 
 For two days Astra and I had been studying what observers could discover from inside a simulated universe. Our own universe, evolving according to its laws, produced people capable of studying those laws. Now we’ve built an artificial intelligence that can study them with us.
 
