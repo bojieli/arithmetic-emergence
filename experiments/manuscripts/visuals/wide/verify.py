@@ -8,8 +8,8 @@ import base64
 root = Path(__file__).resolve().parents[2]
 source = (root / '04-x-article.md').read_text()
 paths = [Path(s) for s in re.findall(r'^!\[.*?\]\((visuals/wide/.*?)\)', source, re.M)]
-assert len(paths) == len(set(paths)) == 35
-assert sum(p.suffix == '.gif' for p in paths) == 18
+assert len(paths) == len(set(paths)) == 37
+assert sum(p.suffix == '.gif' for p in paths) == 21
 article = (root / '04-x-article.html').read_bytes()
 gallery = (root / 'gallery.html').read_bytes()
 media = {'00-main-findings.png': Path('visuals/wide/main-findings.png'), 'cover.png': Path('cover.png'), '28-findings.png': Path('visuals/wide/findings.png')}

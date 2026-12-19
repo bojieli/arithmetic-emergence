@@ -18,7 +18,6 @@ def draw(j):
  g.im=Image.new('RGB',(2880,1620),BG);g.d=ImageDraw.Draw(g.im)
  line(62,50,112,50,C,6)
  say(132,50,'TIME   /   ILLUSTRATION','时间   /   原理示意',C,27,'lm')
- label(1378,50,'12b   /   27',M,26,'rm')
  line(62,720,1378,720,D,2)
  if j<=20:
   p=g.ease(j/20)
@@ -61,11 +60,11 @@ def draw(j):
 if __name__=='__main__':
  for zh in [True,False]:
   dest=HERE.parents[1]/'zh/figures' if zh else HERE
-  fs=[]
-  for j in range(64):
-   draw(j)
-   im=frame()
-   if j in [0,10,20,42,63]:im.resize((640,360)).save(f'/tmp/clock-{zh}-{j}.png')
-   fs.append(im.quantize(128,dither=Image.Dither.NONE))
-  im.save(dest/'duration.png')
-  fs[0].save(dest/'duration.gif',save_all=True,append_images=fs[1:],loop=0,duration=[2100]+[110]*19+[1800,700]+[90]*41+[2200],optimize=False,disposal=1)
+  for name,indices,times in [('duration',range(21),[1800]+[125]*19+[2300]),('forceclock',range(21,64),[750]+[95]*41+[2100])]:
+   fs=[]
+   for j in indices:
+    draw(j)
+    im=frame()
+    fs.append(im.quantize(128,dither=Image.Dither.NONE))
+   im.save(dest/(name+'.png'))
+   fs[0].save(dest/(name+'.gif'),save_all=True,append_images=fs[1:],loop=0,duration=times,optimize=False,disposal=1)

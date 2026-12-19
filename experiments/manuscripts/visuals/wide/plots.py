@@ -47,54 +47,26 @@ def scaling():
  colors=(C,A,V,R)
  measured=[f'{data[n,16]/data[n,32]:.3f}×' for n in ns]
  assert measured==['8.005×','31.970×','127.945×','512.969×'],measured
- frames=[];times=[]
- def hold(ms):
-  frames.append(frame().quantize(192,dither=Image.Dither.NONE))
-  times.append(ms)
- def intro(title,note):
-  start(6,'Halving the wave amplitude',title,note)
- def ring(x,y,n,c):
-  circle(x,y,82,None,shade(BG,c,.48),4)
-  for j in range(n):
-   a=tau*j/n-pi/2
-   circle(x+82*cos(a),y+82*sin(a),12,c)
-  label(x,y,str(n),c,60,'mm')
- for step in range(6):
-  intro(['What happens to the charge drift?','Astra’s prediction for larger rings','Now run the simulations'][min(step,2)],
-        ['With five dials, the fractional drift fell to about one eighth.',
-         'Each extra pair of dials should multiply the reduction factor by four.'][min(1,step)] if step<2 else 'Each result compares the two weakest waves on the same ring.')
-  label(62,322,'Dials',M,38)
-  if step:label(62,520,'Predicted',M,38)
-  label(62,630,'Measured',W,38)
-  line(60,453,1380,453,D,2)
+ def draw(t):
+  start(6,'Halving the wave amplitude','How much smaller did the drift get?','Each step right halves the amplitude. The factors compare the final two points.')
+  X,Y=axes((0,5),(1e-27,1e-5),list(enumerate(['1','½','¼','1/8','1/16','1/32'])),[(10.**-i,'') for i in range(5,26,5)],'Peak fractional charge change',(150,248,702,592),ly=True,sz=29)
+  for m in range(5,26,5):
+   label(77,Y(10.**-m),'10',M,34,'rm')
+   label(78,Y(10.**-m)-13,'−'+str(m),M,23)
+  label(426,687,'Relative wave amplitude',M,29,'mm')
+  for x,s in zip([826,1026,1260],['Dials','Predicted','Measured']):label(x,240,s,M,34,'mm')
   for i,(n,c) in enumerate(zip(ns,colors)):
-   if step==0 and i:continue
-   x=394+i*282
-   ring(x,316,n,c)
-   if step:label(x,520,f'{2**(n-2)}×',c,55,'mm')
-   if i==0 or step>i+1:label(x,630,measured[i] if step else '≈ 8×',W,53,'mm')
-   elif step:label(x,630,'?',M,48,'mm')
-  if not step:
-   label(955,331,'Half the amplitude',W,54,'mm')
-   label(955,521,'What if we add',M,44,'mm')
-   label(955,590,'two more dials?',M,44,'mm')
-  hold([2800,3400,1100,1200,1200,3400][step])
- intro('How much smaller did the drift get?','Each step right halves the amplitude. The factors compare the final two points.')
- X,Y=axes((0,5),(1e-27,1e-5),list(enumerate(['1','½','¼','1/8','1/16','1/32'])),[(10.**-i,'') for i in range(5,26,5)],'Peak fractional charge change',(150,248,702,592),ly=True,sz=29)
- for m in range(5,26,5):
-  label(77,Y(10.**-m),'10',M,34,'rm')
-  label(78,Y(10.**-m)-13,'−'+str(m),M,23)
- label(426,687,'Relative wave amplitude',M,29,'mm')
- for x,s in zip([826,1026,1260],['Dials','Predicted','Measured']):label(x,240,s,M,34,'mm')
- for i,(n,c) in enumerate(zip(ns,colors)):
-  z=[data[n,2**j] for j in range(6)]
-  trace(X,Y,np.arange(6),z,c)
-  y=326+94*i
-  line(764,y-47,1378,y-47,D,2)
-  for x,s in zip([826,1026,1260],[str(n),f'{2**(n-2)}×',measured[i]]):label(x,y,s,c,42,'mm')
- save('scaling')
- hold(5500)
- frames[0].save(HERE/'scaling.gif',save_all=True,append_images=frames[1:],duration=times,loop=0,disposal=1,optimize=False)
+   z=[data[n,2**j] for j in range(6)]
+   u=min(5,max(0,(t*4-i)*5))
+   if u>0:
+    j=int(u)
+    xs=list(range(j+1))
+    path([(X(q),Y(z[q])) for q in xs]+[(X(u),Y(10**np.interp(u,np.arange(6),np.log10(z))))],c,6)
+    for q in xs:circle(X(q),Y(z[q]),10,BG,c,5)
+   y=326+94*i
+   line(764,y-47,1378,y-47,D,2)
+   for x,s in zip([826,1026,1260],[str(n),f'{2**(n-2)}×',measured[i] if u==5 else '?']):label(x,y,s,c,42,'mm')
+ animate('scaling',draw,65,105)
 def sampling():
  start(7,'Discrete symmetry','Five samples can hide five oscillations','The curve completes a full turn between adjacent detectors. All five readings are identical.')
  th=np.linspace(0,tau,501)

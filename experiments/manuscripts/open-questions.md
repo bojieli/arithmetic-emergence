@@ -5,7 +5,7 @@
 | Arithmetic | A vibration pattern revealed how operations combine. | Why should the assumed symmetry hold? |
 | Conservation | Discrete symmetry set the scaling exponent for a single weak mode. | Does drift accumulate over long times? |
 | Speed | Long waves approached the bound on energy transport. | Why would all matter share one limit in every direction? |
-| Time | The wave measured duration but gave no direction. | How did the early state of the universe shape the arrow of time? |
+| Time | The wave measured duration but gave no direction. | What else could we measure to tell which frame came first? |
 | Matter | In the modified model, some cores could not disperse into free waves. | Can they resist distortion and splitting? |
 | Clocks | A shared symmetry let different clocks measure the same time. | Could simpler interactions generate that symmetry? |
 | Gravity | A field gradient explained attraction. The neutral ray went straight. | What interaction could explain both attraction and bending? |
@@ -25,7 +25,7 @@
 | 算术 | 从各处的振动可以反推出乘法规则。 | 为什么系统具有我们假设的那种对称性？ |
 | 守恒律 | 在均匀轨道上只激发最简单的弱波时，环上的振子数决定了幂律指数。 | 在更长的时间里，微小的偏差会不会累积？ |
 | 速度上限 | 在这类介质中，长波的速度可以任意接近能量传递的速度上限。 | 为什么不同物质沿不同方向运动时，速度上限会相同？ |
-| 时间 | 从波的运动能推算时间间隔，却分不清过去和未来。 | 宇宙早期的状态和时间的方向有什么关系？ |
+| 时间 | 从波的运动能推算时间间隔，却分不清过去和未来。 | 除了波形，还能测什么来判断哪一帧拍得更早？ |
 | 粒子的稳定性 | 在修改后的模型中，某些波团若要完全散开，就会违反能量守恒或荷守恒。 | 波团能否抵抗形变和分裂？ |
 | 时钟 | 在特定的对称性下，用不同的振动计时，测得的时长相同。 | 这种对称性能否从更简单的相互作用中自然产生？ |
 | 引力 | 场的空间变化能解释吸引力。这个模型里的中性类光信号却不偏折。 | 怎样的相互作用能同时解释物体的运动和光线的偏折？ |

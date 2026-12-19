@@ -27,11 +27,10 @@ def survival():
  y=b[1:,6].reshape(-1,20).mean(1)*100/ref;x=b[20::20,0]/1e6
  marks=np.array(matter.survival_data())*100
  def draw(t):
-  end=10+90*g.ease(min(1,max(0,(t-.46)/.51)))
-  lim=10+90*g.ease(min(1,max(0,(t-.27)/.19)))
-  if t<.27:end=max(.3,10*min(1,t/.12))
-  start(13,'Persistence','Would you call this stable?' if t<.27 else 'What if we watch ten times longer?', 'Energy inside radius 100 relative to the early core. Each point averages the preceding 100,000 time units.')
-  xs=[0,2,4,6,8,10] if lim==10 else [v for v in [0,20,40,60,80,100] if v<=lim]
+  end=max(.3,100*t)
+  lim=100
+  start(13,'Persistence','What if we watch ten times longer?', 'Energy inside radius 100 relative to the early core. Each point averages the preceding 100,000 time units.')
+  xs=[0,20,40,60,80,100]
   X,Y=axes((0,lim),(74,103),xs,[(v,str(v)+'%') for v in (75,80,85,90,95,100)],'Share of early energy retained',(165,252,1314,600))
   mask=x<=end
   trace(X,Y,x[mask],y[mask],C,False,5)

@@ -17,7 +17,6 @@ def start(n,topic,title,note):
  g.im=Image.new('RGB',(2880,1620),BG);g.d=ImageDraw.Draw(g.im)
  line(62,50,112,50,C,6)
  txt(132,50,topic.upper(),27,C,True,'lm')
- txt(1378,50,f'{int(n+(n>5)+(n>24)):02}   /   27',26,M,False,'rm')
  txt(60,124,title,54,W,True,'lm',1325)
  line(62,720,1378,720,D,2)
  txt(62,765,note,32,M,False,'lm',1316)

@@ -34,11 +34,23 @@ After “With five broken detectors, that leaves at most two missing pairs. The 
 
 A worked example with small numbers. Two numbers add up to 10 and their squares add up to 52. Only 4 and 6 fit both clues.
 
-## 04c-rotation.gif
+## 04c-propagation.gif
 3. Do emerging physical laws follow scaling laws?  
-After “This time each box holds five dials in a ring. As the wave travels down the track, the peak reading moves around the ring inside each box.”
+After “This time each box holds five dials in a ring.”
 
-Rotate the five positions by 72 degrees and they line up with the original sites. Rotate them by 20 degrees and they fall in between.
+The pulse travels down the track. Watch a single box and the peak reading moves around its ring.
+
+## 04d-rotation.gif
+3. Do emerging physical laws follow scaling laws?  
+After “If we rotate the pattern in every box by the same angle, will the wave still obey the same law?”
+
+The outlines mark the original sites. A 72-degree turn lines up all five positions. A 20-degree turn misses them.
+
+## 04e-spacing.gif
+3. Do emerging physical laws follow scaling laws?  
+After “The more dials we put on a ring, the smaller the angle to the next position.”
+
+The orange dot moves from the top to the next site. A uniform continuous ring looks the same at every angle.
 
 ## 05-resolution.png
 Does a finer grid improve conservation?  
@@ -106,6 +118,12 @@ After “We gave the program the form of the two terms in the force law and let 
 
 A traveling wave illustrates how readings at three sites constrain the gaps between frames. Times are in relative units.
 
+## 12c-forceclock.gif
+Can we tell how much time has passed without a clock?  
+After “I gave them the same pictures and quadrupled the force in the equation. Both observers now said that half as much time had passed.”
+
+The lower wave reaches the third position in half the time.
+
 ## 13-formation.gif
 6. What keeps a particle stable?  
 After “We started with a smooth cloud of waves and set the internal values rotating. We left the final shape for the equations to work out. Then we repeated the launch with the interactions that could hold the cloud together switched off.”
@@ -116,7 +134,7 @@ The same initial cloud evolves two ways. The circles mark a radius of 50. The br
 6. What keeps a particle stable?  
 After “By the time the first cloud had lost nearly half its early core energy, the third looked almost unchanged. We extended the run from ten million to a hundred million time units.”
 
-The horizontal axis expands tenfold after the first pause. Energy is measured against the core after it formed.
+The orange dots mark 10 million and 100 million time units. Energy is measured against the core after it formed.
 
 ## 14b-threshold.png
 Could a conservation law keep the wave from dispersing completely?  
@@ -207,12 +225,6 @@ Do these experiments require a common wave speed?
 After “We restored frequent observations and added a second task. Could a detector tell whether two pulses had opposite signs? At our starting noise level none of the 32 reached the accuracy target. Then we halved the noise.”
 
 Each point is a track. The farther right it sits, the more its wave speeds differ. Compare which tracks pass as the noise falls.
-
-## 27b-shared.png
-11. Can we infer the rules of a universe from its physical laws?  
-After “What if all we could measure was the speed limit?”
-
-Three multiplication rules arrange the links differently but give the same effective stiffness. The orders are schematic. The speed is calculated from the equations.
 
 ## 28-findings.png
 Optional image for the closing table in Section 11. Replace the text from ARITHMETIC through OBSERVERS before “The universe might be a computation.”

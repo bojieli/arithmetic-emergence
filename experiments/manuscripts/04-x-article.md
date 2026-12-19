@@ -121,11 +121,19 @@ In AI, [scaling laws](https://arxiv.org/abs/2001.08361) describe how prediction 
 
 A meter reads 1.000000 throughout a run. Is the quantity conserved, or is the change too small to see?
 
-This time each box holds five dials in a ring. As the wave travels down the track, the peak reading moves around the ring inside each box.
+This time each box holds five dials in a ring.
 
-![Rotate the five positions by 72 degrees and they line up with the original sites. Rotate them by 20 degrees and they fall in between.](visuals/wide/rotation.gif)
+![The pulse travels down the track. Watch a single box and the peak reading moves around its ring.](visuals/wide/propagation.gif)
 
-Shifting the pattern by one dial leaves the equations unchanged. Only certain angles work. Physicists call this discrete rotational symmetry.
+If we rotate the pattern in every box by the same angle, will the wave still obey the same law?
+
+![The outlines mark the original sites. A 72-degree turn lines up all five positions. A 20-degree turn misses them.](visuals/wide/rotation.gif)
+
+A 72-degree turn gives each oscillator its neighbor’s part and leaves the equations unchanged. Only certain angles work. Physicists call this discrete rotational symmetry.
+
+The more dials we put on a ring, the smaller the angle to the next position.
+
+![The orange dot moves from the top to the next site. A uniform continuous ring looks the same at every angle.](visuals/wide/spacing.gif)
 
 What if the action stayed the same under rotation by any angle? Noether’s theorem associates a conserved quantity with that continuous symmetry. We call it the charge. Here it measures internal rotation and has no known connection to electric charge.
 
@@ -153,7 +161,7 @@ Astra worked out how the factor should depend on the number of oscillators. For 
 
 ![The factors show how much smaller the drift got when we halved the amplitude. Each dot is a simulation. Both axes use logarithmic scales.](visuals/wide/scaling.gif)
 
-On the final log-log plot, the points fall almost exactly on straight lines. **Two more oscillators added about two to the slope.**
+On the log-log plot, the points fall almost exactly on straight lines. **Two more oscillators added about two to the slope.**
 
 #### Why should the number of oscillators affect the drift?
 
@@ -255,6 +263,8 @@ In a separate experiment we supplied the full force law and the order of the fra
 
 I gave them the same pictures and quadrupled the force in the equation. **Both observers now said that half as much time had passed.**
 
+![The lower wave reaches the third position in half the time.](visuals/wide/forceclock.gif)
+
 At twice the speed, the velocity changes by twice as much in half the time. That gives us four times the acceleration.
 
 The ratio of the two intervals stayed exactly the same. The pictures could tell us how many times longer one interval was than the other. To express either one in seconds, we needed a time standard.
@@ -269,9 +279,7 @@ So why did I pick the ripples spreading outward?
 
 A single pebble will set off an expanding ring of ripples. For waves to converge on one spot, they’d have to start out in just the right places, moving in just the right directions.
 
-**I could spot the film running backward because I knew how ripples usually start.** I’d brought an assumption about the initial conditions to my reading of the film.
-
-Could the direction of time we experience also have something to do with the way our universe began?
+**I guessed the film was running backward because I knew how ripples usually start.**
 
 ### 6. What keeps a particle stable?
 
@@ -289,7 +297,7 @@ We launched three wave packets with the same energy. One began at rest, one rota
 
 By the time the first cloud had lost nearly half its early core energy, the third looked almost unchanged. We extended the run from ten million to a hundred million time units.
 
-![The horizontal axis expands tenfold after the first pause. Energy is measured against the core after it formed.](visuals/wide/survival.gif)
+![The orange dots mark 10 million and 100 million time units. Energy is measured against the core after it formed.](visuals/wide/survival.gif)
 
 The sharp drop came long after we’d planned to stop. Its timing shifted with the time step.
 
@@ -495,9 +503,7 @@ Two networks had identical spectra. We picked one frequency and looked at which 
 
 What if all we could measure was the speed limit?
 
-![Three multiplication rules arrange the links differently but give the same effective stiffness. The orders are schematic. The speed is calculated from the equations.](visuals/wide/shared.png)
-
-**Even the hundredth decimal place couldn’t tell the three rules apart.**
+Three multiplication rules gave us different arrangements of links, yet the same effective stiffness and exactly the same speed limit. **Even the hundredth decimal place couldn’t tell the three rules apart.**
 
 In the simulation, I knew the wiring was different because I could look it up. The observer on the track would have to think of another experiment.
 
@@ -510,7 +516,7 @@ I used to wonder how we could write down such precise laws of physics while know
 | Arithmetic | A vibration pattern revealed how operations combine. | Why should the assumed symmetry hold? |
 | Conservation | Discrete symmetry set the scaling exponent for a single weak mode. | Does drift accumulate over long times? |
 | Speed | Long waves approached the bound on energy transport. | Why would all matter share one limit in every direction? |
-| Time | The wave measured duration but gave no direction. | How did the early state of the universe shape the arrow of time? |
+| Time | The wave measured duration but gave no direction. | What else could we measure to tell which frame came first? |
 | Matter | In the modified model, some cores could not disperse into free waves. | Can they resist distortion and splitting? |
 | Clocks | A shared symmetry let different clocks measure the same time. | Could simpler interactions generate that symmetry? |
 | Gravity | A field gradient explained attraction. The neutral ray went straight. | What interaction could explain both attraction and bending? |

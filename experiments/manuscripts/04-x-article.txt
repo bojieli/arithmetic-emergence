@@ -152,9 +152,13 @@ In AI, scaling laws (https://arxiv.org/abs/2001.08361) describe how prediction e
 
 A meter reads 1.000000 throughout a run. Is the quantity conserved, or is the change too small to see?
 
-This time each box holds five dials in a ring. As the wave travels down the track, the peak reading moves around the ring inside each box.
+This time each box holds five dials in a ring.
 
-Shifting the pattern by one dial leaves the equations unchanged. Only certain angles work. Physicists call this discrete rotational symmetry.
+If we rotate the pattern in every box by the same angle, will the wave still obey the same law?
+
+A 72-degree turn gives each oscillator its neighbor’s part and leaves the equations unchanged. Only certain angles work. Physicists call this discrete rotational symmetry.
+
+The more dials we put on a ring, the smaller the angle to the next position.
 
 What if the action stayed the same under rotation by any angle? Noether’s theorem associates a conserved quantity with that continuous symmetry. We call it the charge. Here it measures internal rotation and has no known connection to electric charge.
 
@@ -176,7 +180,7 @@ Halving the amplitude cut the drift eightfold. Why eight?
 
 Astra worked out how the factor should depend on the number of oscillators. For rings of seven, nine and eleven, we recorded the predictions before running the simulations.
 
-On the final log-log plot, the points fall almost exactly on straight lines. Two more oscillators added about two to the slope.
+On the log-log plot, the points fall almost exactly on straight lines. Two more oscillators added about two to the slope.
 
 Why should the number of oscillators affect the drift?
 
@@ -276,9 +280,7 @@ So why did I pick the ripples spreading outward?
 
 A single pebble will set off an expanding ring of ripples. For waves to converge on one spot, they’d have to start out in just the right places, moving in just the right directions.
 
-I could spot the film running backward because I knew how ripples usually start. I’d brought an assumption about the initial conditions to my reading of the film.
-
-Could the direction of time we experience also have something to do with the way our universe began?
+I guessed the film was running backward because I knew how ripples usually start.
 
 6. What keeps a particle stable?
 
@@ -468,7 +470,7 @@ Two networks had identical spectra. We picked one frequency and looked at which 
 
 What if all we could measure was the speed limit?
 
-Even the hundredth decimal place couldn’t tell the three rules apart.
+Three multiplication rules gave us different arrangements of links, yet the same effective stiffness and exactly the same speed limit. Even the hundredth decimal place couldn’t tell the three rules apart.
 
 In the simulation, I knew the wiring was different because I could look it up. The observer on the track would have to think of another experiment.
 
@@ -498,7 +500,7 @@ TIME
   What we learned
     The wave measured duration but gave no direction.
   What remains open
-    How did the early state of the universe shape the arrow of time?
+    What else could we measure to tell which frame came first?
 
 MATTER
   What we learned
