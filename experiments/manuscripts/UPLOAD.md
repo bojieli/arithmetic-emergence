@@ -221,4 +221,4 @@ After “We restored frequent observations and added a second task. Could a dete
 Each point is a track. The farther right it sits, the more its wave speeds differ. Compare which tracks pass as the noise falls.
 
 ## 28-findings.png
-Optional image for the closing table in Section 11. Replace the text from ARITHMETIC through OBSERVERS before “The universe might be a computation.”
+Optional image for the closing table in Section 11. Replace the text from ARITHMETIC through OBSERVERS before “I keep coming back to those 125 detectors.”

@@ -464,19 +464,17 @@ I’d spent a lot of time thinking about how to select observers. I’d hardly n
 
 When two theories fit the same observations, my first thought is to measure more precisely.
 
-In our wave experiments, what mattered most was the choice of measurement.
+Our two wave experiments convinced me that choosing what to measure can matter more than gaining a few decimal places.
 
-Two networks had identical spectra. We picked one frequency and looked at which oscillators moved together, which moved in opposition and by how much. We could recover the multiplication rule even after scrambling the detector labels.
+In the first experiment, two networks had identical spectra. We picked one frequency and measured which oscillators moved together, which moved in opposition and by how much. Even after we scrambled the detector labels, we could recover the multiplication rule.
 
-What if all we could measure was the speed limit?
+Later, we measured the limiting wave speed. Three multiplication rules arranged the links in different orders, yet all three gave exactly the same limit. Even the hundredth decimal place couldn’t tell the rules apart.
 
-Three multiplication rules gave us different arrangements of links, yet the same effective stiffness and exactly the same speed limit. Even the hundredth decimal place couldn’t tell the three rules apart.
+I used to wonder how we discovered such precise laws of physics when we still knew so little about the microscopic structure of matter.
 
-In the simulation, I knew the wiring was different because I could look it up. The observer on the track would have to think of another experiment.
+Take our tracks. To calculate the speed limit, we needed to know the stiffness of each type of link and how often it occurred. We never needed to know which individual links were stiff and which were soft. No wonder we couldn’t work out their order from the speed limit.
 
-I used to wonder how we could write down such precise laws of physics while knowing so little about the microscopic details. Perhaps it’s because so many of those details make no difference at the scales we can measure.
-
-The same law can hold in many different universes. That can make it a poor clue to which universe we live in.
+Perhaps we can discover simple laws so early because so many microscopic details make no difference at the scales we can measure.
 
 ARITHMETIC
   What we learned
@@ -532,14 +530,16 @@ OBSERVERS
   What remains open
     Which limits could better instruments or methods overcome?
 
-The universe might be a computation.
+I keep coming back to those 125 detectors. We used a multiplication rule to decide how the oscillators would interact. Then we recovered that rule from the detector readings.
 
-But if someone handed me its source code, how would I know it was genuine?
+But we supplied the detectors. We chose which oscillations would keep time. We even wrote the observer into the program, right down to the procedure for inferring the multiplication rule.
 
-If two different programs made identical predictions for every experiment we could ever perform in this universe, how could we tell them apart?
+We’d seen how an observer could discover multiplication. Where would the observer come from?
 
-Over some 13.8 billion years, the universe gave rise to people who could study it. Now we’ve created artificial intelligence.
+In our own universe, the materials we use to build detectors, the atoms in atomic clocks, the brains of physicists and the 32 GPUs Astra used to run these simulations all obey the very laws we’re trying to discover.
 
-How much can a universe come to understand about itself?
+If the universe is a computation, then every experiment we do, every equation we derive and every law we discover is part of that computation.
+
+What’s the simplest set of rules that could give rise to an intelligence capable of discovering those very rules?
 
 https://github.com/bojieli/arithmetic-emergence
