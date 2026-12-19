@@ -463,15 +463,25 @@ I used to wonder how we could write down such precise laws of physics while know
 
 **The same law can hold in many different universes. That can make it a poor clue to which universe we live in.**
 
-The universe might be a computation. In a simulation I can open the source code and check my answer. But suppose someone handed me the source code of our own universe. How would I know it was genuine?
+| Subject | What we learned | What remains open |
+|---|---|---|
+| Arithmetic | A vibration pattern revealed how operations combine. | Why should the assumed symmetry hold? |
+| Conservation | Discrete symmetry set the scaling exponent for a single weak mode. | Does drift accumulate over long times? |
+| Speed | Long waves approached the bound on energy transport. | Why would all matter share one limit in every direction? |
+| Time | The wave obeyed the same equation in reverse. | Where does the arrow of time come from? |
+| Matter | In the modified model, some cores could not disperse into free waves. | Can they resist distortion and splitting? |
+| Clocks | A shared symmetry let different clocks measure the same time. | Could simpler interactions generate that symmetry? |
+| Gravity | A field gradient explained attraction. The neutral ray went straight. | What interaction could explain both attraction and bending? |
+| Dimensions | A readable bit did not require exactly three dimensions. | What else might constrain the number of dimensions? |
+| Observers | The sampling interval and field of view shaped what we could infer. | Which limits could better instruments or methods overcome? |
 
-If a second program reproduced every observation to date, I’d look for a new experiment on which the two disagreed.
+The universe might be a computation.
 
-What if they agreed on every experiment anyone inside our universe could ever perform?
+But if someone handed me its source code, how would I know it was genuine?
 
-For two days Astra and I had been trying to think of one more thing the observers in our simulations could measure besides wave speed. Now I was asking the same question about us.
+If two different programs made identical predictions for every experiment we could ever perform in this universe, how could we tell them apart?
 
-Our universe gave rise to people who could study its laws. Now we’ve built an artificial intelligence that can help us think of experiments we might never have thought of on our own.
+Over some 13.8 billion years, the universe gave rise to people who could study it. Now we’ve created artificial intelligence.
 
 **How much can a universe come to understand about itself?**
 

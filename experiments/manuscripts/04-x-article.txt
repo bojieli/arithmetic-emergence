@@ -450,15 +450,67 @@ I used to wonder how we could write down such precise laws of physics while know
 
 The same law can hold in many different universes. That can make it a poor clue to which universe we live in.
 
-The universe might be a computation. In a simulation I can open the source code and check my answer. But suppose someone handed me the source code of our own universe. How would I know it was genuine?
+ARITHMETIC
+  What we learned
+    A vibration pattern revealed how operations combine.
+  What remains open
+    Why should the assumed symmetry hold?
 
-If a second program reproduced every observation to date, I’d look for a new experiment on which the two disagreed.
+CONSERVATION
+  What we learned
+    Discrete symmetry set the scaling exponent for a single weak mode.
+  What remains open
+    Does drift accumulate over long times?
 
-What if they agreed on every experiment anyone inside our universe could ever perform?
+SPEED
+  What we learned
+    Long waves approached the bound on energy transport.
+  What remains open
+    Why would all matter share one limit in every direction?
 
-For two days Astra and I had been trying to think of one more thing the observers in our simulations could measure besides wave speed. Now I was asking the same question about us.
+TIME
+  What we learned
+    The wave obeyed the same equation in reverse.
+  What remains open
+    Where does the arrow of time come from?
 
-Our universe gave rise to people who could study its laws. Now we’ve built an artificial intelligence that can help us think of experiments we might never have thought of on our own.
+MATTER
+  What we learned
+    In the modified model, some cores could not disperse into free waves.
+  What remains open
+    Can they resist distortion and splitting?
+
+CLOCKS
+  What we learned
+    A shared symmetry let different clocks measure the same time.
+  What remains open
+    Could simpler interactions generate that symmetry?
+
+GRAVITY
+  What we learned
+    A field gradient explained attraction. The neutral ray went straight.
+  What remains open
+    What interaction could explain both attraction and bending?
+
+DIMENSIONS
+  What we learned
+    A readable bit did not require exactly three dimensions.
+  What remains open
+    What else might constrain the number of dimensions?
+
+OBSERVERS
+  What we learned
+    The sampling interval and field of view shaped what we could infer.
+  What remains open
+    Which limits could better instruments or methods overcome?
+
+The universe might be a computation.
+
+But if someone handed me its source code, how would I know it was genuine?
+
+If two different programs made identical predictions for every experiment we could ever perform in this universe, how could we tell them apart?
+
+Over some 13.8 billion years, the universe gave rise to people who could study it. Now we’ve created artificial intelligence.
 
 How much can a universe come to understand about itself?
 

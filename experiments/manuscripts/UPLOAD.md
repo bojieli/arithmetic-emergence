@@ -1,5 +1,5 @@
 # Article media in reading order
-Use cover.png for the article cover. Use the first line of 04-x-article.txt as the title. The text includes links inline. The optional companion table is in 28-findings.png. The numbered list gives the preceding text and a caption for each illustration. Each GIF has a still image in posters/. The optional video is a separate introduction.
+Use cover.png for the article cover. Use the first line of 04-x-article.txt as the title. The text includes links inline. The closing table is also available as 28-findings.png. The numbered list gives the preceding text and a caption for each illustration. Each GIF has a still image in posters/. The optional video is a separate introduction.
 
 ## 00-main-findings.png
 Optional opening table under Main findings. Replace the text from HOW CAN SIMPLE ARITHMETIC through CAN WE INFER before Part I.
@@ -167,4 +167,4 @@ After “We restored frequent observations and added a second task. Could a dete
 Each point is a track. The farther right it sits, the more its wave speeds differ. Compare which tracks pass as the noise falls.
 
 ## 28-findings.png
-Optional supplement on findings and open questions.
+Optional image for the closing table in Section 11. Replace the text from ARITHMETIC through OBSERVERS before “The universe might be a computation.”
