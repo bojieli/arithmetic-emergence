@@ -1,0 +1,7 @@
+# Can neighboring pulse widths predict the threshold without a new calibration?
+
+Sections 5 and 7. R1428 brackets the endpoint boundary with 448 and 512 on the first grid. For a self-similar pulse the time integral of its squared field can depend strongly on duration. Here the near-origin incident displacement is proportional to width, and a time integral of its square would scale as width cubed. The observed offset ratio suggests an effective exponent closer to two. Test interpolation in W², W and W³ independently. No new weak or strong probes from the target enter these predictions.
+
+Train separately on each completed R1428 mesh using the eight 3101–3108 directions. Average each signed mapped endpoint per clock at each location and noise, then interpolate those two means at 478. Save the twelve signed individual and differential predictions per noise before scoring any R1443 tests. Use the .05 cutoff on each. Compare maximum absolute error across all twelve values on each seed with R1443's three simultaneous weak-pair forecasts. Missing records fail classification and are excluded from medians. Keep the same controls and all R1443 joint verdicts separate.
+
+Predict squared-width interpolation classifies every endpoint correctly for at least six of eight low-noise seeds per grid and has lower median error than linear interpolation. Compare cubic and report high noise too. Seed 3101 informed the selection of width 478. This tests nearby duration transfer across distinct directions, without claiming a general law.

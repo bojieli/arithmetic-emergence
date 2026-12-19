@@ -1,0 +1,2 @@
+# R569 — Does width preparation change which speed is measured?
+Use R567 charged speeds and R565 width protocol with identical data reduction. Expect the fast rate to follow the charged prediction within .1% relative error and to miss the unit prediction by over .2%. Compare slow rate to both with 2% relative tolerance only when eligible in both windows and detectors as in R565. Reuse unit control R536. A split that evades both clocks weakens inference from clock agreement to universal speed.

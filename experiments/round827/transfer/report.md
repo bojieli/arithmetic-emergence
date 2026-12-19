@@ -1,0 +1,5 @@
+# Six additional pairs reproduce the average improvement
+
+All 24 nonlinear runs completed. At 40–200, the absolute rate discrepancy from each medium's independent neutral speed falls in five of six pairs. The median decreases from .000652 to .000397. Median projected retention rises from .9426 to .9871, improving in every pair. The predeclared joint criterion passes. In seed 5, retention rises from .889 to .990 but absolute rate error increases from .000151 to .000256. This is also a warning that individual clock rates can look excellent in a deforming body.
+
+Across the nine pairs including R821, eight improve both measures. Median absolute rate discrepancy falls from .000659 to .000375 and median retention rises from .9464 to .9894. The 60–180 window retains the same counts. See [protocol](protocol.md), scores (`latest.log`) and pooled comparison (`pool.log`). All cases use the same W launch family in static layers prepared by an added rule, with the transverse coefficient fixed. No universal speed or autonomous selection follows from these comparisons.

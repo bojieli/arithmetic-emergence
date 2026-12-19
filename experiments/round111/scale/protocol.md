@@ -1,0 +1,17 @@
+# Can the ordinary lower band sustain a radial field by increasing the launch width?
+
+The R109 lower-band packet spread too fast for sustained agreement with a static source. R110 estimates its axial envelope curvature β ≈ 2.1724. The expected fractional RMS spreading of a Gaussian is approximately sqrt[1 + (βt/s²)²] − 1. At fixed ratios of probe distance and observation time to width s, this decreases as s increases. This test changes only the prepared envelope and observation scales. No new force term is added.
+
+## Exact spatial reduction and its check
+
+Work with the R109, R110 three evolutions, same cubic coefficient .001, zero-coupling control, independent charged tangent plus scalar prediction, and hard excursion guard at residual magnitude 2. The full checkerboard and zero-momentum lower cell are invariant under simultaneous (x,y) → (−x,−y) and independently W → −W. Simultaneous inversion reverses both transverse edge directions and preserves the corresponding counter shift. W reflection preserves every other edge. The pointwise law and counter projection preserve both symmetries. Compute the nonnegative x and W half-ranges and every y. Crossing the x cut changes the sign of y as well. Do not impose separate x or y reflection on the charged field. Weight nonfixed coordinates by two in sums. Compare a reduced N700 width-10 run to the saved R109 full run for all three evolutions at all recorded probes and times. Require <10⁻⁹ relative Euclidean difference in the paired gradient and <10⁻¹⁰ maximum absolute profile difference before interpreting the large runs. Keep the original full records intact.
+
+## Launch and scale controls
+
+Use harmonic 1 at rest. Enlarge width from 10 to 24. The compact Gaussian vanishes by radius 72. Calibrate the weak amplitude to equal the first eight-step mean tangent E₂ of R109 N700 width 10, using only a width-24 .075-amplitude eight-step tangent pilot on N820. Its initial support and eight-step tangent cone fit within the box. Require a relative energy match of 10⁻⁶. Test that amplitude on N1300 and N1360. Also repeat N1300 at the original .075 to check whether the profile depends on increasing total energy.
+
+Evaluate six axial profiles and inward gradients at radii 56, 60 and 64 over eight-frame windows ending after 544, 576 and 600 updates, at physical times 108.8, 115.2 and 120. The nearest periodic image is separated from the farthest primary stencil by at least 260 − 72 − 65.2 = 122.8 in N1300, slightly above the distance traveled at the nominal linear continuum speed through t = 120. The exact graph cone is wider. Treat the comparison to N1360 as empirical box sensitivity, preserving the distinction from R109's strict short control.
+
+## Fixed criteria
+
+Require the scaled paired potential and gradient to agree with the retarded predictor within 1% relative Euclidean norm, and both volumes to agree within .1%. Predict <10% RMS relative discrepancy at every primary window for both static point benchmarks, at least 95% squared charged amplitude within radius 56 throughout and ≤10% charged RMS radius growth. The latter is a close prediction, about 9.7% according to the axial curvature. Compare the ratio of final to initial radius in the γ=.001 trajectory with the zero-coupling control. Expect agreement within .1%. Thus even a passing result is predicted to reflect preparation and slow dispersion over a finite time interval. It would not demonstrate a self-bound object.

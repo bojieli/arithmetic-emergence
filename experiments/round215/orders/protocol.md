@@ -1,0 +1,5 @@
+# Test of order recovery beyond five
+
+Retain the measurement and graph algorithm of R214, now with a 12³ array and no axial twist. Test primitive counter shifts on 3,4,6,12 and a shift of two on 6,12. Predict a central order m/gcd(m,q) independently in each weakly connected component for orders ≥3. Retain the two-state counter as a falsifier for the multiplicity-four assumption. Its two signed unit commutators coincide, giving a single endpoint with eight walks. Predict multiplicity-four detector failure. Neither physical modulation nor weight of the fifth links is adjusted. This changes the model family, since the fifth links need no longer commute with all the short steps. Only the graph of weak links is being used for algebra.
+
+Within a disconnected weak graph, permit separate arbitrary frames by applying the original algorithm to each component. Verify inferred counter order, all weak adjacencies and rectangular path predictions for every start and each signed length from −8 to 8. Keep the two-state failure before any extension. Do not assume that disconnected weak components imply dynamically independent fields.

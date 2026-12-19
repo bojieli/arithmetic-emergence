@@ -1,0 +1,1 @@
+Continue the R850 pulse and isolated W M through t=1080 in larger domains. Compare t≤720 phase and position to prior runs, tolerance 1e−5. Score differential slopes 720–900 and 900–1080 at R36, check R28 and R42, against R858 predictions. Also check constant differential rate extrapolated from 540–720, zero rate and retained age. These are finite duration observations.

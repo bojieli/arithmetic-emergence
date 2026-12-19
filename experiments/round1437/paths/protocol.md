@@ -1,0 +1,5 @@
+# Does feedback use the five-site alias?
+
+R1436 found feedback about five times direct work for the unforced original preparation, with radial work negative. Section 3 concerns the charge of all components. For force projected onto +2, sums of at most three signed input indices in [−2,2] can only equal +2 or −3 modulo five within the allowed range. Apply a half-turn to each input, reversing ±1 only. Half the sum of the original and transformed force keeps +2, half the difference keeps −3. The latter can break continuous internal rotation symmetry. Apply separately to R1436 direct and feedback. Check both sums against the independently stored R1436 work within 1e−9 absolute. Use the same radius, interval, weights and closure gates.
+
+Predict the −3 feedback exceeds +2 feedback in absolute integrated work at the unforced 100% control on all grids. The quadratic −1,−2 input can couple the already occupied modes whereas ordinary background times +2 can act as a conservative stiffness. Also report the .7 transfers and .95 reverse enhancement. This tests work on one oscillator. Even a dominant alias contribution cannot by itself identify the total charge change.

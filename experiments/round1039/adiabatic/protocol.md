@@ -1,0 +1,3 @@
+# R1039 · Static and breathing coefficients
+
+Rescore matched loaded WMP and R1034/R1036, keeping the R1029 p integral, signs and windows. Compare the R1034 fixed −.046 with the isolated family derivative 1/(ω dp/dω). Cross-check whether a homologous breathing direction at approximately conserved norm instead accounts for the observed sign and magnitude. Examine the covariance and best achievable one-coefficient errors per pulse and preparation as diagnostics only. Existing aggregate outcomes are known. Do not use exposed fields for predicting coefficients. Include R1008 and R1034 zero-area controls.

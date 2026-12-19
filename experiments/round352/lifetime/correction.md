@@ -1,0 +1,3 @@
+# Distinguish forced second harmonic from freely seeded neighboring modes
+
+The O(A²) velocity coefficient of the pure linear launch exceeds the monochromatic prediction by a factor around six at h=.25. A subsequent search found another pole near 2ω. At h=.25 the difference .000457 gives a beat time about 13,750. The 4,800 time series cannot resolve that pair. Predict smaller measured second harmonic if we reduce the initial mismatch by preparing the real part of the forced second harmonic and the static correction. Use the same mesh and box with amplitude targets .01, .005. Keep zero velocities, omitting the small phase-quadrature part of the outgoing particular solution. Compare to a linear launch with the same target. This is a diagnostic change of preparation.

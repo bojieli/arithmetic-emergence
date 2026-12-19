@@ -1,0 +1,1 @@
+After inspecting terminal d4 W70, h1 dt .1 at t40000, positive sign only, add h=.5 dt=.05 R3200 W70 d4 both signs for all four. R1091 h=.5 W70 lost the native effect. Expect this apparent advantage over all other models at h=1 to disappear on refinement. Apply frozen bit threshold without changes.

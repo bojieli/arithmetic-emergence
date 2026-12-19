@@ -1,0 +1,3 @@
+# Does a localized field favor balance?
+
+For each R494 W, M and P rest profile compute the time-averaged squared axial gradient by label, integrated over volume. Compare the fine-spacing field energy change for the 294 R816 legal primitive edits up to span 7. Keep the launch fixed relative to the medium, including the original internal labels at the start of the path. Also test all 125 internal translations. Compare a uniform gradient, and the average over all translations. Test whether any edit lowers the energy. In the leading homogenized functional only the axial gradient term changes. This is a constrained variational test with a fixed macroscopic profile. No change of bonds is part of the original evolution.

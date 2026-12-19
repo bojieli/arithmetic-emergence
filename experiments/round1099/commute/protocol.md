@@ -1,0 +1,3 @@
+# Can a commuting medium have the same sharp speed?
+
+Keep the previous-visit parity walker, equal zero counters, 125 labels, R718 stiffness table, fixed copied axial sequences, amplitude regime and R965 energy test. Replace the offset group by commuting translations on Z25 × Z5 with independent generators. Also test cyclic shifts by 1 and b on Z125 as secondary models. Check balanced visits, finite-state closure, and a full-frequency certificate when tractable. Search over partitions including arbitrary cyclic cuts for periodic controls. A failed certificate does not imply a faster band. An Abelian example establishes sufficiency without the original commutator, not typicality. Include a disconnected control to test reachability.

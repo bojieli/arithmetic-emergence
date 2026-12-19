@@ -1,0 +1,15 @@
+# What causes the time-step sensitivity?
+
+The centered update evolves an oscillator of physical frequency ω with angle θ=2 asin(hω/2) per time step h. For the initial derivative used in these launches the positive and negative temporal branches have amplitudes (1±R)/2, where R=(1−h²ω²/4)⁻¹ᐟ². Their group velocities change by factors ±R. Thus the source and detector follow different effective paths, the two branch populations change, and the detector branches interfere. The independent forecast in derivation.md includes all three effects and makes a Gaussian approximation for the overlap of the tapered envelopes.
+
+The observable is the signed difference in response between two step sizes, divided by U for full and SU for blend. Zero timing dependence, changed velocity alone, branch populations and coherent overlap are scored in that order. Each group contains sixteen deterministic measurements drawn from two speeds, both directions, two harmonic assignments and two separations.
+
+At L=16 the 1/16 to 1/32 step change gave full-law RMS errors .005361, .003208, .00001997 and .00001506. The blend gave .005361, .003208, .00002041 and .00001533. Some coarse-step results at this dilation were known when the timing model was set. At the previously unexamined L=8, adding the full timing model reduced the RMS step discrepancy by factors of 454 and 461. On the reserved 1/32 to 1/64 halving at L=16, the same calculation reduced the errors by 322 and 317, leaving RMS residuals .00000415 and .00000421.
+
+The maximum pointwise errors across both laws for the population and coherent approximations respectively were .00003658 and .00002843 at L=8, .00004767 and .00003893 for the first L=16 halving, and .00001347 and .00001070 for the second L=16 halving.
+
+The finest held-out comparison used the separate R306 mesh .25 at L=32. The step changed from 1/32 to 1/64. Full-law RMS errors for the four models were .0013341, .00079546, .000002505 and .000002236, and blend errors were .0013341, .00079545, .000002550 and .000002271. The coherent model therefore improved on the unchanged forecast by factors of 597 and 587. Across both laws maximum errors were .000005402 for the population forecast and .000004449 with coherence. Including interference improved RMS in all eight groups in the study. Population and coherence alone both met the stated .0005 primary thresholds. The much larger reduction came from including the branch populations.
+
+The h=0 identity agreed to 2.23×10⁻¹⁶ and changing the integration cutoff altered predictions by at most 2.95×10⁻¹². The forecasts concern step differences. They leave the absolute normalization, remaining dispersion and finite-size effects to be checked separately. They do not change any primary acceptance criterion of R300 or R306.
+
+Run sh replay.sh for a standard-library check of the archived predictions and observations. To recompute the independent forecasts use python3 -B predict.py with a C++17 compiler in a disposable copy, since platform-dependent last digits may change hashes. The corresponding oblique holdout is R322.

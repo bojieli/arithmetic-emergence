@@ -1,0 +1,3 @@
+# Exploratory test after fixed-delay failure
+
+The measured lag-zero h=.25 sign-odd pair spectrum peaks near periods 150.83 and 412.18. These were identified after the fixed-delay study. Register one new nonoverlapping separation per preparation before launching those trials. Take the smallest odd multiple of the half-period permitting both 352-unit cycles to complete independently. Round to integer spacings 377 for fixed norm and 618 for fixed integrated bare source. Predict late 32-unit sign-odd rates by delayed lag-zero superposition. Expect lower pair RMS than either prior nonzero delay. Do not presume full rate or age success. No further optimization.

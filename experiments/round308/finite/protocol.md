@@ -1,0 +1,7 @@
+# R308. Finite amplitude and finite radius
+
+Use the R306 detector with the same eight times, signed gain invariance and decision radius. Compare the frozen smooth target family with a bank of free microscopic responses at the tested d and all integer radii 36 to 80, ignoring width at readout. This second design adds a known lattice resolution and integer-width assumption. Keep the radius from R306 fixed rather than tuning on negatives.
+
+Evolve complete nonlinear five-state fields at d=1,2 and if feasible d=3, using both signs of A=.01. Test A=.1 as a stress condition and the linear model on identical grids. Use the stationary initial slices and periodic cos¹² patch from R304. On the two coarser resolutions prioritize the target 01234, closest known smooth alternative 01034 and constant 00000. Add the nearest alternative to the finite bank if different. Use R=37 at d1,2 and R=36 at d3. Test R=43 also at d2 and R=79 at d1 as capacity allows. Include spontaneous detections under ±2 tick skew where the proposal fails. At d1 and d2 expect exact-timing finite-bank acceptance of the target and rejection of each tested alternative at |A|=.01. Predict relative degradation with coarse timing. Do not extrapolate spot checks to the full nonlinear universe or arbitrary profiles.
+
+The finite bank must reproduce on-grid linear readings within 1e−8 absolute. Compare odd and even contaminations using signed launches normalized separately by A. Check for excursions beyond unity and halt that launch. Run in FP64. Check device memory before allocation.

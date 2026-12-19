@@ -1,0 +1,5 @@
+# Does the peak survive finer sampling?
+
+Section 3 warns that sampling can conceal oscillations. Section 6 distinguishes sustained loss from behavior over a particular interval. In R1500, 300 units covered about 16.5 cycles of the peak at β=.50. Doubling a box average multiplies its squared response by cos²(π f 300), nearly zero there. Integration on four-unit panels could fold faster signals onto that frequency.
+
+Use the original R1403 half-unit samples. Integrate successive pairs by trapezoid and repeat R1500 at eight times the sample count and FFT length. Check squared norms against direct cumulative sums and the doubling identity to relative 1e−9. Reproduce R1500 on its original panels. Report the fraction of the 300 to 600 squared-norm decrease at periods 17.5–18.8, 110–130, 480–720 and below eight. At β=.50 predict the first band contains the peak and over half the decrease. At β=.65 test the same prediction for the second band. These bands were selected from the panel results. Finer sampling can only test aliasing introduced after recording.

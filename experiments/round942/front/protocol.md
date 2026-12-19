@@ -1,0 +1,3 @@
+# R942 · Extremal group slopes
+
+For R934 1D axial tour and Hamiltonian palindrome, h=P/L and P decreases with fixed layer word. Can spatially fast bands retain a nonvanishing group velocity advantage compared with c* as h→0? Inspect all scalar bands and labels by first-order spatial transfer matrices and independently validate selected extrema with Bloch eigenvectors. Treat graph coupling at all frequencies via estimates or perturbation. Separate fixed word scaling from growing substitutions at fixed P, uniform front from support and finite samples from all-zone suprema. Controls for the ternary R925 cell if tractable. No remote.

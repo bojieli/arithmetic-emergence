@@ -1,0 +1,3 @@
+# Complete the angular sampling at fixed preparation
+
+Sections 3 and 7. Run R1534 unchanged except for the four complementary midpoint angles 67.5°, 247.5°, 157.5° and 337.5° in each direction. They fill the remaining gaps on a uniform 16-angle grid when combined with R1369, R1451 and R1494. Preserve all five external probe strengths, both observation noise levels, the three meshes and observation through 15000. Keep raw histories on their original hosts for R1581. Verify the carrier Gram matrix and reconstruct these angles independently from axial data. Compare threshold coverage and prediction errors as frozen in R1581. Physical and clock criteria remain unchanged.

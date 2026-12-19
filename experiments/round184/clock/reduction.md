@@ -1,0 +1,5 @@
+# Diagnosing the broad-series failure
+
+The fourth-order delay prediction worked on the R149 launch, but failed for R148 even at small wave numbers. At fixed period, raise the broad rest spectrum cutoff to M=36,48. Compare the exact transformed and truncated lag at .05,.10,.15,.20 against R148 endpoint data stored locally. Separate spatial detector interpolation from spectrum dependence.
+
+For the original M24 traces use a secondary approximation of the complex center transfer rather than its logarithm. Approximate the tilted current and field exponentials on their actual bounded support with Chebyshev interpolants of orders 12,16,20,24. Use the corresponding rest moments alone during prediction. With reflection symmetry retain only even field moments and real even or imaginary odd current moments. Evaluate raw phase of each sum, with original site interpolation. Compare endpoint delay and worst trajectory phase. This is a follow-up to the original failed expansion. Check whether reducing needed rest information is realistic before making any inference about compactness.

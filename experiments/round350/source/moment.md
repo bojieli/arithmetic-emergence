@@ -1,0 +1,3 @@
+# Finite-size prediction after the first shell output
+
+For matter with slowly varying radial moments I_n(t)=∫r^n q dr, expand the retarded derivative as I₀′ + I₂‴/6 + I₄⁽⁵⁾/120 + …. Constant I₀ removes the first term. Test I₂‴/6 on the same retarded window, keeping all four N=1 shell launches. Estimate I₂ from a polynomial extrapolation in k² of the archived sinc snapshots, then use a centered polynomial derivative in time and compare stencil variations. In a dispersing shell this expansion need not converge or be uniform. No matter beyond D is included in the positive branch of the measured retarded integral.

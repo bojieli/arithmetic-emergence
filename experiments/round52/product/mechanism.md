@@ -1,0 +1,7 @@
+# Secondary controls before R52/product data
+
+Keep the primary file and scoring unchanged. The kinetic band calculation predicts a tagged X/W curvature ratio of 0.3563 for stride 4 whether h=.2 or h=.25, since both coefficients are proportional to h² at fixed discrete hopping strengths. Separate this prediction from the nonlinear dynamics. Preserve v=.35, timestep .2 and the primary detector and thresholds.
+
+* Test fixed physical long step H=1 by changing the stride-4 microspacing to h=.25. Keep 300×120×300 microgrid and 120 duration. This enlarges the physical box and requires the corresponding neutral speed and launch adjustment. Compare with the fixed h=.2, stride-4 case. Repeat fixed-H case with dt=.1.
+* Change **only** the propagation twist to flat while preparing and measuring the same product graph words with the same coupled baseline tag texture and frequency. Retain stride 5. If this control passes, a successful decoder alone cannot localize the arithmetic operation to the propagator. Also perform this propagation replacement at zero nearest coupling. At zero coupling the pure long-hop operator should be exactly identical, providing a bitwise positive test.
+* Perform each control in X and W. Same signed suite, same two paths, same criteria and no targeted output channel. These are separate secondary runs. All normalizations use the corresponding h³ and all distances use the relevant box size.

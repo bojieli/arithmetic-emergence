@@ -1,0 +1,3 @@
+# Finite-spacing screened longitudinal stiffness
+
+Use exact R962 01-to-01 returns with equal label occupation, including all four shortest words and concatenations of increasing length taken from the actual sequence. Periodically extend the cut for a longitudinal acoustic calculation with canonical unit inertia, unit vacuum and M=L/8. Test h=.04,.02 and a decreasing sequence. Separate the small wave-number derivative at fixed spacing from the R962 h→0 propagation cap. Derive rigorous comparisons and asymptotics and assess whether an effective plane wave calculation can predict R996 isolated impulses. No GPU. No simulation of clock matter.

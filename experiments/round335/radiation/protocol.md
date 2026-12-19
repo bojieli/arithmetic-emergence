@@ -1,0 +1,7 @@
+# Does a trace adjustment affect actual outgoing radiation?
+
+Two distinguishable neutral scalar waves scatter and emit a transverse tensor wave. Use the R331 normalized constant curl and R304 completion. Sample 32 independent triples of directions (seed 33517, uniform sphere), incident momenta ±p with norm .7, outgoing tensor momentum t d and outgoing scalar momenta x e and −x e−t d. Solve energy balance for x by bisection on the lattice. Use t=.21 at n=4,8,16,32,64 and continuum. Preserve all cases.
+
+Compare corrected trace coupling, original with contact fixed, original with contact transformed consistently. Predict the last and first tensors agree below 1e−8 relative to sum of diagram norms. Holding contact fixed should change the two-polarization amplitude in at least one case, even in the continuum. Measure normalized divergence, projected amplitudes, denominator gaps and energy mismatch. Predict O(n⁻²) median residual for corrected and persistent error in the original fixed-contact variant.
+
+Independent check of long-wavelength emission. At n=4,16 and continuum use t=.04,.01,.0025,.000625. Predict the coefficient of the 1/t term using only zero-emission elastic exchange, diagonal stress and the derivative of the free inverse propagator. Median scaled error should decrease by a factor above 3 at final step. Test whether the continuum formula still works at fixed coarse spacing and whether the trace choice affects the leading pole. These are selected hypotheses in a prescribed perturbative action. No emergent gravity claim.

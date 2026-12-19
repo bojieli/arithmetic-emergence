@@ -1,0 +1,2 @@
+# R581 — Independent charged response at one percent
+Repeat mixed R567 with .99 and 1.01 charged speeds. Compare with R578 neutral variations and R571 equal half preparation correction. Freeze the half-difference response predictions using the unmodified R571 dual prescription at each measured speed. Predict a combined neutral weight within 3% relative of .062835 in all four settings and smaller errors after correction than for static sensitivity alone. Same windows and detectors as R567. Include individual errors to check cancellation.

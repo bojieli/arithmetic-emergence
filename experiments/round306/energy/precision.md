@@ -1,0 +1,3 @@
+# Can ordinary rounding of the free dispersion explain the missing phase precision?
+
+After observing the n48 control and n60 original-law histories but before the n60 zero-coupling result, predict the common zero-coupling offset independently. Use the real-valued linear recurrence with the binary64 values of the host constants. Recompute the spatial symbol and the four-tick matrix at high precision, then compare the resulting positive eigenphase times P with the rounded binary64 product used in the scorer. This accounts for inaccuracies in computing the nominal phase. It omits floating-point roundoff during the actual evolution and any nonlinear effect of the sixth-power potential. Compare the predicted offset with the controls and retain the original outcome.

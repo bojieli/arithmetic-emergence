@@ -1,0 +1,5 @@
+# Does the timing shift follow the product?
+
+The [protocol](protocol.md) fixed both the correction and absolute tolerance before the new runs. From the isolated-rest phase convention we subtract the entire stationary 2 × 2 lag history. We compare with the isolated moving trajectory at the same launch momentum only after subtraction. We obtain all 15 correct first labels and all 12 moving trials pass the .00025 transfer limit. Maximum residual is .00022040 at the endpoint and .00023004 over times 15 through 30. The common rest trajectory repeats exactly.
+
+Across moving runs the corrected delay RMS errors are .003508 and .001324 against square root and quadratic at time 30. Across all 151 times they are .007270 and .007466. Thus the disturbance is largely predictable at fixed sender amplitude, while the inferred velocity dependence still varies with the time used to score it. The two operand orders share a product, and (4,4) gives a second residue. These cases do not span the whole product table. The launch shape, sender strength and clock species remain fixed.

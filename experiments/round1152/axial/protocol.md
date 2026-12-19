@@ -1,0 +1,5 @@
+# R1152 | Joint refinement for the .3 moving W70 clock
+
+Use the identical solver to R1150 on cloudml2 GPU 3 after preflight. Change only v from .5 to .3 with the same contracted preparation, R4800 axial walls at ±7000 and h=.5 dt=.025. Pair with the R1150 stationary clock. The .3 signal at h=.5 traverses intermediate grid positions. Repeat the R1140 integer endpoint all-pairs test on nominal path q₂ (PCHIP rest inverse), over 2000…8000 requiring ≥1000 nominal proper-time units per interval and ≤500 ppm maximum absolute deviation. Require monotone phase, amplitude ≥5% of initial, late median E100 fraction >.5 of launch and ≥20/21 positive chirality readings above the fixed floor for both. Also tabulate ≥3000, full endpoint and slope residuals. Compare to .5 run against exactly the same rest. Repeat with endpoints constrained to grid sites and with 12- and 16-point spatial interpolation instead of eight.
+
+Before seeing final h=.5 results. Predict .3 passes and .5 fails at this threshold as on the h=1 mesh. Compare to h=.5 dt=.05 R1138 and h=1 R1140/R1128, accounting for the difference in axial walls. This finite comparison cannot establish continuum convergence.

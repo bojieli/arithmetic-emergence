@@ -1,0 +1,3 @@
+# Exact radial finite-amplitude check
+
+Use transformed null coordinates T±R=h(t±r), h'=1+b, h(0)=0. The equation for the pulled-back receiver has a known spacetime-dependent quartic coefficient. Evolve without subtracting a large time delay and compare the *same common age* in isolated and driven evolutions. Test s=1,8,32,64, with the time step and spatial grid of the main tangent experiment. The prior s=1 nonlinear radial run provides a secondary check of the mapping through an independent untransformed trajectory with different discretization. Report finite effects with both signs where feasible and distinguish the nonlinear radial mean from planar propagation.

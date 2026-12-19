@@ -1,0 +1,5 @@
+# Can a weaker, larger clock meet both tests?
+
+The R1278 failure motivates returning to the envelope balance in R1240 and sections 3 and 6 of the article. Spatial curvature scales as inverse width squared. The mean potential scales as amplitude squared times width squared by the Poisson equation. Balancing requires amplitude proportional to inverse width squared. The dispersion time scales as width squared. This similarity holds at leading order only. The fixed-time charge argument does not guarantee any improvement over the longer window.
+
+Use R1278 with scale factors s=1.25,1.5,2. Set W=16s, A=.08/s², T=768s². Measure inside 24s and separately inside the original 24. Require at every sample half the initial nonneutral energy and half the current nonneutral energy inside 24s, global central charge deviation below .001, and both local field projections above 5% of their launch magnitudes with phase increments between 0 and π per .5 units. Report all at both h=1,dt=.25 and h=.5,dt=.125 plus h=1,dt=.125. Use free controls on h=1,dt=.25. Outer boundary as in R1278 with an enlarged buffer 86s. Clock readability does not establish accurate timing.

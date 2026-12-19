@@ -1,0 +1,3 @@
+# Calibration error test
+
+Keep the theoretical 25-value code fixed for a single shifted launch and a two-launch readout. Apply phase errors ±.001, ±.01, ±.03 and ±.1 radians to the shifted layer only, then amplitude factors 1±.001, 1±.01, 1±.03 and 1±.1 to the entire input of both experiments separately from the phase tests. Use the exact first-update formula. Score unique nearest values under maximum absolute error. The reference measurement can help phase errors but may be vulnerable to common amplitude errors. Additionally test equal amplitudes at exact calibration after recomputing the expected means. Swapping the two labels should give a degeneracy. Check this last prediction with the full update.

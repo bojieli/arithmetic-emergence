@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760"><rect width="1280" height="760" fill="#fff"/><g font-family="Arial, sans-serif" fill="#18283b">
+<text x="65" y="64" text-anchor="start" fill="#18283b" font-size="36" font-weight="700">Where does the field agree with a point source?</text>
+<text x="65" y="106" text-anchor="start" fill="#18283b" font-size="23" font-weight="400">A freely evolving packet of width 24, measured at time 120 across six directions</text>
+<line x1="115" y1="157" x2="161" y2="157" stroke="#0b6065" stroke-width="5" stroke-dasharray=""/>
+<text x="171" y="164" text-anchor="start" fill="#0b6065" font-size="20" font-weight="700">Potential / predicted 1/r potential</text>
+<line x1="630" y1="157" x2="676" y2="157" stroke="#b53b19" stroke-width="5" stroke-dasharray=""/>
+<text x="686" y="164" text-anchor="start" fill="#b53b19" font-size="20" font-weight="700">Gradient / predicted inverse-square gradient</text>
+<rect x="841.8000000000001" y="207.40000000000003" width="102.39999999999998" height="369.59999999999997" fill="#e0eee0"/>
+<line x1="125.0" y1="577.0" x2="1149.0" y2="577.0" stroke="#dfe7ed" stroke-width="1" stroke-dasharray=""/>
+<text x="108" y="583.0" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">0.0</text>
+<line x1="125.0" y1="515.4" x2="1149.0" y2="515.4" stroke="#dfe7ed" stroke-width="1" stroke-dasharray=""/>
+<text x="108" y="521.4" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">0.2</text>
+<line x1="125.0" y1="453.8" x2="1149.0" y2="453.8" stroke="#dfe7ed" stroke-width="1" stroke-dasharray=""/>
+<text x="108" y="459.8" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">0.4</text>
+<line x1="125.0" y1="392.20000000000005" x2="1149.0" y2="392.20000000000005" stroke="#dfe7ed" stroke-width="1" stroke-dasharray=""/>
+<text x="108" y="398.20000000000005" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">0.6</text>
+<line x1="125.0" y1="330.6" x2="1149.0" y2="330.6" stroke="#dfe7ed" stroke-width="1" stroke-dasharray=""/>
+<text x="108" y="336.6" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">0.8</text>
+<line x1="125.0" y1="269.0" x2="1149.0" y2="269.0" stroke="#344e64" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="108" y="275.0" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">1.0</text>
+<line x1="125.0" y1="207.40000000000003" x2="1149.0" y2="207.40000000000003" stroke="#dfe7ed" stroke-width="1" stroke-dasharray=""/>
+<text x="108" y="213.40000000000003" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">1.2</text>
+<line x1="125.0" y1="577" x2="125.0" y2="584" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<text x="125.0" y="608" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">0</text>
+<line x1="227.4" y1="577" x2="227.4" y2="584" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<text x="227.4" y="608" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">8</text>
+<line x1="329.8" y1="577" x2="329.8" y2="584" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<text x="329.8" y="608" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">16</text>
+<line x1="432.20000000000005" y1="577" x2="432.20000000000005" y2="584" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<text x="432.20000000000005" y="608" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">24</text>
+<line x1="534.6" y1="577" x2="534.6" y2="584" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<text x="534.6" y="608" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">32</text>
+<line x1="637.0" y1="577" x2="637.0" y2="584" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<text x="637.0" y="608" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">40</text>
+<line x1="739.4000000000001" y1="577" x2="739.4000000000001" y2="584" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<text x="739.4000000000001" y="608" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">48</text>
+<line x1="841.8000000000001" y1="577" x2="841.8000000000001" y2="584" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<text x="841.8000000000001" y="608" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">56</text>
+<line x1="944.2" y1="577" x2="944.2" y2="584" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<text x="944.2" y="608" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">64</text>
+<line x1="1046.6" y1="577" x2="1046.6" y2="584" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<text x="1046.6" y="608" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">72</text>
+<line x1="1149.0" y1="577" x2="1149.0" y2="584" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<text x="1149.0" y="608" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">80</text>
+<line x1="125.0" y1="207.40000000000003" x2="125.0" y2="577" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<line x1="125.0" y1="577" x2="1149.0" y2="577" stroke="#455d72" stroke-width="1" stroke-dasharray=""/>
+<polyline points="176.200,523.157 227.400,472.098 278.600,425.875 329.800,385.671 381.000,352.208 432.200,325.843 483.400,306.171 534.600,292.212 585.800,282.838 637.000,276.819 688.200,273.101 739.400,270.868 790.600,269.547 841.800,268.772 893.000,268.337 944.200,268.140 995.400,268.157 1046.600,268.440 1097.800,269.126 1149.000,270.458" fill="none" stroke="#0b6065" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="176.2" cy="523.1574509846613" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="227.4" cy="472.09832209494215" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="278.6" cy="425.8747633066628" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="329.8" cy="385.67065780755996" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="381.0" cy="352.20755185928334" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="432.20000000000005" cy="325.8430351638511" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="483.40000000000003" cy="306.17094495100594" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="534.6" cy="292.2122989128653" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="585.8" cy="282.83817773801246" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="637.0" cy="276.81909785973437" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="688.2" cy="273.1014823905171" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="739.4000000000001" cy="270.86802502963127" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="790.6" cy="269.54740335598996" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="841.8000000000001" cy="268.7721684597449" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="893.0" cy="268.33659158543736" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="944.2" cy="268.1395926434913" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="995.4000000000001" cy="268.15715722744966" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="1046.6" cy="268.4400472468569" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="1097.8000000000002" cy="269.12580570804045" r="4" fill="#0b6065" stroke="white"/>
+<circle cx="1149.0" cy="270.4580670320849" r="4" fill="#0b6065" stroke="white"/>
+<polyline points="176.200,576.091 227.400,570.025 278.600,556.107 329.800,533.592 381.000,502.025 432.200,463.406 483.400,422.849 534.600,384.210 585.800,350.535 637.000,324.111 688.200,304.694 739.400,291.354 790.600,282.628 841.800,276.943 893.000,272.946 944.200,269.612 995.400,265.852 1046.600,260.260 1097.800,250.872 1149.000,235.063" fill="none" stroke="#b53b19" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="176.2" cy="576.0911415063209" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="227.4" cy="570.0247340885873" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="278.6" cy="556.1071638833299" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="329.8" cy="533.5923638298658" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="381.0" cy="502.0254274158752" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="432.20000000000005" cy="463.4061690868349" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="483.40000000000003" cy="422.84876550661613" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="534.6" cy="384.20982030661924" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="585.8" cy="350.53472281839424" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="637.0" cy="324.11060213031044" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="688.2" cy="304.6941593769505" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="739.4000000000001" cy="291.3540628610191" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="790.6" cy="282.62815177327474" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="841.8000000000001" cy="276.94334130173263" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="893.0" cy="272.9463619064003" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="944.2" cy="269.61239886981326" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="995.4000000000001" cy="265.85197306519154" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="1046.6" cy="260.25963318910556" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="1097.8000000000002" cy="250.87229032760007" r="4" fill="#b53b19" stroke="white"/>
+<circle cx="1149.0" cy="235.062773485969" r="4" fill="#b53b19" stroke="white"/>
+<text x="893.0" y="415" text-anchor="middle" fill="#264825" font-size="20" font-weight="700">56–64</text>
+<text x="893.0" y="444" text-anchor="middle" fill="#264825" font-size="17" font-weight="400">test radii</text>
+<text x="640" y="648" text-anchor="middle" fill="#18283b" font-size="21" font-weight="700">Distance from the center of the packet</text>
+<text x="65" y="697" text-anchor="start" fill="#18283b" font-size="19" font-weight="400">A ratio of 1 means agreement. Shading marks the radii selected before the run. Other radii are diagnostic.</text>
+<text x="65" y="728" text-anchor="start" fill="#18283b" font-size="19" font-weight="400">The source is extended and spreading. The measurement window is finite and the outer wavefront is still moving.</text>
+</g></svg>

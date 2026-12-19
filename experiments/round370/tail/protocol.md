@@ -1,0 +1,3 @@
+# Next order in finite volume
+
+Test whether the residual R368 bias after correcting a 1/r tail is explained by competing O(H⁻²) terms without fitting coefficients. H is the integer half side. The missing nonlinear energy is negative from the cubic s|∇s|² density with s=−α/r. The periodic identification produces an opposing positive deficit where the normal derivative changes sign. For a locally linear kink u=a|x| the difference across each hop j crossing the kink has a squared increment deficit 4a²l(j−l), summed for l=1,…,j−1. Use all neutral stencil weights, including the signed terms. Evaluate the angular integrals independently and test span across volumes. No claim of particle dynamics.

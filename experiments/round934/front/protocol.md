@@ -1,0 +1,3 @@
+# R934 · Four notions of propagation
+
+Separate support speed of the original continuous-time lattice, exponential energy tail estimate, group slopes and long-wave curvature. Use neutral single-band time and group data for R925 first ternary refinement n=6 at P=2.5 with all 125 internal labels. Compare balanced separable R925 palindrome n=502, R815/R844 production tour n=125, same P. Probe acoustic and W-like branches at k=.10,.25,.40,.48 and near first zone edge π/P. Distinguish packet phase conditioned on measured k from the actual nonlinear kicks. Use an exact all-refinement moment obstruction at fixed lattice wave number. State limitations for continuum front and nonlinear propagation. CPU only.

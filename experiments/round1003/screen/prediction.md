@@ -1,0 +1,3 @@
+# R1003 prospective source check
+
+R996 R998 known full drive. Before inspecting screened output, model scalar source as the graph quadratic density of the moving screened ansatz plus, for unscreened preparation only, stationary oscillations of the initial unscreened minus screened displacement, assigned half power. No fitted coefficients. Estimate (`estimate.txt`), c=.71276819, stride 4. Predicted unscreened even scalar age −5472.35 microtime compared retrospectively with −5481.54 measured. Prospective screened even center age −2599.16 microtime and mean late scalar rate −6.8991 ppm, aim within 10% of each. Matched moving age rough estimate +7900 microtime assuming same correction to the kinematic term. This last estimate carries no fitted tolerance.

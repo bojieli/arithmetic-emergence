@@ -1,0 +1,3 @@
+# Neighboring widths predict a narrow miss
+
+Sections 5 and 7. Before R1443's first target completed, the eight-direction R1428 means gave peak forecasts .050466, .050260 and .050056 using linear, squared and cubed width. The first observed peak is .050395. All three get all twelve endpoint decisions right on seed 3301 at each noise. The worst absolute component errors are .000103, .000134 and .000339. Linear interpolation is best on this first seed. The grid-level comparison awaits seven directions. Only the first mesh forecasts are frozen in training.sha256. Subsequent meshes use the unchanged training script after their R1428 groups complete.

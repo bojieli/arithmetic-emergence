@@ -1,0 +1,7 @@
+# Location of the R988 impulse correction
+
+Retrospective. Decompose R988's nonuniform channel J correction by physical radius. Compare cumulative signed contributions to the total, with the R988 h=.5, dt=.04 and .02 primary launches. Check whether the sign and most magnitude come from r≤80 physical or from the exterior and whether the latter contains outward energy flux. Use a set of nested balls, launch variation and matched timing controls. Report all 4 widths and avoid inferring spatial localization directly from individual kinetic or potential stress terms.
+
+Control after initial partition. Restore the scalar mean of the R494 source out to 1600 in wave coordinates using the measured outer monopole and the 1/r continuation beyond the stored profile. The radial outer boundary lies 1840 from the origin. Quantify J of the deviations only since the preloaded mean changes scalar radiation. Compare to the stripped launch. Also shift the drive by 300 for all four widths, keeping stripped data, and check convergence at the late cutoff.
+
+After initial control. Test compact restoration of the scalar, retaining the launch taper for all channels, to check outer-boundary dependence of restored mean. Derive and numerically test finite-radius momentum terms for deviation stress vs moment. For numerical consistency evaluate shell at the midpoint between last included radial node and next with cubic interpolation. Distinguish boundary terms from energy exchange with the scalar.

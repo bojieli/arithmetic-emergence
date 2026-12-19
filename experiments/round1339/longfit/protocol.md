@@ -1,0 +1,5 @@
+# Does the continuous observer retain accuracy for 15000 units?
+
+Sections 6 and 7. The first R1335 coarse trajectory at λ=.5 failed observer timing by 15000 despite first-site success. The .25 case passed at low noise. A local phase can change with detector radius and the readout has a different calibration window. Test whether an intermediate strength sustains agreement at both detectors. Extend all 24 R1334 trials to 15000 with identical measurements through 4800. Preserve all five strengths, three grids, eight seeds, physical and identification criteria, fixed calibration and both noise levels. Use a separate random stream for appended noise. Compare each available 4800 prefix against R1334 except for total energy, allowing 10⁻⁷ discrepancies in fractional units. Record both branch and pair failures separately from inference and retention.
+
+Predict .3125 retains joint success in at least six of eight trials per mesh at low noise. Report the other couplings separately, including disagreement between detectors. The interaction depends on the mean across labels. This test cannot establish the article's original law.

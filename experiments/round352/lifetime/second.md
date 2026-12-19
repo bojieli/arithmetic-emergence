@@ -1,0 +1,3 @@
+# Follow-up after the 3% dilation run
+
+The late second harmonic exceeds the suppressed first one near N=1.084. Solve the inhomogeneous second-harmonic equations driven by the linear eigenvector at the mesh-specific standing-wave zero. Predict the outgoing scalar velocity amplitude divided by the squared oscillation amplitude of action inside radius ten. Check second-harmonic radiation across mesh and box sizes. Test in free evolution with initial perturbation along the real standing-wave eigenvector with unit-action renormalization but no second-order corrections. Compare magnitude and scaling with the prediction. A pure first-order launch injects transients at second order.

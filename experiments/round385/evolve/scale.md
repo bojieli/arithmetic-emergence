@@ -1,0 +1,3 @@
+# Distinguish time and amplitude effects
+
+Use original rule h=1. Compare unchanged amplitude, one quarter amplitude, and 8/R amplitude with matched initial directions for R=8,16,32. Report time dependence through 2R. Inspect the fraction of squared field and momentum above half the Nyquist frequency on either five-step sublattice axis. Increasing high-frequency weight would indicate loss of smoothness. The 8/R sequence compensates leading accumulated quadratic forcing over a time proportional to width. The comparison changes the physical state. It cannot establish universal symmetry at fixed amplitude.

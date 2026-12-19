@@ -1,0 +1,3 @@
+# Separate the symmetry and force limits
+
+Freeze R390 mean-subtracted profile, R32, box 12 widths, seed 0. Run μ=0 and 1 in parallel at h=1,.5,.25,.125,.0625 with dt=1/16,1/32 and measurements at times 0,2,4,8,16,32,64. Control μ=1/256 if feasible. Compare symmetry residuals across spacing at fixed physical time. Monitor initial-normalized errors, maximal sampled error, boundary power and energy change. Repeat h=1, .5 and .25 against independent CPU evolution. Compare the massless static response to that with mass separately. No inference about rates of bound clocks from generator identities alone.

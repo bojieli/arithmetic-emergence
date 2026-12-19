@@ -1,0 +1,1 @@
+After the n=8 result, add same-law panels on n=6,10, 16 seeds, 10 sweeps. Include an extended n=8 run to 100 sweeps, tracking additional statistics at endpoint. Inspect W and all graph branches using R815 projections, plus an analytical one-load minimizer. Secondary checks only.

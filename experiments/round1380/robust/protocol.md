@@ -1,0 +1,7 @@
+# Does the quieter central mode resist a direct perturbation?
+
+Sections 3, 6, 7 and 11. R1369's first two opposite real phases changed the original case 3 unforced drift from .00283 to .01652 on the coarse grid at 15000. R1364's β=.5 strongly suppressed late power in the second central mode. A smaller spontaneously generated field may still admit growth from an injected field. Also, the initial central charge is only a quarter of its original value so the same absolute loss matters more.
+
+Repeat R1369's four phases in each of its two frozen directions, at amplitude .006 in the ordinary carrier, with R1370's β=.5 and matched local linear energy, background, seed 158, meshes, noises and probes through 30000. The two injection directions share the ordinary mass and are orthogonal to the original launch. Distinguish the injected component from the separate random probe. Record original combined gates at all four durations, initial energy and charge, peak fractional and absolute charge changes. Compare the zero-probe opposite-sign drift differences and the .006 probe results to R1369 through 15000 and to R1370 through 30000.
+
+Predict at least six of eight injected phases and directions retain the complete low-noise zero-probe result at 15000 on each grid. Predict at least one combination crosses the charge limit by 30000. Report each mesh separately. The directions were defined from a coarse, unbalanced clock. This is a directional sensitivity test with one screening seed.

@@ -1,0 +1,7 @@
+# R351. Finite nonlinear transverse receiver stress test
+
+Reuse the five-state grating law and pure-label equal-slice launch of R328. Replace the longitudinal Gaussian by the compact smooth radius-20 R351 bump at carriers 8,16,32. Keep exact transverse period five and side 120 in W. The two transverse directions are repeated, so this does not test transverse localization. Record all 25 cells and all five labels at W=0,8,32 and the eight R351 sample times. Normalize by the launch amplitude and the period-four free factor. Test d=8,16,32,64 and if feasible 128. At d=8 the carrier 32 exceeds the long-link Nyquist frequency. Flag that as a coarse control.
+
+Choose 01234 and selected hard alternatives 01214,01414,04121,04221,01324,01004,03003,01241,02213. Use linear evolution plus nonlinear ±.01 and ±.1 at γ=.032. Include odd-in-launch paired estimates. Check the linear waveforms by independent frequency evolution to ≤10⁻⁷ maximum normalized discrepancy. Keep failed tests and abstentions explicit.
+
+Compute R351 discrepancies with charged-pair complex values, magnitudes, and freely permuted raw labels at each time and detector with unit relative gains. Score the two outer, two inner, four-site and diagonal panels. Predict that the two inner cells recover the target at 2×10⁻⁶ under arbitrary permutations for Ω=8 in fine linear and weak nonlinear trials, and that Ω=32 has at least one ambiguous example at fine resolution. Check the sign and magnitude of the departure from the continuum. No claim about all other finite nonlinear trajectories.

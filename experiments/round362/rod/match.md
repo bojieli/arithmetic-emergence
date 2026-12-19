@@ -1,0 +1,3 @@
+# Stronger coefficient test after the graph check
+
+At fixed canonical normalization compare the low-momentum homogeneous quadratic action to that of a minimal scalar in the candidate isotropic metric. Check its common prefactor Z. Test the explicit static Schwarzschild-matching functions of q proposed by solving N,S, e^C=√(NS), dΦ/dq=e^C at α=1. The prediction is Φ=2sin(q/2) within the weak neighborhood. Use the same ray quadrature to compare that construction and a control encoded only to second order. This checks mathematical tunability. The target is inserted by construction. It is not evidence that the graph derives a metric theory.

@@ -1,0 +1,3 @@
+## Prediction without future field data
+
+Take α=.90, μ=.75, s=.40 and the original independent pulses. Estimate velocity by initial long-wave charge current divided by density, v₀=c²k/α. Estimate initial center from the imposed phase derivative averaged over the launched axial spectrum. The receiver then follows x₀+v₀t with no further updates. Use the R141 reference clock inversion and physical sphere enclosure about the nearest site at t=30. No fit. Repeat k=.05,.10,.15,.20 at three original periods and cutoffs. Challenge extrapolation to k=.25,.30,.35 using L=120 M=24. The path depends on metadata. It requires no future measurements or argument that the charge center will follow the same line.

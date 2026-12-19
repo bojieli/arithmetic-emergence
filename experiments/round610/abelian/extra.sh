@@ -1,0 +1,2 @@
+set -eu
+mier-connect ssh cloudml3 -- 'cd /public-tools/r610;test -f map.npy && test ! -f gpu0.log && (nohup bash -c "while kill -0 187926 2>/dev/null;do sleep 5;done;test -s /public-tools/r608/native/mixed_medium_0.0_1000_1.5_0.05_70.npz || exit 1;test \$(nvidia-smi -i 0 --query-gpu=memory.used --format=csv,noheader,nounits) -lt 50 || exit 2;export CUDA_VISIBLE_DEVICES=0 OPENBLAS_NUM_THREADS=1;exec python3 -u long.py mixed rest -.005 1.5 .05" >gpu0.log 2>&1 </dev/null & echo 0 $! >>pids;cat pids)'

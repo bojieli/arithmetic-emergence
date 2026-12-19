@@ -1,0 +1,278 @@
+---
+title: "Does the universe compute?"
+subtitle: "What light can tell us about space, time and arithmetic"
+lang: en
+---
+
+**Can a single algebra of transformations produce arithmetic and physical reality while explaining why we observe three spatial dimensions, universal relativistic time, stable matter and gravity?**
+
+**TL;DR** One algebra generates multiplication and predicts wave interference, but the experiments still require extra assumptions to explain three dimensions, clock rates, bound matter and gravity.
+
+## 1. What can light tell us about space?
+
+**Hypothesis.** Arithmetic and physics are two observable consequences of the same underlying transformations. A strong version of this idea says that discovering those transformations should let an observer predict the physical laws.
+
+[The paper that motivated this question](https://zenodo.org/records/24616012) constructs an electromagnetic field that repeats on a closed space. Start with the three-dimensional surface of a four-dimensional ball. Treat groups of 120 symmetry-related points as a single point. The resulting space is called the Poincaré homology sphere. Its geometry lets light circulate without mirrors.
+
+**What does the light itself reveal?** We added a small electromagnetic pulse and measured what came back to the launch point. We compared four closed spaces using Maxwell’s equations.
+
+![](art/echoes.svg)
+
+The prism and Poincaré spaces have equal volume and local curvature. The signal returns fully at the same time T in both. The first echoes arrive at T/30 and T/5. Measuring the first echo distinguishes spaces that the full return leaves indistinguishable.
+
+The construction assumes a distance rule and a time coordinate. To investigate whether transformations can explain those assumptions, we need a model where we can change them separately.
+
+## 2. How can the same operations produce addition and multiplication?
+
+Imagine a system in which an experimenter can perform reversible steps. Repeating the same step T first a times and then b times gives addition.
+
+    Tᵃ Tᵇ = Tᵃ⁺ᵇ
+
+For multiplication, give each position an internal counter z. Moving east increases the coordinate x by one. Moving north increases y by one and adds the current value of x to the counter. Reversing a move undoes its effect.
+
+    X(x,y,z) = (x+1,y,z)
+    Y(x,y,z) = (x,y+1,z+x)
+
+Go east a steps, north b steps, west a steps and south b steps. The position returns to its start. The forward north steps each add x+a and the reverse steps each subtract x.
+
+    Change in z = b(x+a) − bx = ab
+
+![](art/rectangle.svg)
+
+The product comes from the difference between the two orders of performing moves. With unbounded integer labels and signed steps this is ordinary integer multiplication. In our principal simulations the counter wraps after five states. We can distinguish products only by their remainders modulo five.
+
+**What did we assume?** We chose how a northward step changes the counter. This construction demonstrates how one algebra realizes both operations. We have yet to explain why nature would select it.
+
+## 3. Can an observer discover that arithmetic?
+
+Replace the electromagnetic field with a simpler real wave. A number at each site and counter label describes the displacement. The wave has no electromagnetic polarization. Each update depends on the previous two values, differences with neighboring values and an optional interaction between waves.
+
+    u(next) = 2u(now) − u(previous) + h² × force(now)
+
+Here h is the time step. The graph specifies which neighbors can exchange signals. The counter average describes one wave. Deviations from it describe waves that vary around the counter.
+
+**Hide the labels.** Give each site its own names for the counter states. Excite two labels at one position with equal and opposite pulses. One step east and one step north, a detector measures how much the arriving values vary around their mean. The routes east then north and north then east can bring pulses to different labels.
+
+The readings from every pair of starting labels revealed the cycle lengths of a trip around a square in all 570 simulated scans. But a cycle and its reverse have the same length.
+
+![](art/corners.svg)
+
+**The missing measurement.** Send opposite pulses from two neighbors to one receiver. They cancel if they arrive at the same label. Repeated comparisons let observers at different positions agree on which labels correspond.
+
+If every square at a corner performs the same oriented operation P there, moving to the next corner preserves that operation under the measured correspondence. Tiling a rectangle cancels the interior edges. Its boundary performs P exactly ab times. This test passed on 29 networks across 270,656 overlapping rectangle checks. It requires controlled resets, synchronized readings and access to the region.
+
+## 4. Can the arithmetic predict something the detector has never measured?
+
+Suppose the local measurement reveals a cycle of length five. Launch a positive pulse on one label and an equal negative pulse on the next. Place a second receiver four steps east and one step north.
+
+There are five ways to choose where the northward step occurs. Suppose these are the only shortest routes, each has equal weight and the square operations agree. The first signal must be proportional to the sum below, where v is the input pulse and I leaves it unchanged.
+
+    (I + P + P² + P³ + P⁴)v = 0
+
+![](art/paths.svg)
+
+**Prediction.** The receiver sees zero counter contrast on the first possible arrival. A receiver one site closer still sees a pulse. Direct wave simulations confirmed both predictions for cycles of three, five and seven. Reversing the counter advance in alternating columns broke the cancellation.
+
+**What determines distance?** Give the wave additional links spanning ten sites. The five short routes still arrive first. Replace them with five-site links and the wave can move five east, one west and one north. Now a signal arrives after just three ticks.
+
+The same arithmetic permits both travel times. If an observer defines distance by signal travel time, the available links and their strengths matter. Even the earliest allowed signal may fall below the detection threshold.
+
+## 5. Can the waves multiply two independent inputs?
+
+The arithmetic construction used a rectangular path. Here the senders prepare two waves and let them interact freely. One sender chooses a, the other b. On an m-state counter let δ = 2π/m. The initial field is
+
+    u = 0.06 cos(δax + φ) + 0.2 cos[δ(z + by)].
+
+The receiver knows neither input. It measures the average over all positions and labels. The senders repeat the experiment at evenly spaced initial phases φ. We compare with a second phase scan in which b is zero.
+
+**Why does the answer have to be a product?** If moving north adds qx to the counter, choose k such that qk = b modulo m. Relabeling x by x+k and z by z+by preserves the connections. It introduces the second input while shifting the first wave’s phase by δak. The entire output curve shifts by that amount, with sign determined by the scan direction.
+
+![](art/product.svg)
+
+Here q = 2, m = 5, a = 2 and b = 3. The output is 3 because the inverse of two modulo five is three. Across four counter sizes, all 648 nonzero input combinations produced the predicted remainder. They are related tests of one symmetry.
+
+**Preparation matters.** The signal survived a 1,024-fold refinement when the senders retained a pattern five sites wide. Its physical period shrank by the same factor. When we kept the physical wavelengths fixed, translating by five sites forced the original phase harmonic to vanish. This method requires microscopic control, repeated preparation and global readout.
+
+## 6. Can a wave tell us how many dimensions are large?
+
+The rectangle requires two independent directions. We can add a third step W that leaves the counter unchanged. A fourth works equally well. Counting the states reachable in R steps gives a way to measure the resulting space.
+
+    d(R) = log₂[V(2R)/V(R)]
+
+Here V counts reachable states. If doubling the radius multiplies the count by eight, the observer measures three dimensions at that scale. A compact direction stops contributing once the observer can reach every point on it.
+
+**An independent local measurement.** Apply a pulse F at one site and measure the work W delivered to the wave. Repeat with twice the duration M and half the amplitude. For waves whose frequency is proportional to momentum, doubling the duration roughly halves the range of momenta excited in every direction. The work falls by a factor of 2ᴰ. Each change in force is a quarter as large and there are twice as many changes.
+
+    η = W / Σ(ΔF)²       η ∝ M^(3−D)
+
+![](art/dimension.svg)
+
+Only three large dimensions yield a finite nonzero limiting coefficient for this source. We measured 0.000935437 against a prediction of 0.000935435 in model units. A compact fourth direction preserved this response. Applying opposite forces at neighboring sites removed it.
+
+**Can the source oscillate by itself?** We increased the inertia at a single site and gave it one initial push. In three dimensions the inferred damping coefficient agreed with the driven result within 0.026%. Two sites moving oppositely changed the scaling again. We supplied the extra inertia.
+
+**What remains open?** We have a way to distinguish dimensions given a coupling. A selection principle would need to explain why physical systems must couple in that particular way and require that response.
+
+## 7. Does time require a shared clock?
+
+For the next test we used the same counter moves with a specific wave equation. Each position stores its two most recent wave values. A spatial operator A combines weighted moves along the graph. The coefficient g repeats every four ticks.
+
+    u(t+1) = g(t mod 4) u(t) − u(t−1) − 0.04 A u(t)
+
+We evaluated A in four local stages. A site advances when each required neighbor can supply the matching stage. A neighbor already one stage ahead supplies its saved value. Two sites without a dependency can update in either order.
+
+**What determines the result?** We ran 18 different schedules on cells with 625 values, including schedules that rarely selected some sites. All 360,000 completed site updates agreed exactly with a synchronized calculation. Using whichever neighbor value was newest broke that agreement.
+
+![](art/order.svg)
+
+The distinction matters. A count of how often a simulator tries to update a site has no physical significance here. The ordered sequence of local changes determines the result.
+
+A consistent starting history matters too. On a ring, stage labels can increase all the way around and wrap back to the first label. In one such initialization every site waited forever. The experiment assumes local memory and an order of dependencies. It recovers neither an arrow of time nor a physical clock rate from arithmetic alone.
+
+## 8. Which quantity is conserved?
+
+Imagine reading a field while some sites have already advanced. Represent two real components by a complex value u. Their rotation gives a local quantity called charge, independent of any interpretation as electric charge.
+
+    qᵢ(t) = Im[conj(uᵢ(t−1)) uᵢ(t)]
+    Δqᵢ = Σⱼ wᵢⱼ Im[conj(uᵢ) uⱼ]
+
+For real symmetric neighbor weights w, each contribution at i has an equal and opposite contribution at j. On an uneven observation surface only one end may have updated. Subtracting the transfer already counted at that end restores the balance.
+
+On a 521-site ring, the apparent fractional discrepancy reached 0.00447 in units of initial squared amplitude. Including transfers reduced it below 6.2 × 10⁻¹⁷. The cancellation follows algebraically even with a local force proportional to |u|²u. The arithmetic of the counter is unnecessary for this identity.
+
+**Energy asks a different question.** What quantity generates the changes in the wave? For a stable free mode that advances through angle θ every four ticks of duration h, choose the frequency branch connected to low frequencies. Let J be the enclosed area in normalized position and momentum divided by 2π.
+
+    E = ωJ,       ω = θ/(4h)
+
+![](art/power.svg)
+
+This generates evolution observed once per period. For a specified point launch, 121 readings from a single detector estimated this energy on previously unseen graphs. Interactions can mix modes whose advances add to a full turn. Near such resonances a proposed smooth correction to the free energy becomes unbounded. An emergent energy law must specify which wavelengths, observation times and interactions it covers.
+
+## 9. Can matter form while energy is conserved?
+
+Conservation permits a region to become more tightly bound if another part of the system carries away energy. To test formation we used a slow-wave approximation with a complex matter wave ψ and an attractive field Φ. We set the wave speed to one. The operator ∇² measures spatial variation and N controls the nonlinear response.
+
+    i ∂ψ/∂t = −∇²ψ − Φψ
+    ∂²Φ/∂t² = ∇²Φ − N⁶ Φ⁵ + |ψ|²
+
+Two spherical shells began outside radius 25 with no attracting field. The waves generated Φ themselves. We tracked the fraction of wave action, the integral of |ψ|², that remained near the center.
+
+![](art/budget.svg)
+
+At N = 1, the energy remaining in the box became negative. The energy carried away exceeded the positive launch energy. Their sum reproduced the launch energy to about eight parts per million at the end.
+
+    −0.001645705 + 0.003250665 ≈ 0.001604973
+
+At N = 0.25 the central fraction stayed between 41.5% and 48.9% over the final 1,600 time units. With attraction disabled it ranged from 0.14% to 0.23%. A single shell could also concentrate. The two-shell collision was unnecessary.
+
+The shells had a common center and organized inward motion. Spherical symmetry excludes sideways breakup. These assumptions allow us to study capture without having demonstrated spontaneous mobile particles in the microscopic rule.
+
+## 10. Can a denser region coexist with increasing entropy?
+
+A snapshot shows where matter is concentrated. Entropy depends on how many microscopic arrangements could produce the same observations. To test both at once we returned to the counter graph. We selected one oscillating component, making propagation nonlocal, and added a focusing interaction that weakens at high density.
+
+We measured the peak density on every fifth plane, the fraction of total wave power on those planes and the fraction in a band of slowly varying waves on the remaining planes. We grouped nearby readings into bins. Because the two sets of planes are disjoint, we could calculate the fraction of all fields at fixed total power that match all three readings.
+
+    s = ln(fraction of matching states) / number of sites
+
+We began with random waves biased toward low frequencies. On the 20 × 20 × 20 grid, the peak rose from about six times the average to about 28 times the average. In all 12 refined trials the peak grew and the readings became compatible with more microscopic states. Spreading across wave modes outweighed the rarity of the dense peak. The ten-site grid failed the original joint test.
+
+**What did the readings miss?** We reversed the evolution after 40 time units. One change to the relative phase between the two sets of planes preserved every site's density, the energy at intervention and all three readings. With this change all 12 refined runs missed the original coarse state. Without it all 12 returned. A phase change applied equally everywhere also allowed recovery.
+
+This calculation counts states at fixed power. It leaves energy unconstrained in the count. It establishes one way that a growing concentration can coexist with a larger volume of compatible states. Establishing thermodynamic entropy production would require justifying the constraints, the preparation and the measurements.
+## 11. Can small concentrations assemble into larger ones?
+
+A chain from dispersed material to durable structures requires several distinct processes. We tested three of them. The first test changes the arithmetic wave equation. The other two use the same radial binding equations as the shell experiment.
+
+**Formation from disorder.** We kept one oscillating component of the counter wave, making propagation nonlocal, and added a focusing interaction that saturates at high density. Each step preserves the sum of squared amplitudes. A uniformly random state at fixed total remains uniformly distributed because both free propagation and the local phase changes preserve that distribution.
+
+We also tried random waves biased toward low frequencies. Dense spots appeared, some exceeding 180 times the mean density. Across 162 runs spanning three starting distributions, three interactions and three sizes, none held 10% of the total in a three-site-wide cube for 16 consecutive steps. The peaks also appeared when we removed the counter twist. A small bound object could escape this test.
+
+**Assembly.** In a separate radial experiment we delayed the arrival of the second shell. We tracked the parts a and b of the wave that came from each shell. Both felt the attraction of the combined wave. Inside a fixed radius the observed density includes interference.
+
+    |a + b|² = |a|² + |b|² + 2 Re[conj(a)b]
+
+With equal shares, the final central concentration exceeded the sum from two separate runs, but the original core fell below the required minimum. With a 70% initial share, the first core and incoming material both persisted, but their combined concentration fell short of the separate sum. Grid refinement and a larger box preserved this split.
+
+**Maintenance.** We repeatedly removed material from an already bound wave. Supplying energy to the attracting field restored the required shape and concentration in zero of eight windows. An external controller replacing lost wave action met the criteria in seven. The distinction follows from the equations. Energy can change the distribution of the matter wave while its total action stays fixed.
+
+These experiments test prerequisites for assembly. They have yet to produce autonomous repair, stars, planets or life.
+
+## 12. How long can a bound wave keep oscillating?
+
+A stable concentration and a stable clock require different evidence. A bound object may lose its oscillation while its center survives. To test that distinction we started with a prepared radial equilibrium and excited a small periodic change in its size.
+
+Near N = 1.083 the matter and attracting field produced outgoing waves of almost equal amplitude and opposite sign at the oscillation frequency ω. The linearized calculation predicts exceptionally weak radiation there.
+
+**What happens at finite amplitude?** Nonlinear interactions multiply waves. The square of an oscillation contains a component at twice the frequency. Its cube contains one at three times the frequency. Cancellation at ω need not cancel either of them.
+
+    cos³(ωt) = [3 cos(ωt) + cos(3ωt)] / 4
+
+In this model, three times the frequency is high enough for a matter wave to propagate away. We infer the frequency from the ratio of energy flow to action flow. Let A measure the oscillation of wave action within radius 10. The escaping matter amplitude scales as A³ at leading order, so its power scales as A⁶. Halving the disturbance should reduce that power by about 64.
+
+![](art/leakage.svg)
+
+A calculation of the outgoing wave predicted the measured matter power within 2% in four comparisons at radius 200 over times 1,600 to 2,400. These measurements required preparing the smaller harmonics as well. Simpler initial conditions excited nearby frequencies and obscured the result.
+
+The weakest currents were smaller than the error in the global energy budget. We measured them directly at the detector and compared with a stationary control. The result identifies a loss mechanism for the oscillation. The lifetime of the remnant remains unknown.
+
+## 13. Will a clock set in motion by a collision show relativistic time?
+
+Start with an oscillating wave at rest. Send a separate pulse toward it. Infer its velocity v from its measured trajectory. Use the phase of a matching stationary wave to read elapsed time. No Lorentz transformation enters the preparation.
+
+    Predicted delay = ∫ [1 − √(1 − v²/c²)] dt
+
+Here c is the long-wave speed. Reversing the incoming pulse direction should reverse the motion while preserving the predicted delay.
+
+**The arithmetic lattice.** In a nonlinear version of the counter model, the pulse moved the wave in the expected direction. All 32 interacting launches with nonzero pulse failed the 5% endpoint test under both phase readings. The smallest overlap with the translated stationary profile along the measured line was above 99%.
+
+At one resolution the expected delay was 0.0000052. The central phase gave −0.00574 and the phase of the whole measured line gave +0.000577. A collision can disturb the clock more than the tiny motion-induced effect we seek. This experiment cannot distinguish a failure of the clock from a failure of the underlying spacetime symmetry.
+
+**A separate control with relativistic equations.** We added explicit binding in a continuum theory with Lorentz symmetry. A pulse accelerated a resting object to 0.248c. It retained 98.36% of its charge near its center. Its phase registered 3.827 units of delay against 4.296 predicted. Changing the pulse and extending the flight improved agreement to 98.4% in one comparison.
+
+Agreement depends on launch history and readout. Universal proper time requires different clocks to agree after comparable motion, including a period of undisturbed travel.
+
+## 14. Which parts of gravity did we assume?
+
+In the matter model, the energy contains an interaction −g Φ |ψ|². In the weak static limit a density ρ produces a field satisfying −∇²Φ = gρ. A second concentration responds through the potential −gΦ. In three dimensions a point source of strength M therefore gives the following potential in conventional volume units.
+
+    U(r) = −g² M / (4πr)
+
+The attraction follows from the chosen interaction. The formation test asked whether the field could build up quickly enough to retain material from an initially unbound launch. A new static check also found that the distant field strength fails to track the sum of a constant rest energy per unit action and the calculated binding energy across objects of different sizes.
+
+**Why did a beam bend?** In a different lattice experiment, we deliberately gave waves uniform around the counter a different interaction from waves varying around it. This restored sensitivity of the uniform wave to a field produced by the other waves. The counter algebra permits the separation. It leaves the interaction weights unspecified.
+
+We launched a scalar beam to one side of the source. Its path was free to change. The weak-wave calculation predicted an inward angle of 2.346 microradians. The measured shift was 2.436. Reversing the offset reversed the shift. Halving the coupling reduced it by a factor of four.
+
+The interaction choice matters. At the finest tested spacing in a separate timing comparison, changing that choice reduced a pulse delay from 113.562 to 0.325 millionths of a time unit. Both rules used the same counter arithmetic. A common geometry for clocks, matter and electromagnetic light remains unestablished.
+
+ADDITIONS
+## 18. Can an observer safely ignore microscopic waves?
+
+For a separate consistency experiment we explicitly supplied a tensor field and its gravitational interactions. We measured the fraction of the source terms left over where conservation requires cancellation. This test concerns the consistency of an assumed law.
+
+Two high-frequency waves with nearby frequencies produce a slowly varying interference pattern. A detector that averages away both rapid oscillations can still see that pattern.
+
+    cos(ω₁t) cos(ω₂t) = [cos((ω₁−ω₂)t) + cos((ω₁+ω₂)t)] / 2
+
+This gives a way to test the claim that conservation emerges at large scales. First refine the grid while holding the physical wavelengths fixed. Then refine it while keeping the two underlying waves close to the grid scale and holding their difference frequency small.
+
+**The second test exposed a failure.** At refinement 64 the original source still gave a residual of 0.000141. Using the actual dependence of the wave equation on frequency and momentum to calculate the energy flow reduced that to 2.45 × 10⁻⁹.
+
+**The change had a cost.** Waves exchanged during a collision need not satisfy the free wave equation. The revised prescription gave a residual of 2.27 × 10⁻⁵ in smooth collisions at refinement 32. Including the additional contribution from those intermediate waves reduced it to 6.50 × 10⁻¹².
+
+These corrections were developed after seeing failures. A stronger test would derive one source from the microscopic rule before examining new collisions. Enlarging the box alone cannot supply a missing interaction.
+
+## 19. Does the universe compute?
+
+The strongest result is a prediction that connects arithmetic to an observable. Once we know how a loop changes an internal state and how equal paths combine, we can predict the absence of a signal at a receiver we have never used. This is a specific sense in which arithmetic and wave physics share a structure.
+
+**What follows from that structure?** Reversible steps realize addition. The chosen dependence of one step on another realizes multiplication. Connectivity defines possible paths. Propagation weights and interference determine which paths an observer can detect. Local dependencies suffice to reproduce a specified temporal order.
+
+**Where does the explanation stop?** We can vary the number of directions, the wave equation and the gravitational coupling while leaving the product rule unchanged. Those changes have measurable consequences. The arithmetic alone therefore cannot determine all the physical laws tested here.
+
+The strongest results about binding, moving clocks and gravity come from different equations. Even the improved free wave operator uses a prescribed four-stage background that the earlier nonlinear construction no longer supplies. Combining their successes would overstate the evidence.
+
+**A decisive next experiment.** Fix one local interaction and its conserved quantities. Start from disordered fields. Identify structures using only local observations. Predict which will persist, then use collisions to move two different kinds of clock. Ask whether the same energy that accounts for their formation predicts how both clocks and free waves respond to a distant source. Keep all parameters fixed across these tests.
+
+A successful result would explain why distinct observers agree on physical laws inside a computational model. Whether that is how our universe works would still require a prediction that distinguishes it experimentally from existing physics.

@@ -1,0 +1,2 @@
+set -eu
+tar cf - *.bin lane.sh move.cu energy.cuh init.py worker.sh reduce.py run.sh -C ../../round494/moving mixed.npz pure.npz |mier-connect ssh cloudml5 -- 'mkdir /public-tools/r853 && cd /public-tools/r853 && tar xkf - && for tag in mixed pure;do mkdir "$tag";(cd "$tag";ln -s ../$tag.npz profile.npz; ln -s ../*.bin ../move ../*.py ../run.sh .);done && sh lane.sh 0 balanced .48 0 mixed 1 balanced .40 0 mixed 2 balanced .48 0 pure 3 balanced .40 0 pure'

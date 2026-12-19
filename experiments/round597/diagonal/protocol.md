@@ -1,0 +1,5 @@
+# R597 — Change only the diagonal neutral bands
+
+Apply the R591 diagonal-only control to the same unmodified initial profiles, rest and uncontracted kick as R592. This keeps all projectors below .34549. Unlike the simultaneous axial and diagonal exchange, it annihilates any y-independent neutral field. Pure therefore supplies an exact null check if the R494 profile stays y-independent. Predict pure rest shift under 1 ppm, mixed shift exceeding 10 ppm, and carrier residual within .2% for all. Same T1000, mesh, windows and metrics as R592. The difference in M is 1/20 times the sum of axial nearest neighbors minus axial second neighbors of the counter mean. Test against independent spectral implementation.
+
+Prelaunch validation rejected the axial-only formula above (max error .459). The correct force contribution uses the nearest minus second axial ring divided by 20, minus the nearest minus second diagonal ring divided by 40, times X. The independent Fourier projector is the reference. No failed kernel launched.

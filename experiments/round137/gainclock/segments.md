@@ -1,0 +1,1 @@
+The first square-root evaluation failed on a superluminal apparent centroid displacement. Score these paths as invalid, count such intervals without clipping, and test coarser piecewise linear paths at spacing 1, 2, 4 and 8 as diagnostics. Use identical phase samples at segment boundaries. No smoothing can turn a primary failure into a pass.

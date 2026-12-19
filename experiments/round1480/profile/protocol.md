@@ -1,0 +1,3 @@
+# Score local and integrated estimates on the matched radial probes
+
+Use the predictions frozen in R1479. Estimate ε locally using the R1477 spectral residual with the R1478 correction based on inferred B. For comparison only, supply the profile ratio w and multiply that local amplitude by w^(3/2) exp[50(w⁻²−1)/W₀²] with W₀=20√(B/.95) from the same estimated B. This second rule requires extra information. Use the two .003 and .006 training histories from R1476 on each training grid, never a new trajectory. A missing or nonpositive B or unreadable detector is a failed case. Retain all R1434 gates. Reproduce fixed table gaps and rates before either correction. Evaluate maxima at both sites and low noise for the 29400 horizon. No amplitude snapping.

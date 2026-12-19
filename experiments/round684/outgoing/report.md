@@ -1,0 +1,3 @@
+# Boundary sensitivity of loss thresholds
+
+The outgoing-neutral Gaussian crosses the 90% threshold at 31.145M versus 25.790M under the old boundary using the same median and 100k mean. That is 20.76% later, failing the 10% target. For boosted and weak starts the single-sample 99% endpoints are 27.490M and 40.790M versus 27.485M and 40.790M with the original boundary. Both pass. The seeded weak run reached 55M with .87317 retained. The frozen projection used the original boundaries. The Gaussian serial CPU comparison covers 2,293 records through time 148,000 with maximum absolute difference 3.1×10⁻¹¹. Measured traces (`results.log`).

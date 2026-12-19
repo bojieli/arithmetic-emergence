@@ -1,0 +1,237 @@
+#include <cuda_runtime.h>
+#include <cmath>
+#include <cstdio>
+#include <iostream>
+#include <iomanip>
+#include <vector>
+#include <array>
+#include <algorithm>
+using namespace std;
+#define OK(x) do{auto t_status=(x);if(t_status!=cudaSuccess){cerr<<cudaGetErrorString(t_status)<<endl;return 1;}}while(0)
+constexpr double pi=3.14159265358979323846,K=.20890894205034952,A=84.79318771573914,dt=.2;
+struct Config{int m,n,steps,r; double width,q,eps,v,omega,a,b,cell[5];};
+struct Row{double f[8];};
+__device__ double acc(double u,double lap){
+ return lap+u*(-1+.1*log(fmax(1.e-100,u*u)));
+}
+__device__ double V(double u){return .5*u*u*(1.1-.1*log(fmax(1.e-100,u*u)));}
+__device__ double advance(double u,double p,double a){return 2*u-p+.04*a;}
+__global__ void vacuum(double*B,int steps){
+ B[0]=B[1]=A;
+ for(int j=1;j<=steps+1;j++){
+  double lap=0;
+  #pragma unroll
+  for(int o=0;o<12;o++)lap+=(o<6?K:1.)*(-2*B[j]);
+  B[j+1]=advance(B[j],B[j-1],acc(B[j],lap));
+ }
+}
+__global__ void init(Config c,double*u,double*p){
+ int j=blockIdx.x*256+threadIdx.x,m=c.m;
+ if(j>=m*m*c.n)return;
+ int x=j%m,y=j/m%m,w=j/(m*m),W=w>c.n/2?w-c.n:w;
+ double X=dt*(x>m/2?x-m:x),Y=dt*(y>m/2?y-m:y),z=dt*W;
+ double B=(x+y+w)%2?-A:A;
+ double sign=c.r<0?B/A:1.;
+ double U=sign*c.eps*c.cell[x%5]*exp(-(X*X+Y*Y+z*z)/(2*c.width*c.width));
+ double z0=z+dt*c.v,P=sign*c.eps*c.cell[x%5]*exp(-(X*X+Y*Y+z0*z0)/(2*c.width*c.width));
+ for(int k=0;k<5;k++){
+  double a=c.q*W+2*pi*k/5,s=sin(a),f=cos(a);
+  u[5*j+k]=B+U*f;
+  p[5*j+k]=B+P*(f*c.a-s*c.b);
+ }
+}
+__device__ double reduce(double a){
+ __shared__ double s[8];int j=threadIdx.x;
+ for(int k=16;k;k/=2)a+=__shfl_down_sync(0xffffffff,a,k);
+ if(!(j%32))s[j/32]=a;
+ __syncthreads();
+ double b=j<8?s[j]:0.;
+ if(j<32)for(int k=16;k;k/=2)b+=__shfl_down_sync(0xffffffff,b,k);
+ __syncthreads();
+ return b;
+}
+template<bool sample>
+__global__ void evolve(int m,int n,const double*u,double*p,const double*B,int tick,Row*parts){
+ int a=m*5,b=a*m,N=n*b;
+ int i=sample?blockIdx.y*b+blockIdx.x*256+threadIdx.x:blockIdx.x*256+threadIdx.x;
+ bool valid=sample?blockIdx.x*256+threadIdx.x<b:i<N;
+ Row r={};
+ if(valid){
+  int j=i/5,x=j%m,y=j/m%m,w=j/(m*m),z=i%5;
+  int h=x%5;
+  int offsets[12]={x==m-1?5-a:5,x?-5:a-5,(y==m-1?a-b:a)+(z+h)%5-z,(y?-a:b-a)+(z+5-h)%5-z,w==n-1?b-N:b,w?-b:N-b,
+   x>=m-5?25-a:25,x<5?a-25:-25,y>=m-5?5*a-b:5*a,y<5?b-5*a:-5*a,w>=n-5?5*b-N:5*b,w<5?N-5*b:-5*b};
+  double q=u[i],lap=0,db=0,cross=0,sgn=(x+y+w)%2?-1.:1.;
+  double bg=sample?sgn*B[tick+1]:0;
+  #pragma unroll
+  for(int o=0;o<12;o++){
+   double weight=o<6?K:1.,d=u[i+offsets[o]]-q;
+   lap+=weight*d;
+   if(sample){
+    double gap=d+2*bg;
+    db+=weight*gap*gap;cross-=weight*bg*gap;
+   }
+  }
+  double next=advance(q,p[i],acc(q,lap));
+  if(sample){
+   double bp=sgn*B[tick],bn=sgn*B[tick+2];
+   double dv=((next-bn)-(p[i]-bp))/(2*dt),vb=(bn-bp)/(2*dt);
+   double positive=.5*dv*dv+.25*db;
+   double dpot=V(q)-V(bg),du=q-bg;
+   double signed_excess=positive+vb*dv+cross+dpot;
+   double remainder=positive+dpot+acc(bg,0)*du;
+   int dx=min(x,m-x),dy=min(y,m-y);
+   double rho2=.04*(dx*dx+dy*dy);
+   r.f[0]=positive;r.f[1]=remainder;r.f[2]=signed_excess;
+   if(rho2<=256.+1.e-9){
+    r.f[3]=positive;r.f[4]=remainder;r.f[5]=signed_excess;
+   }
+   r.f[6]=positive*rho2;r.f[7]=du*du;
+  }
+  p[i]=next;
+ }
+ if(sample){
+  for(int o=0;o<8;o++){
+   double f=reduce(r.f[o]);
+   if(!threadIdx.x)parts[blockIdx.y*gridDim.x+blockIdx.x].f[o]=f;
+  }
+ }
+}
+__global__ void collapse(Row*parts,Row*out,int nb){
+ int j=threadIdx.x,w=blockIdx.x;
+ for(int k=0;k<8;k++){
+  double v=0;
+  for(int i=j;i<nb;i+=256)v+=parts[w*nb+i].f[k];
+  double s=reduce(v);if(!j)out[w].f[k]=s;
+ }
+}
+__global__ void observe(Config c,const double*u,const double*p,const double*B,int t,double2*out){
+ int w=blockIdx.x*256+threadIdx.x;if(w>=c.n)return;
+ double re=0,im=0,norm=0;
+ for(int j=-2;j<=2;j++){
+  int x=(j+c.m)%c.m;
+  double a=c.cell[x%5],s=(x+w)%2?-1.:1.;
+  norm+=a*a;
+  for(int k=0;k<5;k++){
+   int idx=5*(w*c.m*c.m+x)+k;
+   double diff=(c.r<0?s:1.)*(u[idx]-s*B[t+1]),angle=2*pi*k/5;
+   re+=a*diff*cos(angle);
+   // For a neutral real wave use centered velocity, from the same local recurrence.
+   if(c.r)im-=a*diff*sin(angle);
+   else{
+    int aa=c.m*5,b=aa*c.m,N=b*c.n,h=x%5;
+    int offsets[12]={x==c.m-1?5-aa:5,x?-5:aa-5,aa+(k+h)%5-k,b-aa+(k+5-h)%5-k,w==c.n-1?b-N:b,w?-b:N-b,
+     x>=c.m-5?25-aa:25,x<5?aa-25:-25,5*aa,b-5*aa,w>=c.n-5?5*b-N:5*b,w<5?N-5*b:-5*b};
+    double lap=0;
+    for(int d=0;d<12;d++)lap+=(d<6?K:1.)*(u[idx+offsets[d]]-u[idx]);
+    double next=advance(u[idx],p[idx],acc(u[idx],lap));
+    im+=a*((next-s*B[t+2])-(p[idx]-s*B[t]))/(2*dt*c.omega);
+   }
+  }
+ }
+ double f=(c.r?.4:.2)/norm;
+ out[w]=make_double2(f*re,f*im);
+}
+__global__ void counter_moments(Config c,const double *u,Row *parts){
+ int w=blockIdx.y,m=c.m;
+ int j=blockIdx.x*256+threadIdx.x;
+ Row result={};
+ if(j<m*m){
+  int x=j%m,y=j/m,dx=min(x,m-x),dy=min(y,m-y),a=5*(w*m*m+j);
+  double rho2=.04*(dx*dx+dy*dy);
+  double r=0.,im=0.,pair=0.;
+  for(int k=0;k<5;k++){
+   for(int l=0;l<k;l++){double d=u[a+k]-u[a+l];pair+=.2*d*d;}
+   double d=u[a+k]-u[a];
+   r+=d*cos(2*pi*k/5);im+=d*sin(2*pi*k/5);
+  }
+  result.f[0]=pair;
+  result.f[1]=pair*pair;
+  result.f[2]=pair*rho2;
+  result.f[3]=rho2<=4*c.width*c.width+1.e-10?pair:0.;
+  result.f[4]=.4*(r*r+im*im);
+ }
+ for(int k=0;k<8;k++){
+  double val=reduce(result.f[k]);
+  if(!threadIdx.x)parts[w*gridDim.x+blockIdx.x].f[k]=val;
+ }
+}
+
+int main(){
+ int count;OK(cudaGetDeviceCount(&count));if(count!=1)return 2;
+ cout<<setprecision(17);
+ Config c;int id;
+ while(cin>>id>>c.m>>c.n>>c.steps>>c.r>>c.width>>c.q>>c.eps>>c.v>>c.omega>>c.a>>c.b){
+  for(double &v:c.cell)cin>>v;
+  int N=5*c.m*c.m*c.n,nb=(5*c.m*c.m+255)/256;
+  if(N<0||c.m%10||c.n%10)return 3;
+  Row *part,*out;double *u,*p,*B;double2*sig;
+  OK(cudaMalloc(&u,8ULL*N));OK(cudaMalloc(&p,8ULL*N));
+  OK(cudaMalloc(&B,8ULL*(c.steps+3)));
+  OK(cudaMalloc(&part,sizeof(Row)*nb*c.n));OK(cudaMalloc(&out,sizeof(Row)*c.n));
+  OK(cudaMalloc(&sig,sizeof(double2)*c.n));
+  vacuum<<<1,1>>>(B,c.steps);
+  init<<<(N/5+255)/256,256>>>(c,u,p);
+  vector<Row> y(c.n),M(c.n);vector<double2> z(c.n);
+  vector<double>vac(c.steps+3);
+  OK(cudaMemcpy(vac.data(),B,8*vac.size(),cudaMemcpyDeviceToHost));
+  for(int t=0;t<=c.steps;t++){
+   if(t%8==0){
+    int nblocks=(c.m*c.m+255)/256;
+    counter_moments<<<dim3(nblocks,c.n),256>>>(c,u,part);
+    collapse<<<c.n,256>>>(part,out,nblocks);
+    OK(cudaMemcpy(M.data(),out,sizeof(Row)*c.n,cudaMemcpyDeviceToHost));
+    observe<<<(c.n+255)/256,256>>>(c,u,p,B,t,sig);
+    evolve<true><<<dim3(nb,c.n),256>>>(c.m,c.n,u,p,B,t,part);
+    collapse<<<c.n,256>>>(part,out,nb);
+    OK(cudaMemcpy(y.data(),out,sizeof(Row)*c.n,cudaMemcpyDeviceToHost));
+    OK(cudaMemcpy(z.data(),sig,sizeof(double2)*c.n,cudaMemcpyDeviceToHost));
+    double cs=0,sn=0;
+    Row total={};
+    for(int w=0;w<c.n;w++){
+     cs+=cos(2*pi*w/c.n)*y[w].f[0];sn+=sin(2*pi*w/c.n)*y[w].f[0];
+     for(int j=0;j<8;j++)total.f[j]+=y[w].f[j];
+    }
+    double ss=0,cc=0;Row moments={};
+    for(int w=0;w<c.n;w++){
+     ss+=sin(2*pi*w/c.n)*M[w].f[0];cc+=cos(2*pi*w/c.n)*M[w].f[0];
+     for(int k=0;k<5;k++)moments.f[k]+=M[w].f[k];
+    }
+    if(!isfinite(moments.f[0])||!isfinite(total.f[0])||!isfinite(moments.f[1])){
+     cout<<"failed "<<id<<" "<<t<<"\n";break;
+    }
+    double center=c.n*atan2(ss,cc)/(2*pi),var=0;
+    moments.f[3]=0.;
+    for(int w=0;w<c.n;w++){
+     double d=.2*remainder(w-center,double(c.n));
+     if(abs(d)<=2*c.width+1.e-10)moments.f[3]+=M[w].f[3];
+     moments.f[5]+=d*d*M[w].f[0];
+    }
+    moments.f[6]=hypot(ss,cc);
+    total.f[3]=total.f[4]=total.f[5]=0;
+    for(int w=0;w<c.n;w++){
+     double d=.2*remainder(w-center,double(c.n));
+     var+=d*d*y[w].f[0];
+     if(abs(d)<=16+1.e-10)for(int j=3;j<=5;j++)total.f[j]+=y[w].f[j];
+    }
+    double re=0,im=0;
+    int m=floor(center);double f=center-m;
+    for(int j=-1;j<=2;j++){
+     double h=1;
+     for(int k=-1;k<=2;k++)if(k!=j)h*=(f-k)/(j-k);
+     auto a=z[(m+j+c.n)%c.n];re+=a.x*h;im+=a.y*h;
+    }
+    cout<<id<<" "<<t<<" "<<vac[t+1]<<" "<<.2*center<<" "<<re<<" "<<im;
+    for(auto v:total.f)cout<<" "<<v*.008;
+    cout<<" "<<var*.008<<" "<<hypot(cs,sn)*.008;
+    for(int k=0;k<7;k++)cout<<" "<<moments.f[k]*.008;
+    cout<<"\n";
+   }else evolve<false><<<(N+255)/256,256>>>(c.m,c.n,u,p,B,t,part);
+   swap(u,p);
+  }
+  OK(cudaGetLastError());OK(cudaDeviceSynchronize());
+  cerr<<id<<" completed\n";cout.flush();
+  for(double*v:{u,p,B})OK(cudaFree(v));
+  OK(cudaFree(part));OK(cudaFree(out));OK(cudaFree(sig));
+ }
+}

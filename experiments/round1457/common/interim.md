@@ -1,0 +1,5 @@
+# Close readings can hide a large shared shift
+
+Section 7 asks whether different clocks agree. On the first mesh (h=1, dt=.125), 256 checks against R1415 match exactly. At 30000 the largest absolute shifts of either clock over both signs and the whole run are 1.016 and .856 at widths 1.375 and 1.5. Their largest added disagreements are only .02656 and .02807. A shift relative to the unforced control need not be a clock error if both rhythms respond to the same physical influence.
+
+At width 1.375 the RMS disagreement ratio relative to 1.25 is .480, from individual motion .835 times cancellation .574. Cancellation dominates, contrary to the prediction. At 1.5 the corresponding product .707 × .932 = .659 supports the prediction. At equal scaled age 20000 the individual ratios are 1.010 and 1.018, and disagreement ratios are .668 and 1.051. The second benefit disappears. R1458 tests whether the common response transfers at equal scaled age. These results use one direction and the scaled disturbance.

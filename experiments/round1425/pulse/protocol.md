@@ -1,0 +1,7 @@
+# Does the stationary phase correction survive a passing wave?
+
+Sections 5 and 7. R1424's first held-out .006 compact clock passed both rate and accumulated-gap diagnostics using a one-unit table. The training time coordinate is an individual clock reading. An incident pulse changes that coordinate, so a calibration that works while stationary can fail during the pulse.
+
+Apply the exact R1424 29400 one-unit tables and R1391 gains separately to both locations and both clock readings in R1344, R1349 and R1394. No access to a paired clock or to incident-wave timing in the mapping itself. For assessment divide each window's corrected advances by the expected elapsed time including the R1393 finite-radius pulse response at the original speed estimate. Reproduce the R1393 gain-only peaks to 10⁻⁷ on common records. Use the same readable five-arm coverage rule as R1393. Report both signs together with missing trials counted as failures out of eight per grid. Include ages after reset throughout, final paired offsets from unforced and maximum absolute disagreement of the corrected rhythms. The latter retains any pulse-induced differential response. Verify hashes. No change to original decisions.
+
+Predict the R1393 width-576 fixed-amplitude failure persists on at least six seeds per mesh at 1200, but that the equal-integrated-shift R1394 arm passes both signs on six or more seeds per mesh at low noise. Require errors ≤.0005 on individual and differential rates, final offsets including pair ≤.05 and accumulated disagreement ≤.05. Report 32 and 120 separately.

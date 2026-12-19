@@ -1,0 +1,5 @@
+# Can an arbitrary monotone reading satisfy the late timing target?
+
+Section 7. R1713 found a nested pair of unsmoothed first sensor phase intervals on coarse 4401. Extend the test to every duration ≥600 or ≥1200 on the recorded lattice. Include each single phase, and clocks that use both phases monotonically in each coordinate. Test unaveraged and 49-sample averaged phases independently. No slope constraint or interpolation.
+
+For arm A at i,j and arm B, let l(i) be the first B index with every phase at least A(i), and h(j) the last B index with every phase at most A(j). Then any common nondecreasing function assigns no more time to B than A. If n=h(j)−l(i) exceeds m=j−i, the relative error must reach (n−m)/(n+m). For trial ratio r, maximize h(j)−rj plus the running maximum of ri−l(i) through j−lag. Iterate at the best witnessed ratio to exhaust possible improvements. Check the exact integer gap at termination. Save both endpoint margins. A failure to find a witness does not prove feasibility. Require R1693 validity. This does not address mappings using other state, past samples beyond the window or negative partial derivatives.

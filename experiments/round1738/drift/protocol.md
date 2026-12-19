@@ -1,0 +1,3 @@
+# Where does the age disagreement come from?
+
+Section 7 asks whether clocks agree under disturbances. R1729 found large accumulated spreads even in the undisturbed arm. For each grid, history family and site, subtract the incident elapsed time from each clock's elapsed time since 1204. Measure peak spread across readings, peak absolute error, endpoint error and peak discrepancy within each two-rhythm preparation. Repeat after subtracting the matched undisturbed residual at each time. Predict a smaller spread after subtraction on the original late single pulses. This retrospective diagnostic requires an unavailable counterfactual. It cannot qualify an observer. The earlier .05 age benchmark is separate from the rate and reconstruction tests.

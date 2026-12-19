@@ -1,0 +1,3 @@
+The first complementary midpoint at 67.5° on the coarse grid improved broad coverage from .6595 to .9809 and .7011 to .9822 for the two probes. Mean errors fell from 1.914 to .024 and 1.559 to .084. No retained errors exceeded .5. The forecasts were sealed before retrieval. Sections 3 and 7 motivate keeping all four opposite-sign midpoints separate. Only one of the 24 angle cases has been scored.
+
+At four complementary angle cases, all eight broad comparisons improved on both criteria. Coverage ranged from .98085 to .99934 and maximum retained errors reached five. Direction one has three cases and direction zero one, all on the coarse mesh.

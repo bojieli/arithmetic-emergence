@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><title>Two moves. The order matters.</title><desc>From (0,0,0), X then Y reaches (1,1,1), while Y then X reaches (1,1,0).</desc><rect width="1600" height="900" fill="#fcfaf5"/>
+<text x="80" y="102" text-anchor="start" font-weight="400" letter-spacing="0" fill="#122f42" font-family="Georgia, serif" font-size="72">Two moves. The order matters.</text>
+<path d="M80,145 L1520,145" fill="none" stroke="#122f42" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1250,565 800,390 800,215" fill="#f6e3d8"/>
+<polygon points="800,740 350,565 800,390 1250,565" fill="#e4efeb"/>
+<path d="M1250,565 L800,390" fill="none" stroke="#122f42" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 14"/>
+<path d="M800,390 L800,215" fill="none" stroke="#122f42" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 13"/>
+<path d="M800,740 L1250,565" fill="none" stroke="#ba4c2c" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M800,740 L1037.991794452183,647.4476354908177" fill="none" stroke="#ba4c2c" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1079.0,631.5 1046.4647524772395,674.7533012454853 1025.7908177409613,621.5917547807699" fill="#ba4c2c"/>
+<path d="M1250,565 L800,215" fill="none" stroke="#ba4c2c" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M1250,565 L1005.7314975645584,375.0133869946565" fill="none" stroke="#ba4c2c" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="971.0,348.0 1024.8197882967565,353.72894298211355 989.8006157018656,398.7535934612592" fill="#ba4c2c"/>
+<path d="M800,740 L350,565" fill="none" stroke="#087f76" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M800,740 L562.008205547817,647.4476354908177" fill="none" stroke="#087f76" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="521.0,631.5 574.2091822590387,621.5917547807699 553.5352475227605,674.7533012454853" fill="#087f76"/>
+<path d="M350,565 L800,390" fill="none" stroke="#087f76" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M350,565 L587.991794452183,472.44763549081773" fill="none" stroke="#087f76" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="629.0,456.5 596.4647524772395,499.75330124548543 575.7908177409613,446.59175478076986" fill="#087f76"/>
+<circle cx="1250" cy="565" r="20" fill="#ba4c2c" stroke="#fcfaf5" stroke-width="6"/>
+<circle cx="350" cy="565" r="20" fill="#087f76" stroke="#fcfaf5" stroke-width="6"/>
+<circle cx="800" cy="740" r="20" fill="#122f42" stroke="#fcfaf5" stroke-width="6"/>
+<circle cx="800" cy="390" r="20" fill="#087f76" stroke="#fcfaf5" stroke-width="6"/>
+<circle cx="800" cy="215" r="20" fill="#ba4c2c" stroke="#fcfaf5" stroke-width="6"/>
+<text x="800" y="831" text-anchor="middle" font-weight="700" letter-spacing="0" fill="#122f42" font-family="Avenir Next, sans-serif" font-size="48">Start   (0, 0, 0)</text>
+<text x="548" y="741" text-anchor="middle" font-weight="700" letter-spacing="0" fill="#087f76" font-family="Avenir Next, sans-serif" font-size="58">Y</text>
+<text x="515" y="452" text-anchor="middle" font-weight="700" letter-spacing="0" fill="#087f76" font-family="Avenir Next, sans-serif" font-size="58">X</text>
+<text x="1052" y="741" text-anchor="middle" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="58">X</text>
+<text x="1070" y="369" text-anchor="middle" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="58">Y</text>
+<text x="1165" y="246" text-anchor="start" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="47">X then Y</text>
+<text x="1165" y="311" text-anchor="start" font-weight="400" letter-spacing="0" fill="#ba4c2c" font-family="Georgia, serif" font-size="55">(1, 1, 1)</text>
+<path d="M840,215 L1121,215" fill="none" stroke="#ba4c2c" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="92" y="280" text-anchor="start" font-weight="700" letter-spacing="0" fill="#087f76" font-family="Avenir Next, sans-serif" font-size="47">Y then X</text>
+<text x="92" y="345" text-anchor="start" font-weight="400" letter-spacing="0" fill="#087f76" font-family="Georgia, serif" font-size="55">(1, 1, 0)</text>
+<path d="M95,390 L751,390" fill="none" stroke="#087f76" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="765" y="317" text-anchor="end" font-weight="700" letter-spacing="0" fill="#122f42" font-family="Avenir Next, sans-serif" font-size="44">Δz = 1</text>
+</svg>

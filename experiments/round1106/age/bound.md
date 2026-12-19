@@ -1,0 +1,3 @@
+# Calibration follow-up
+
+After the original, fine, wide and free histories. Test whether any common conversion from accumulated scalar phase to age can keep both rest and moving clocks within a given fractional interval error when presented with the same two phase values. Require true durations ≥1000, t endpoints in 2000…8000. Restrict the search to integer moving endpoints and continuous monotone rest inversion. For duration ratio R, the minimax lower bound is |R−1|/(R+1). Test 500 ppm and sensitivity at 3000 units. Report interpolation dependence using linear control. This concerns only single-valued calibration as a function of accumulated phase from launch. Auxiliary state, history-dependent corrections, and a detector-specific phase offset remain outside.

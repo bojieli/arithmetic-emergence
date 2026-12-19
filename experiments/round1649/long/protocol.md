@@ -1,0 +1,5 @@
+# Does the compact calibration extrapolate to twice the age?
+
+Section 7. R1640 fit a cubic plus a harmonic through 9596. Its cubic derivative can grow beyond the fitted range and a small frequency error accumulates phase. R1648 first coarse direction gave about two percent RMS miss for a quadratic forecast at .04 within the original horizon. Both effects can change with time. Extend R1642 to 19200 with the same five amplitudes, seeds, grids and enlarged outer domain. Recheck the first half against the archived local observations and report maximum difference without requiring identical global energies. Keep raw histories, physical gates and uncalibrated bounds for every amplitude.
+
+Apply the same fixed R1640 curves without refitting over the whole trace and over starts at 9604 or later. Predict failure above 500 ppm in the second half for at least one site at .01 in six coarse directions despite passing the first half. Report loss of physical qualification separately. Compare the .01 departure times sixteen against .04 using the same initial elapsed origin across the full history. No new coefficients based on the extension enter these tests.

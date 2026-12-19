@@ -1,0 +1,5 @@
+# Is exterior production negligible at large radii?
+
+Sections 3 and 6. At 96 the inward transfer F is much smaller than the global change G. R1543 found a small loss on merging exterior sources, which need not imply small total exterior production. Test this directly. Omitting the integrated exterior source O while holding G fixed gives compensation |G+F|+|F|−|G|. Its error is bounded by 2|O| for each window by the triangle inequality. Sum the bounds for widths 300 and 600 to obtain a conservative bound on the drop.
+
+Averaging this approximation over both signs of transfer gives |F|+max(0,|F|−|G|). The remainder equals sign(FG) min(|F|,|G|). Check both identities for every window and report the sign contribution separately. This sign average is an algebraic comparison, with no independence assumption. At β=.50 predict the bound on the drop is below 10% of the measured decrease at 96. Report smaller radii as controls. Check against R1542 reconstructed means, repeat both quadratures, retain all inherited flags, and flag quadrature changes over 1% of summed compensation.

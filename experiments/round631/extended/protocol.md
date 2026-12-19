@@ -1,0 +1,2 @@
+# How long does the suppressed channel stay quiet?
+Use the doubled R629 domain for both R622 assignments, continuing to ten million with the same energy thresholds. Include weak solutions and vary explicit seed size. Monitor x,y variation versus total norm inside R60. A long plateau can coexist with phase drift, secondary channels or a subsequent instability. Do not infer asymptotic stability. Use h1, compare two time steps and matched launches at the same harmonic action.

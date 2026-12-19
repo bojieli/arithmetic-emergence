@@ -1,0 +1,3 @@
+# Scale follow-up
+
+At t around 400 initial deviations for the spherical continuation were smaller than for the pinned case. Add spherical N=230,500. Repeat N=290 at half time step and with action multiple 4 for a second shell. Test late 600–800 gate on the continuing runs. The 720 periodic reference stops at 600, so late comparisons are volume sensitivity only. Apply the same R369 persistence tests with the original free runs at N=230,290,400. Their first harmonic is linear and generates no neutral field. Roundoff can break perfect cancellation. Again, the threshold on a 200-unit window does not establish a permanently stable state.

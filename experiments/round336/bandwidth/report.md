@@ -1,0 +1,15 @@
+# What limits identification from the complete trace?
+
+For the nonnegative common Fourier profiles in the protocol, finer spatial sampling makes an ambiguity **more** visible in this example. At bandwidth 2 the closest pair among 168 comparisons has maximum normalized discrepancies of 14.25, 1.71, 1.00 and 0.872 millionths at d=1,2,4,8. The same competitor 01214 with unchanged harmonic assignment wins each time. With bounded error of one millionth in each history, moving both histories to their midpoint permits ambiguity at the last three resolutions. All samples through time 32, including the early transients, enter this calculation. The exact noiseless traces remain distinct.
+
+At d=8 the numerical lower and upper bounds at K=2 are 8.71772×10⁻⁷ and 8.71798×10⁻⁷. The upper witness has peak frequency 1.98968, origin curvature 2.38621, relative gradient cost 2.46960 and W-link Dirichlet quotient 2.96778. Its shortest admitted wavelength is about 3.16 spatial units, over 25 long-link spacings at d=8. This ambiguity survives restriction to frequencies far below the long-link Nyquist limit. The maximum discrepancy at K=1 is at least 0.000754 there and at K=.5 at least 0.0476268. These are restricted pairwise separations. An unknown launch independently chosen in each hypothesis can only weaken this guarantee.
+
+For comparison, widening the allowed band all the way to 8π at d=8 permits an illustrative 01034 profile with discrepancy 1.004×10⁻¹⁰ but gradient cost 466.31. These extra cases use restricted-support numerical searches. Their feasible upper bounds need not decrease monotonically with the permitted band and the dual lower estimate can be zero. They do not establish optimality.
+
+## Calculation
+
+For any vector w of sample weights with sum of absolute values ≤1, the minimum over frequencies of wᵀA bounds the maximum discrepancy from below, since wᵀAp averages its single-frequency values. Each feasible nonnegative profile p supplies an upper bound. We evaluate both inequalities after the numerical optimization, including ticks omitted in intermediate LP solves. Eigenspectral response differences use the exact two-slice recurrence. An independent complex 25-site cell recurrence checks every winning pair column by column. The fixed-cutoff peak errors differ by at most 2.15×10⁻¹³ between the methods. The bounds remain floating point calculations, without directed interval rounding.
+
+The uncertainty is bounded on normalized samples. This is neither a random noise model nor a guarantee for arbitrary sensors. The experiment grants a prepared transverse grating, known timing, equal initial slices and access to two harmonic pairs. The launch profiles are extended. The test makes no assertion about general three-dimensional localized launches.
+
+Run sh replay.sh with Python 3 for archived scores. FULL=1 sh replay.sh also reruns the optimization and independent propagation in a temporary directory with NumPy and SciPy. Solver versions may change near-degenerate witnesses. The fixed panel and bounded-support extensions are separate from an exploratory, much slower unrestricted high-cutoff search.

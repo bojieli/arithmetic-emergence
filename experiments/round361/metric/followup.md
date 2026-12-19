@@ -1,0 +1,3 @@
+# R361 follow-up
+
+The initial velocity-Verlet run on cloudml gave a visible acceleration bias up to .089 at width 160, dt=.025, g=.000005, t=320 despite small energy drift. Preserve those data. Recompute the same initial data by polynomial approximation of the two continuous-time propagators with 1024 and 2048 Chebyshev terms. Compare widths at fixed gradient and time, and gradient halving. Extend this independent method to static backgrounds computed by solving the edge equilibrium equation with b=1 (a=0,1) or b=−1 (a=1). Check for a vanishing leading force when the redshift factor is constant.

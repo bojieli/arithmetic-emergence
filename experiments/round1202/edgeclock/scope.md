@@ -1,0 +1,3 @@
+# Coordination before runs
+
+R1203 independently owns the actual tilted preparation. Restrict this run to the registered rigid positive carrier and stationary launches. Add amplitudes ×.25 and ×4. Compare edge equilibrium against two changes in edge preparation on the original amplitude, setting z=0 or setting p=−F′(0)/Ω with z at equilibrium. A smooth O(1) edge mismatch can induce O(h) velocity oscillations and leave the displacement error smaller. A co-moving momentum should suppress the leading O(h) oscillation. Use h=1/2 through 1/16 with a finer point for the main pair as feasible. Sample every .25 time unit and measure the energy within ±24 about the nominal trajectory.

@@ -1,0 +1,7 @@
+## Can a better preparation eliminate the leakage?
+
+Removing both predicted free second-harmonic components at R16 reduced the two neutral band powers to .0325 and .0656 of the unmodified values. The signed mean retention over 50–100 tB rose to .98943. The positive proxy gave .99505 and the bare harmonic .97204. Total signed J averaged 1.00196 times its launch value. The last number shows why interpreting J as an exactly conserved probability would be incorrect.
+
+The combined change increased the initial J by 1.67% and the energy by 3.03%. The late neutral export slope, normalized to initial energy, fell to .0482 of the unmodified value. The late total export slope fell to .110. The integrated export was initially larger, .194% versus .145% by 10 tB. By 100 tB it had reached .259% versus .493%. A lower late slope does not imply a proportionate reduction in energy lost during preparation or prove an arbitrarily long lifetime. The remaining loss has several channels, including the first harmonic, whose normalized loss rate increased.
+
+The experiment isolates a substantial preparation-dependent contribution. Establishing an intrinsically stable object would require a controlled limit of the flux through distant surfaces, without external pinning, and persistence under a neighborhood of initial conditions. The chirp test already shows the response to an appreciable nonstationary perturbation. See combined.md and contrast.csv.

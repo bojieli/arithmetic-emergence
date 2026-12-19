@@ -1,0 +1,5 @@
+# Does a shorter incoming wave expose different propagation speeds?
+
+Article sections 7 and 8. The R1817 reduced model without radial inertia coupling passes width 576. A slow change can hide a difference in crossing times. Compare widths 72, 144, 288 and 576 at fixed peak .08 with α=0 and α=1, retaining both signs and rest. The integer suffix encodes ten times width plus α. Use the same clean stationary clocks as R1814. Solve their equilibrium again on h=.0625. Use dt=.03125 at all three spacings.
+
+Apply R1814 gates. At each width compare the maximum pair disagreement and individual error across sites and signs. Predict the excess pair disagreement for zero coupling grows at short duration and persists upon spatial refinement. A shared error in the mapped time can arise from lattice dispersion. Require physical checks, analyze rest separately and compare the two finer meshes before attributing any difference to the continuum law. For the tracked sensor compare against the fitted location and inspect fixed sites separately.

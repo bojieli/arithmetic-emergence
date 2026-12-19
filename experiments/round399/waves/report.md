@@ -1,0 +1,5 @@
+# Traveling periodic backgrounds exist numerically but are unstable
+
+Both five-step phase windings yield profiles with residual below 2×10⁻¹⁴ on the off-grid test and return errors below 4×10⁻¹² against independent direct ODE integration. Their unit-amplitude periods are 25.28566 and 38.92281. The largest Floquet multipliers in the homogeneous perturbation sector have magnitudes about 212.32 and 25.71. Both dominate their sampled nonzero axial wave numbers. Scaling down amplitude leaves the homogeneous multipliers unchanged while slowing the instability in physical time.
+
+The multipliers are complex. A real perturbation need not grow by exactly the eigenvalue magnitude in one period. An initial check confused those quantities. The corrected check compares the paired nonlinear trajectories to the full real tangent map on the same real direction. At initial separation 2×10⁻⁶ the growth factors are 209.64 and 25.57 with relative norm errors below 4×10⁻⁹. The eigenvector residuals are below 2×10⁻¹³. See results.txt and verify.txt. The calculation establishes instability of these two numerical profiles, not nonexistence of stable traveling media.

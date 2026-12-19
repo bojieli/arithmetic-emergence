@@ -1,0 +1,5 @@
+# Does the additional retention survive alternating bonds?
+
+Sections 2, 4, 6, 7 and 11. R1356 seed 158 barely lost half-retention at contrast .15. An alternating gradient correction in R1360 did not restore it on the first coarse trials. The R1364 β=.5 launch instead retained .5798 at .006 on the first grid through 15000. Redistributing the same quadratic internal energy might supply enough margin to absorb a finite-spacing transient. Equal harmonic means guarantee no such bound.
+
+Use R1356's five contrasts through 4800 on all three meshes with seed 158 and .006 probe. Vary only the R1364 amplitude allocation across the same eight values. Fit both local coefficients and the graph with known interaction. Verify the uniform controls against R1364's self-calibration, retention, scaled aperture and charge. Require all fixed R1356 gates including identification and both clock tests. Predict β=.5 passes the combined low-noise test at .15 on all grids. Report the maximum contrast passing across grids for each β and both noise levels. This is a paired screening experiment with the effective speed fixed by construction.

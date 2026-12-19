@@ -1,0 +1,3 @@
+# Independent witness experiment
+
+Before inspecting numerical fits, take the centered free-intercept least-squares residual for each clock as a signed weight vector on compact probes. Normalize to unit peak after superposition. This annihilates all five feature derivative responses and has zero integrated area, yet its raw linear sensitivity is generally nonzero. Compare the predicted shift to actual nonlinear odd mean for a matched species, ±.0031655 and rest, h=1 dt=.0625. Include alternative readout weights, nonlinear even shift and cancellation residual. Geometry is matched intentionally. No inference to all possible readouts.

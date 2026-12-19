@@ -1,0 +1,3 @@
+# Transfer from a single corrected rest reference
+
+After seeing the failure of all five frozen methods at rest and on both the original and amplitude .2 records, apply only R1109's independently computed boundary correction to the earlier primary rest phase. Use its h=8 prediction and PCHIP inverse, beginning at t=0, with no adjustment to any moving record. Permit linear extension by at most one sample at the final rest endpoint and report any excursion. Test on .2, then predict that the same fixed table transfers to .3, within 50 ppm of the same-domain inverse maximum on all three moving records and within 50 ppm of true elapsed time at rest. This is a forecast for .3 and an exploratory check at .2. Either result requires knowledge of the external medium.

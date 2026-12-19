@@ -1,0 +1,3 @@
+# R563 secondary pre-reveal real field calibration check
+
+The R561 surrogate retained k2 only. On the calibration (i,i), the actual raw control in the nominal band estimated −.078−1.024i instead of i, reversing the phase. Keep the original estimator unchanged. A separate estimator within the same time band uses both known real phase templates without assuming conjugate response. Fit via real two-column regression on stacked real and imaginary Fourier bins. Check all three channels, with and without even quadratic terms. The t400,401 estimator already uses both directions. This diagnosis followed the known calibration before seeing hidden fields.

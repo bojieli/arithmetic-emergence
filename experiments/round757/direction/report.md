@@ -1,0 +1,5 @@
+# Reversing the initial shell velocity changes the first response
+
+All six h=.08 cases completed. For an outgoing shell the normalized central signal over 250–300 reaches .989–.990 at D200 and .995–.997 at D240. Reversing the added velocity gives .00037–.00086 and .00618–.00698. At both receivers, the outgoing 10% onset moves from t=150 to 206 when the distance increases by 40, compared with 56.119 units of expected additional delay. All specified tests pass. The reversing case never reaches the 10% threshold by t=320. Isolated central norms stay above .988 of their initial values. Results (`results.log`).
+
+The two outgoing runs close by .9805 and .4890, compared with .00181 and .00255 for reversed data. The late clock shifts for outgoing data are approximately −.00318 and −.00268. These are transient responses to a deliberately changed scalar shell. In particular, this does not show an independently formed static source. The first negative-sign pilots hit a filename parsing error at the output rename. After using an explicit end-of-options marker the three affected pilots and full runs completed.

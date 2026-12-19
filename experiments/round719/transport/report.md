@@ -1,0 +1,7 @@
+# A common weak-wave speed by spatial mixing
+
+The five imposed local speeds range from .45 to 1.45. Cyclically permuting the stiffnesses at successive positions gives each label exactly the same series compliance. The predicted large-scale speed is 1/√mean(1/c²)=.71276819. Over nine weak probes the maximum absolute discrepancy fell from .000919 to .000228 to .0000570 on the three meshes. The independent linear Bloch traces give fitted frequencies within 8×10⁻⁸ of the weak nonlinear evolutions. The measurements (`results.log`) show the maximum errors followed by finest-mesh rows with weak and strong apparent speeds, frequency check, two leading projection magnitudes and weak frequency. Degenerate contributions can share one frequency.
+
+With the same stiffnesses fixed to the same labels, weak inferred speeds range from .471 to 1.356 on the finest grid. The original cosine probes are generally mixtures of multiple branches there. These are dominant peaks interpreted through vacuum masses, not direct characteristic measurements. For amplitude .01 the same estimator fails even in the cyclic case. It returns zero by clipping when the dominant squared frequency drops below the vacuum mass squared. That entry is invalid as a speed. The finite-amplitude test [R720](../../round720/packet/protocol.md) compares waveforms directly.
+
+This demonstration requires a spatial reassignment rule. The original potential alone does not select it. No assertion about exact microscopic limiting speeds or their dynamical equilibration follows from this effective limit.

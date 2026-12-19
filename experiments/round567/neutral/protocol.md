@@ -1,0 +1,3 @@
+# R567 — Does the carrier detect a change in its own sector?
+
+R545 shifted the neutral velocity by 8% and both clocks almost retained their original timing. Keep the neutral speed one and instead set both nonzero counter speeds to 1.02. In the mixed case test the rest and kick pair with the R557 launch. For comparison the original neutral-only 1.02 panel gave +.00876% fast error relative to c=1. Predict the carrier shift will be larger than .2% of unit-predicted rate, and <.1% relative to the modified c=1.02. For an opposite test set nonzero speeds to .98 and repeat. Do not infer exact binding or continuum precision. Test both detectors and both starts. Evaluate the slow period as in R545. Use matched neutral and charged controls at the same h=1.5 dt=.05.

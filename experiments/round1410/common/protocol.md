@@ -1,0 +1,5 @@
+# Is a common oscillation suppressed by the clock difference?
+
+Sections 6 and 7. The strongest log amplitude peak at .00670 missed the differential shift peak near .01131. Both clocks occupy the same concentration. A shared modulation could dominate each time shift yet be suppressed by subtraction. In R1383 form the odd time response of each carrier separately using the R1409 windows. At each frequency use C=|F0−F1|/(|F0|+|F1|) for the two complex Fourier coefficients of these responses. Verify the numerator against the independently transformed odd differential shift. Use the same detrending and taper. Locate the largest sum of moduli and largest differential modulus between .004 and .03. Compare their cancellation factors and peak frequencies to the strongest unforced first log envelope peak.
+
+Predict in the late β=.32 history on each grid the largest sum of moduli lies within one bin of the envelope peak, with C below .1 and smaller than at the differential peak. This tests cancellation at one location, without assuming it identifies a mode of the full spatial solution.

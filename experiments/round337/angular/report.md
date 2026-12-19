@@ -1,0 +1,15 @@
+# Matched emission test
+
+Use the R335 moving cyclic collision with tan(x/2)=1/(25n), the same angular directions and the same **absolute** norm of dᵀM at both frequencies. The finite test uses emitted spatial momentum t=.01 and the median of 12 directions. The zero-frequency limit follows from the analytic external poles, independent of direction. At n=16,32,64 the filtered limit is 2.593 × 10⁻⁶, 1.621 × 10⁻⁷, 1.013 × 10⁻⁸. At fixed t the medians are 4.191 × 10⁻⁵, 1.037 × 10⁻⁵, 2.586 × 10⁻⁶. The ratio of successive errors is about 16 in the limit and 4 at fixed momentum. The comparison now controls for collision geometry and error normalization. Across n, the physical input momenta change slightly as specified by the rational phase construction. The conclusion concerns this collision family.
+
+## Is another direct contact sufficient?
+
+Let D(t,v) denote the vector divergence in direction v and D₀ its predicted limit. Estimate the slope at zero using Y(t)=[D(t,v)−D₀]/t and [8Y(t/4)−6Y(t/2)+Y(t)]/3 at t=.001 and .0005. If a symmetric source contribution C has a single continuous limit at this elastic point, its effect on the slope is proportional to (−1,v)ᵀC since the infinitesimal lattice transfer is an isotropic multiple of (−1,v). A necessary condition is that the sums for opposite directions be independent of axis.
+
+The initial attempt to reject this condition failed. The largest difference at the smaller step was below 1.1 × 10⁻⁹ across all ten cases. The known symmetric contact alone had spreads below 1.5 × 10⁻⁹. A deliberately direction-dependent contribution proportional to v₁² had spread above 1.4.
+
+An exploratory stronger test uses four rays to reconstruct the unique 4 by 4 matrix of the linear response. The other three axis pairs test that reconstruction. The worst withheld vector error was below 2 × 10⁻⁹. The fitted matrix nevertheless fails symmetry. At n=64 with the filter, max |Cᵢⱼ−Cⱼᵢ| was .000281565, compared to 7.34 × 10⁻¹⁰ for the direct-contact control at the smaller step. The two extrapolations differed in the measured asymmetry by less than 6 × 10⁻¹² in this case.
+
+This is numerical evidence against eliminating the whole slope with an additional regular symmetric contact while fixing all pole terms and the recoil path. The slope contains variations of the leading defect as the outgoing matter momenta change. Changing the pole structure, adding another soft degree of freedom or modifying dispersion would be different tests. A useful next check varies the path of the outgoing momenta while fixing their elastic limit and separates those derivatives explicitly.
+
+Run sh replay.sh. angle.txt contains filter flag, n, axis, sign, t, analytic limiting norm, observed norm and four components each of the full slope estimate, contact and directional control before extrapolation. scores.txt gives the two norms and paired spreads for each step. symmetry.txt starts with the scores then lists flag, n, step and maximum entry, asymmetry and prediction error for the total and the contact separately.

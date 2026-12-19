@@ -1,0 +1,3 @@
+# R639 protocol
+
+Keep the native orig graph potential. Compare fluctuation free energies of sign-vacuum branches in a finite, externally regulated set of nonzero momenta in the constant kinetic class and in at least one field-dependent local class. Seek a strict inequality from matrix structure with graph-dependent bounds. Compare the R570 splitter with its opposite, one balanced splitter and a common-speed model, distinguishing linear stability, zero classical energy, fluctuation-induced selection of a particular sign and equality for all signs. Evaluate full 625 modes, verify thermodynamic formulas against independent calculations, and include a non-Gaussian test if tractable. All equilibrium and regulator hypotheses are additional to the arithmetic. CPU only.

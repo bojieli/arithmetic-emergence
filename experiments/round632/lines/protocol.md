@@ -1,0 +1,2 @@
+# Are there secondary decay channels?
+R609 predicts after the swap a uniform j2 center line near +.581688 with growth 2.82e−6 and a qx1 line near −.337017 with growth 2.61e−6. Record complex center coefficients every 2 units through 6 million. Fit 10k Hann windows within ±.002 of each frequency and compare growth before saturation, looking for slopes within 20%, using the same launch as R631. The two projections should separate growth seeded by discretization and broken x symmetry. Record a zero external seed comparison.

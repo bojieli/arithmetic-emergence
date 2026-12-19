@@ -1,0 +1,3 @@
+# R878 · Transfer across internal profiles
+
+Run R871 confirm.py directly with M and P R867 axial banks at .48. Same seed 872, gaps 1–5 (200 masks), then 1–7 (100), cycles 2–10, 8 sections, R24 aperture with six R16 iterations, same pairing and independent masks, and frozen reference W calibration. Rescore the unchanged estimates against each isolated clock using R866's learned L.ticks and slope over observations 40–200 on R813 rest records. The rest records provide axis samples in place of a full spatial bank. Verify centering and compare R867 Hilbert rates as a diagnostic. Require 90% within 2% of curvature on each primary paired group. Count failures in denominator. Include H sensitivity, dense diagnostics and replay W as a data-path check. No tuning on M or P.

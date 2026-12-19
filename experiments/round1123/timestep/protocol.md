@@ -1,0 +1,9 @@
+# R1123 · Temporal precision of isolated speed-.3 axial motion
+
+Prior knowledge. At dt=.1 the R1114 axial launch reaches a 29.44 ppm maximum over all measured inverse-calibrated intervals with nominal duration ≥1,000 and +14.27 ppm whole-interval error. The detector's same-lab slope residual is +47.865 ppm. R1116's speed-.2 dt=.05 runs are still pending at registration. The free spectral model estimates a speed-.3 temporal contribution of +14.925 ppm at dt=.1, reducing by ≈11.19 ppm on halving the step. It estimates a separate −.157 ppm spatial effect at h=1 for a dispersed Gaussian.
+
+Use the same R1114 CUDA source and isolated geometry, compare the rest and axial v=.3 preparation at dt=.05 h=1 to their own R1114 trajectories. Prediction. The finer slope is 8–14 ppm below the coarse slope and the full-interval inverse error has absolute value under 10 ppm. Predict the worst fine inverse magnitude below 50 ppm for a 1,000-unit minimum and the maximum absolute difference between each coarse and fine interval error under 35 ppm. No fixed location forecast. Both launches should retain >.50 E100 late and each should pass at least 20 of the 21 signed late observations.
+
+Retain the same outputs, observer and finite-interval comparisons as R1114 and R1116. Compute an independent quantitative free-phase transfer to the actual R1114 trajectory before reading fine results. Extrapolate phases and inverse ages by Richardson's formula for dt² and compare the end residual and worst intervals. Include detector and temporal calibration sensitivities. The true convergence order remains unknown from two steps. The free model is a transfer assumption and cannot certify spatial convergence in the nonlinear solution.
+
+Operate cloudml2 devices 1 and 2, one job each in /tmp after memory and disk verification. Retain all local Fourier modes on the standard radius-ten track.

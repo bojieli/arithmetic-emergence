@@ -1,0 +1,3 @@
+# Direct nonlinear control of the neutral contrast
+
+The corrected, unforced +.04 neutral N=1800 RMS gains reached 1.84810 through tick 4096 and 8.81954 through tick 32768. Use the four unit initial basis states scaled by 10⁻⁵, evolving the unrestricted parity-by-axis model including all neutral harmonic outputs and a dynamic mean. A matched negative launch follows by inversion of field and exchange of the two transverse parity classes with the matching perturbation signs. Measure both pair coefficients by sine projection. Compare peak RMS through both intervals to the tangent values within 1% relative. No spatial mean subtraction or imposed acceleration. The interaction vanishes identically in this restricted calculation.

@@ -1,0 +1,5 @@
+# Self-sourcing from charged packets without an initial scalar envelope
+
+Remove the mean across all labels from both profile and velocity tables before placing the truncated bodies. Preserve the charged data and the same initial periodic cell correction. The correction can reintroduce a small initial mean in the layered medium. Record its magnitude. Compare pair200, pair240 with one-body data at T440, h=.08 and .04 in layered medium and h=.04 homogeneous. Before the cell correction the initial mean deviation from vacuum vanishes at each site. Neither body has a scalar tail. This removes a binding field too and may launch dispersal. Assess whether a field, attraction and negative clock shift are generated at all.
+
+Define arrival by the first three consecutive frames exceeding 10% of the original cQ/D in center mean difference from an isolated source. Require delay within 7 of 40/c, late normalized mean over 390–440 >.25, closure >.05, phase shift <−.0005, and minimum axial norm above .7 of initial for localized clock interpretation. Report all failures and do not identify transmitted radiation with a static gravitational field.

@@ -1,0 +1,3 @@
+# Test the local sensor on unseen shapes
+
+Transfer R1799 unchanged to R1792 and R1793 before receiving the two new pulse shapes. Only the analytic reference for scoring changes with exponent. The sensor observes the field at radius ten, with the same four-unit derivative stencil on either side and no average. Its reading uses no known pulse amplitude, shape or timing. Compare every interval at least 32 units long and repeat at 300. Require each shape to pass both signs on six of eight coarse directions for rates ≤500 ppm and elapsed errors ≤.05, including all four readings against incident time and all six direct comparisons. Keep the fixed-mass unsmoothed control.

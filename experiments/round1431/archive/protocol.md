@@ -1,0 +1,5 @@
+# Does a single history transfer across grid refinements?
+
+Sections 6 and 7. A lookup table trained on one clock can capture its numerical dispersion as well as physical drift. Even a one part per million shift can change the final phase appreciably. Test the exact R1424 maps from R1392 seed 3001 on the independent R1343 archived records. Seed 145 on the coarse mesh originally contributed the four R1391 gains. Identify it separately and count the seven other seeds on each grid as transfer cases. Use .003, .006 and .01 at low noise, all original non-rate gates, the 500 ppm window test and .05 absolute gap at both locations through 29400. Reproduce R1391 gain-only peaks, verify raw hashes, retain all four spacings and report first crossing times.
+
+Predict the one-unit table passes at least six of seven .006 cases at h=1, dt=.125, and that halving the time step at h=1 retains at least six passes. Predict lower transfer success on the half-spaced grid. Compare peak gaps for half-unit and one-unit knots to distinguish interpolation from a shift in the trajectories. No refitting. This is a retrospective mesh check. R1392's new seed tests remain separate.

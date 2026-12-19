@@ -1,0 +1,5 @@
+# R1011 · Project away the extra neutral launch
+
+Test an intervention on R1003 by subtracting the label mean of its periodic screened corrector at each site before applying it to the incident neutral displacement and velocity. Otherwise use R998 T960, h=.04 and dt=.02, both signs ±.008 in 1D through the R996 solver. A pointwise projection is distinct from minimizing the energy under a zero-mean constraint. The post-projection scalar history, in particular its odd part, is the target. Do not adjust timing or amplitudes.
+
+Frozen prospective expectations for 880–960, based on R996 and R1003. At rest even integrated age −2537.5 microtime ±10%, odd +16.84 ±100 microtime. On R947 prescribed paths total even +7976.67 ±300, odd +20.89 ±100. Require late 800–960 nonuniform RMS below .5 ppm for each sign (R1003 .114 and .120, R996 above 7). The first impulse at 350 should remain within 1% of R1003's .007885. Keep the measured R947 scale in the launch, no motion fit. Preserve raw solver outputs. Local CPU only.

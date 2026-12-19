@@ -1,0 +1,2 @@
+# Supplementary reference
+Run the stationary reference at matching R4800 |z|≤7000, h=.5 dt=.025 on cloudml2 GPU0 after the R1139 run has completed and preflight passes. This reference will become primary. Check against independent radial reference, report inverse difference over all windows. Use the same solver, width selector at rest, phase and amplitude as the matching moving arm. Read full nominal detector and apertures. Compare the predicted reference derived from the three cylindrical trajectories via inclusion-exclusion.

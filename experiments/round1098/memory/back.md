@@ -1,0 +1,1 @@
+After the strict fine result, test consistency on the main grid for both dimensions and signs because the main protocol required two-grid comparison. Same operators and inputs as strict.md. Expect d3 pass and d4 loss.

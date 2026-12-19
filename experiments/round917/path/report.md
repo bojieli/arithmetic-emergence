@@ -1,0 +1,5 @@
+# Why detector paths matter
+
+In radial wave units let x be the displacement of the R36 weighted center estimated by linearizing the centroid, U the isolated field, and zY the dipole perturbation on the axis. The field difference between moving and fixed detectors to second order in incident amplitude is xY(0) + x²U″(0)/2. Both detectors share the same first-order change, so their phase difference at this order follows by applying the isolated clock tangent to these two terms. The incident scalar itself projects to zero in the clock counter. This calculation treats each receiver independently.
+
+At full source strength in 480–720 the observed fixed minus moving M−W rate is 1.569 ppm. The dipole gives 2.787 and curvature −1.488, summing to 1.298. Over 600–720 the prediction is 3.498 versus 3.743 observed. For half strength the same estimates give .082 and .220 versus .157 and .447. The scalar-only model underpredicts both. All windows (`latest.log`). [R918](../../round918/charged/report.md) includes the other incident channels.

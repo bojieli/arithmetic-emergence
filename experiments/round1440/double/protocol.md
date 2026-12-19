@@ -1,0 +1,5 @@
+# Is the missing path a doubled ordinary harmonic?
+
+Sections 1 and 3. The R1439 baseline fails ordinary-plane dominance. A product of the ordinary launch pattern with itself can create a doubled spatial pattern in index zero. Its oscillation near twice the ordinary frequency can mix opposite signed temporal components in the light index-two band. This is distinct from squaring the central carrier.
+
+Project the R1439 residual zero harmonic onto the real and imaginary parts of the squared complex ordinary launch vector after removing uniform and light directions. Decompose this plane and its orthogonal complement into slow (|ω|<.06), double (||ω|−.8|<.06) and remaining time frequencies by real Fourier transform of 5000–15000 excluding the final sample. Repeat from 4000 with .04 half-width. Sum the six contributions to R1439 rest_low within 1e−9. Predict over half its unforced baseline signed work comes from the double band of the squared plane on all meshes under both filters. A hard frequency cut can leak signal. A spatial and temporal match would not prove which field generated it.

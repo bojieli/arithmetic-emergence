@@ -1,0 +1,3 @@
+# R797 · Position observables audit
+
+R789 XY results visible at design. Use only local completed volume records from R789 and R790. Independently compute R789/790 position, combined and bare fits over both time windows and all apertures, plus fixed axial ±48 power centroid from the volume files. Evaluate measured-phase and fixed-frequency sensitivity wherever phase is available, and separate changes by aperture from the finite recentering bias using a rigidly translated launch profile. Compare dr=1 and dr=2 with the same fixed frequency. Do not infer a conserved energy centroid from these data.

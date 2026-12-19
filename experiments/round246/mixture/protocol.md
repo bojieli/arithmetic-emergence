@@ -1,0 +1,11 @@
+# R246. Finite-spacing binding constraints on a common scalar interpolation
+
+Use λ for the weight of the original full bonds and 1−λ for the revised short bonds, 0≤λ≤1. This is a single continuously adjustable coupling for all species. R128 and R129 established opposite dilute moving-binding limits. R235 established the normalized transverse response on both endpoints. Here ask whether finite action or finite resolution provides room for a substantial gapless response while moving binding remains close to relativistic.
+
+At matched axial carrier speed β=v/c, ε=1/d, let L=K L₁+H L₅ and E=K(.8 L₁+.2 L₄) on the same transverse eigenvector. The interpolated energy factor is Eλ=E ρ with ρ=1+λ(L/E−1). The free dispersion and Hessian are unchanged. At rest ρ=1. The linearized scalar derivative α scales by ρ, the R129 envelope radius by ρ⁻², the field scale by ρ³, and the dimensionless scalar fifth-power coefficient by ρ⁸. The normalized gapless long-wave response is
+
+    R₀ = λ + (1−λ) 4K/(K+25H).
+
+This follows from differentiating the scalar vertex at vanishing spatial momentum and dividing by the full-law result at that resolution. In the continuum K→0, so R₀→λ. The dilute moving-binding residual becomes [1+λ(Γ²−1)]⁴−1, Γ=(1−β²)⁻¹ᐟ². A 1% binding tolerance therefore predicts severe restrictions on λ.
+
+Test r=1,2 at β=.68,.90, d=8,32,64 and the two R129 fixed actions (full and one quarter) for each species. Use the axial stationary Newton solver. Check every original λ=0 value with d=8,32 against R129 to 10⁻⁷ relative. Scan λ=0,.0001,.0005,.001,.002,.005,.01,.02,.05,.1. Check the response remains increasing in this scan, the action normalization and the weak-field ceiling Φ_peak<.1. Estimate the first 1% crossing in [0,.1] by bisection, report the interval and the most restrictive joint constraint. Test the sensitivity of each crossing to radial step and angular cutoff. Record solver failures and strong-field cases. The interval is a numerical envelope result and is not an analytical bound beyond the scan. Require R₀≥.1 as a concrete test of retaining ten percent of the full-law gapless response, without implying this is a measured physical target. No full microscopic moving bound object is assumed.

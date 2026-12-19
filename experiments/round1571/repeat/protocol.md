@@ -1,0 +1,5 @@
+# Are weak-launch graph recoveries stable under fresh noise?
+
+Sections 2 and 7. At .002 the small transverse signal makes the eight-neighbor screen sensitive to measurement error. Relabeling the same noisy channels should simply permute every column of the data and both axes of the inferred graph. New noise can change the screen itself.
+
+Replay the first 4800 units of every R1516 .002 history using the R1567 gates. Repeat the exact original measurements, then permute the same noisy columns and repeat. Next use four independent noise realizations on the original ordering with the same uniform bound 10⁻⁵. Check raw digests. Predict no changes in either graph or decisions under relabeling, at least three of four new exact graph and speed passes in six of eight directions per grid after staging, and zero accepted errors. Report original and staged counts, per-direction coverage and speed failures. These are repeated measurements of the same physical histories. Full timing is outside this diagnostic.

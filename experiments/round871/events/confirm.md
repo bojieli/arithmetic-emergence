@@ -1,0 +1,3 @@
+## Confirmation masks fixed after lag experiment
+
+Retain R16 recentered six times within R24, launch plane orientation and first-passage estimator on eighth turns over cycles 2–10. Require ≥90% within 2% curvature for paired contrast at both kicks on seed 872, 200 new masks with gaps uniform 1…5. Test direct interpolation at matched and cyclically shifted independent masks as controls. Stress with 100 more masks of gaps 1…7 continuing the same RNG. Count skipped or repeated rays, aperture failures and absolute H errors. The fields are the same six trajectories throughout. A fresh test of masks only.

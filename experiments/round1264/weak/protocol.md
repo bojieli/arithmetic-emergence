@@ -1,0 +1,3 @@
+# Why did prediction fail?
+
+Use the same full dynamics and reference as R1263. Estimate the local odd response by symmetric simulations at 1/10 and 1/20 of the forcing amplitude, then scale to the original amplitude. Compare the two estimates to each other and each against the original odd response on 1200–3072. Compare the smaller estimate with the frozen R1263 feedback tangent. Same .20 relative error threshold. Use h=.5 primary and 1 check. This diagnostic was designed after the outcomes were known. It tests whether a linear approximation in the full system would have helped. It is not an independent forecast.

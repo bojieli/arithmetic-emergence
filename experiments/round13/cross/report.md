@@ -1,0 +1,7 @@
+# Can an echo predict a dimension measured by exploring neighbors?
+
+Use the round 11 observer's confusion matrices without regenerating or resampling signals. Each table represents 1,000 noisy records at each of seven periods 10 through 16. No measured volumes enter the echo classifier.
+
+For a predicted period, keep the minimum and maximum lifted central shift reachable by X and Y for each projected point in at most r steps. Estimate the number of residues as the interval length capped at p. Add the independent W slices using the remaining radius. Check the resulting volume against a separate breadth-first search over explicit four-coordinate states. All 119 volumes for radii 0 to 16 agree. This finite check avoids requiring any general interval assumption outside the tested range.
+
+The target is $\log_2(V(16)/V(8))$, ranging from 3.35726 to 3.80321. With standard deviation 0.01 independent noise per sample the mean absolute errors at horizons 4, 8, 12 were 0.16043, 0.01009, 0.00211. Always predicting the prior median gives 0.12859. The shortest observation performs worse than this baseline. Exact recovery has the same success rate as period classification because these seven dimension values are distinct. This is a cross-observable consequence of a known family, not independent new measurement data. It requires preparation and observation of one internal residue and known directional structure.

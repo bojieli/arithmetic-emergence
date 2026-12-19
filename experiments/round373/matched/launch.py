@@ -1,0 +1,23 @@
+from pathlib import Path
+import numpy as np,subprocess as sp,sys,time,json,os
+r=int(sys.argv[1])
+for a,dt in [(1,.25),(1,.125),(.8,.25),(1.2,.25)]:
+ for target in [0,.22,.31]:
+  runs=[]
+  for j in range(6):
+   if time.time()+40>int(os.environ['END']):sys.exit()
+   if target==0:k=0
+   elif j<2:k=target*(.36 if r==1 else .42)*[.94,1.09][j]
+   else:
+    (x,u),(y,v)=runs[-2:]
+    k=y+(target-v)*(y-x)/(v-u)
+   assert abs(k)<.3
+   n=f't{r}_{int(a*10)}_{int(dt*1000)}_{int(target*100)}_{j}'
+   args=[440,20,dt,246,1,1,0,a,a*a,.5,25,0,k,1]
+   with open(n+'.dat','w') as o:sp.run(['./vary',*map(str,args)],stdout=o,check=True,timeout=max(1,int(os.environ['END'])-time.time()))
+   t,A,W=np.loadtxt(n+'.dat',usecols=[0,31,60]).T
+   u=np.polyfit(t[123:],(W/A)[123:],1)[0]
+   runs.append((k,u))
+   print(n,k,u,flush=True)
+   Path(n+'.json').write_text(json.dumps(dict(name=n,N=440,R=20,T=246,k=k,target=target,args=args)))
+   if abs(u-target)<.00002:break

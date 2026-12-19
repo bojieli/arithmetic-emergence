@@ -1,0 +1,5 @@
+# Additional full Fourier sensors on the isolated domain
+
+After launching the primary tests, before any final isolated trajectories. R1110 requests a direct harmonic readout. Repeat the rest case as a cross-build check. Compare the R1107 axial W_z=W/γ case at v=.2 using exactly the same isolated boundaries. Both store the existing five fields followed by q₂ real, imaginary, p₂ real, imaginary and p₀ at ρ=10, on the same stencil in z, every simulation unit. Here qℓ,pℓ are y Fourier coefficients of the deviation and velocity, with exp(−2πiℓy/5)/5. This suffices to reconstruct the five local fields and their time derivatives. Archive mode data alongside standard records in separate files.
+
+Expect the extra detector to change the standard rest record by less than 10⁻⁸ absolute for nominal fields. Expect the isolated axial slope residual to beat the original launch and have magnitude below 150 ppm. Report standard energy, current, and interval scores too. R1110 tests the scalar response separately.

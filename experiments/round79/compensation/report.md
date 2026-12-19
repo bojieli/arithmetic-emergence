@@ -1,0 +1,9 @@
+# Can a balanced source preserve the local field after radiation crosses the box?
+
+Separate the uniform-mode contribution from reflected waves. Use N=400,600, κ=.25 at tuned step. Compare the unit Gaussian R77 with and without a negative uniform offset of equal spatial integral. Use rapid ramp 32 and a slow ramp of twice the box light crossing time rounded to the nearest 8 ticks, each followed by 2048 ticks. Sample all axial differences over complete eight-tick averages. Primary endpoint = worst RMS fractional error in the gradient versus the free-space prediction at axial r=8,10,12 through the final 512 ticks (a fixed aperture before measuring). Secondary = temporal scatter around time-averaged profile and comparison to periodic finite-size bias. Measure the spatial mean drift independently. A balanced source is additional external structure. Slow switching costs observation time and need not remove static periodic-image effects. Single positive drive and ideal alternating rotation for a complete period. No paired subtraction.
+
+## Measurements and limitations
+
+With net unit drive the worst cycle RMS error fell from 47.52% to 1.064% at N=400 and from 31.43% to 0.547% at N=600. With the uniform subtraction the corresponding slow values were 1.049% and 0.549%. At N=600 the final slow-run spatial mean changed from 0.07933 to −2.40 × 10⁻⁸ under subtraction. The two interventions separate sensitivity to switching from the spatial mean. The post-ramp durations are matched, while the elapsed times since the start differ. Neither the ramp duration nor the tested aperture can be generalized without further experiments.
+
+Run python3 run.py in this folder. The parent verify.py replays the archived analysis in a temporary directory. The separate launch.sh script and test.cu contain the CUDA acquisition procedure.

@@ -1,0 +1,7 @@
+# R945 secondary clock score
+
+Run `round417/relational/.venv/bin/python -B round945/impulse/intrinsic.py` from the repository root. Append `--test` for synthetic checks. The script skips absent production records and summarizes only complete three-profile panels.
+
+Use [R941](../../round941/intrinsic/report.md)'s intrinsic ten-turn fit and cumulative correction, without retraining on R945. The ordered 125-channel input is either the tracked R36 sample or the fixed launch site. The primary R945 rate is always the R36 comparator. For each readout, report the R941 raw and corrected slopes against the isolated W label at 480–680. Rate shifts and residuals are ppm. The proper-time prediction is 10⁶(√(1−v²)−1) using the measured R36 dimensionless velocity from score.measure for both readouts. The fixed site does not follow that path. It is a diagnostic for path sensitivity. The .npy tracked phases are checked against the primary .txt before scoring. Profile-level maxima and ranges apply the two 2 ppm tolerances separately to each estimator.
+
+Verification used each archived isolated W, M and P record with its own site calibration. Rest errors were below .00001 ppm. A synthetic slowing by √(1−v²), using seventh-degree interpolation and an artificial linear position trace for v=.004 and .008, gave maximum absolute R941 raw or corrected rate error below .0012 ppm over all 12 checks. These synthetic traces test readout and units only. They contain no impulse or deformation.

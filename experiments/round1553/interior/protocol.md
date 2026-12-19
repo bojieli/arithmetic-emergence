@@ -1,0 +1,5 @@
+# Does graph-based force estimation work away from the upper endpoint?
+
+Sections 1, 2 and 5. R1552 recovered four previously missed observations, all with true λ=1. In R1334 the same graph supports five interior couplings on three meshes. Reuse each original permutation and high-noise trace. Check the original short fit, then use R1552's 4800-unit preliminary fit, sparse graph and quadratic force refinement without access to the coupling list. Compare the two estimates on common accepted graphs, report the number of exact and wrong graphs, abstentions, and the .01 identification test including the original common speed tolerance. This uses the full 4800 units for identification and cannot support an independent timing claim.
+
+Predict that at least 90% of accepted graphs on every mesh yield absolute coupling error below .001, with lower median error than the 4800-unit preliminary fit. The original graph coverage was measured on 1200 units. Report all 120 high-noise cases and no changes to original verdicts.

@@ -1,0 +1,3 @@
+# R670 protocol
+
+Derive the time-periodic mean-sign boundary charge, a cutoff virial proof and any stronger obstructions using positivity of the local source. Distinguish the original interaction, the canonical equation and the sign sector. Check R466 saved harmonic coefficients on five profiles spanning ω=.394591845 to .414. Measure total energy with the static exterior, sign minimum bounds, monotonicity, potential-weighted identities and the spatial light-shell amplitude of nonstatic harmonics (first allowed at n=5 for the rotating five-counter ansatz). Compare taper and truncation controls, include cancellation and finite support limitations. Use existing R405/419 virial and R406 finite-spectrum theorem as baselines. CPU only.

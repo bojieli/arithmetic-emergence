@@ -1,0 +1,5 @@
+# Supplementary inverse problem
+
+This extension follows the initial forecasts and inspection of the first nonlinear cases. The neutral control records the actual real central field at launch. Add this observable B to E and V, using the same eight significant digits. No reported width, nominal boost, peak, prewrite trajectory or later measurement can enter the inverse. Assume the specified three-parameter Gaussian launch family. Solve simultaneously for width, peak and nominal boost by Newton iteration starting at width 1, amplitude B and nominal velocity V. Reproduce the center interpolation, including the small difference between B and the unobserved peak at the coordinate origin. Report numerical parameter errors. Numerical inversion does not imply uniqueness outside the tested family.
+
+After verifying the first three inversions, run the original spatial first variation again with only the three recovered parameters. Compare these forecasts with the archived nonlinear targets using identical criteria. The test uses the neutral launch observation and the known functional form of the launch. It is retrospective and does not change the primary scores.

@@ -1,0 +1,5 @@
+# R1197 · Variable neutral background
+
+Prove the uniform exterior speed equals the supremum of frozen principal group speeds when restarts and high-frequency compact perturbations are allowed. Fixed r and finite physical time. Require uniformly bounded site fields, bounded strains and first increments in space and lattice time of order h. Explicitly track augmented and physical energy, and test any stronger support interpretation for gaps.
+
+Numerical illustration in one dimension. Use r=.1, B=.95, μ maximal, scalar neutral background X=1+.5 sin(x−ωt) with exact discrete ω, T=.2. Seed a compact upper packet on the right-moving high-speed branch of R1188 around x=0. At h=.2/n for n=256,512,1024,2048, expect substantial energy outside initial support plus t(√B+.015) on the finest mesh and progressive approach to the frozen initial branch velocity, subject to variable strain along the path. Monitor energy change in the physical and augmented norms and repeat the finest mesh with tighter integration. Check a second, larger fixed packet to assess initial bandwidth and support. This is an illustration, independent of the analytical lower bound.

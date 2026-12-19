@@ -1,0 +1,9 @@
+# One stationary-clock correction also passes a uniform motion test
+
+Use the R1058 weak-field model along each observed path. For a measured displacement x and a unit-amplitude gradient envelope G, divide age shifts by impulse strength squared and displacements by strength. The two path terms are B=−∫xG dt and K=−∫v²/2 dt. A single impulse and a three-impulse return give two equations for q and k through age=qB+kK. These two equations alone cannot validate the model. Require k within .01 of one and q/k within .01 of the independent coasting displacement ratio p. Additionally require both measured ages within 1% of B+K and the mean return below the R1058 ceiling.
+
+At the previously chosen .046, R36 high W/M/P give q=1.00136, 1.00062, .99966 and k=1.00121, 1.00288, 1.00167. The q/k−p differences are +.000058, −.004392, −.004094. The joint feasible interval across both strengths, three apertures and all profiles is [.04085,.05098]. The detector tracks the R36 center for every aperture while the motion estimate varies. These comparisons share records. The interval expresses the stated tolerances and has no statistical confidence interpretation.
+
+Late coasting (`transfer.log`) extends the same single impulse. All three unit predictions at R36 agree within .121% with the corrected age. All nine aperture results pass both tests within .19%. The raw projection also agrees within 1% on this late window. The stronger transfer to a different waveform is pending in R1062. R1058 already showed early and late motion ratios differ. The R947 reversal amplitudes still miss point mechanics, particularly W. The .046 correction passes this restricted consistency check in the imposed uniform medium. It requires a matched free profile and does not establish a fundamental clock.
+
+[Protocol](protocol.md), scores (`results.log`), [transfer design](transfer.md). Run feasible.py and out.py here.

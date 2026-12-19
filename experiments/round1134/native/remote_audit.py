@@ -1,0 +1,32 @@
+"""Validate both sensor and E100 reductions against raw records before archiving."""
+import numpy as np
+from pathlib import Path
+import hashlib
+for n in (5,):
+    path=Path(f'native{n}.bin')
+    if not Path(f'compact/native{n}.npz').exists():continue
+    d=np.load(f'compact/native{n}.npz')
+    modes=np.load(f'compact/native{n}-modes.npz')
+    raw=np.memmap(path,dtype='d',mode='r')
+    assert len(raw)==1+81*161*721+8001*481*10 and d['total']==raw[0]
+    x=raw[1+81*161*721:].reshape(8001,481,10)
+    e=raw[1:1+81*161*721].reshape(81,161,721)
+    assert np.array_equal(modes['nominal'][:,:5],d['nominal'])
+    t=np.arange(8001);pos=t*(n/10)
+    j=240+pos-np.floor(pos+.5)
+    idx=np.floor(j).astype(int)-3
+    u=j-idx
+    z=np.stack([x[t,idx+k] for k in range(8)],axis=1)
+    for k in range(1,8):
+        h=u[:,None,None]-np.arange(8-k)[None,:,None]
+        z=((k-h)*z[:,:-1]+h*z[:,1:])/k
+    err=abs(z[:,0]-modes['nominal']).max()
+    print(n,'sensor interpolation max error',err)
+    assert err<1e-13
+    R,Z=np.mgrid[:161,-360:361]
+    ring=np.maximum(0,np.minimum((R+.5)**2,10000-Z**2)-np.maximum(0,R-.5)**2)
+    E=np.pi*np.einsum('ijk,jk->i',e,ring)
+    err=max(abs(E-d['energies'][:,1]))
+    print(n,'E100 max error',err)
+    assert err<1e-10
+    print(n,'raw sha256',hashlib.file_digest(path.open('rb'),'sha256').hexdigest() if hasattr(hashlib,'file_digest') else hashlib.sha256(path.read_bytes()).hexdigest())

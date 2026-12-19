@@ -1,0 +1,3 @@
+# Retention outlasts joint operation
+
+Sections 6, 7 and 11 require distinguishing localization from simultaneous performance. Across 24 batches the 8640 prefix comparisons differed by at most 7.69×10⁻¹². At .006 and low noise the combined count went from 6/8 at 7500 to 0/8 at 15000 on each mesh, confirming the predicted failure. Minimum fixed retention remained above .5025. Inference, readout and timing passed throughout, while first-site timing alone passed 7/8 on both unit meshes and 8/8 on the half mesh. Every .006 trajectory exceeded both charge and added time limits. Even the unforced controls failed charge on every mesh. R1361 tests which failure comes first. These are eight perturbation directions repeated across grids.

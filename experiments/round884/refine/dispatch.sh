@@ -1,0 +1,3 @@
+set -eu
+tar cf - init.py move.cu run.sh reduce.py worker.sh lane.sh |mier-connect ssh cloudml4 -- 'mkdir /public-tools/r884 && cd /public-tools/r884 && tar xkf - && ln -s ../r840/2_2.bin ../r840/weak.npz ../r840/mixed.npz . && test -r mixed.npz && prior=r854 sh lane.sh 0 isolated l200 .04 && prior=r865 sh lane.sh 4 isolated m200 .04'
+tar cf - init.py move.cu run.sh reduce.py worker.sh lane.sh |mier-connect ssh cloudml5 -- 'mkdir /public-tools/r884 && cd /public-tools/r884 && tar xkf - && ln -s ../r860/2_2.bin ../r860/weak.npz ../r860/mixed.npz . && test -r weak.npz && test -r mixed.npz && prior=r860 sh lane.sh 0 pair l200 .04 1 pair m200 .04 2 inverse l200 .04 3 inverse m200 .04'

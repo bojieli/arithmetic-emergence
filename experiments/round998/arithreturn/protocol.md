@@ -1,0 +1,3 @@
+# Return in an arithmetic medium
+
+Repeat R947 at both signs of .008 and matched zero, W M P, centered on R990 word index 65000. R969 corrector and R957 volume. Axial R36 primary. Relative to matched rest, require signed displacement at 450 within 5% of R947 point value, displacement at 960 below .03 and absolute fitted slope 800–960 below .00005. Mean tracked phase age excess 880–960 must fall within 15% of +10943 microtime and span under 10% of prediction between species at each sign. Also report even and odd parts separately. A large odd component surviving a closed excursion would disfavor a mere endpoint offset if motion passes. R28/42 and volume diagnostics secondary. Initial waves, coordinate time and radial c supplied.

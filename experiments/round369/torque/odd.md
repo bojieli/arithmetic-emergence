@@ -1,0 +1,3 @@
+# Counter-size control
+
+If analyticity and cyclic label translation alone control the leading power for weak first-character data, an odd label count n should give a weighted torque O(aⁿ) on generic data. This prediction does not distinguish primes from composites. Keep the R365 numerical hopping coefficients unchanged for n=3,5,7,9, recognizing that the fifth step is no longer central in general. Compare Y adding x with Y adding zero. Compute both derivatives directly at generic initial q=a Re[u exp(2πiz/n)], P=0 using the canonical Q. Use absolute magnitudes aggregated by median across 12 seeds and slopes .08 to .04. Initial test tolerance .4. This is a symmetry test, not a claim of equal dispersion at different n.

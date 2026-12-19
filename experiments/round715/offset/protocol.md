@@ -1,0 +1,3 @@
+# Detector preparation error
+
+Repeat R712 with receiver center shifted by .001 units (1/4000 of envelope radius). Test raw and launch-normalized tap differences for the original threshold and no false triggers. Expect both to fail. Test a correction using the ratio of successive odd and even components learned over pre-arrival times only. First evaluate separation by peak ratio between received and absent source in D−6 to D+20 compared to the same pre-trigger noise floor at D−40 to D−10. Accept only if all three distances show one common threshold that excludes a launched but undriven receiver throughout the late window. A null trace may validate the threshold but cannot enter the single-run detector.

@@ -1,0 +1,3 @@
+# A heavier first shell
+
+Equal split did not preserve the minimum .10 of central tag A. Try A=.70 and B=.30 in the compact inward versus broad outward comparison. Rescale the a and b amplitudes, keeping the total action at one and matching kinetic energies within the pair. Do not change any early or late thresholds. Use the phase-zero couple and three omission controls on all meshes in broad.md plus the three nonzero phases for both directions on the standard mesh. Any successful phase-specific claim requires grid and domain replication on that phase and should be distinguished from robustness across phases. No search over other ratios is planned.

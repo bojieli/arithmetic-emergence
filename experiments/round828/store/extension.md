@@ -1,0 +1,8 @@
+# Follow-up after inspecting first raw records
+
+At η=.9 repeat at 64 ticks with all 16 seeds, plus R822 cooldown scheduling (1024 before the first proposal and after an acceptance, 1 after rejection, exactly 80,000 ticks and up to 1250 attempts). Include both directed and neutral versions. Test a larger local debit window of 24 bonds at 16 ticks with efficiencies .5, .9 and 1. This draws from the extra 9 bonds on either side independently of whether their stiffness changed. This is a more permissive physical assumption. A separate η=.9 check forbids recapturing subsequent releases once proposals begin. Credit only the initial pre-edit 16 ticks to storage, then send all subsequent losses to heat.
+
+After the first ten-sweep data show .295 unspent in median but frequent denials, continue eight primary seeds for 100 sweeps, η=.9 and 1, 16 ticks per proposal. Record snapshots at 25, 50 and 100 sweeps. Determine whether local storage depletion stops motion, which need not coincide with complete use of the budget. For η<1 the finite throughput bound is η/(1−η) (E_initial − c*²).
+
+Independent proposal-stream check after primary scoring. Repeat the primary 16-seed .9 comparison using independent RNG streams for the two proposal schedules (81912500+i+100000·(1+mode)). Also repeat with the original schedule but require each bond to pay its own positive work from its own local store, without pooling neighboring funds. Pooling over internal labels on the same bond remains. Deposit any negative cost locally with the same efficiency. This is a stricter test of access to the available work. For own-site accounting, store gross positive and negative work separately.
+

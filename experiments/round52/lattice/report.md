@@ -1,0 +1,9 @@
+# Does tilting the long steps change the restriction?
+
+Let a counter pattern have phase order n. In the integer plane take ordered displacement words g = X^a Y^b and h = X^c Y^d. Performing g before h contributes ad extra counter units, and performing h before g contributes bc. The difference is the signed area ad−bc. Changing either path by a central shift has no effect on this comparison.
+
+For two independent planar steps to commute on the pattern, n must divide this area. The smallest possible absolute area is n, achieved by (n,0) and (0,1). For both steps to commute with both original unit steps, applying the same area test to each unit vector requires all four entries divisible by n. The smallest possible area rises to n². Under the bounded kinetic cost assumption in the companion selection study, this second condition keeps each unit move available. The first condition removes the commutator obstruction to bounded cost. Boundary holonomy can impose additional restrictions on a finite quotient.
+
+At n=5 the vectors (2,1) and (−1,2) are orthogonal, equally long and enclose area five. They attain the smallest possible maximum length √5 because area cannot exceed the product of lengths. Keeping both elementary moves available instead requires maximum length at least five. This comparison uses ordinary Euclidean length in the chosen microscopic coordinates. It does not derive the metric.
+
+The direct ordered path simulation checked 60,709 residue pairs for n from 2 through 12. Of these, 8,467 commuted, including singular pairs. Just one residue pair per n commuted with both unit moves, the pair of zero vectors modulo n. A separate integer search used nonzero determinants and coordinates from −n to n. Larger coordinates cannot improve the maximum norm since the axis pair of length n is admissible. Run python3 run.py to reproduce both checks.

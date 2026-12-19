@@ -1,0 +1,7 @@
+# Does a longer graph measurement restore the high-noise clock?
+
+Sections 2, 7 and 11. R1429's first six h=1 dt=.125 perpendicular pairs pass at low noise. At high noise five unforced graphs are rejected, even though the first-site controls remain viable. Linear regression over four times as many samples could halve independent noise fluctuations. Bias from noisy regressors and limited excitation can persist.
+
+Repeat the same R1429 observer on the same raw data with the same noise, permutations, gates and two band selection window. Change only the graph and radial coefficient regression from the first 1200 to the first 4800. Retain the original launch projection, rate calibration and full time interval including calibration. This is a delayed inference diagnostic. Keep the R1429 verdict separate. Check raw hashes and reproduce the original observer decisions and numerical errors to 1e−7. For both windows count accepted regressions with a wrong graph even if later signal extraction fails. Require exact adjacency and all combined gates through 30000 for zero and both signs. Report full and perpendicular separately.
+
+Predict at least six of eight high-noise controls per mesh recover the exact graph and satisfy inference with no false graph acceptance on the mesh. Predict at least four of eight high-noise perpendicular pairs pass per mesh. Report losses at low noise too. The same unforced physical trajectory has independent detector permutations and noise by seed.

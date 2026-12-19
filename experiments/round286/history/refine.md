@@ -1,0 +1,5 @@
+# Isolate the first-contact bond
+
+The first geometry met the 10⁻¹⁵ numerical criterion but the 10⁻³¹ residual at high precision revealed an omission. In the original 10N+1 setup, nonlinear short bonds of length four create small nonzero amplitudes one, two and three sites behind the free leading front. At first contact a fourth bond connects offsets whose sum is three. The nearest-neighbor term alone is not an exact identity there. Retain this calculation and add every crossing fourth bond by summing the products of charged amplitudes on the two sides, multiplied by .04γ, the bond weight and the sum of endpoint b′.
+
+For a simplest exact identity use separation 10N+4. Then the only cross-seed interaction at tick N is the fourth link between the two leading fronts. Replace .8K by .2K and the right endpoint by 5N+4. The proof and numerical tests of long observed history use this corrected isolation. Require both the full sum in the original geometry and the isolated sum in the new one to have relative discrepancies below 10⁻³⁴ using 132 decimals of arithmetic. Continue the descriptive later-contact tests for both distances.

@@ -1,0 +1,10 @@
+s=open('cubic.py').read().replace('emitm.npy','emit.npy').replace("cubic.npy","charged.npy").replace('vb=extended.force(np.arange(0,341,2),2*D,charge(\x27b\x27),9)[:,30:]-np.eye(9)[0]*charge(\x27b\x27)/(2*D)','''receiver('b')
+    extended.orbit=original
+    vb=extended.force(np.arange(0,341,2),D,Q,9)[:,30:]-np.eye(9)[0]*Q/D-va''').replace('extended.orbit=path','original=extended.orbit').replace('len(r),5,2','len(r),9,2').replace('[:,::2]*wg[:,None]*(4*np.arange(5)+1)','*wg[:,None]*(np.arange(9)+.5)')
+open('abproject.py','w').write(s)
+s=open('source.cpp').read()
+c=open('full.cpp').read()
+s=s.replace(' for(int n=0;n<=nt;n++){',c[c.index(' int F='):c.index('  if(fread(wave.data()')].replace('int F=60','int F=60'))
+s=s.replace('   for(int q=0;q<Q;q++){',c[c.index('   if(i<60){'):c.index('    double x[25],b[25],v[25]')])
+s=s.replace('vector<float> c(F),d(F),e(F),f(F);','vector<float> c(F),d(F),e(F),f(F);').replace('double f=(n%ns)*dt;', 'double weight=(n%ns)*dt;').replace('=(1-f)*a[k]+f*b[k]','=(1-weight)*a[k]+weight*b[k]')
+open('ab.cpp','w').write(s)

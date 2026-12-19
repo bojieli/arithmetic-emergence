@@ -1,0 +1,1 @@
+Probe three fastest and three slowest projected seeds among 10000 at fixed nominal perturbation scale. Require all three predicted early trials to precede all three predicted late trials. Measure errors against 5% threshold and test within-group ordering separately. This designed stress test is not a random estimate of prediction accuracy.

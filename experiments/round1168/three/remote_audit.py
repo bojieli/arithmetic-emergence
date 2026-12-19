@@ -1,0 +1,32 @@
+"""Validate both sensor and E100 reductions against raw records before archiving."""
+import numpy as np
+from pathlib import Path
+import hashlib
+for tag,n in [("axial",3)]:
+    path=Path(f'{tag}.bin')
+    if not Path(f'compact/{tag}.npz').exists():continue
+    d=np.load(f'compact/{tag}.npz')
+    modes=np.load(f'compact/{tag}-modes.npz')
+    raw=np.memmap(path,dtype='d',mode='r')
+    assert len(raw)==1+81*241*1081+8001*721*10 and d['total']==raw[0]
+    x=raw[1+81*241*1081:].reshape(8001,721,10)
+    e=raw[1:1+81*241*1081].reshape(81,241,1081)
+    assert np.array_equal(modes['nominal'][:,:5],d['nominal'])
+    t=np.arange(8001);pos=t*(n*3)/20
+    j=360+pos-np.floor(pos+.5)
+    idx=np.floor(j).astype(int)-3
+    u=j-idx
+    z=np.stack([x[t,idx+k] for k in range(8)],axis=1)
+    for k in range(1,8):
+        h=u[:,None,None]-np.arange(8-k)[None,:,None]
+        z=((k-h)*z[:,:-1]+h*z[:,1:])/k
+    err=abs(z[:,0]-modes['nominal']).max()
+    print(tag,'sensor interpolation max error',err)
+    assert err<1e-13
+    R,Z=np.mgrid[:241,-540:541]
+    ring=np.maximum(0,np.minimum((R+.5)**2,22500-Z**2)-np.maximum(0,R-.5)**2)
+    E=(2/3)**3*np.pi*np.einsum('ijk,jk->i',e,ring)
+    err=max(abs(E-d['energies'][:,1]))
+    print(tag,'E100 max error',err)
+    assert err<1e-10
+    print(tag,'raw sha256',hashlib.file_digest(path.open('rb'),'sha256').hexdigest() if hasattr(hashlib,'file_digest') else hashlib.sha256(path.read_bytes()).hexdigest())

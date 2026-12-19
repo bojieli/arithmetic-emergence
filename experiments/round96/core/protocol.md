@@ -1,0 +1,5 @@
+# Does a moving core persist when returning disturbances are removed?
+
+Choose the upper q=.16 packet at amplitude 70 and width s=9.5 from round 90. It retained a strong center while global widths spread. Launch on 500×500×1000 visible sites as in round 88, for 7232 steps (1446.4 units, four times its original observation). Keep the five-counter twist, κ=.20890894205034952, h=.2 and period-eight tuned carrier. No drive.
+
+First regenerate the fully periodic reference without any intervention. Then compare a distant absorbing layer and a second copy of the absorbed run with a one-time removal of exterior disturbances at tick 3616. A weak amplitude-0.2 packet is a negative control. Use both early overlap against the larger periodic round 90 trajectory and the absorbed weak launch to test whether the layer changes the local signal before it should. Exact masks, flux criteria and other controls will be frozen separately before any intervention. The effect of a layer is a change of dynamics. Persistence under these comparisons cannot by itself establish a soliton.

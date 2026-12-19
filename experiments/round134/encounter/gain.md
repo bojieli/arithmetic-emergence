@@ -1,0 +1,2 @@
+# Coupling dependence
+Keep the original .25 excitation and unnormalized readout. Test signed γ=±.1 and γ=.01 against .001 at t=6.4, all 25 pairs plus omissions. Expect Z/γ and C/γ² to vary by under 5% in complex norm relative to the original. At .1 predict that C remains below 10⁻¹² on all pairs. Then test .25, all pairs and omissions, expecting 25/25 above threshold if quadratic scaling persists. Changing γ changes the law. Reject all trajectories reaching the affine boundary.

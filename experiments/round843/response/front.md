@@ -1,0 +1,3 @@
+R848 held-out forecast at spacing 1
+
+Main prediction pure curvature. Signed M−W late rates in ppm 480–720 and 540–720 are +33.3474,+35.4151 (fast) and +29.0104,+31.0103 (slow), predicting 13%/12% reduction despite curvature alone producing the result. Final age gaps +6550,+6041 microtime. Direct scalar tangent as control gives +33.4835,+35.6702 and +29.1519,+31.2699. Exclude direct terminal ages in view of the strong endpoint bias of differentiating the inverse isolated spline. Retain all observations for slopes as the endpoint carries little weight. Report a finer mesh check separately. No front outcomes viewed before freezing.

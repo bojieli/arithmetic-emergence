@@ -1,0 +1,3 @@
+# Supplemental aperture controls
+
+After the successful X and diagonal pointwise readouts, before inspecting matched W. Use the same pointwise detector restricted to radius 2.5, the outer annulus from 2.5 to 5, sites at relative integer coordinates both multiples of five from the nearest disk center, or the single closest site. The third probe samples one fixed position per five-by-five spatial cell without access to operands. Compute the ratio of included projected cosine intensity to the full disk total, score every case including blank, and do not choose masks by performance. Smaller mask measurements assess phase accessibility under partial observation. No new 3D retention or erasure claim follows from restricted disk access.

@@ -1,0 +1,7 @@
+# Remove short pulse power near the carrier frequencies
+
+Section 7 asks how an incident pulse can leave a lasting change. At width 72 the first R1671 sensor G/F ratio was 4.918 versus .03384 at width 144. No single frequency in R1688 predicted both. A weak high frequency tail could nevertheless dominate a response when the slow part cancels.
+
+Use the same 72-unit primitive, coefficient .002 and center 2000. Superpose nine time translations at offsets −32 through 32 in steps of eight. The taps are two convolutions of the five coefficients (−1,4,10,4,−1)/16 with the launch. They sum to unity with vanishing first through third moments. This preserves the first two odd derivative moments of each launch and multiplies both spectra by (1−sin⁴(4ω))². It nearly removes both carriers while retaining the difference frequency. The full support grows to 208 and the peak can change. This also tests other frequencies, so suppression alone cannot establish a resonance.
+
+Compare the R1671 matched sign-odd calibrated age traces after 2600 through 9596. Predict at radius ten the G RMS drops below .25 of its old value and G/F falls below one on at least six coarse directions. Require identical controls, physical and readability gates. Report both sites, all meshes, individual rhythms, projections, even responses and timing. Include comparison to the width 144 ratio. Failure would disfavor this particular spectral explanation.

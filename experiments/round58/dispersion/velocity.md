@@ -1,0 +1,3 @@
+# Measured speed variation
+
+In the nominal 0.43 W run we observed that the carrier speed increased by roughly .0013 after the write. Before evaluating .50, test the sensitivity of the contracted approximation to this change. Repeat the contracted prediction with the least-squares speed from the entire observed post-write window, holding all other assumptions and criteria fixed. This is explicitly retrospective. Do not use its result to replace any primary score. Report cases in which a speed change fails to repair a mismatch. Velocity need not be constant and a periodic box can affect the center.

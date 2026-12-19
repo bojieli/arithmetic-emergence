@@ -1,0 +1,1 @@
+Repeat the R635 outward current check after temporal refinement to dt=.025. The sampling cadence remains one. Check both losses above 10% with relative flux residuals below 5% and report weak separately.

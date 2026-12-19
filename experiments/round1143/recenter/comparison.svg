@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 565" width="1080" height="847.5">
+<rect width="100%" height="100%" fill="#F9F8F2"/>
+<text x="26" y="39" font-family="sans-serif" font-weight="650" font-size="30" fill="#102F43" text-anchor="start">Moving the sensor moves the largest error</text>
+<text x="26" y="70" font-family="sans-serif" font-weight="400" font-size="20" fill="#445E6C" text-anchor="start">Wide packet at speed .5  ·  time step .05  ·  errors in ppm</text>
+<circle cx="33" cy="98" r="5" fill="#007972"/>
+<text x="48" y="104" font-family="sans-serif" font-weight="600" font-size="19" fill="#007972" text-anchor="start">Original interval 2393–3548</text>
+<circle cx="33" cy="125" r="5" fill="#B94720"/>
+<text x="48" y="131" font-family="sans-serif" font-weight="600" font-size="19" fill="#B94720" text-anchor="start">Worst interval of at least 1000 proper units</text>
+<line x1="214.0" y1="174" x2="214.0" y2="478" stroke="#DBDFDE" stroke-width="1"/>
+<text x="214.0" y="166" font-family="sans-serif" font-weight="400" font-size="17" fill="#445E6C" text-anchor="middle">0</text>
+<line x1="312.0" y1="174" x2="312.0" y2="478" stroke="#DBDFDE" stroke-width="1"/>
+<text x="312.0" y="166" font-family="sans-serif" font-weight="400" font-size="17" fill="#445E6C" text-anchor="middle">250</text>
+<line x1="410.0" y1="174" x2="410.0" y2="478" stroke="#102F43" stroke-width="1.7"/>
+<text x="410.0" y="166" font-family="sans-serif" font-weight="600" font-size="17" fill="#102F43" text-anchor="middle">500</text>
+<line x1="508.0" y1="174" x2="508.0" y2="478" stroke="#DBDFDE" stroke-width="1"/>
+<text x="508.0" y="166" font-family="sans-serif" font-weight="400" font-size="17" fill="#445E6C" text-anchor="middle">750</text>
+<line x1="606.0" y1="174" x2="606.0" y2="478" stroke="#DBDFDE" stroke-width="1"/>
+<text x="606.0" y="166" font-family="sans-serif" font-weight="400" font-size="17" fill="#445E6C" text-anchor="middle">1000</text>
+<text x="26" y="205" font-family="sans-serif" font-weight="550" font-size="19" fill="#102F43" text-anchor="start">Nominal path</text>
+<line x1="214.0" y1="191" x2="549.3967381686456" y2="191" stroke="#007972" stroke-width="7"/>
+<circle cx="549.3967381686456" cy="191" r="5" fill="#007972"/>
+<text x="560.3967381686456" y="197" font-family="sans-serif" font-weight="650" font-size="17" fill="#007972" text-anchor="start">856</text>
+<line x1="214.0" y1="210" x2="549.3967381686384" y2="210" stroke="#B94720" stroke-width="7"/>
+<circle cx="549.3967381686384" cy="210" r="5" fill="#B94720"/>
+<text x="560.3967381686384" y="216" font-family="sans-serif" font-weight="650" font-size="17" fill="#B94720" text-anchor="start">856</text>
+<text x="26" y="266" font-family="sans-serif" font-weight="550" font-size="19" fill="#102F43" text-anchor="start">Centroid</text>
+<line x1="214.0" y1="252" x2="416.92300518571517" y2="252" stroke="#007972" stroke-width="7"/>
+<circle cx="416.92300518571517" cy="252" r="5" fill="#007972"/>
+<text x="427.92300518571517" y="258" font-family="sans-serif" font-weight="650" font-size="17" fill="#007972" text-anchor="start">518</text>
+<line x1="214.0" y1="271" x2="612.69542791872" y2="271" stroke="#B94720" stroke-width="7"/>
+<circle cx="612.69542791872" cy="271" r="5" fill="#B94720"/>
+<text x="623.69542791872" y="277" font-family="sans-serif" font-weight="650" font-size="17" fill="#B94720" text-anchor="start">1017</text>
+<text x="26" y="327" font-family="sans-serif" font-weight="550" font-size="19" fill="#102F43" text-anchor="start">Inner radius 20</text>
+<line x1="214.0" y1="313" x2="486.7995943563926" y2="313" stroke="#007972" stroke-width="7"/>
+<circle cx="486.7995943563926" cy="313" r="5" fill="#007972"/>
+<text x="497.7995943563926" y="319" font-family="sans-serif" font-weight="650" font-size="17" fill="#007972" text-anchor="start">696</text>
+<line x1="214.0" y1="332" x2="561.0220206308518" y2="332" stroke="#B94720" stroke-width="7"/>
+<circle cx="561.0220206308518" cy="332" r="5" fill="#B94720"/>
+<text x="572.0220206308518" y="338" font-family="sans-serif" font-weight="650" font-size="17" fill="#B94720" text-anchor="start">885</text>
+<text x="26" y="388" font-family="sans-serif" font-weight="550" font-size="19" fill="#102F43" text-anchor="start">Past 101 records</text>
+<line x1="214.0" y1="374" x2="294.98794098253137" y2="374" stroke="#007972" stroke-width="7"/>
+<circle cx="294.98794098253137" cy="374" r="5" fill="#007972"/>
+<text x="305.98794098253137" y="380" font-family="sans-serif" font-weight="650" font-size="17" fill="#007972" text-anchor="start">207</text>
+<line x1="214.0" y1="393" x2="521.0019713165433" y2="393" stroke="#B94720" stroke-width="7"/>
+<circle cx="521.0019713165433" cy="393" r="5" fill="#B94720"/>
+<text x="532.0019713165433" y="399" font-family="sans-serif" font-weight="650" font-size="17" fill="#B94720" text-anchor="start">783</text>
+<text x="26" y="449" font-family="sans-serif" font-weight="550" font-size="19" fill="#102F43" text-anchor="start">Delayed sensor</text>
+<line x1="214.0" y1="435" x2="298.46273540536885" y2="435" stroke="#007972" stroke-width="7"/>
+<circle cx="298.46273540536885" cy="435" r="5" fill="#007972"/>
+<text x="309.46273540536885" y="441" font-family="sans-serif" font-weight="650" font-size="17" fill="#007972" text-anchor="start">215†</text>
+<line x1="214.0" y1="454" x2="509.2363994364689" y2="454" stroke="#B94720" stroke-width="7"/>
+<circle cx="509.2363994364689" cy="454" r="5" fill="#B94720"/>
+<text x="520.2363994364689" y="460" font-family="sans-serif" font-weight="650" font-size="17" fill="#B94720" text-anchor="start">753</text>
+<text x="26" y="508" font-family="sans-serif" font-weight="600" font-size="20" fill="#102F43" text-anchor="start">Each detector misses 500 ppm somewhere in the run.</text>
+<text x="26" y="538" font-family="sans-serif" font-weight="400" font-size="17" fill="#445E6C" text-anchor="start">† The original pair spans 999.4 units on this path and is illustrative.</text>
+</svg>

@@ -1,0 +1,5 @@
+# How long must a measurement last?
+
+Section 7 asks how different clocks can agree. A bound on long intervals can average away short changes in speed. Use the fixed R1744 144 relaxation on all current five-arm histories. Report worst absolute and within-direction differential rate over every recorded interval of duration at least .5, 24, 144, 300 and 600 in simulation time. Divide elapsed error by incident elapsed time. Find the longest interval violating 500 ppm exactly on the sampled grid, separately for each of the three errors. Keep physical, range and forward flags. Check ≥600 rates against R1745 and later R1752 when available.
+
+For each sign of error, subtract .0005 times incident age. A violation occurs when the transformed endpoint exceeds the transformed start. Find the earliest such start with a prefix minimum search for every endpoint. Cross-check by testing the adjacent lag cutoffs. Predict at least one coarse pair protocol exceeds 500 ppm on intervals ≥300 while still passing at ≥600. Do not interpret adjacent recorded samples as instantaneous speeds.

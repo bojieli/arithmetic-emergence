@@ -1,0 +1,3 @@
+# Third harmonic and open matter channel
+
+The corrected .01 and .005 launches give scalar 3ω velocity amplitudes differing by a factor of about eight and net matter export at radius 200. Since 3ω exceeds −μ a propagating matter sideband is allowed. Extend the frequency-domain calculation to cubic order using the solved complex second harmonic, without fitting a response. Impose an outward wave on the open sideband and local exponential decay on the closed one. Change the outer radius to check the Coulomb tail approximation. Compare predicted third scalar amplitude and matter power per sixth power of the oscillation to independent time-domain coefficients. Flux comparisons at multiple radii must distinguish passage of the initial disturbance.

@@ -1,0 +1,3 @@
+# Does the missed return reverse sign at location A?
+
+Use unscreened R998 P at h=.04 dt=.02 dr=2, change only the word to site A (224500 at clock, 227000 origin). Check exact R969 coarse single pulse subword. The long-box correction mean differs. Based on the R1040 site A impulse diagnostic we expect positive signed odd endpoint and positive fitted odd 800–960 speed, compared with negative signs at B. Test against +.04490 and +.00009149 with tolerances .03 and .00005, R36 axial primary and volume secondary. The known R998 miss and the R1040 estimates informed this choice. Measure the 880–960 ages by both projected and overlap clocks and compare to B. The sign test concerns motion only.

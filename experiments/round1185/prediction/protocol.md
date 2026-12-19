@@ -1,0 +1,3 @@
+# Matched speed control
+
+Use R1174 controller with either path evaluated separately on R1182 and R1185. For R1185 predict both local estimates within .005 at launch and t=480, shared-path maximum below 500 ppm for each clock and their difference, peak pair between 155 and 482 ppm and long peak below 250. Test same interval and calibration rules as R1174. This is a prospective prediction for the shared observer made after dispatch before collection. No data-dependent recentering. Compare energy and momentum at launch as potential explanations of the pattern. Neither the phase-only nor frequency-corrected preparation is matched to the rest invariant energy by construction.

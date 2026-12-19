@@ -1,0 +1,5 @@
+# Two modified interactions passed through 7500 at low noise
+
+All 72 batches finished. At λ=.25 and .5 all 24 paired seeds passed on each of three grids at noise 10⁻⁶, exceeding the prediction of 20 on at least one strength across all grids. No other strength passed jointly. At noise 10⁻⁵ only λ=.5 passed any trials, with 22 and 19 passes on the two unit-spaced grids and none at half spacing. Physical tests still passed for .25 and .5. The largest difference over 9624 prefix comparisons was 1.37 × 10⁻¹² or less, with no classification changes. Results by mesh (`snapshot.txt`)
+
+Revisiting sections 2, 6, 7 and 11, a weaker nonlinear force can sustain concentration and more stable rates but may leave too little information for a noisy detector. At zero coupling every physical trial passed and no graph was recovered. At .75 and 1 every low-noise readout passed but retention and first-site timing failed. These results use a known coupling and the successful interactions depend on the label mean. R1335 doubles the horizon and R1336 removes prior knowledge of the coupling. Keep the original-law orientation tests separate.

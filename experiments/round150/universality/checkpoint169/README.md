@@ -1,0 +1,5 @@
+# Checkpoint 169
+
+Run `python3 round150/universality/checkpoint.py` with Python 3.10 or newer. Only the standard library is used. The paths in files.sha256 are relative to the research root. The script checks this manifest, creates a private temporary copy, regenerates the scores from raw binary records and logs and checks every field against the archived JSON. All numeric comparisons use relative tolerance 10⁻¹¹ and absolute tolerance 10⁻¹⁹ to accommodate platform math-library roundoff.
+
+This score replay uses the five rest acquisitions, the first fourteen completed motion acquisitions and four emitter histories. The two motion summary files in this directory preserve the scored subset when later controls are added to the live study. fineweak-strength.log contains all 560 pre-injection source readings for the last emitter history. The probe motion from that run and the additional refined half-probe control were still outstanding at this checkpoint. The replay uses archived launch and theoretical predictions. It does not regenerate CUDA data, polynomial fits or theoretical curves.

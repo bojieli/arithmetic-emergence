@@ -1,0 +1,3 @@
+# Follow-up shadow invariant
+
+The eighth-step filtered focusing r=1 data agree with small energy drift while the unit-step map shows substantial drift. Independently test the leading order modified Hamiltonian predicted by symmetric composition of potential half-flow, kinetic flow, potential half-flow. At L=20, n=1, r=1 and the first two target seeds, measure the same maximum drift every 8 units for 1,2,4,8,16 substeps. Predict improved drift with approximately fourth-order scaling between 4 and 16 substeps. Do not count this as more independent trajectories. Assess whether the correction accounts for the unit-step mismatch.

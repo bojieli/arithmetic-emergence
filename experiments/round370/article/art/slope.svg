@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" font-family="Arial" fill="#11344b">
+<rect width="1000" height="460" rx="20" fill="#f1f7f8"/>
+<text x="40" y="48" font-size="30" font-weight="bold">Identical free waves, different responses to a background</text>
+<text x="40" y="85" font-size="22">Fractional frequency change per unit field, with a = ¼ and b = 0</text>
+<path d="M132 110V379H915 M132 205H915" fill="none" stroke="#6e8490" stroke-width="2"/>
+<path d="M132 125H915" stroke="#006f69" stroke-width="5"/>
+<path d="M132 125L915 365" stroke="#ab411f" stroke-width="5"/>
+<circle cx="199.44" cy="145.67" r="8" fill="#ab411f"/><circle cx="840.2" cy="342.08" r="8" fill="#ab411f"/>
+<g font-size="21"><text x="48" y="132">+0.25</text><text x="84" y="212">0</text><text x="48" y="372">−0.50</text>
+<text x="640" y="157" fill="#006f69">Original rule, c = 0</text>
+<text x="164" y="288" fill="#ab411f">Modified rule, c = −1/16</text>
+<text x="214" y="185">+0.185</text><text x="748" y="317">−0.428</text>
+<text x="126" y="405">0</text><text x="387" y="405">4</text><text x="648" y="405">8</text><text x="903" y="405">12</text>
+<text x="500" y="441" text-anchor="middle">Graph eigenvalue λ measures how rapidly the pattern varies across links.</text></g>
+</svg>

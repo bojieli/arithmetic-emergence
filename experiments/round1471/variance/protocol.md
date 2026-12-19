@@ -1,0 +1,7 @@
+# Minimum variance prediction with the existing five measurements
+
+Section 7. R1470's first independent detector record favors the larger quadratic calibration. Instead of changing the pulses, choose weights minimizing squared norm subject to exactness on constants, linear and quadratic terms. These are the least squares polynomial weights with a free intercept. Apply the resulting raw age prediction before mapping and subtract the measured mapped control as before. This gives the minimum variance linear unbiased prediction for a quadratic mean and independent terminal errors of equal variance. It can have higher deterministic bias on a nonlinear response.
+
+Use all five original calibration measurements at 0, ±.002 and ±.01. Evaluate a cubic fit too, which retains one degree of freedom. Predict both ±.02. Use the R1470 independent and shared streams, detector acceptance, paired endpoint metric and both noise levels. Check all three original rules against R1470. Check polynomial exactness and the normal equations. Report theoretical gains including the target error.
+
+Predict lower low-noise median peak error for least squares quadratic than the .01 pair at independent noise per grid, and lower than cubic. Report the number of individual seeds improved and classification counts. Count missing measurements as failures. Compare shared-noise bias separately. Only the first seed's earlier three rule errors were known.

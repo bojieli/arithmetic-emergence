@@ -1,0 +1,7 @@
+# Joint results under axial refinement
+
+With time and W spacing both .05, every one of the 75 moving, written slabs met the 0.1% mean clock tolerance and all 45,000 product measurements decoded. The rate and arithmetic readings came from the same evolution. At nominal speeds .25, .35 and .45, respectively 15, 5 and 0 of the 25 operands also passed the spatial requirement at all 61 specified observations. Of the 48 nonzero cases across the three speeds, only eight passed, all at .25 with a=1 or 4. Every joint success at .35 had a=0. These counts alone cannot establish useful mobile arithmetic over the full input set.
+
+At the intermediate spacing .10 the first two speed groups passed the rate comparison and the fastest missed, with mean-clock errors around −.12%. At spacing .05 the fastest group's errors fell to −.0303% through −.0295%. Compare the fixed spatial mesh at the same fine time step, where they were near −.506%. We held the physical length, observation cadence and the coefficient of the long-wavelength second derivative fixed by changing the long W weights. The transverse graph and weights remained fixed. This is evidence of axial discretization bias for these prepared mean clocks. It does not test universal time.
+
+Run python3 run.py with samples.txt. The rows have the R66 time format with N=3000 then 6000. Each sample time index corresponds to .20 physical time units elapsed after the second write. The spatial criterion uses the same physical aperture and no inputs from a future observation.

@@ -1,0 +1,9 @@
+# R471 screened native orig core
+
+At ω=.33, compare R463 switched rev→orig starts with harmonic-balanced orig starts, using R466's first-real outgoing ansatz. Interpolate the quartic via V=Vrev+α(Vorig−Vrev) and the radial lift via μ=f·.2536√.1291940014. Track retained residual, unsolved imaginary fundamental, omitted harmonics, outgoing power and full unforced energy response. Try weaker binding and f sweep when continuation fails. A solved projection is not a solution to the real time PDE. Negative results can indicate a projection or path failure. Use mass and radial CW lifts. Compare N=2–4, doubled radius, halved spacing, and unscreened control. Evolve native and quench with matched ω and compare initial energies and radial fluxes before drawing conclusions. No claims of lifetime without temporal and boundary checks.
+
+After seeing >2× initial energy of the balanced starts versus quench at the same ω, add isoenergetic controls. Match the energy by Newton adjustment on the screened rev branch and evolve under orig. Test R466's weaker ω=.394591845 and .407 with the mass lift and compare .33 CW and .37 mass at higher harmonics. Check prior R463 fraction recovery. All 3D radial tests are within y,w-independent sector.
+
+Mass .394591845 retained E25/E0≈.89 at t=1200 in a pilot. Extend this candidate and its same-energy switched control to 6000. Test time, space, and tail taper. Track actual net energy export from E50 rather than a model-dependent charge or the instantaneous flux. Keep the weaker-frequency broad .407 solution separate.
+
+Alternative attempt at .33 mass after N6 frequency descent fails near .336. Start at the .33 CW N6 and N8 cores and interpolate between lifts at fixed curvature. Converged endpoint only is evidence for a candidate. If successful, run it under the original law and compare equal-energy control.

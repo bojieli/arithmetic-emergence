@@ -1,0 +1,3 @@
+# Core energy retained across the two other profiles
+
+All four histories exactly match the original axis columns. Maximum sampled global energy drift was .0269%. The fraction of original R40 energy still inside R40 at t=240 is .9830 M and .9826 P for kick .40, .9719 M and .9682 P for kick .48. All pass the new energy diagnostic and fail the original projected intensity criterion. From t=60 to 240 the corresponding energy ratios are .9928, .9926, .9909 and .9885. These are localized field energies, including neutral contributions, in finite moving apertures. The runs remain too short to demonstrate asymptotic stability. Scores (`latest.log`)

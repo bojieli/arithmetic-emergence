@@ -1,0 +1,3 @@
+# Velocity dependence of the counter readout
+
+Test W at .15,.30,.42 times the original c, in XY and tour. Keep the R792 N=125 readout at h=.04. Use the rest and .50 controls from R792, identical algorithms for all speeds. Quantify loss of circularity by positive temporal fraction on 155–210. Test for monotonic reduction with speed in XY and >.99 in the tour. Compare analytic carrier frequency with four-sample delay frequency, and both with raw phase over 40–200. Test whether a single effective speed from the .50 carrier ratio predicts lower-speed ratios to .003 absolute. Baseline and .50 histories motivated the test. A filtered carrier alone cannot measure localized energy.

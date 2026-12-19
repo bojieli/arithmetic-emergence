@@ -1,0 +1,5 @@
+# First complete sign pair at the finer arithmetic spacing
+
+At site B (65000) R36 rest motion drops from −.000926 to −.000229, while the odd speed rises from .007748 to .007836. The latter misses .008 by 2.05%, just outside the 2% bound. Volume (`volume.log`) gives .007878 and passes speed. Axial (`latest.log`) overlap odd rate drops from +18.379 to +6.980 ppm. The even overlap discrepancy against relative speeds is −1.999 ppm, barely within 2 ppm. R28 gives −1.994 and R42 gives −1.999 to the precision in the scores. The overlap odd rate still fails the 2 ppm bound.
+
+Using laboratory speed ratios (`lab.log`) removes +1.686 ppm, leaving +5.294 overlap and +7.584 projected. The latter was +9.776 on the coarse mesh. Projected even residual is +5.625. The R1023 (`../../round1023/self/latest.txt`) prediction for projected odd was +4.694, missing by +2.89. The R1027 readout (`../../round1038/carrier/latest.log`) yields +.661 odd and −2.600 even, with large sensitivity to irregular sampling. The site B time step and axial spacing changed together. R1025 supplies the independent time-only comparison and R1014 the independent fine site A.

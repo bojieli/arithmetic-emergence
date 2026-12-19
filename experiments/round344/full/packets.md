@@ -1,0 +1,3 @@
+# Propagation follow-up
+
+After finding that the polynomial turns over above Y near 17.7, test an actual charged pulse in a long periodic W direction at fixed transverse Bloch momenta. Use n=1, r=2, lowest XY eigenstate, low (0,0,.15) and high (π/5,π/5,.42) phase vectors. Use the central mode prior-tick ratio on Gaussian x₀ with amplitude widths 24 and 48, N=1024, and 48 ticks. Predict forward displacement on the low branch and negative displacement on the high branch, with convergence of the field-power centroid to the group prediction for broader packets. Also bracket real full λ band degeneracies by continuity despite positivity of the short hopping operator.

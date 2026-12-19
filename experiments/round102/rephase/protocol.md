@@ -1,0 +1,3 @@
+# Does correcting the carrier gradient account for low complex overlap?
+
+Rerun the completed round 97 amplitude-70 standard case. This is a retrospective diagnostic prompted by observing that run's complex overlap and gradient. Add the passive axial sensor described in [round 99](../../round99/long/phase.md). Require exact equality with the original acquisition on all non-added lines and sum agreement with the integrated detector to 1e−10 normalized. Apply the original .98 correlation and .20 residual thresholds throughout the final quarter after correcting for the measured gradient difference. An improvement in a retrospective decomposition does not independently predict future phase stability.

@@ -1,0 +1,3 @@
+# The third profile also loses its accumulated lead
+
+P−W at R36 moves from +24.469 ppm over 540–720 to −20.506 and −29.585 over the next two 180-unit intervals. The frozen late predictions were −20.778 and −29.801. The age difference changes sign several times between 929 and 939 and stays negative thereafter through 1080. The RMS age error over 720–1080 is 311 microtime for the radial calculation, 4793 for a constant age gap and 9806 extrapolating the preceding slope. Dropping the final eight samples gives −29.805 vs −29.835 over 900–1072. Scores (`../../round860/memory/latest.log`) and endpoint audit (`../../round860/memory/edge.log`).

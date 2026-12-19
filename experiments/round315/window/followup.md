@@ -1,0 +1,3 @@
+# Can changing local propagation remove the detector discrepancy?
+
+R316 has developed two changes to propagation with the same unit counter rule. Apply its complete modifications to every free symbol and vertex in this detector. Freeze angle and time windows and use the same incoming waves and sensor locations. Forecast that both axis and mixed corrections restore convergence for the narrow cone at growing time. Only the mixed change should remove the angular dephasing for a fixed-width cone, since axis-only improvement leaves a cross term. Validate n=4 through 128 by two quadratures. The model changes include additional couplings. This is a test of sufficiency and of the nonuniqueness of arithmetic as a constraint.

@@ -1,0 +1,109 @@
+*{box-sizing:border-box}
+body{margin:0;background:#fcfaf5;color:#122f42;font:19px/1.62 Georgia,serif}
+main{margin:auto;width:min(92%,780px);padding:3.5rem 0 6rem}
+header{display:flex;justify-content:space-between;align-items:center;border-top:4px solid #087f76;padding-top:12px;color:#08736c;letter-spacing:.12em;font:700 12px/1.5 'Avenir Next',sans-serif;text-transform:uppercase}
+h1{font-size:clamp(2.2rem,5vw,3.55rem);font-weight:400;letter-spacing:-.036em;line-height:1.1;margin:.65em 0}
+h2,h3,strong,table,figcaption,nav{font-family:'Avenir Next',Arial,sans-serif}
+h2{font-size:1.48em;color:#08655f;letter-spacing:-.015em;line-height:1.22;border-top:1px solid #99b3b1;padding-top:.72em;margin:1.7em 0 .52em}
+h3{font-size:1.11em;color:#9f4026;margin:1.4em 0 .35em;line-height:1.28}
+a{color:#08655f;text-underline-offset:3px} p{margin:.8em 0}li{margin:.48em 0}ul,ol{padding-left:1.3em}li::marker{color:#087f76}
+strong{font-weight:670;font-size:.96em}
+pre,math[display=block]{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f4ee;padding:1em;font-size:.85em;overflow:auto}
+code{font-family:Menlo,monospace;font-size:.89em}
+figure{margin:1.5em 0}img{width:100%;height:auto}figcaption{font-size:.8em;color:#375461}
+table{border-collapse:collapse;width:100%;font-size:.83em;line-height:1.35;font-variant-numeric:tabular-nums}
+td,th{padding:.5em;border-bottom:1px solid #bdcbc9}th{background:#dfede9}tbody tr:nth-of-type(even){background:#f3f2ea}
+nav{font-size:.85em;line-height:1.25;margin:1em 0}nav a{display:block;text-decoration:none;padding:.28em 0}
+@media(max-width:640px){main{padding-top:1.5rem}body{font-size:17px}table{display:block;overflow-x:auto}header{font-size:10px}}
+@page{size:A4;margin:17mm 17mm 19mm;@bottom-right{content:counter(page);font:10pt Georgia;color:#087f76}}
+@media print{body{font-size:11.1pt;line-height:1.4;background:white}main{width:100%;padding:0}h1{font-size:27pt}h2{margin-top:1.1em}h1,h2,h3,header{break-after:avoid}p{orphans:3;widows:3}figure,pre,tr,math,li{break-inside:avoid}img{display:block;max-width:152mm;margin:auto}a{text-decoration:none}figcaption{text-align:center}nav{display:none}pre{font-size:9.5pt}table{font-size:9pt}*{print-color-adjust:exact}}
+@media print{body{line-height:1.36}table{break-inside:avoid}p:has(+ ul),p:has(+ ol){break-after:avoid}li{margin:.38em 0}}
+
+/* Illustrated article. Keep the paper styles independent. */
+.article table col:first-child{width:18%!important}
+.article table col:nth-child(2){width:45%!important}
+.article table col:nth-child(3){width:37%!important}
+.article th{text-align:left;color:#075b55}
+.article td{vertical-align:top}
+.article td:first-child{font-weight:650}
+.article nav{border-left:3px solid #087f76;padding-left:1.2em;margin:2em 0}
+.article nav strong{display:block;margin-bottom:.4em}
+.article nav a:hover{text-decoration:underline}
+.article figure{border-block:1px solid #bed2cd;padding:1.1em 0 .8em}
+.article figure img{display:block}
+.article figcaption{margin:.65em auto 0;line-height:1.45}
+.article .motion .moving,.article .playing .poster{display:none}
+.article .playing .moving{display:block}
+.article button{margin:.55rem 0 0;min-height:44px;padding:.55em 1em;background:#fffefa;border:1px solid #087f76;border-radius:1.5em;color:#08655f;font:600 15px/1.25 'Avenir Next',Arial,sans-serif;cursor:pointer}
+.article button:hover{background:#dfede9}
+.article :focus-visible{outline:3px solid #ba4c2c;outline-offset:3px}
+.article h2{scroll-margin-top:.6em}
+@media screen and (max-width:640px){
+ .article main{width:90%}
+ .article header{gap:12px;letter-spacing:.06em;font-size:10px}
+ .article header span:last-child{text-align:right}
+ .article h1{font-size:clamp(1.8rem,8.5vw,2.4rem);overflow-wrap:anywhere}
+ .article table,.article tbody,.article tr,.article td{display:block;width:100%}
+ .article table{overflow:visible;font-size:.95em;line-height:1.4}
+ .article colgroup{display:none}
+ .article thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .article tbody tr:nth-of-type(n){background:transparent;border-top:1px solid #99b3b1;padding:.6em 0 1em}
+ .article td{border:0;padding:.25em 0}
+ .article td:first-child{color:#08655f;font-size:1.14em}
+ .article td+td::before{content:attr(data-column);display:block;font-weight:650;font-size:.84em;margin-bottom:.1em}
+ .article figure{margin:1.5em 0}
+ .article figcaption{font-size:.86em}
+}
+@media print{
+ .article .motion .moving,.article button{display:none!important}
+ .article .motion .poster{display:block}
+ .article figure{margin:3mm 0;padding:0;border:0}
+ .article figure img{margin:auto;width:auto;max-width:145mm;max-height:107mm;object-fit:contain}
+ .article figcaption{max-width:150mm;font-size:9pt;line-height:1.3}
+ .article table{display:table;overflow:visible;font-size:9.5pt}
+ .article p:has(+table){break-after:avoid}
+}
+@media print{.article ul{break-inside:avoid}.article h1{text-wrap:balance}}
+
+@media screen{
+.article figure{max-width:610px;margin:2em auto;border:0;padding:0}
+.article figure img{border-radius:14px}
+.article figcaption{font-size:.84em;text-align:left}
+.article .motion{position:relative}
+.article .motion button{display:block;margin:.55em auto 0}
+.article h3{font-size:1.23em}
+.article h2,.article h3{text-wrap:balance}
+}
+@media screen and (max-width:560px){.article figure{width:106%;margin-left:-3%}.article figcaption{padding:0 3%}}
+
+/* Wide edition. The print layout leaves room for the caption under every poster. */
+@media screen {
+ .article main{width:min(92%,830px)}
+ .article main>p,.article main>ul,.article main>ol{max-width:74ch}
+ .article main>h1+p{font:italic 1.18em/1.45 Georgia,serif;color:#18615e}
+ .article figure{max-width:100%}
+ .article figure img{width:100%;aspect-ratio:16/9;height:auto}
+}
+@media print{
+ .article figure img{width:100%;max-width:166mm;max-height:none}
+ .article figcaption{max-width:166mm}
+ .article h3{break-after:avoid}
+ .article table{font-size:8.8pt}
+}
+
+/* Three parts, numbered chapters and short questions within chapters. */
+.article h2{border-top:4px solid #087f76;font-size:1.72em;line-height:1.15;text-wrap:balance}
+.article h3{font-size:1.35em;color:#075b55;scroll-margin-top:1em;text-wrap:balance}
+.article h4{font:650 1.04em/1.3 'Avenir Next',Arial,sans-serif;color:#944829;margin:1.45em 0 .4em;break-after:avoid;text-wrap:balance}
+@media print{.article h2{font-size:1.6em}.article h3{font-size:1.28em}}
+
+.article table:first-of-type col:nth-child(2){width:82%!important}
+@media print{.article table:first-of-type{break-inside:avoid}.article main>p:has(+ table){break-after:avoid}}
+.article [data-quiz]{text-align:center;border:1px solid #97c2bd;border-radius:15px;margin:1em 0;padding:.5em .2em 1em;min-width:0}
+.article [data-quiz] legend{color:#075b55;font:bold 1em 'Avenir Next',Arial,sans-serif}
+.article [data-quiz] button{display:inline-block;min-width:45px;margin:.25em}
+.article [data-quiz] button[aria-pressed=true]{color:white;background:#08655f}
+.article [data-quiz] output{display:block;font-weight:bold}
+@media print{.article [data-quiz]{display:none}.article #ordering[hidden]{display:block}}
+
+@media print{.article table:last-of-type + p{break-before:page}}

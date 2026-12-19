@@ -1,0 +1,3 @@
+# Which part of the clock shift carries information?
+
+Hypothesis at leading order in weak fields. Individual sender intensities shift the mean phase additively. Their interference writes the label. Scale both amplitudes by s and predict the shift from the R149 stationary lag times s². Measure the excess of the paired shift over the two single shifts, relative to the paired shift. Require below 1% at rest and in motion at time 30. Require the stationary prediction within 5% at time 30. Test k=0, .0875, s=.5,.75,1,1.25,1.5 for inputs (2,2). Report individual shifts, maximum history discrepancy from times 15–30, first answers and false positives with fixed threshold. Test without adjusting the detector.

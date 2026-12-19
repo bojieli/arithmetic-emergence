@@ -1,0 +1,1 @@
+Before acquisition, set the independent deterministic noise streams for (small, medium, fine, wide) to seed 216 plus 1000 times the zero-based case index. Draw directly from the analytic distribution of the difference of the four independent counter errors, which has standard deviation 2σ/√5. Invalid inversions count as failures.

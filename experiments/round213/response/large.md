@@ -1,0 +1,3 @@
+# Larger nonlinear check, after primary results
+
+The original L=10 graphs did not yield a spatial scaling plateau. Repeat the neutral L=80, d=3, ordinary-wrap case with the R207 nonlinear law and strengths .01 and .47 at γ=.032. Use exact reflection symmetry in all axes to reduce storage. Cross-check against the full L=10 neutral records and compare a linear neutral L=80 run directly with the spectral computation. Use 160 ticks for the early t=1,2 slopes with the same weights up to j=40. Verify the linear truncation impact. This is a separate 160-tick observation, with no assumption about omitted nonlinear samples. Compare a zero centered momentum half kick under the same decoder as a deliberate preparation mismatch.

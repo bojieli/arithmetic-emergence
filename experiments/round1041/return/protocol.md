@@ -1,0 +1,3 @@
+# Compensated return on P
+
+Repeat R1006 screened arithmetic site B with R1040 weights 1, −1.974, .991 for both signs, giving residual plateaus of magnitude .000068. No fourth edge. Reuse R998 rest. From R1006 plus/minus trajectories the R1040 nominal predicted final positions are +.00967,+.00456 and slopes +.00002185,+.00001222. Require each absolute endpoint under .03, absolute slope over 800–960 below .00005 and displacement at 450 within 5% of signed 1.5297681. R36 primary, volume and R28/42 secondary. Show original and compensated ages at 880–960, even and odd. The changes were selected using the previous motion. They alter the point age target, so an absolute age match to the original target is not a pass criterion.

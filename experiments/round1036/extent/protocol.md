@@ -1,0 +1,3 @@
+# Does the outer taper explain failed .414 transfer?
+
+Use R1034 broad drive delayed 180 to ensure disjoint support with the larger core. Compensation remains beyond observation. Compare .414 taper ending at physical 96 and 200 with widths 16 and 32. Keep the neutral restoration, grid, calibration method, coefficient and late window fixed. Run matched isolation for each. A successful explanation requires delayed baseline worsening, extended trajectory error below half raw and a reduction relative to the original taper, both schedules. Compare isolated radial squared norm losses. This tests preparation sensitivity under one delayed input.

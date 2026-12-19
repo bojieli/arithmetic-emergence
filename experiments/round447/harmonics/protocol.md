@@ -1,0 +1,5 @@
+# R447 · harmonic response
+
+Interpolate Vε = Vrev + ε (Vorig−Vrev), keeping the R406 rotating rev orbit fixed at zeroth order. Predict outgoing power divided by ε² in the two forced counter harmonics from the exact linear response. Compare with a vacuum Green function (Born source only), varying J continuously across 38.39578, 44.47707, near ω=.27 and weak binding. Expect rapid suppression at weak binding and near-threshold sensitivity where the radiating wavenumber tends to zero. Test whether the lightest channel actually dominates. No extrapolation from ε→0 to ε=1 as a lifetime estimate without a direct test.
+
+Validate all source and Hessian coefficients independently against the original cell force, radial power by integrated work, and vacuum numerical solution against radial transform. Require spatial and outer radius convergence, recording failure near thresholds, particularly for exponentially small amplitudes. Report slopes only as descriptive. Preserve dimensionless units and average over both x and counter. CPU only.

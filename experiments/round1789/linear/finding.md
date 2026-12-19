@@ -1,0 +1,3 @@
+# Strong driving does not account for this discrepancy
+
+In the first four matched coarse preparations at size 1.25 the relative error of the convolution identity during combined support was .4589–.4605 at .001 and .4578–.4586 at .02. Both sites failed the .2 prediction for every seed. Six passes out of eight are now impossible. The weak limit is still subject to time-varying internal dynamics, readout effects and numerical error. This rules against spending fine-grid time solely to confirm a twentyfold reduction of amplitude as the solution. The paired data (`first-four.txt`) include the late comparison too.

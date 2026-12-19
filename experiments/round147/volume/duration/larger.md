@@ -1,0 +1,3 @@
+# Matched radial volume check
+
+The d=2 free L=90 direct test gave 96/100 passes without correction. Independent linear synthesis predicts the corrected launch exceeds .566 at the four target times on L=90 and L=120. Before seeing the corrected direct trajectories, add an L=120 test of the same phase correction, at γ=0 and .032, provided at least 540 seconds remain at the beginning of the pair. Require a free comparison within 10⁻⁷, >.5 on both quantities at every tenth from 29.4 through 39.3 including endpoints, local phase advance positive in this interval, and joint floor within .005 of the corresponding L=90 trajectory. This is a volume check of the positive result, without any change to the failed continuum-phase case.

@@ -1,0 +1,3 @@
+# Additional whole-packet control
+
+The initial protocol compared total and core energy at the same measured local speed. To isolate the contribution of center tracking per the umbrella project plan, also use the slope of the circular centroid of the whole energy over 20–40. Compare it with the core velocity at both choices of measured energy. This is a post hoc early-window control after scoring the 160-unit box. It does not change any frozen prediction or primary result. The early forward excursion is below 26 units, so the ordinary coordinate mean is a useful conceptual comparator but is not reconstructed here. Circular coordinates follow the same definition for both circumferences.

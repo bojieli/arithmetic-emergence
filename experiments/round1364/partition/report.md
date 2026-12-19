@@ -1,0 +1,5 @@
+# Three allocations survive the 15000 screening test
+
+Sections 3, 6, 7 and 11. All 24 batches completed. The 1620 baseline comparisons agreed exactly. At β=.70 the unforced peak charge change was smaller by a factor 2.71–2.74 at 4800, 3.05–3.14 at 7500 and 12.87–13.86 at 15000. The last ratio exceeds the predicted twofold reduction. The early result is close to the weak β³ estimate of a 2.92-fold reduction, but the late ratio cannot be predicted from that exponent alone.
+
+At β=.50, .60 and .70 both unforced and .006 low-noise launches passed the original combined test on all three meshes. At .006 the worst charge changes at those allocations were .000116, .000308 and .000842 respectively. Minimum retention exceeded .558. At β=.80 and higher the charge limit failed on every mesh even without a probe. The launch energy is only matched at leading order. For example the maximum unforced total was 1.15923 at .50 versus 1.16108 originally. R1368 separates the two amplitude changes and R1370 tests longer lifetimes. R1435 tests replication across directions. The screening result is one seed.

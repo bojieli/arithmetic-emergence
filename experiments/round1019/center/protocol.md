@@ -1,0 +1,3 @@
+# R1019 | Center observability with angular perturbations
+
+Audit whether a scalar incident age drive at order ε² can reproduce the complete second-order center history of a first-order invisible quadrupole. Use known radial preparation and neutral incident data separated initially from the body. Prove a Volterra compatibility condition, test the leading onset for finite-order quadrupole pulses, and separate the causal phase-only case. Numerically isolate ℓ=2 from R976 and compare to a dictionary of small monopole inputs, including a time-warp tangent. Use a prefix and longer window to check identifiability, grid and sign controls if possible. CPU only, keep files below 50 MB.

@@ -1,0 +1,9 @@
+# R518 — Two clocks in the same object
+
+An internal radial oscillation varies far more slowly than the carrier. Test whether both clocks slow together. Prepare mixed and uniform .394591845 profiles using R503 rest or boost v=.5. At launch multiply only the nonzero counter parts of X and P by 1±.005. This simultaneous lab perturbation is internal and supplies no period. Remove even background response by differencing the ± preparations. Read the amplitude and phase of the summed carrier along measured tracks. Seek a shared rest-to-moving dilation in the slow mode without forcing its frequency. Compare the ratio to sqrt(1−v²) from measured paths. Reject interpretation if less than two cycles or if the extracted period is unstable by >3% when changing window or readout. A prepared carrier boost supplies motion and the wave operator sets c. This is conditional evidence for two internal mechanisms. No inference to arithmetic selection of c.
+
+Test T=2100, h=1.5 dt=.05 axial. Four cards per family, rest ± and boost ±. A third group repeats mixed at h=1.25. Outer domain beyond the continuum past cone. A pilot on cloudml3 GPU6 will test the mixed pair at h=2 dt=.1 for pipeline and spacing sensitivity. The simultaneous disturbance need not be equivalent to the boost of the perturbed object, which could excite other modes. Compare through t=200…2100 and 400…2100. R513 predicts rest frequencies independently.
+
+## Held-out speeds
+
+Before scoring the h1.5 matched .5 pairs, add v=.3 and .65 ± on both compact profiles at h1.5 and on mixed at h1.25. Use ordinary R518 rest denominators for these no-fit speed transfers. Extend input cylinder to (1+v)T+70 for v=.65. The 2-cycle criterion may be marginal on the later window at .65, in which case give a sensitivity estimate only. At .65 discretization error in the boosted carrier may be material. The h=2 pilot mixed .5 norm period was 810.6 vs 709.03 at rest and 818.2 predicted.

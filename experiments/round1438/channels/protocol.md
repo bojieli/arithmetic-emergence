@@ -1,0 +1,5 @@
+# Which charge-preserving paths feed the light component?
+
+Sections 1, 3 and 6. R1437 rejects alias dominance at baseline. Expand the polynomial exactly in central harmonics at r=10. Signed sums +2 involving a ±2 input can be (0,2), (0,0,2), (−1,1,2) or (−2,2,2). Split the first two by writing the zero harmonic as the uniform field plus a mean-free remainder. This separates a changing common stiffness from spatial variation on the internal graph. A nonuniform zero harmonic includes more than the ordinary launch carrier.
+
+Project each ordered product including its multiplicity onto the same five modes. Use the R1436 work convention. Reconstruct the +2 feedback within 1e−9 of R1437 and require its parent closure gates. Predict the (0,2) term involving the mean-free zero harmonic is the largest absolute signed contribution at unforced baseline and accounts for more than half the signed total on all meshes. A time-independent uniform background would change the local frequency and give only a boundary contribution to work. The nonuniform part can exchange energy between eigenvectors. Compare .7 transfers and α=.95 and report failures.

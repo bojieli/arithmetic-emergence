@@ -1,0 +1,3 @@
+# R929 | Nonlinear radial source response
+
+R904 R24 and R903 R48,R80 results and R927 tangent known. Replace R927 scalar-driven source tangent by exact radial finite residual dynamics for the same incident field with amplitude λ. Keep the isolated W source and W/M receiver. Propagate C and use the same receiver tangent. Use physical first-leg drive taper 80±8 within the nonlinear source expressions. Primary D200 dt=.125 h=1 and λ=1. Repeat both signs, check mesh and small λ. Compare radius 24,48,80 interventions to zero mask. The effect of the finite source term is a diagnostic. There is no parameter fit to paired records. In particular this retains a spherical mean and omits multipole mixing and nonlinear propagation at the final receiver.

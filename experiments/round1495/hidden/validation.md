@@ -1,0 +1,5 @@
+# Launch and scoring checks
+
+Compiled the production initialization on CPU with the radial domain truncated at 200 and no time evolution. For seeds 3201–3208 at h=1 and .5, the reflected velocity change had norm 1.90423–1.98350 times the original disturbance velocity norm. Corresponding displacement arrays were identical. The largest kinetic energy difference was 2.23×10⁻¹⁶ or less and the maximum charge difference was 2.78×10⁻¹⁷ or less. Both charge harmonics separately agreed within 10⁻¹², as did the projected velocities and the displacement-velocity contraction at every sampled radius. Full production runs will check the actual domain.
+
+Eight score fixtures tested the strict .5 threshold, a common charge error on both signs and an energy mismatch. A copy-on-write replay of seed 3201 using identical arms reproduced 508 numerical comparisons exactly and measured zero change in the late odd, even and rate diagnostics. This fixture is excluded from physical results. All four hosts verified the input hashes and built the executable. Ranks 0–23 are queued after R1494.

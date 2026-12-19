@@ -1,0 +1,3 @@
+# Direct stress test for finite radiating bodies
+
+At zero incident amplitude use isolated R983 spherical histories. Integrate the transverse stress on null planes weighted by the four R983 profiles. Test I = E minus transverse stress after the whole pulse. At finite cutoff check null energy and boundary corrections. Compare the transverse stress to radiated scalar energy and the remaining width-dependent recoil. Separate the channel mean and deviations. Check time refinement, spatial sensitivity and cutoff dependence. No fitted coefficient. All R983 outcomes are known. This is a test of the global impulse, with no identification of the outgoing core.

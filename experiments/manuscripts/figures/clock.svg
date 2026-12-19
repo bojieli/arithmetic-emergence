@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><title>Where you sample changes the error</title><desc>RMS timing error as a percentage of peak predicted time shift. The same amplitude correction is used for both centers. M exceeds its second-half budget by 65.98 microtime units.</desc><rect width="1600" height="900" fill="#fcfaf5"/>
+<text x="80" y="102" text-anchor="start" font-weight="400" letter-spacing="0" fill="#122f42" font-family="Georgia, serif" font-size="72">Where you sample changes the error</text>
+<path d="M80,145 L1520,145" fill="none" stroke="#122f42" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="80" y="221" text-anchor="start" font-weight="400" letter-spacing="0" fill="#122f42" font-family="Avenir Next, sans-serif" font-size="44">RMS timing error as a share of the peak predicted time shift</text>
+<circle cx="272" cy="306" r="16" fill="#087f76" stroke="none" stroke-width="0"/>
+<text x="308" y="322" text-anchor="start" font-weight="700" letter-spacing="0" fill="#087f76" font-family="Avenir Next, sans-serif" font-size="41">Past-only center</text>
+<circle cx="1000" cy="306" r="16" fill="#fcfaf5" stroke="#ba4c2c" stroke-width="7"/>
+<text x="1035" y="322" text-anchor="start" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="41">Original center</text>
+<text x="80" y="437" text-anchor="start" font-weight="700" letter-spacing="0" fill="#122f42" font-family="Avenir Next, sans-serif" font-size="56">W</text>
+<path d="M568.64,418 L1143.87,418" fill="none" stroke="#c5d0cd" stroke-width="7" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="335.64" cy="418" r="17" fill="#087f76" stroke="none" stroke-width="0"/>
+<circle cx="1143.87" cy="418" r="16" fill="#fcfaf5" stroke="#ba4c2c" stroke-width="7"/>
+<text x="373.64" y="434" text-anchor="start" font-weight="700" letter-spacing="0" fill="#087f76" font-family="Avenir Next, sans-serif" font-size="44">0.172%</text>
+<text x="1181.87" y="434" text-anchor="start" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="44">1.101%</text>
+<text x="80" y="551" text-anchor="start" font-weight="700" letter-spacing="0" fill="#122f42" font-family="Avenir Next, sans-serif" font-size="56">M</text>
+<path d="M665.21,532 L1242.18,532" fill="none" stroke="#c5d0cd" stroke-width="7" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="432.21" cy="532" r="17" fill="#087f76" stroke="none" stroke-width="0"/>
+<circle cx="1242.18" cy="532" r="16" fill="#fcfaf5" stroke="#ba4c2c" stroke-width="7"/>
+<text x="470.21" y="548" text-anchor="start" font-weight="700" letter-spacing="0" fill="#087f76" font-family="Avenir Next, sans-serif" font-size="44">0.283%</text>
+<text x="1280.18" y="548" text-anchor="start" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="44">1.214%</text>
+<text x="80" y="665" text-anchor="start" font-weight="700" letter-spacing="0" fill="#122f42" font-family="Avenir Next, sans-serif" font-size="56">P</text>
+<path d="M593.0,646 L1240.44,646" fill="none" stroke="#c5d0cd" stroke-width="7" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="360.0" cy="646" r="17" fill="#087f76" stroke="none" stroke-width="0"/>
+<circle cx="1240.44" cy="646" r="16" fill="#fcfaf5" stroke="#ba4c2c" stroke-width="7"/>
+<text x="398.0" y="662" text-anchor="start" font-weight="700" letter-spacing="0" fill="#087f76" font-family="Avenir Next, sans-serif" font-size="44">0.200%</text>
+<text x="1278.44" y="662" text-anchor="start" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="44">1.212%</text>
+<path d="M80,736 L1520,736" fill="none" stroke="#c5d0cd" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="80" y="825" text-anchor="start" font-weight="400" letter-spacing="0" fill="#122f42" font-family="Avenir Next, sans-serif" font-size="45">M exceeds its second-half limit by</text>
+<text x="805" y="825" text-anchor="start" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="49">65.98</text>
+<text x="958" y="825" text-anchor="start" font-weight="400" letter-spacing="0" fill="#122f42" font-family="Avenir Next, sans-serif" font-size="45">millionths of a time unit.</text>
+</svg>

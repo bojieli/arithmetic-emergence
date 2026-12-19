@@ -1,0 +1,5 @@
+# Separate gradient interaction and neutral kinetic contributions to the energy center
+
+At R55 the acceleration excess is about 9% for both W kicks. Record kinetic E, graph potential P, axial gradient G, radial gradient H, axial derivative of the mean field Y and neutral kinetic J separately. First recover the full R859 and R861 centers. For background slope g with constant flux d ΔX/h = g K on every microscopic bond, G contains a cross term g K Y where K is the harmonic stiffness. Reconstruct a diagnostic with background gradient removed from each bond before squaring, subtracting g K Y and adding the microscopic background energy. At .5 bins use its cell average for the final term and test omitting it. The sign-dependent interference is the main question. The corrected energy still contains dynamical receiver responses and graph potential.
+
+Report the signed acceleration on 40–200 and 60–180 with the same zero velocity and radii 40/55/65. Test whether removal halves the R55 acceleration discrepancy. Also measure E+P+H, E alone, E−J, and total minus J to localize any residual. These decompositions are diagnostics of estimator sensitivity.

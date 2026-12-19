@@ -1,0 +1,2 @@
+# Test the predicted weak-core leakage
+R655 detected growth of order 1.4×10⁻⁷ in the nominal weak solution. Extend to 100 million simulation units with E50,100,150 sampled every 5000. Test whether the t=10M plateau persists or delayed radiative decay occurs. Report first block of 20 consecutive records with average E100 below .99 and .90 of median at 30000…120000. Use seeded .025/.05 and no added disturbance .05. Compare R634 at shared times. This is a radial evolution with the original interaction and W held uniform.

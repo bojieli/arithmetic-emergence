@@ -1,0 +1,7 @@
+# Extending the initial fit restores all three missing decisions on the intermediate grid
+
+The first preflight counted two occurrences of the window endpoint in fit.py. There are three because both radial neighbors use it. The assertion was corrected before measuring any results. The original files and hashes remain available.
+
+With high noise and h=2/3, all eight standard directions pass at both .006 and .01. The median speed errors fell from 102 to 38 ppm and from 90 to 39 ppm respectively. All 20 shared detector comparisons match R1511 exactly, including two narrow profiles. This change restores identification. It leaves the timing errors unchanged on the shared graphs. At .003 all eight force estimates pass but no standard clocks are readable. The two narrow profiles also pass at both stronger amplitudes and fail at .003.
+
+Section 2 assumes a symmetric coupling. Test whether averaging opposite directed edge estimates before selection improves weak-signal recovery within 4800 units. Retain the four-neighbor requirement, threshold and rejection of asymmetric selected graphs. R1510 suggests a separate delayed 12000-unit diagnostic if needed. Sections 5 and 7 require a later evaluation interval for that diagnostic. The current elapsed-time map uses simulation time from the calibration runs. There is no evidence yet for transfer across arbitrary disturbances or the finer spatial grids.

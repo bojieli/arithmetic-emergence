@@ -1,0 +1,1 @@
+Repeat formation and rotation survival tests with dt=.025 to T10 million. Check 95% ordering and whether the borderline half-speed case changes classification. Require full and reversed within 1 percentage point, report orientation effects separately.

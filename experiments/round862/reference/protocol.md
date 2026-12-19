@@ -1,0 +1,1 @@
+The positive pulse leads the isolated phase by about .38 of one sample at t=720. Compute four more isolated samples to invert it without extrapolation. Compare overlapping times to R791 to 1e−7. Until then use t≤719 for symmetric sensitivity only.

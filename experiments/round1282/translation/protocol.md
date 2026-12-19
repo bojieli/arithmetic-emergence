@@ -1,0 +1,5 @@
+# Can translation account for the growing dipole?
+
+The first long R1281 dipole in seed 20 showed total gain above four. For a radial background displaced infinitesimally along an axis, the l=1 tangent in the transformed field is proportional to u_r−u/r and the velocity tangent to p_r−p/r. At each sample project the perturbation onto this one joint vector in the reference inner product of R1280 restricted to radius 30. Use centered radial differences. Report the orthogonal remainder, without modifying the evolution. A best fit at each time gives no guarantee of uniform motion or of a single translation for the complete field.
+
+Keep seed 20 and use seeds 1–7 as controls at s=1.25, through 4800 on the three R1281 grids. Compare inner norm to initial whole norm, keeping that same denominator after projection. Flag residual gain above two and compare at the raw inner peak. Among raw inner peaks over two, test whether at least 75% of squared norm at that peak lies along translation. Compare overlapping raw histories to R1281. A component along translation can also occur for other perturbations. No conclusion about nonlinear stability.

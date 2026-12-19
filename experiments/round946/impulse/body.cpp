@@ -1,0 +1,42 @@
+double A(double x){
+ if(x<=225)return 0;
+ if(x>=375)return x-300;
+ double u=(x-225)/150;
+ return 150*u*u*u*u*(2.5+u*(-3+u));
+}
+double H(double x){
+ if(x<=225)return 0;
+ if(x>=375)return .5*(x-300)*(x-300)+150.*150./56.;
+ double u=(x-225)/150;
+ return 150*150*u*u*u*u*u*(.5+u*(-.5+u/7));
+}
+double plane(double t,double r){
+ if(t+r<=225||t-r>=375)return 0;
+ if(!r){double u=(t-225)/150;return -30./150.*u*u*(1-u)*(1-u);}
+ return -1.5*(A(t+r)+A(t-r)-(H(t+r)-H(t-r))/r)/(r*r);
+}
+int main(int argc,char**argv){
+ L=atoi(argv[1]);h=atof(argv[2]);dt=atof(argv[3]);int T=atoi(argv[4]),nr=ceil(64/h)+1;
+ Row F,P,Y;
+ if(fread(idx,4,N*5,stdin)!=N*5)return 1;
+ for(auto p:{&F.f,&F.v})if(fread(p->data(),8,N*L,stdin)!=N*L)return 2;
+ V u(N*L),v(N*L),w(N*L),m(N*L),b(N*L),e(N*L),inc(L);
+ for(int n=0;n<=lround(T/dt);n++){
+  if(n%lround(1./dt)==0){
+   for(auto p:{&F,&P})for(int k=0;k<N;k++)fwrite(p->f.data()+k*L,8,nr,stdout);
+   Y.save();
+  }
+  for(int i=0;i<L;i++)inc[i]=plane(n*dt,i*h);
+  for(int k=0;k<N;k++)for(int i=0;i<L;i++){
+   int j=k*L+i; double x=F.f[j],p=P.f[j]+inc[i],r=i*h;
+   u[j]=x*(2+x);v[j]=(1+x)*p;w[j]=(1+x)*Y.f[j]+r*r*p*p/6.;
+  }
+  graph(u,m);graph(v,b);graph(w,e);
+  for(int k=0;k<N;k++)for(int i=0;i<L;i++){
+   int j=k*L+i;double x=1+F.f[j],p=P.f[j]+inc[i],r=i*h;
+   u[j]=.5*x*m[j];v[j]=.5*p*m[j]+x*b[j];
+   w[j]=.5*Y.f[j]*m[j]+x*e[j]+r*r*p*b[j]/3.;
+  }
+  F.step(u,n);step5(P,v,n);Y.step(w,n);
+ }
+}

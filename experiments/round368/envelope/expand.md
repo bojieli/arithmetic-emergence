@@ -1,0 +1,3 @@
+# Exploratory outward launches
+
+After seeing the stationary-shape result, replace it by a Gaussian with the same RMS size. Multiply by exp(i j r²) choosing j so additional gradient energy equals f times the unchirped Gaussian gradient energy. Test f=0,.25,.5,1,2,4. At each f evolve with zero initial field, and separately the corresponding instantaneous static field. Also free. R=20,80. Record retention inside twice the original RMS radius and the sign of static energy including the field. For outward waves inspect fraction at outer wall and repeat on larger grid. The threshold 80% is reused. This explores sensitivity to launch and energy loss, not a search for a universally sharp threshold.

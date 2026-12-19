@@ -1,0 +1,1 @@
+Repeat the selected vs random E14 W70 Gaussian formation with three fresh seeds. Use R654 reference and terminal windows. Test if every selected solution retains ≥95% and beats its corresponding random trial. Initial rotation is supplied. Random orientations consume extra RNG draws so noise realizations differ as well.

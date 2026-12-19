@@ -1,0 +1,3 @@
+Repeat the canonical R372 preparation at twice the duration and two other radii, keeping times proportional to R². Apply the exact R372 joint criteria to each. Radius 16 is a stronger field test, 24 a more dilute one. No retuning. Failure of any single case defeats uniform accuracy over this range. R20 k=.15 is primary. Aperture overlap disqualifies a positive result.
+
+The initial N740 selection was rejected by the solver's strict N<740 guard before the R24 trajectories ran. We resumed these at N730. The R24 k=.15 primary run overlapped the damping layer by 1.78 sites. Check a fresh moving and rest pair with an 18-site damping layer instead of 30 (edge.sh). This is a sensitivity check, not a retroactive pass for the original run. Keep the entire timing interval.

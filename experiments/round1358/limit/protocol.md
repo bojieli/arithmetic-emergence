@@ -1,0 +1,5 @@
+# Which time discretization causes the odd-history error?
+
+Article section 3 and R1355. Retain the spatial difference eigenvalues but evolve each linear oscillator continuously with angular frequency Ω. Integrate each triple product in time using (exp(iωT)−1)/(iω). For each discrete step compute the same R1355 prediction with the right rule and with the trapezoid correction. This separates the error left after changing the torque quadrature from the correction itself. Neither is an estimate of spatial convergence.
+
+Use R1346's two seeds, three cycles, four steps, j=9 and ten signed samples. Check odd histories from both quadratures against the corresponding linear predictions as records arrive. For all 11 fresh R1312 directions forecast median errors versus continuous time normalized by its peak, for each N at each step. Predict a larger median trapezoid discrepancy for larger N at the finest step because frequency errors grow as Ω³ dt². Check whether the finest discrepancy exceeds 10%. Where it does, test dt=.00078125 and .000390625 analytically. No nonlinear histories are used to adjust predictions.

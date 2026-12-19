@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="830"><rect width="100%" height="100%" fill="#fcfbf7"/>
+<text x="53" y="53" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#142f48">Two packets at the same speed bend by different amounts</text>
+<text x="55" y="88" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#496480">One externally driven lattice    /    Matched speed 0.68    /    Same harmonic and launch width    /    Two carrier wavelengths</text>
+<text x="75" y="134" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#142f48">1    Forward distance without a source</text>
+<polyline points="95,356.0 570,356.0" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="83" y="362.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">0</text>
+<polyline points="95,317.33333333333337 570,317.33333333333337" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="83" y="323.33333333333337" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">10</text>
+<polyline points="95,278.6666666666667 570,278.6666666666667" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="83" y="284.6666666666667" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">20</text>
+<polyline points="95,240.0 570,240.0" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="83" y="246.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">30</text>
+<polyline points="95,201.33333333333334 570,201.33333333333334" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="83" y="207.33333333333334" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">40</text>
+<text x="95.0" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">0</text>
+<text x="213.75" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">16</text>
+<text x="332.5" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">32</text>
+<text x="451.25" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">48</text>
+<text x="570.0" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">64</text>
+<polyline points="95.0,356.26768631891343 106.875,352.03621265892485 118.75,347.88044506997244 130.625,343.6454999957148 142.5,339.4258530534066 154.375,335.2530107249113 166.25,331.02690533573525 178.125,326.816661606088 190.0,322.62441118286404 201.875,318.4104961947694 213.75,314.2039922848779 225.625,310.00050288098737 237.50000000000003,305.7937032938228 249.375,301.5879671236046 261.25,297.38124194655313 273.125,293.1759849633653 285.0,288.97043154785626 296.875,284.763695957171 308.75,280.55802694336796 320.625,276.35226837430275 332.5,272.14590701394536 344.375,267.93971771908383 356.25,263.7335054128218 368.12500000000006,259.527067706716 380.00000000000006,255.32037551896383 391.875,251.11361283124978 403.75,246.90677090255954 415.625,242.69923102922397 427.50000000000006,238.49195007091697 439.37500000000006,234.2844799222952 451.25,230.07568894096363 463.125,225.86794889352004 475.0,221.65938959239162 486.87500000000006,217.4497607446746 498.75000000000006,213.24059344761173 510.625,209.03098341758545 522.5,204.82202804480443 534.375,200.6080253455949 546.25,196.40011460369323 558.125,192.19199263809568 570.0,187.9694520157334" stroke="#00776a" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<circle cx="95.0" cy="356.26413302463186" r="4" fill="#b13b18"/>
+<circle cx="130.625" cy="343.64273750458665" r="4" fill="#b13b18"/>
+<circle cx="166.25" cy="331.02514344146437" r="4" fill="#b13b18"/>
+<circle cx="201.875" cy="318.40469646599075" r="4" fill="#b13b18"/>
+<circle cx="237.50000000000003" cy="305.783946138724" r="4" fill="#b13b18"/>
+<circle cx="273.125" cy="293.16453613172854" r="4" fill="#b13b18"/>
+<circle cx="308.75" cy="280.54462609575677" r="4" fill="#b13b18"/>
+<circle cx="344.375" cy="267.924688337602" r="4" fill="#b13b18"/>
+<circle cx="380.00000000000006" cy="255.3047775080518" r="4" fill="#b13b18"/>
+<circle cx="415.625" cy="242.6848559439314" r="4" fill="#b13b18"/>
+<circle cx="451.25" cy="230.06482300142866" r="4" fill="#b13b18"/>
+<circle cx="486.87500000000006" cy="217.44449156402976" r="4" fill="#b13b18"/>
+<circle cx="522.5" cy="204.8249967724673" r="4" fill="#b13b18"/>
+<circle cx="558.125" cy="192.2048910524184" r="4" fill="#b13b18"/>
+<circle cx="570.0" cy="187.9986233929027" r="4" fill="#b13b18"/>
+<text x="95" y="163" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00776a">Long wave</text>
+<text x="240" y="163" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#b13b18">Short wave</text>
+<text x="560" y="163" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#496480">time →</text>
+<text x="695" y="134" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#142f48">2    Outward displacement  × 1,000,000</text>
+<polyline points="715,356.0 1190,356.0" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="703" y="362.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">0</text>
+<polyline points="715,312.5 1190,312.5" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="703" y="318.5" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">10</text>
+<polyline points="715,269.0 1190,269.0" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="703" y="275.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">20</text>
+<polyline points="715,225.5 1190,225.5" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="703" y="231.5" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">30</text>
+<polyline points="715,182.0 1190,182.0" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="703" y="188.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">40</text>
+<text x="715.0" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">0</text>
+<text x="833.75" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">16</text>
+<text x="952.5" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">32</text>
+<text x="1071.25" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">48</text>
+<text x="1190.0" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">64</text>
+<polyline points="715.0,356.0 726.875,355.9983496457884 738.75,355.9752779556908 750.625,355.9249093594608 762.5,355.8636072784218 774.375,355.756480165869 786.25,355.5997497712972 798.125,355.40804944298037 810.0,355.12735748170246 821.875,354.75739034028015 833.75,354.30166013618987 845.625,353.7000361030403 857.5,352.9480971548525 869.375,352.0304946612264 881.25,350.8910205148835 893.125,349.51584175368976 905.0,347.8835140696939 916.875,345.95335006660633 928.75,343.7058716273764 940.625,341.1213394940207 952.5,338.1754314785476 964.375,334.8557207102327 976.25,331.15676474162683 988.125,327.0758640605769 1000.0,322.6166186027354 1011.875,317.788621242284 1023.75,312.6050120806308 1035.625,307.0826601745287 1047.5,301.2424509894451 1059.375,295.10852132486 1071.25,288.70558381230325 1083.125,282.059059390055 1095.0,275.1964570854394 1106.875,268.13620972405954 1118.75,260.9021953857919 1130.625,253.52303191070513 1142.5,245.99875560736163 1154.375,238.35926956137345 1166.25,230.63102859255125 1178.125,222.7830981993108 1190.0,214.86584230867902" stroke="#00776a" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<circle cx="715.0" cy="356.0" r="4" fill="#b13b18"/>
+<circle cx="750.625" cy="355.98598981469695" r="4" fill="#b13b18"/>
+<circle cx="786.25" cy="355.9211929094055" r="4" fill="#b13b18"/>
+<circle cx="821.875" cy="355.74931687762967" r="4" fill="#b13b18"/>
+<circle cx="857.5" cy="355.37492138286353" r="4" fill="#b13b18"/>
+<circle cx="893.125" cy="354.65357875193797" r="4" fill="#b13b18"/>
+<circle cx="928.75" cy="353.4126327237009" r="4" fill="#b13b18"/>
+<circle cx="964.375" cy="351.49602296532794" r="4" fill="#b13b18"/>
+<circle cx="1000.0" cy="348.8183016907434" r="4" fill="#b13b18"/>
+<circle cx="1035.625" cy="345.39936696762254" r="4" fill="#b13b18"/>
+<circle cx="1071.25" cy="341.35288138409584" r="4" fill="#b13b18"/>
+<circle cx="1106.875" cy="336.83912126359496" r="4" fill="#b13b18"/>
+<circle cx="1142.5" cy="332.0134688224183" r="4" fill="#b13b18"/>
+<circle cx="1178.125" cy="326.9949330290942" r="4" fill="#b13b18"/>
+<circle cx="1190.0" cy="325.2948718476687" r="4" fill="#b13b18"/>
+<text x="715" y="163" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00776a">Long wave</text>
+<text x="860" y="163" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#b13b18">Short wave</text>
+<text x="1180" y="163" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#496480">time →</text>
+<text x="75" y="453" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#142f48">3    Bend per field template  × 100,000</text>
+<polyline points="95,675.0 570,675.0" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="83" y="681.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">0</text>
+<polyline points="95,636.3333333333334 570,636.3333333333334" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="83" y="642.3333333333334" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">4</text>
+<polyline points="95,597.6666666666666 570,597.6666666666666" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="83" y="603.6666666666666" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">8</text>
+<polyline points="95,559.0 570,559.0" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="83" y="565.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">12</text>
+<polyline points="95,520.3333333333334 570,520.3333333333334" stroke="#cfdbdf" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="83" y="526.3333333333334" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#496480">16</text>
+<text x="95.0" y="699" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">0</text>
+<text x="226.94444444444443" y="699" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">1</text>
+<text x="358.88888888888886" y="699" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">2</text>
+<text x="490.8333333333333" y="699" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#496480">3</text>
+<text x="95" y="482" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#b13b18">Common metric</text>
+<text x="246" y="482" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#00776a">Curvature model</text>
+<text x="559" y="482" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#496480">Dₓ² →</text>
+<polyline points="95.0,571.6751979140007 570.0,571.6751979140007" stroke="#b13b18" stroke-width="2" fill="none" stroke-dasharray="8 6"/>
+<polyline points="95.0,675.0 570.0,515.6376350248456" stroke="#00776a" stroke-width="2.8" fill="none" stroke-dasharray="none"/>
+<circle cx="402.97284539860743" cy="571.6751979140007" r="4" fill="#142f48"/>
+<circle cx="155.1916307238547" cy="655.8996577020255" r="4" fill="#142f48"/>
+<circle cx="324.253842251455" cy="599.7448649695411" r="4" fill="#142f48"/>
+<circle cx="155.5829396376902" cy="655.8052284872783" r="4" fill="#142f48"/>
+<circle cx="391.6456587956601" cy="577.1944153530532" r="4" fill="#142f48"/>
+<circle cx="155.84107341929766" cy="656.5561293129979" r="4" fill="#142f48"/>
+<circle cx="316.6389426823136" cy="604.9349820522767" r="4" fill="#142f48"/>
+<circle cx="156.30989272009558" cy="656.4352809820916" r="4" fill="#142f48"/>
+<circle cx="407.71051665561976" cy="558.097948918532" r="4" fill="#142f48"/>
+<circle cx="154.96567383806263" cy="653.3778708356601" r="4" fill="#142f48"/>
+<circle cx="327.14248706180706" cy="589.4177606934031" r="4" fill="#142f48"/>
+<circle cx="155.33279003746065" cy="653.2877925529666" r="4" fill="#142f48"/>
+<circle cx="489.6693072638131" cy="539.9942088771893" r="4" fill="#142f48"/>
+<circle cx="142.82798020595277" cy="659.928570587104" r="4" fill="#142f48"/>
+<circle cx="392.0253922758678" cy="576.2050386528226" r="4" fill="#142f48"/>
+<circle cx="142.50721414148146" cy="660.0596411421161" r="4" fill="#142f48"/>
+<circle cx="481.31248533426196" cy="540.906563818415" r="4" fill="#142f48"/>
+<circle cx="143.05041364118554" cy="660.5757696998405" r="4" fill="#142f48"/>
+<circle cx="386.36240923951874" cy="579.517783314077" r="4" fill="#142f48"/>
+<circle cx="142.73512769679692" cy="660.696751759147" r="4" fill="#142f48"/>
+<circle cx="493.4889794267598" cy="524.5029484014998" r="4" fill="#142f48"/>
+<circle cx="142.74532341118962" cy="657.8446534126506" r="4" fill="#142f48"/>
+<circle cx="394.30167946802567" cy="563.8070878447934" r="4" fill="#142f48"/>
+<circle cx="142.42253675138699" cy="657.9963342614869" r="4" fill="#142f48"/>
+<circle cx="350.32137797930136" cy="590.4157816246326" r="4" fill="#142f48"/>
+<circle cx="166.88321871248854" cy="652.0904264397511" r="4" fill="#142f48"/>
+<circle cx="280.1217685481786" cy="614.7854178097293" r="4" fill="#142f48"/>
+<circle cx="169.3003068254609" cy="651.3527452445358" r="4" fill="#142f48"/>
+<circle cx="337.6346476542566" cy="597.5288909565527" r="4" fill="#142f48"/>
+<circle cx="168.2764811923907" cy="652.702410387659" r="4" fill="#142f48"/>
+<circle cx="271.21184279319505" cy="620.4595945025824" r="4" fill="#142f48"/>
+<circle cx="171.18150293745546" cy="651.8514967822048" r="4" fill="#142f48"/>
+<circle cx="355.4852554921101" cy="578.3100604364962" r="4" fill="#142f48"/>
+<circle cx="166.42263115049508" cy="649.1809384483242" r="4" fill="#142f48"/>
+<circle cx="283.64552992134486" cy="605.8470499826226" r="4" fill="#142f48"/>
+<circle cx="168.70750918820937" cy="648.4040084323684" r="4" fill="#142f48"/>
+<text x="695" y="453" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#142f48">4    Held-out predictions within 20% of the bend</text>
+<text x="715" y="492" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#142f48">Calibrated metric</text>
+<text x="1185" y="492" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#b13b18">6 of 35</text>
+<polyline points="715,512 1185,512" stroke="#cfdbdf" stroke-width="14" fill="none" stroke-dasharray="none"/>
+<polyline points="715,512 795.5714285714286,512" stroke="#b13b18" stroke-width="14" fill="none" stroke-dasharray="none"/>
+<text x="715" y="571" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#142f48">Calibrated dispersion</text>
+<text x="1185" y="571" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#00776a">35 of 35</text>
+<polyline points="715,591 1185,591" stroke="#cfdbdf" stroke-width="14" fill="none" stroke-dasharray="none"/>
+<polyline points="715,591 1185.0,591" stroke="#00776a" stroke-width="14" fill="none" stroke-dasharray="none"/>
+<text x="715" y="650" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#142f48">Dispersion without calibration</text>
+<text x="1185" y="650" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#34589b">15 of 35</text>
+<polyline points="715,670 1185,670" stroke="#cfdbdf" stroke-width="14" fill="none" stroke-dasharray="none"/>
+<polyline points="715,670 916.4285714285714,670" stroke="#34589b" stroke-width="14" fill="none" stroke-dasharray="none"/>
+<text x="55" y="754" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#142f48">Dark dots show all primary trials. The static metric predicts one value after averaging the field over each packet.</text>
+<text x="55" y="790" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#496480">The alternative uses packet dispersion. Both calibrations use one bend. These tests address a specific lattice and static metric.</text>
+</svg>

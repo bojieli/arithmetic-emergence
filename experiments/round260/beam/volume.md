@@ -1,0 +1,3 @@
+# Volume controls
+
+Before the beam data, add d1 side 160 (n=800) and, time permitting, d2 side 130 (n=1300), with matched source and vacuum signed pairs at X=16. Use the same centered W and transverse offsets, gate, widths, launch time and coupling. Report percent changes relative to larger sides. Require less than 5% in angle and centroid. The d2 side extension is small and cannot exclude asymptotically slow image effects. The initial source and beam have disjoint support from their periodic copies in every setting. Disturbances from the copies are not excluded by a strict lattice domain-of-dependence argument. Verify full-volume indexing with unsigned indices above 2³¹, and require the same memory guard as for the R252 slabs.

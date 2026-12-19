@@ -1,0 +1,1 @@
+Apply R1006 screening to M with the R998 matched rest. Does the even timing increment transfer even in the presence of M’s large counter-rotating component? Predict +2947.7 within 5% for both readouts and a change in their odd gap under 100 microtime. Secondary forecast odd shift +1127.721 within 20% on both. Use R36 late 880–960. Report actual mechanical closure separately.

@@ -1,0 +1,3 @@
+# Moving clocks without a designed tour
+
+Use R729 detector and matched high winding vs rest in four fresh primitive walk samples (seeds 7310–7313). No balancing or conditioning. Keep the same temporal filter. Step .5h with h=.016,.008,.004, finest .002. Predictions use R729 finite-width calculation unchanged. Require median absolute ratio error relative to finite predictions below .01 at the finest resolution and lower than .016; separately require median interspecies residual below .005. Include velocity shift and projected power. The four meshes within each sample use prefixes of the same randomly chosen stream. Temporal and spatial scales are supplied. These are spreading, weak-field packets.

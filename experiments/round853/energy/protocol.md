@@ -1,0 +1,1 @@
+Extend R851 to all four fast M and P kicks with identical energy quadrature. Require global drift below .005, R845 agreement to 1e−7, and report ratios in both volumes relative to initial and 60. Test the preliminary W pattern of retention above .90 within R40 despite power below .90.

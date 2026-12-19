@@ -1,0 +1,2 @@
+# R1059
+Use the four archived harmonic profiles W/M/P/.414. Compare active scalar source, static tail charge, energy plus monopole completion and period-averaged boost inertia, with pin and omitted harmonics evaluated as residuals. Discriminate fixed-frequency and fixed-action derivatives of rest energy with respect to vacuum amplitude by differentiating the radial system. Check unforced radial histories after removing pin. CPU only with small outputs.

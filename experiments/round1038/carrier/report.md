@@ -1,0 +1,5 @@
+# A single carrier correction in flight
+
+At R36 with dense sampling, adding .046 times the integral of normalized k2 norm difference in phase age changes arithmetic RMS direction error from 6.49 to 5.24 ppm and even error from 2.79 to 3.01 ppm. Both halving tests fail. The R1027 multi-feature correction gives 19.00 and 24.78 respectively. The one coefficient removes most of P's projected odd residual at A (−8.51 to +.012) but leaves B at +9.97 ppm. Its effect on the uniform R945 high impulse is more consistent, moving absolute W/M/P errors from .227/.137/.404 to .029/.098/.108 ppm. These are dense slopes against measured laboratory speeds using the [R1030](../../round1030/moving/report.md) conventions.
+
+Initial log (`scores.log`) and including R985 P (`latest.log`). The four output columns are raw residual, R1027 residual, a cubic interpolation diagnostic retained from R1030, and the carrier-only residual. The short console heading omits the diagnostic label. R985 P gives +2.587 ppm odd and +2.971 ppm even after the one-coefficient correction. Sparse schedules also change the estimates. Run score.py with the R417 environment.

@@ -1,0 +1,5 @@
+# R83 arithmetic check of revised body-diagonal rule
+
+Use the exact no-drive reduction from R81 with revised isotropic weights. The timestep is .19671567867310397 and the visible spacing .2. The checker amplitude is 84.7944954564049. Define c=1.0004/(12+8/75). Each nearest axial edge has strength .25+25c/9, each fifth axial edge 1−37c/9, each of eight (±5,±5,±5) edges c. Only nearest Y carries a nonzero counter update, z→z+q x. Test q=1 and supplementary twists 0,2,4. Forecast at tick 20 after write A all classes q⁻¹ab on units, q=0 all nonzero-a abstentions, a=0 class zero, missing inputs abstentions. Fixed cutoff 10⁻⁹. Preserve all time-series failures at this and two reference cutoffs. No claim about decoding when a localized drive breaks the transverse symmetries.
+
+The initial CPU trial used a superseded coefficient set provided before the rational checker-eigenvalue audit. The supplied correction arrived after that trial finished. The old data are retained under superseded and are excluded. The same scoring rules apply to the corrected weights, with exact coefficient verification added.

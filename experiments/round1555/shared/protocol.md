@@ -1,0 +1,5 @@
+# Does a shared spatial coefficient help infer weakly excited neighbors?
+
+Sections 1 and 2. R1553 rejected six of 120 high-noise graphs, all on the finest mesh at .3125. Noise in the measured curvature increases as h shrinks. The model uses one B for every channel. Use the preliminary graph-independent estimate of B in the joint and restricted regressions, retaining the original eight candidates, four neighbors, symmetry and .1 separation test. Preserve the positive per-channel refit, inspect its spread and inferred speeds separately, and repeat R1552's coupling refinement. Reproduce R1553 and report candidate misses, minimum separation, graph mismatches and wrong acceptances.
+
+Test on all 40 fine-grid high-noise observations with the same 4800-unit record. Predict recovery of four of the six graph refusals, no loss of an exact accepted graph and no accepted wrong graph. This is a retrospective diagnostic. The spatial coefficient is inferred from the same record. No timing gate changes.

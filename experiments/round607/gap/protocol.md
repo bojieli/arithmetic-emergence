@@ -1,0 +1,11 @@
+# R607 | A finite harmonic threshold
+
+Use R601's local calibrated port and temporal band shaping. Search all positive pairs i,j and their sum and difference tones at N=625 and 125. For a distinct pair, the coefficient normalized by −2 is S=Σₖ Tᵢⱼₖ (λᵢ+λⱼ+λₖ)/(λₖ−ν²) for unit cos input in each selected K band. Self-pairs use −4. Test integrality (+evenness by simultaneous negation), exact zero mode and total rank product, positivity, and domination of the nearest pole over possible contributions from the remaining terms. Look for rigorous single-channel separation and practical conditioning of nuisance removal. Use known R600 graph and R601 tools. Do not assume a specific Abelian band assignment.
+
+## Follow-up after failure of both convex relaxations
+
+Switch to a large-amplitude clamped displacement at the same site with calibrated drive readout. Write w for the scaled off-diagonal vector −8 M[0,1:]. Small B=Σw²(w−1)² would allow rounding to an unweighted Abelian adjacency. Bound B away from zero using its extra commuting squares and the supplied fourth spectral moment. Seek a finite set of short clamped observations at scaled times t=√s, height parameter h=(X₀²−1)/2=z/s. Extrapolate s→0 at two fixed z using a uniform complex disk bound. The resulting hidden uncoupled responses yield weighted cosh sums. Seek a convex combination after dividing through by w² such that the linear term at w=1 vanishes and all alternative weights yield a penalty proportional to B. Verify numerically on native and R600 comparator. Explicitly disclose stronger actuation assumptions.
+
+## Open-loop follow-up
+
+Replace the clamp by the same one-site displacement at rest followed by constant force equal to the initially required holding force. Read only displacement at the final time. Set X₀(τ)=X₀(0)(1+sη(τ)), τ=t/√s. At s=0 the signal η obeys a linear forced oscillator with known frequency. Repeat the convexity certificate with coefficients filtered through this oscillator. Verify a uniform complex disk for the coupled continuation in s, one endpoint per record and an adversarial error budget. Use direct displacement dynamics and separately integrate the scaled equations to audit numerical cancellation.

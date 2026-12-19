@@ -1,0 +1,5 @@
+# Can an observer use the fixed periodic map?
+
+Sections 2 and 7. Apply the frozen R1640 sensor calibration unchanged to reconstructed complex readings from the R1622 shuffled 125-channel experiment. Keep its two noise draws and all physical, identification and readability gates. Also use a fresh shuffle and draws. Only the measured initial phase anchors each rhythm. No true channel labels or clean phase enter the age map. The previous inference and truth checks still govern qualification.
+
+For all half-step intervals of at least 1200 starting at or after 1204, test both absolute errors and their difference against 500 ppm. Record monotonicity, shorter 600 performance and maximum elapsed deviation from the clean calibrated reading. Predict both shuffles pass at low noise in six of eight coarse records. Score the higher noise separately. Calibration was learned on clean native coarse seed 3801, with no variation in the launch family. The detector requires a four-unit velocity stencil delay.

@@ -1,0 +1,1 @@
+Post hoc search for sensitivity in d=4,5 after seeing W50 and W70 in the primary. Same rotating selected family with both signs and same floor. Vary W=60,80,90,100 and amplitude factor .75,1,1.25,1.5 at R1600. Require the same sign and success criterion for both polarities. Confirm any d=5 candidate with h=1, dt=.05 and wider box before treating it as resolved.

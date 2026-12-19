@@ -1,0 +1,3 @@
+# Corrected waveform comparisons
+
+Using the aligned bond axes at the original .88941, the product (`product/results.log`) relative RMS error falls from at most .07974 to .01907 at N128. The oblique (`oblique/results.log`) error falls from .06096 to .01877 at N192. Both pass the finest threshold .04. The coarse oblique mesh misses .04. Each mesh uses the same streams as R728 and R730. The reference traces are the original uniform controls, which are insensitive to axis assignment. The initial staging attempt created links only. After confirming no jobs had launched, the solvers were transferred and started on those links.

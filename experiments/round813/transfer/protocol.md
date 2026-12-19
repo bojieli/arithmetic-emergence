@@ -1,0 +1,3 @@
+# Can one speed predict both motion and phase across profiles?
+
+Freeze the balanced axial neutral speed .713625356 from the h=.02 cell calculation. Use no speed fit on M or P. With the R806 measurement on each body, compare (1) its moving/rest rate to sqrt(1−v²/u²), (2) acceleration per signed gradient to v²−u² and (3) odd phase curvature to omega_rest v sqrt(1−v²/u²). Require absolute .003, relative 2%, relative 5% simultaneously at .30 and .50 on 40–200. Repeat 60–180 and with R806 W calibration .713882727. Record projected retention inside R40 separately. This tests a common response within the deliberately balanced material in an imposed background. Compare against R806 W. Keep both detector windows regardless of residuals.

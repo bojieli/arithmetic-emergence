@@ -1,0 +1,3 @@
+## Direct remote sample at the causal query position
+
+The lag correction estimates the phase change at position u from a Taylor expansion. Independently check the interpolation using uncompressed axial observations on the remote computer. For both moving tracks, n=21, use identical u and take the raw field's overlap phase on that path. Do not change the underlying reference or smoothing. In analytic PB require direct 100-unit endpoint residual below 150 ppm, and maximum discrepancy between the linearized and direct 100-unit increments below 20 ppm relative to the matched rest interval. Repeat on every preparation. Expect more variable errors on the dispersing and perturbed packets. The position u is registered to the measured position at t=200.

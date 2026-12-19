@@ -1,0 +1,3 @@
+# Follow-up on energy normalization
+
+The first explicit runs showed severe relative-to-initial-energy cancellation for the unstable artificial control and percent-scale relative errors for the translation derivative, whose energy tends to zero. Retain those metrics. Add the energy defect divided by the current sum of positive kinetic and diagonal potential forms plus the absolute mixed term and initial absolute energy. Repeat N=1, h=.2, c=4 translation and control at one-quarter time step. Check the predicted frequency, amplification and both energy metrics. Report control-specific drift separately.

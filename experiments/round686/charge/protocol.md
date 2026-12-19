@@ -1,0 +1,3 @@
+# R686 charge protocol
+
+Use R682 late mean ratios for 30k–40k with trapezoidal averaging. Decompose (S−E)/E into endpoint, stress and balance residual terms, compare subwindows and coarse sampling. Check whether the residual is dominated by the finite timestep with the weak-carrier prediction dt² ω²/8, and estimate the residual remaining with h→0 and dt→0 separately. Evolve radial analogues using the R654 selected and random launches and R682 aperture. Check aperture and spatial mesh dependence, forecast finer and random-orientation GPU results before inspecting their records. Use CPU only. Predictions are estimates conditional on similar dynamics, not trajectory forecasts.

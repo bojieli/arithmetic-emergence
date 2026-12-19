@@ -1,0 +1,3 @@
+# Rotating the arithmetic experiment
+
+A coordinate change X'=y,Y'=x,Z'=xy−z preserves the graph and interchanges the two step directions. The first input now cos(2π(xy−z−bx)/5) carries the gauge term xy. The second has argument 2π(ay/5+x/25). Read out at x multiples of five where the gauge term vanishes. Keep physical masks fixed. Predict that all R65 directional results interchange x and y. A naive swap omitting xy should fail to reproduce the nonzero products. Test m=150. Same launch, widths, times, window and paired detector as R65 stripe. This tests whether the direction dependence is a property of the encoding or of the substrate.

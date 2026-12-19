@@ -1,0 +1,3 @@
+# R1168 · Speed .3
+
+Repeat [R1159](../../round1159/space/protocol.md) at dt=.025. Stationary reference from [R1168](../light/protocol.md). Assess nominal clock as before. Expect worst error <50 ppm. Use the R1135 h=1 temporal change added to the R1159 h=2/3 phases as primary forecast of the new results. If R1155 h=.5 dt=.025 archives become available, also interpolate phases across the other two grids in h⁴ and test as R1159. Record forecast error across all ≥1000 intervals. Require a reduction by at least half compared with carrying the unchanged nearest grid. No .3 k1 record with the same h and dt known before launch. GPU7 cloudml3 only after preflight.

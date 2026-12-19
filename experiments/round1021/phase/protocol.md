@@ -1,0 +1,5 @@
+# Rotate the internal counter of P at a fixed arithmetic site
+
+R990 at 65000 exhibited anomalous rest acceleration and +18.38 ppm odd clock shift. Cycle the matter counter by exactly one position before applying the original corrector. Leave the detached wave and bond word unchanged. This is an exact symmetry of the uniform kinetic law and original graph force. In the arithmetic medium it changes which internal components encounter each specific stiffness. It preserves isolated profile energy before the spatial correction in uniform kinetics. It also changes the prepared spatial correction and the initial microscopic cell energy.
+
+Use matched rotated rest and ±.008, 480–680 R36 primary. A shift over 2 ppm of projected or overlap odd residual after laboratory velocity adjustment indicates sensitivity to this alignment. Report each separately, plus any change in rest drift, relative velocity and even rate. For the motion test compare rest velocity change with 10% of the R990 magnitude. R28/42 and volume secondary. One shift cannot characterize a full cycle. If the drift is unchanged, dependence on the common spatial environment is still possible.

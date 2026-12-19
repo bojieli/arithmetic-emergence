@@ -1,0 +1,11 @@
+# The impulse and mean-gradient zeros are distinct
+
+At the first launch, q=.043 and t=52.8, the full interaction predicts that the impulse changes sign at detector center 23.88250. The second-harmonic probe's density-weighted mean gradient should change sign at 24.16257. The nonlinear solver gives 23.88224 and 24.16231 from bracketed interpolation. At d=24.025 the measured velocity change is −1.5670×10⁻⁸ while the corresponding signed mean gradient is +6.6696×10⁻⁸.
+
+The four predicted separations are .28007, .05988, .30658 and .02667 in launch order with the full interaction first. All three gaps exceeding the prespecified .05 threshold give opposite impulse and gradient signs at their selected midpoint. The smaller exploratory gap does too. All eight crossings were bracketed, with maximum forecast-to-measurement interpolation discrepancy .000466 against a .01 tolerance. The measured absolute slopes range from 8.42×10⁻⁸ to 1.32×10⁻⁷ per unit for impulse and 3.92×10⁻⁷ to 5.81×10⁻⁷ for gradient. Largest pointwise error as a fraction of anchor response is .0463%. Maximum charge drift is 5.56×10⁻¹⁶ and centroid-current mismatch 1.94×10⁻¹⁵.
+
+The leading current contains both a change in the evolved wave and a direct change in bond weight at the endpoints. Retaining the same evolved perturbation but removing the explicit weight change shifts the predicted impulse root to the right by .20121 and .27538 for the two full-law launches, and by .00694 and .00932 for the blended law. The remaining discrepancy depends on how the extended detector integrates the field over space and time.
+
+This rejects proportionality to the specified mean-gradient proxy in these preparations. It does not exclude local field dynamics or establish gravity. The zero estimates interpolate a translated Gaussian sampled by the lattice. The nonlinear brackets span .10 and the forecasts use .025 spacing. The small discrepancies between estimates do not establish comparable resolution of a physical position in a single run. All observations use paired source-absent subtraction.
+
+Recompute screening, station choices, projected zeros and nonlinear comparisons from the archived records with `sh replay.sh` and Python 3. The CUDA calculation is separate. The integer station label in the files is 40 times the detector center.

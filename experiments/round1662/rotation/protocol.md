@@ -1,0 +1,3 @@
+# Does the first rhythm disappear or reverse?
+
+Section 7. On R1649 the first calibrated positive projection failed near 14265, even when y remained constant. At each site form the opposite component q+i v/m alongside q−i v/m. The difference of squared magnitudes is proportional to the instantaneous signed rotation of the complex displacement. Mean both squared magnitudes over 48 time units. Compare their sum and difference to launch and find a sustained sign reversal. A conserved global charge on another axis does not guarantee that this local projection stays positive. Predict the opposite component grows above half the initial positive amplitude by the first positive dropout in the unperturbed case. Report the second rhythm separately.

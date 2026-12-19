@@ -1,0 +1,2 @@
+# R612 — Refine the strong moving Abelian controls
+Repeat R608 strongest gradient .7 with T1000 h1 dt.025 for mixed and pure and corresponding resting controls. Use identical map and input families. Native matched fine rest available in R599. Test transfer of .2% carrier gate to all settings. Compare signed residuals against R608, target changes below .05 percentage points. Quantify time window sensitivity separately. These are joint numerical controls, not extrapolation.

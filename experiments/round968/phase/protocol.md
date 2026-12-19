@@ -1,0 +1,3 @@
+# Transfer of detector sampling to the phase experiment
+
+Freeze an extension of R960 before accessing R948 production. Use the same motion-induced sampling approximation for the charged wave, with counter shifts 0..4 of M and no other changes. Compare R948 measured M−W rates centered on their five-shift mean with (i) R948 first-order response and (ii) that response plus the R960 detector sampling contribution. The point return cancels on centering. Require RMS error improvement and report measured/predicted amplitudes and correlation over 900–1072. Report the same statistic at 2D/c+40..160 and before. This is a test of the phase-sensitive signal only. No new fits to R948.

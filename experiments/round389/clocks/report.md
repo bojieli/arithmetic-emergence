@@ -1,0 +1,3 @@
+# A clock test can improve when a generator test gets worse
+
+At N540, amplitude 1.2, dt=.25, the zero-correction stationary runs match all R386 output columns exactly. In the fixed-k movers λ=1 lowers the first late rate residual from .002782 to .001374 and the second from .003727 to .002546. It changes speeds from .30685 to .31043 and from .28711 to .29585. Both still exceed .001. These are different states from the R389 mean-subtracted generator test, in which λ=1 nearly doubled the peak nested defect. The ranking of two rules on a broad, initially unbound wave does not reliably predict the ranking for localized clock preparations. R391 tests the intervention at matched speeds. See ../score/cloudml.txt.

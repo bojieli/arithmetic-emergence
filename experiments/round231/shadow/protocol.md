@@ -1,0 +1,19 @@
+# Can a parameter-free energy correction improve the measured balance?
+
+The R198 primary runs found that adding the nonlinear potential averaged over drive phases at the strobe midpoint leaves a residual proportional to n⁻² over fixed duration 40. The five-cell interval calculation rejected its exact conservation. The symmetric transformed update suggests a uniquely determined next correction from its modified Hamiltonian. No observed drift is used to choose coefficients. This study changes only the measurement and adds independent launch conditions.
+
+## Hypotheses
+
+First derive the order-h² nonlinear correction from the four-tick splitting in derivation.md. Test the exact positive free Floquet sum plus the averaged interaction and the derived correction. Compare with the R198 expression, the opposite sign of the correction, and the unresummed approximation in which only the first two free terms are retained. A strobe in these formulas is centered between previous and current slices at a free period boundary. The unit of physical time is fixed as n varies.
+
+The primary independent conditions are three pairs of source wave numbers and amplitudes. Use harmonic 2 of amplitude .26 with q=.33 or .68 in isolation. In a third preparation use harmonic 2 of amplitude .26 and q=.61 plus harmonic 1 of amplitude .13 and q=−.35, with centers X=9 and −9. The two packets move oppositely along W. Both visible periods are 160. Keep X scale 5.5 and W scale 10. Apply the one/four and full interaction laws separately at coupling .064. Observe through T=40 and sample every .8. Repeat n=1,2,4,8. Strength controls at .012 and .152 use the paired q=.61 preparations at the same four resolutions. All these conditions differ from the R198 primary set.
+
+Additional independent controls include the free paired launch, the lone q=.33 packet at amplitude .13, and a longer T=80 paired launch on a larger box of extent 208. Repeat selected preparations at n=16. At n=1,2,4,8 reacquire two existing R198 profiles as deterministic anchors. Every anchor must reproduce the sampled spectral and centered energy to $10^{-9}$ relative to the original charged energy. Preserve every completed raw record. Launch order and machine deadline determine the final optional control coverage.
+
+## Criteria
+
+For each condition divide peak absolute excursion of a measured total from its launch value by peak nonuniform ordinary energy and by peak change of angular energy, as in R198. The primary accuracy test requires a factor of at least 30 improvement on the preexisting centered measurement at n=4 and n=8 in all independent primary trials. Check sign by requiring at least tenfold advantage over subtracting the correction at these resolutions. Report any residual larger than 1% of either transfer scale.
+
+Estimate convergence orders from adjacent factor-two refinements on the transfer-normalized residual. A strict fourth-order test requires estimated exponent in [3.5,4.5] for every primary n=2 to 4 and 4 to 8 comparison. Report all failures without discarding any. Also report results relative to the zero-coupling spectral drift measured on an independent free pair. Floating-point limits, spatial taper smoothness, finite-cell structure and slow waves outside the low-frequency expansion may prevent fourth-order convergence. The formal h expansion on a fixed operator does not prove uniform convergence under mesh refinement.
+
+Evaluate the strength and amplitude controls in separate groups with the same 30-fold and sign thresholds. Compare response normalization, amplitudes, charged action drift, peak scaled fields and local energy accounting to the R198 criteria. Free trials must have exactly zero nonlinear correction and relative free drift below $10^{-8}$. Include a direct five-cell validation on the same trajectory as the R198 interval counterexample. A small residual cannot establish an exact invariant.

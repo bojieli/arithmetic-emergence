@@ -1,0 +1,5 @@
+# Exploratory paired test with the two-site periodic law
+
+Motivated by the first eight R1093 follow-up XOR scores, including passes at IDs 50 and 55. Before running these new observer trajectories, reuse R1094's native law, equal cadence, noise and readout, replacing the 125-bond table with R1093's exact period-two table. Include all IDs 48–79 regardless of XOR results. Use the same distribution of six random Fourier modes per label and trial with a fresh independent stream for each ID. Use only the original O (and report O+). Require R1093's existing threshold in both the original 32 and fresh 64 test panels, plus O, in this separate analysis. Check all gap lower bounds. Keep the original null unchanged. This panel can test joint possibility but cannot compare large gaps against small ones internally.
+
+The local CPU solver evolves the exact finite stencil support at spatial indices center ±34, where center=2000+offset. One site is lost from each side per discrete step. At step 33 the three needed sites remain. Check the first sample of every medium against the full periodic line using identical Fourier coefficients. Regenerate by running ./alternate.sh.

@@ -1,0 +1,7 @@
+# Is the growing error a shared waveform?
+
+Sections 3, 6 and 7. The R1528 discrepancy grew throughout the run for seed 3204 and was dominated by the central carrier in all eight directions. If the leading omitted effect changes mostly in amplitude across seeds, a single shared residual waveform should extrapolate after fitting its coefficient on an earlier interval.
+
+Hold out each of eight directions completely from the training set. Regress both carrier histories on the two R1525 launch projections using the remaining seven. Within that training set compute the residuals after the fit. On 10000 through 15000 inclusive extract their leading left singular vector, treating the two carriers as concatenated features and seeds as rows. Use that seed combination unchanged on all later training samples. Fit just one scalar coefficient to the held-out residual on the early interval. Predict both carriers at all samples after 15000 through 30000. Repeat for two components. Compare with no correction and with one coefficient inferred from the differential age alone on the same prefix. This requires complete training histories from the other directions.
+
+Check R1528 error recovery and training residual orthogonality. Predict one component explains over 80% of training residual power in the early interval for each fold, reduces later differential RMS in at least six of eight directions per grid, and reduces seed 3204 relative RMS below .5 on the first grid. Report the maximum deterioration. No parameters use late measurements of the held-out seed.

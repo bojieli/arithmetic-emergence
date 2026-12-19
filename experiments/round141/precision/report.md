@@ -1,0 +1,7 @@
+# Measurement precision when only clock intensity is observed
+
+At the known spatial origin and with prepared sender phases the clock's intensity profile can supply the answer. Rounding the physical field before projecting establishes the sensitivity of this readout. The path still uses the unrounded charge and the evolution uses double precision. Neither the neutral nor the first mode serves as the phase reference here. This is distinct from the phase-corrected local tracker.
+
+At the 10⁻¹² threshold, 44 and 48 fractional bits and the unrounded control all recovered the five products with a=2 and kept all 11 controls silent throughout. All five satisfied the half-enclosure condition at the first triple. At 40 bits the five triple decisions were still correct, but one missed enclosure and every control produced at least one false single observation. At 36 bits all controls had false triples. At threshold 10⁻¹⁰ the unrounded detector reported only b=0 and missed enclosure. A failed setting is evidence about that deterministic quantization only.
+
+The first script generation stopped at an amplitude assertion before any trajectory. fix.sha256 identifies the corrected generator, which replaces both .25 input coefficients by 3.0 in the generated C++ source. protocol.sha256 preserves the original protocol and initial script hash. Run sh replay.sh for full regeneration or sh replay.sh --score for recorded observations.

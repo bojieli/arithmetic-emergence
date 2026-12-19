@@ -1,0 +1,5 @@
+# Equal bare frequency as a test for common field response
+
+The full rest diagonalization gave 34 levels. A charged r=2 mode and the neutral first spatial harmonic appear exactly degenerate at ℓ=(5−√5)/2. Prove the equality, catalog other charged-neutral coincidences, and test whether both respond equally to an infinitesimal uniform mean applied to the alternating solution.
+
+Use the same ε grid at rest, paired four-step transfer with sign reversal for the checker partner, exact b(Φg) and both logarithmic derivative parities for the prescribed mean shape Φg. Compare ±Φ with Φ=10⁻⁵ ε² and half strength. Use high precision. In the absence of a partner crossing predict exactly vanishing odd response in the neutral mode and a nonzero charged fractional derivative tending to a finite limit. Bracket any exceptional crossing on the tested range. Include γ=0. Test the observability of the neutral harmonic under a spatially structured launch. Explain the limits of this statement for moving and nonlinear systems.

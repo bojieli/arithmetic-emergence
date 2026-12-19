@@ -1,0 +1,3 @@
+# R420 duplicate queues retired
+
+On cloudml3, the long-running grid420 queues overlapped on GPU2–4 and shared output files, including simultaneous writers on fm_d4p2.txt. The R584 review excludes the contaminated histories. archive.py captured 107 files including the queue scripts, process manifest, logs and text snapshots in /public-tools/grid420/archive_R584, and stopped the queue drivers. The worker parent identifiers changed during shutdown. finish.py checked each remaining GPU worker against the archive by command, process group and working directory before terminating the six workers. No experiment files were deleted. Some histories are partial, and pr_orbit.txt had already been opened for a new run before the snapshot. R592 and R588 use separate directories.

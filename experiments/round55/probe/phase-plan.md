@@ -1,0 +1,3 @@
+# Follow-up after the ten-tick release schedule
+
+The main pattern at 28 cycles looked approximately inverse-distance, whereas 40 cycles produced strong differences between sectors. The original release times can lock to the drive phase at 40 cycles. Repeat using every integer launch tick in the two original windows, allowing two units beyond each window for the last release. Include 22,28,40 cycles with the original amplitudes. Use the complete phase averages as a sensitivity test. For a radiating field A cos(kr−ωt)/r, the averaged derivative of −0.2 log|u| is 0.2/r. Compare the observed immediate momentum source to the potential gradient of this envelope. Test one hidden probe at distance 16 against finite perturbations in the full unreduced z dynamics.

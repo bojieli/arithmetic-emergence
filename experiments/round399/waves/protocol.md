@@ -1,0 +1,5 @@
+# Can a periodically oscillating medium evade the vacuum mode count?
+
+Use X=1+Q. Restrict to five-site periodic fields independent of y,w,z and choose X_j=f(Ωt+2πmj/5), m=1,2. The full nonlinear law reduces to X″_j=−X_j(2X_j²−X_{j+1}²−X_{j−1}²)/16. Seek an even profile with f(0)=1 and f(s+π)=−f(s) via cosine collocation, without adding an external driver. Check PDE residual off grid and time integration over one period. The profile passes through X=0, outside the previous positive-X obstruction.
+
+Compute growth over one period of the linearized Hamiltonian using exact 5×5 time-dependent Hessians. Include the homogeneous five-residue sector, axial wave vectors k∈[0,π/5] along an otherwise uniform commuting axis, and the other counter harmonics, including transverse magnetic phase. Measure fastest real exponent, identify any unstable physical perturbation, halve steps, check determinant and symplecticity, and verify growth with nonlinear paired initial data. An unstable sector rules out this background as a robust stationary medium. A finite stable scan would not prove stability. Test lower amplitudes by scaling frequency and rechecking at scaled wavenumber.

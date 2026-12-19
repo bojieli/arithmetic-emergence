@@ -1,0 +1,3 @@
+# Selective cancellation with two equal contributions
+
+Separate two half-strength pulses by 352, half the independently measured M breathing period. Retain the R873 total area and opposed geometry. W has a much longer period. P is near M. Compare responses to each sign with independent R860/R863 isolated traces. Use 720–1072 to avoid the last eight samples of the phase inverse. At R36 require sign-odd M peak-to-peak age below 1200 microtime and W above 1000, P below 2000. Require M−W and P−W sign-odd slopes within 3 ppm of the radial predictions for 720–900, 900–1072 and 720–1072. Report individual signs and all radii. Test of selective suppression, not universal proper time.

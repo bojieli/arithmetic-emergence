@@ -1,0 +1,2 @@
+# Long full radial stress
+Project the input on the exact uniform sector before adding the R620 fixed perturbation. Propagate to 1.1 million, extending past the observed R609 delayed instability. Measure transverse growth relative to launch and the first sustained 10% change of mean central proxy over 1000 time units vs t1000–5000. Compare uniform and swapped solutions at both dt values. A frequency change or redistribution can affect the proxy. Check with energy before interpreting a lifetime.

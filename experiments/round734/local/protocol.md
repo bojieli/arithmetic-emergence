@@ -1,0 +1,3 @@
+# R734 · Local generation of offsets
+
+Test autonomous deterministic local rules on the 125-element H₅ graph and full 625-element extension. Distinguish translational equivariance, primitive-step requirement, background memory and bond versus field transport. Analyze the memoryless walk, finite homogeneous heading and rotor rule. No externally supplied random increments or visit targets in the rotor simulation. Test arbitrary initial rotors (constant and seeded), count recurrence/transient lengths, verify offset and edge occupations, and evaluate R718 one- and two-dimensional effective tensors. Include a control with unequal local exit counts. Specify the extra physical assumptions needed to turn an internal walk into a spatially quenched medium. Local CPU only.

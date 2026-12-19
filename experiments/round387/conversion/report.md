@@ -1,0 +1,7 @@
+# Blocking harmonic conversion fails to restore a common clock rate
+
+First full-strength comparison at T420, N700 and dt=.25. R389/score measures phase at the instantaneous symmetric energy position, with the clock prediction integrated on the same path. Primary values use the width-31 velocity smoother. Core fractions are relative to initial total energy. The four values always follow c=0, .5, .75, 1. See the two matched-law endpoint checks in R386 and R389.
+
+For the first moving species the peak secondary action proxy divided by initial primary action falls from .04476 through .01960 and .00568 to below 10⁻¹⁰. Rate residuals are .002201, .002077, .002834 and .003106. Measured speeds range from .30786 to .30891. For the second moving species the same proxies are .15787, .10111, .08756 and below 10⁻¹⁰. Rate residuals are .003179, .004115, .004212 and .004747. Speeds range from .28883 to .32259. With full blocking both species stay localized and all nine readouts for each remain above .003. This intervention eliminates detectable secondary action without eliminating the timing discrepancy in these trials.
+
+The initial energies agree within the prespecified tolerance. The changed rule also changes the neutral response, and the same launch does not ensure the same measured speed. This cannot assign a causal fraction of the error to conversion in the unmodified rule. Box and step replications are in progress.

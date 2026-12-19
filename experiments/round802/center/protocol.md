@@ -1,0 +1,3 @@
+# Consistent trajectory calibration
+
+R801 projected the whole dominant mass block for gradient motion. The first estimates still used zero-gradient velocity at the R795 k=2 center. R802 recalculates velocity and the clock ratio using the same new center in the zero-gradient control. At h=.04 on 40–200 fit u on β=.50 alone, predict .15 .30 .42, compare with neutral speed and R795 speed. Score R801 signed response relative to that u and directly to the acoustic speed. Apply the .003 rate, 2% acceleration and 5% phase tolerances, retaining failed results. Compare 60–180 too. The estimator is sensitive to the temporal velocity weighting, tested separately.

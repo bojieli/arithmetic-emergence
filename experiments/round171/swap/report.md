@@ -1,0 +1,9 @@
+# Which region determines the next answer?
+
+We ran a=1 and a=3 with identical other inputs, b=2 and v=1…4. Immediately after the time 29.4 reading, swap displacement and conjugate momentum between the two runs inside a radius centered at the origin. A cosine ramp blends the two states over the outer .5 of the radius. A later answer can agree with the recipient's original product, follow the donor, be silent or give a different value. The recipient's first answers were all correct. Both identity exchanges reproduced the unaltered records exactly.
+
+At time 37.4, a radius-one exchange gave the recipient's mean answer in zero of eight, failing the prediction of at least six. Five followed the donor and three gave other values. At radius four, four stayed with the recipient and four gave other values. At radius eight, all eight followed the donor as predicted. At that radius the change in the raw complex mean was 95.4–96.0% of the magnitude of the difference between intact mean responses, while the v reference changed by less than .0003% relative to its initial comparison value. This does not isolate which field component carries the distinction.
+
+At time 38.5 the radius-one mean stayed with the recipient in all cases, while the radius-eight mean followed the donor in only one of eight. The clock followed the donor in seven of eight at radius eight. The nonmonotone results prevent assigning a stable memory radius. The intervention can inject energy at the tapered boundary, and the changed wave may reach the detector with a different phase. R173 exchanges complete counter harmonics without a spatial taper.
+
+Summary columns give time in tenths, radius (−1 means unaltered), channel (0 clock or 1 mean), counts for recipient, donor, silent and other, minimum and maximum absolute movement relative to intact response separation, and largest relative change to the right operand reference.

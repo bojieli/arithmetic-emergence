@@ -1,0 +1,3 @@
+## Secondary retrospective scalar controls
+
+Test linearized intensity anisotropy. With w_ℓ the Legendre components of k=2, the scalar field |w|² has dipole and quadrupole ratios 2Re(w_ℓ/w_0) plus products of nonspherical harmonics. These are measurable from a real intensity, invariant under internal counter translation and reversal. Compute exact ratios using ℓ≤6 and Gauss integration in angle. Run the same R561 temporal filter, and compare to a single raw counter surrogate retaining only k=2 via Re(w). The latter retains the physical carrier in its positive and negative frequency sidebands. Do not assume the single counter surrogate equals the actual raw X. Compare robustness to removal of ℓ>2 terms. These are exploratory after the primary freeze.

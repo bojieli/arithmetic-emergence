@@ -1,0 +1,17 @@
+# Two orders of limits give different phase responses
+
+The full interaction supports a common short-wave response for charged and neutral carriers only if the wavelength remains long compared with the lattice spacing. At fixed physical momentum, first refining the grid gives the continuum dispersion in derivation.md. Subsequently taking the momentum large gives a signed phase response H approaching β/α≈1.00177 for all three harmonics. The blended interaction approaches zero in this order. Its gap-dependent rest-frequency term remains, but its smooth principal cone is unchanged.
+
+At refinement 256 the largest difference from the continuum prediction is .00338 over 132 cases spanning both laws, two observation times, 11 momenta and three harmonics. At the largest physical momentum tested, p≈40.21, the full-law H ranges from .99796 to 1.00204. The blend gives magnitudes below .000149. These are phase shifts per normalized standing-wave amplitude. A fitted transit delay and a causal front are distinct observables.
+
+The alternative limit holds the number of sites per wavelength fixed. At 50 sites per wavelength the predicted high-frequency responses are .94046 for the neutral mode and 1.00331 for both charged modes. At 25 sites per wavelength they are .78874 and 1.00742. The neutral signal is smaller because the incoming and outgoing neutral filters supply the factor [1−λ/C]². At refinement 256 all 24 fixed-wavelength checks agree with their asymptotic estimates within .000206. The measured neutral deficits across harmonics and times range from 6.26% to 21.71%. The order of limits matters.
+
+A separate five-real-component solver computes the signed mixed derivative from all four initial sign combinations on a smaller periodic grid. All 30 complex comparisons pass, with maximum error 6.46×10⁻⁷ in units of the larger of one and the forecast magnitude. The maximum phase-coefficient error is 1.72×10⁻⁶. The projected phase ratio equals the interaction bond ratio across all 576 recurrences to 2.23×10⁻¹⁶. This last equality follows from the projected equation and does not provide independent verification. The direct nonlinear comparison does.
+
+## Relation to the localized tests
+
+The direct neutral factor 4K/(K+25W₅) in R202 agrees with the discrete blended/full phase ratio within .0247% relatively across 60 smooth-mode checks. Here there is no charged source background and hence no radiation feedback from that source. R200 launches neutral sheets through a localized, evolving charged packet and fits arrival and tilt. Its nonzero fitted delays at finite spacing can coexist with an unchanged leading smooth propagation cone under the blended interaction. Our result neither forecasts R200's numerical tilt nor reinterprets a fitted slope as a front speed.
+
+In the full model the leading smooth dispersion is consistent with a common position-dependent lapse with fixed spatial geometry for this particular weak background. The test does not establish a dynamical metric, universal free fall or a gravitational field equation. In the blend even this common lapse description fails for massive and short-wave probes together.
+
+Run `sh replay.sh` to check the signed nonlinear records and regenerate the analytic and modal forecasts using Python 3. Run `sh direct_replay.sh` to regenerate the nonlinear sign pairs using a local C++17 compiler. The original direct records used cloudml CPU and eight OpenMP threads. No GPU is needed for these tests.

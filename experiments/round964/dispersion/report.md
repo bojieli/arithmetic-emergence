@@ -1,0 +1,5 @@
+# Spatial refinement of the one-way radiation estimate
+
+Refining the radial grid from 1 to .5 changes all eight R928 and R920 D240 M/P full rate predictions by at most .0145 ppm. At .25 using linear interpolation of the tabulated launch data the maximum change relative to 1 is .0207 ppm post and .0191 ppm late. The original nearest-knot initialization rounds half-knots at .25 and moves the predictions by as much as .0344 ppm relative to spacing 1. Neither explains multi-ppm residuals. The step is held at .125, so the separate R955 temporal bias remains.
+
+The folded-label implementation reproduces the original spacing-1 age contrasts to within .000005 microtime. Rounded (`latest.log`), interpolated (`interp.log`) and [interpolation qualification](amend.md). The original radial initializer uses a .02 profile table. Both coarser meshes sample its knots directly. Run sh launch.sh and sh interp.sh followed by score.py and interpscore.py with the R408 environment. This tests the radial one-way computation, independently of errors in the measured two-body records.

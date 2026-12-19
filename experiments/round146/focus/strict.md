@@ -1,0 +1,3 @@
+# Follow-up after screening
+
+The lowest branch polarization links momentum components even when spectral phases separate. Keep the selected s=.40, μ=.75 launch and also test entirely separable data. Multiply the same product spectrum by the original fixed χ over the magnetic unit cell. Use pointwise canonical momentum −iα times the initial amplitude. Try α=.54,.90,1.20. Keep rest and moving launch. Compute displacement and momentum after 1,200 exact free steps. Bound charge and intensity in a sphere by projecting onto tile mode χ and using Parseval to bound omitted power. Include a smaller radius so all sites within a tile lie within the sphere. Recheck the best with a wider period and cutoff. This is exploratory even if the test succeeds.

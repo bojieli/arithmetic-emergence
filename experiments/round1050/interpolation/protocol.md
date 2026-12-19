@@ -1,0 +1,3 @@
+# Does the isolated interpolation cause the P scaling floor?
+
+Repeat the R1044 active-window comparisons for P at center 1100, widths 720 and 1440. Retain all exposure records and only increase the independent isolated sampling to every .0625. Check exact agreement at the old integer knots. Compare the R1042 amplitude-scaled odd and even full error curves against R1044 as in compare.py. Primary question whether fine interpolation reduces the corrected width 1440 discrepancy RMS from 11.90 to under 2 microtime for odd and from 8.97 to under 2 for even. Report raw and corrected RMS at all widths.

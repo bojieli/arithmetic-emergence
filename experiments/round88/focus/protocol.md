@@ -1,0 +1,7 @@
+# Does slower diffraction permit a bound disturbance?
+
+In round 87 the moving upper band spread less at high amplitude, but its transverse RMS still grew by at least 39% over T=80. Here we keep its q=.16 carrier, first counter harmonic and exactly the same nonlinear update. Vary the Gaussian width s with observation time T≈4s² so predicted fractional spreading from the band dispersion is nearly unchanged. For a cubic envelope shift the nondimensional nonlinear strength would scale as amplitude squared times s², suggesting broader packets may focus at smaller amplitude. This is a motivation, not an assumed envelope equation.
+
+Widths 7.5 and 9.5 have respectively 1120 ticks on 400×400×900 and 1808 ticks on 500×500×1000 visible sites with five counter copies. For each use amplitudes 0.2,25,40,50,60,70,80,100. Use the same paired-counter measurement and all confinement gates as in round 87 over the final half at each eight-tick observation. Compare to both the 0.2 benchmark and the explicit curvature calculation for each width. A finite candidate must still be followed longer.
+
+Primary prediction is at least one candidate for each width. A failure still tests whether spatial spreading decreases under increasing amplitude and whether any improvement sacrifices first-mode coherence or produces unstable total counter variance. Record every case. Keep the signed energy diagnostic separate from the counter variance.

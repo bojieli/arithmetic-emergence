@@ -1,0 +1,1 @@
+Synthetic trajectory validation found that inward motion at 240 pushes retarded charge queries beyond the isolated table. Use the R937 endpoint cap. Check with a second extraction at 225 to remove the cap. This change precedes collection of late P-source measurements. The protocol and thresholds are unchanged.

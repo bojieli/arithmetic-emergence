@@ -1,0 +1,11 @@
+# Identical original grids can give different finite-background limits
+
+The R160 refinement rule divides the neutral quintic force by n⁴. A counterfactual prescription divides by n². At n=1 these rules are identical for every input, and at every refinement they have identical first through fourth derivatives of this force at the vacuum. A signed small-signal response around zero cannot select between them.
+
+With an initial homogeneous bias of magnitude .4 the inferred neutral gap squared in the full interaction was .126614 on the original grid. At refinement 512, the actual prescription gave .000000492 and the alternative gave .128911. The blended case showed the same split. The gap was inferred by measuring the change in local squared frequency at two wavenumbers and canceling the term proportional to momentum squared. With the sign-odd combination, its magnitude stayed below .000000017 at the finest resolution in both families. The gap survives only in the sign-even combination.
+
+The extra contribution comes from differentiating the quintic force at finite amplitude. In physical time this contributes 5κ n²⁻ᵇ M⁴, where b=4 or 2, M is the local slow neutral amplitude and κ is a known average of the fast four-tick orbit. The two limiting equations predict all 448 finest local squared frequencies within .000011 of the vacuum scale. This includes the evolution of the uniform state for eight physical time units. For the actual prescription the saturating function of the bias matters. Replacing it by the linear approximation missed the .001 tolerance in all 16 charged rest checks at amplitude .4. All 192 independent site-based nonlinear transfers agreed with the local tangent measurement to .000000215 on the vacuum scale.
+
+These are local four-tick transfer angles. In an evolving background they describe a short interval and need not predict a phase accumulated over the whole run. The counterfactual isolates which result depends on the refinement law. The disappearance of the gap at fixed bias is a property of the chosen R160 family. An original grid and its first variation alone cannot establish it.
+
+Run `sh replay.sh` for standard-library predictions and scores and `sh direct_replay.sh` for nonlinear site checks. The file `derivation.md` gives the finite-amplitude limit.

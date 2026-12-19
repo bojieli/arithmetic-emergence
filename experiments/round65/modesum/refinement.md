@@ -1,0 +1,5 @@
+# Additional resolution after inspecting the first matched settings
+
+The first two settings passed at the largest planned projection order and retained small measurable residuals. Repeat the calculation at twice that order for all six settings to determine whether the residual falls. This is an exploratory numerical convergence check. It cannot replace any original prediction or alter the primary thresholds. Compare with the full tangent under the stationary launch, then report original to stationary launch differences separately.
+
+Compute the change of the neutral transverse envelope as a physical relative Euclidean norm over all 75,000 transverse points. Compute the same ratio when the weak pilot mode shape weights the field. Both ratios are independent of speed under the axial product launch. For each condition compare realized center displacement, unwrapped carrier drift, absolute tag error and local tag slope error between the two full tangent runs. This measures the effect of launch choice without any Krylov projection.

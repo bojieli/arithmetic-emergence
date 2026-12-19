@@ -1,0 +1,3 @@
+# Do the shared path comparisons survive halving the time step?
+
+Repeat at h=2/3 dt=.025 with R1168 and R1161, and h=.5 dt=.025 with R1155/56 and R1150. Use the same path rule, t=2000…7986 and gap≥1000. At each spacing predict a W versus L discrepancy under 500 ppm on W steering, under 500 on their mean and above 500 on L steering alone. Require these on every eligible interval for a pass. Check W against its own age separately. Report individual extrema and longer intervals. The primary comparison remains the shared equal-weight path. The two clocks are simulated separately so no claim of tested interaction or of a single observer operating without the initial velocity measurement.

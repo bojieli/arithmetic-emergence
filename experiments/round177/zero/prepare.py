@@ -1,0 +1,12 @@
+from pathlib import Path
+s=Path('base.cu').read_text().replace('NC=7','NC=8')
+s=s.replace('bool source){','bool source,double offset){').replace('double(x*x+y*y+w*w)','x*x+y*y+(w-offset)*(w-offset)')
+s=s.replace('ar,ai,true);','ar,ai,true,0.);').replace('int d;if(scanf("%d",&d)!=1)return 2;','int label;if(scanf("%d",&label)!=1)return 2;int d=(label+4)/8;double off=(label-d*8)/8.;')
+s=s.replace('br,bi,false);','br,bi,false,off);')
+s=s.replace('d[4]+=a*freeweight(h)*cross(p[k],p[j]);','d[4]+=a*freeweight(h)*cross(p[k],p[j]);\n   d[7]-=a*interaction(h)*(s[k]+s[j])*cross(p[k],p[j]);')
+Path('predict.cu').write_text(s)
+s=Path('real.cu').read_text()
+s=s.replace('double width,bool upper){','double width,bool upper,double offset){').replace('double r=(.2/width)*sqrt(double(radius2(x,y,wrap(w-d))));','double dw=cent(wrap(w-d))-offset; double r=(.2/width)*sqrt(x*x+cent(y)*cent(y)+dw*dw);')
+s=s.replace('inject<<<NB,BS>>>(sq,sp,q,p,center,mode,sign*b,real0,imag0,width*REF,upper);','int label=center;center=(label+4)/8;double off=(label-8*center)/8.;\n  inject<<<NB,BS>>>(sq,sp,q,p,center,mode,sign*b,real0,imag0,width*REF,upper,off);')
+s=s.replace('5f','5f').replace('center,mode,sign,upper,width);','label,mode,sign,upper,width);')
+Path('model.cu').write_text(s)

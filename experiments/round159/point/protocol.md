@@ -1,0 +1,3 @@
+# Does the directional contrast for the point receiver change sign on finer grids?
+
+In R156 at k=.10 the point contrast fell from 164.51 to 24.81 millionths with doubled resolution. A second-order extrapolation gives −21.76 millionths. A first-order extrapolation gives −114.90 millionths. Both predict a negative point limit but there are only two spacings. Run d=24,32 at fixed period 120 and physical smoothing. Before acquiring data, predict negative point contrast at d=32 and negative radius-four contrast at both. Record all six apertures, the empirical slope of convergence if differences permit it, and the minimum charge and intensity at time 30. If the signs fail, retain the failure. No continuum assertion based on sign alone.

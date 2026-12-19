@@ -1,0 +1,5 @@
+# Cross-profile prediction with the W clock speed
+
+All 20 records completed. The maximum absolute ratio prediction errors over the six held-out M and P cases at launches .15,.30,.42 are .000145 for XY and .000243 for the balanced tour. The XY axial neutral baseline gives .002076. The balanced transverse baseline gives .000683. The independent balanced axial speed gives .000213 in [R812](../../round812/prediction/report.md). Both meet the preset .003 criterion. The speed inferred from W at .5 thus transfers over these early intervals. This is a point comparison, with no estimate of uncertainty from independent random preparations.
+
+In the .5 XY sensitivity check the M and P residuals are −.000680 and −.000634 against W, versus −.003458 and −.003588 against the neutral speed. The k=2 projected ball ratios are only .563 and .687. Even the XY rest ratios are .934 and .919. An accurate frequency estimate does not establish a stable object. Scores (`latest.log`) compare filtered, delay, online and raw measurements. The XY filenames use the inherited tour prefix. [Design](protocol.md).

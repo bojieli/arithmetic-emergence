@@ -1,0 +1,2 @@
+# Precision of physical field readings
+Round εu at t=6.4 to the nearest multiple of 2^−p for p=16,20,...52 before either projection. The background factor at this sample is unity. Test all standard grid pairs, omissions, reversed input sign and uncoupled controls at amplitude 1.5. Keep full precision evolution and sums. Count false readings and misclassifications separately. A pass requires every expected answer and every blank. This tests deterministic rounding only.

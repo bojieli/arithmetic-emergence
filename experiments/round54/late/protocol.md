@@ -1,0 +1,7 @@
+# Late second input through pulse injection
+
+After inspecting pre-encoded transport results. No wave outputs from this test examined yet.
+
+A is a single positive unit impulse at (o+a,0,0,s). Advance a full tick with no knowledge of b. B is then a positive impulse on a five-site line x=o−2 through o+2, y=b and w=3−|b| for b≠0, w=1 for b=0. All B sites have the same counter k. This is a spatially encoded operand. No use of a by B. Run five phase settings k=0..4. Receiver gets only the five total connected responses summed over all positions at tick 3 (tick 2 for b=0 selected by transmitter). Also run a matched reference with a=0. Subtract the indices of the two largest responses modulo five. The receiver has no timing or coordinate data. A tie is an abstention. The matched reference, repeated interventions, baseline subtraction, global measurement and launch synchrony are explicit resources.
+
+Prediction for signed inputs −2..2 and o,s=0..4. First interaction in the original and revised laws selects k=s+(o+a)b, yielding the product after reference subtraction. Flat and zero-short-weight controls cannot perform the product across the domain. Purely linear dynamics must give no connected signal. Asynchronous control delaying B until after readout gives zero. Check an intervention switching off the twist from the second update. A fraction of the phase can already be present before the second input. Compare absolute contrasts and classify this dependence separately. Use a 1e−12 abstention threshold. Zero background on the infinite graph, time step .2, H=1.

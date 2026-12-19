@@ -1,0 +1,5 @@
+# Which part of the dynamics protects clock agreement?
+
+Article sections 7 and 8. Keep the R1814 stationary preparations, spatial stiffness H, and both signs of the 0.08 pulse. Vary only the inertia of the radial field to K=1+α(H−1), with α given by the filename integer divided by 100. Use no random perturbation. Canonical momentum is K times velocity. The energy diagnostic uses the same K. At rest the radial velocity vanishes so all eight laws share the initial stationary solution. Far away H=1 so all see the same incoming pulse. The radial propagation speed in the core is now sqrt(B H/K). Only α=1 retains the common null map.
+
+Use R1814 gates at all three sites on three meshes. Check α=1 against clean R1814. Predict increasing differential error as α falls toward zero with little change in rest error. Compare pair errors separately from errors against the old mapped time, which may itself change. If pairs remain synchronized despite loss of that map, the symmetry alone cannot explain the result. A failed physical check makes that comparison inconclusive.

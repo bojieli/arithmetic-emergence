@@ -1,0 +1,13 @@
+# A single neutral wave changes its own phase
+
+A free sinusoid in the full microscopic interaction creates a spatially uniform mean as well as the resonant second harmonic seen in R272. The leading mean is γβWη²p²t²/4. We set three amplitudes in advance to put the mean at one incoming amplitude at physical times 64, 128 and 256. In unrestricted simulations at refinement 32 the observed ratios were .999515, .999516 and .999482 at positive coupling. The mean reversed sign under reversal of coupling. In the blend its magnitude never exceeded .000027 on the full reference scale.
+
+The mean also changes the fundamental wave’s phase. Integrating the predicted uniform response gave the signed phase quadrature within .00190 of the reference scale over all 48 finest nonzero-coupling measurements. Reversing the coupling left that quadrature unchanged to leading order. In a separate perturbative calculation the phase contribution from the second harmonic was below .0004 of the mean contribution at all three endpoints.
+
+There was a quantitative failure in the second harmonic. Four of 48 comparisons with the finite-grid second-order calculation exceeded the .02 tolerance. The maximum error was .030064 at time 64 in the largest-amplitude full-law experiment. The corresponding complex errors were .01503 and .00751 at the two smaller amplitudes and longer times. This pattern motivates testing whether the generated harmonic itself experiences the twice-frequency shift of the measured mean. The looser .10 continuum harmonic criterion passed, with a maximum discrepancy .05733. Finite-grid detuning and nonlinear phase changes can oppose each other.
+
+All 108 nonlinear runs remained below .03201 in absolute field amplitude and the zero-coupling controls stayed within .000000251 on the reference scales. The plane wave fills a periodic ring. Its growing spatial mean cannot be extrapolated to an isolated packet in an infinite region. Only the perturbative recurrence was also run at refinement 256. No infinite-time persistence, singularity or background equilibrium follows.
+
+Run `sh replay.sh` for the Taylor recurrence and scores and `sh direct_replay.sh` to repeat all nonlinear runs with C++17. The original trajectories were calculated on cloudml CPUs. The local replay agrees within 1.57×10⁻¹⁴ on the recorded components.
+
+The replay comparison allows an absolute score difference of 10⁻¹⁰ across platforms. The largest difference observed between macOS and Linux Python 3.12 was below 4×10⁻¹². This allowance applies to replay arithmetic only. The original scientific thresholds, archived results and hashes are unchanged.

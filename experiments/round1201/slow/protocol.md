@@ -1,0 +1,5 @@
+# R1201 · Completed squares in the simultaneous space and exchange limit
+
+Analytical question only for smooth clock motions. For fixed T, B and R=Ωh expect strong slow-field convergence in the natural wave energy and order h² when the microscopic initial completed strain and momentum are zero on each edge. Include the missing O(h) fast oscillation arising from a moving strain square. Use no smoothness assumption on the unknown microscopic solution.
+
+For order-one unprepared edge oscillations test a separate parametric obstruction at vacuum. A spatially uniform contrast edge oscillation of label stiffness amplitude .05, B=.95 and R=.5 should have a first Mathieu tongue near 2√B d=R, d=2sin(k/2). Find a rational wave number, check other polarization rates and show exponential instability survives nonlinear depletion for a sufficiently small fixed outgoing amplitude from exponentially small incoming data. This does not test a particular composite clock. Verify the mechanism numerically on a compact periodic cell if feasible. Distinguish a vanishing sequence of smooth perturbations from a single fixed initial function.

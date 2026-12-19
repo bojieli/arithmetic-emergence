@@ -1,0 +1,7 @@
+# Removing enforced antisymmetry and breaking it locally
+
+Evolve both sources of R81/antipodal explicitly on the full periodic x axis and retain only individual transverse reflection symmetries y→−y and z→−z. There is no mean correction and no enforced odd sign relation to the far source. First repeat the matched-width case. Then use a 5% wider companion (1.68 vs 1.60), still truncated at radius 8, preserving equal integrated strength. Use the prepared checkerboard with offsets −1000, 0, +1000 ppm, both sizes 400 and 600, same ramp, 24576 post-ramp ticks. Measure x-positive force and spatial mean as in R80/longdetune.
+
+Prediction for equal widths. At exact tuning the full and symmetry-reduced models agree in their worst late errors within .01 percentage point. At both offsets the two formulations agree within .01 percentage point in the initial 2048 post-ramp ticks. Late agreement at those offsets is uncertain because floating-point errors can seed the growing uniform mode. Report maximum recorded mean every 32 ticks, and worst RMS errors over initial 2048 and final 8192 ticks after ramp.
+
+Prediction for unequal widths. Under detuning the late mean magnitude will exceed .001 and peak gradient RMS will exceed 3% in the final 8192 ticks in all four trajectories. At exact tuning both these bounds will be respected. A failed prediction cannot establish stability beyond the window. This tests sensitivity to a spatially distant source, with no claim that such sources arise from the local field rule.

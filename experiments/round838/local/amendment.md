@@ -1,0 +1,1 @@
+Before any scoring, the parent reported R839 underway with fixed sensors on the actual full field. Drop the proposed companion simulation. Restrict R838 to R823 and its existing R806/R813 rest controls. R839 will address fixed versus tracked sensing separately.

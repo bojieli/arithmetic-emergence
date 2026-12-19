@@ -1,0 +1,5 @@
+# Does waiting recover the hidden graph?
+
+Sections 2, 5 and 7. R1509's high-noise detector read only five of eight standard .01 histories and no weaker ones at h=2/3. Four times the samples can halve independent regression noise, but the added samples may have weaker excitation. Preserve the initial 1200-unit estimates of the force coefficient and wave speed. Change only the length of graph regression to 4800, 12000 or 24000 units and include 1200 as control.
+
+Use R1509 streams, permutations and hashes. Verify original detector acceptance and exact adjacency, keep wrong accepted graphs in a separate count at every length. Record per-channel speed checks, the fourth-to-fifth edge margin and exact graph recovery including rejected candidates. The force identification gate is unchanged. Predict at .01 at least six of eight standard directions recover an accepted exact graph with valid speed at 4800 on each mesh and none accept a wrong graph. At .006 predict a majority by 12000. Compare to .003, the radial variants and the last window. Long windows exceed the early calibration interval and cannot be used as early forecasts.

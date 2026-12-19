@@ -1,0 +1,5 @@
+# Does pulse-aware calibration transfer?
+
+Section 7. R1694 bounds unsmoothed phase readout on 4401, leaving 12-unit smoothing open. Use the mean of 25 normalized phases before applying a common piecewise linear age function per rhythm and site with knots every 150, slopes .98 to 1.02 and corrections bounded by 60. Fit R1676 coarse 4401 control and ±F only with the maximum of all three errors over all durations ≥600 at centers 1204 to 19184. Add violated constraints until excess is under .000002 units. Freeze and test ±G, other directions and the R1692 pairs. The prior ±G scores were seen, but these traces do not enter training. Predict training below 500 ppm. Record failures and check exact maxima independently.
+
+The initial linear program reached 100 constraint passes without convergence. Retain original.py and initial.log. To resolve underdetermined portions of the curve, add a penalty of .3 ppm per unit of absolute second difference of knot corrections. Report the measured maximum and avoid claiming an unregularized optimum. Keep slope bounds, training split, time gate and full interval check.

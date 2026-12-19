@@ -1,0 +1,3 @@
+# Supplementary timing analysis
+
+After seeing failures under per-time jitter on 1-37, 2-37 and 3-36, distinguish a common clock offset from independent timing choices at the eight readings. Holding the existing finite bank and acceptance radius fixed, evaluate all five common offsets −2,−1,0,1,2 ticks separately. Count false negatives on target launches, false positives on alternative launches, and the number of launches with at least one error among the five offsets. Preserve the original independent-skew search. This is a sensitivity analysis of recorded data. It neither compensates unknown timing nor constitutes an independent test of a modified classifier.

@@ -1,0 +1,3 @@
+# Prospective symmetry check
+
+Try to refute a dimensional selection claim. For d=2 through 8, p=3,5,7, solve exactly for bilinear alternating commutators mapping pairs of directions to either one invariant counter or a vector transforming like the directions. Require covariance under every proper signed permutation, using generating quarter turns. Predict one free scalar coefficient at d=2 and one vector coefficient at d=3 only. Include a reflection to break orientation and test an unrestricted counter per plane as a control. Compare kernel directions of all 3D scalar forms over period five. This tests a restriction on microscopic symmetries. An internal vector representation and exact rotation symmetry are extra postulates.

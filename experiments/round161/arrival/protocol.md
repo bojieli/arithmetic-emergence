@@ -1,0 +1,4 @@
+# Does the causal result survive grid and broadcast controls?
+
+Use R158 tracked instruments at k=±.10 with d=8,16,24,32. Hold sampling at .1 or discard every second broadcast to simulate .2 without changing field trajectories. Use current, latest compensated, fractional and common timestamps on both windows. A common lag of 3.8 on either schedule keeps every sample causal. Score at T=30 using matched rest references on each grid. Forecast negative flat instantaneous G, positive flat latest compensated G at both cadences and at all resolutions. Report all signs, sensitivity to a one-sample interval and disagreements between .1 and .2 intervals in the fractional-delay detector. Compare .1 columns at d=8 against R158. A broadcast interval differs from the time step of the microscopic evolution.
+The .2 common schedule uses 3.9 lag at odd tenths so only broadcast samples enter. Fixed a pre-acquisition compiler typo.

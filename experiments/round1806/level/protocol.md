@@ -1,0 +1,5 @@
+# Follow a scalar level without using the pulse
+
+R1805 passed at the first sample on h=.25 but failed at fixed radius ten. In a pure null map y and z both transform by composition. A detector placed at y=10 follows the corresponding part of the undisturbed history without access to the incident waveform. Sample z by cubic interpolation in y across the first outward crossing of ten. Check local monotonicity and record the physical radius. Use its own unforced phase inverse. Repeat at h=.25 and .125. Preserve R1805 gates.
+
+Compare the four raw ages at equal coordinate time. The analytic reference for each reading is the mean of the two mapped null coordinates along its own recorded trajectory. Use the mean of the two reference durations for a pair, without subtracting a predicted time difference. Report separately the error relative to the central map. Require 500 ppm and .05 elapsed on both signs at the finest grid. Rerun the fixed detector and central test at both resolutions. The level prescription is specific to this radial model and needs access to a spatial neighborhood.

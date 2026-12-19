@@ -1,0 +1,7 @@
+# Are the phase budgets attainable?
+
+The article asks what could restore agreement. R1631 gave smaller necessary shifts than predicted. Construct an offline explanation as a limit on what these measurements can rule out. This uses future data, a gain fitted to one record and a freely chosen shared duration for each window. It cannot serve as a predictive clock.
+
+For gain ratio x and c=.9995 add d to phase one and subtract d from phase two. If Δ is the increment of d across one window, the calibrated ratio x(A+Δ)/(B−Δ) lies in [c,1/c] exactly when (cB−xA)/(x+c) ≤ Δ ≤ (B−cxA)/(1+cx). These endpoints add over consecutive windows. The R1631 intersection over all multiples ensures every summed lower endpoint is at most 2b and every summed upper endpoint at least −2b. Chains with stride 2400 are independent. Starting with [−b,b], propagate each reachable interval by adding the allowed increment interval and clipping to the budget. A first empty interval would contradict one of the summed bounds. Backtrack choosing the nearest reachable value to zero. Extend the shift constantly before 1204.
+
+Allow 1e−6 radians above the R1631 lower bound. Verify every corrected half-step is in (0,π) and every window passes both individual and differential errors using the larger calibrated advance as duration. Predict both sites pass on the first two records. Report failures of the constructed path separately from impossibility. No claim about consistent additive time across overlapping windows.

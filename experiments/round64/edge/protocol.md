@@ -1,0 +1,3 @@
+# Which edge matters?
+
+Take the finite core setup with uniform half width 50. Reduce one or more half widths (initial carrier, first input B, second input A) to 10, testing the full 2³ design at identical times. For each condition test a second, paired receiver that subtracts a B-only history pointwise before squaring. Count nonzero products by time and report leakage. The second measurement costs an extra history and is diagnostic. The paired receiver has no exact recovery guarantee after truncation. A B-only signal contaminating the direct detector predicts that changing A alone cannot produce such contamination.

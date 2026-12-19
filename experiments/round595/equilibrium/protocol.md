@@ -1,0 +1,2 @@
+# R595 — Test independently prepared clocks in a modified interaction
+Use fresh R594 fixed-action equilibria in the isospectral R592 law, without mapping, matched to native R503 t=200…950 and 400…950 controls and R592 quenches. Retain R592 metrics and thresholds. Predicted rest shifts mixed −832.81 ppm, pure +179.77 ppm, weak −82.31 ppm. Test both tracks within 30 ppm, with amplitude at least .5 and dilation residual below .2%. Compare new rest scatter with quench. This tests intrinsic changes at matched harmonic action, not a claim that action is an exact invariant.

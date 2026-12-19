@@ -1,0 +1,1 @@
+Check R440 independently on the unweighted 625 vertex graph. Bound the vertex stabilizer by counting common neighbors and fixing the immediate neighbors via iterative color refinement. Match this bound by explicit permutations. Count unordered pair orbits via relative elements, including inversion. If refinement fails to separate all vertices report only bounds.

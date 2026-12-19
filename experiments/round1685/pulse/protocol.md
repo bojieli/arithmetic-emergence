@@ -1,0 +1,3 @@
+# Does smoothing mask an actual disturbance?
+
+Section 7. R1684 found the 12-unit average sufficient for both unforced coarse directions with R1683 four-harmonic maps. Freeze those settings on R1676. Predict both sites pass the 500 ppm criterion for all five arms in six coarse directions at durations ≥600, including physical, forward and pre-arrival checks. Average calibrated readings only, retaining the unsmoothed analytic incident lapse and all three errors from R1677. Compare spans 0, 12 and 24 at the same centers 1204 through 19184 with half-unit sampling. Sensor delay is four plus half the span. Report control, ±F, ±G and maximum for starts from 12600. Also score durations ≥1200.

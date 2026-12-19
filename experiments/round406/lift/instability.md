@@ -1,0 +1,3 @@
+# Nonlinear check of an omitted instability
+
+eigen.py gives a growing mode in the y residue sector for continuation labels 1.6–1.8, with growth rates about .0155 and .0310 at 1.6 and 1.7. Use 125-component evolution with all five y values and w independent. Seed the measured eigenvector, taking real parts with the y phase and including rotation in its velocity. Compare logarithmic rates over t=40–180 to the eigenvalues. Repeat at two perturbation amplitudes and compare 1.2 and 1.5 as oscillatory controls. Use the norm of the nonuniform y-projection of the field, weighted by physical volume. Radius 300, dt .05, dr .5. Growth is local linear instability of the numerical branch, not proof of ultimate dispersal.

@@ -1,0 +1,34 @@
+from itertools import permutations
+from fractions import Fraction as F
+from math import factorial
+from pathlib import Path
+from collections import Counter
+import json
+def canon(f):
+ return min(''.join(str((a*f[(s*x)%5]+b)%5) for x in range(5)) for a in range(1,5) for b in range(5) for s in (1,-1))
+def affine(f):return len({(f[(x+1)%5]-f[x])%5 for x in range(5)})==1
+def moments(f,n):
+ v=[0]*125;v[0]=1
+ def I(x,y,z):return 25*(x%5)+5*(y%5)+z%5
+ edges=[]
+ for x in range(5):
+  for y in range(5):
+   for z in range(5):
+    edges.append((I(x-1,y,z),I(x+1,y,z),I(x,y-1,z-f[x]),I(x,y+1,z+f[x])))
+ yield 1
+ for _ in range(n):
+  v=[4*x-v[a]-v[b]-v[c]-v[d] for x,(a,b,c,d) in zip(v,edges)]
+  yield v[0]
+C=F('1.0000092692679048')*F('.20890894205034952')
+N=180
+def score(ms,t):
+ x=C*t*t
+ rem=(8*x)**(N+1)/factorial(2*N+2)
+ assert rem<F(1,10**60)
+ # Evaluate the rational backward Horner recurrence with one common denominator.
+ a,b=x.numerator,x.denominator
+ u,v=ms[-1],1
+ for i in range(N,0,-1):
+  v*=2*i*(2*i-1)*b
+  u=ms[i-1]*v-u*a
+ return F(u,v)

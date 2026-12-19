@@ -1,0 +1,3 @@
+# R1003 · Screened free pulse
+
+Use R998's h=.04 whole box and 65000 clock index. Keep both plane step amplitudes and their timing identical. Replace only the neutral launch corrector by the stationary coupled response to unit gradient, minimizing Σ b(1+Dχ)²+h² χ M χ over one periodic cut of the actual initial box and centering the common constant. The artificial cut is far from the incident waves. Compare the baseline R996 R998 two-sign exact nonlinear control with the same 1D solver, R947 nominal point path, total mean age across 880–960, scalar at center, impulse, initial energy partitions and any unresolved path dependence. No clock data feed the predictor.

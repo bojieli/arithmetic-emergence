@@ -1,0 +1,5 @@
+# R1167 | Continuous matched offsets
+
+R1143 tested all integer comoving Z in [−8,8]. The closest case, Z=3, fails by 8.53 ppm for the aligned origin at h=.5 dt=.05. Compute the continuous envelope using the same eight-point interpolation on R1166 archived R1147 data, both zeroed and aligned conventions. No field change, no interpolation across intervals. Scan signed maxima by prefix bisection and check candidate optima by a direct full scan. A passing offset counts as a retrospective fit. Determine whether the range of such offsets is narrow and whether an offset selected on this grid transfers to dt=.025 if records become available.
+
+A necessary condition for any offset is that each selected pair of indicated ages is within 500 ppm. Seek bounded exclusions for the whole [−8,8] or the neighborhood [2,4] by bounding the two inverse rest readings using derivative enclosures of the axial interpolation and inverse PCHIP. Reject any interval of offsets where a recorded phase increment must leave (0,π) or amplitude must drop below .05 of launch. Report limitations and any unresolved ranges. No claim for other origin rules, other widths or arbitrary Z.

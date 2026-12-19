@@ -1,0 +1,7 @@
+# Does the slow differential oscillation extend across the core?
+
+Sections 6 and 7 compare rhythms inside a localized clock. The first site approaches the center with mesh refinement. For a spatially uniform change of the readings, the measured differential response should also be present near radius 10. A radial node or strongly varying phase could make the first site misleading. Test the late R1383 odd response at ±.006 in seed 158 with the R1410 estimator.
+
+At r=h compare the stored velocity and a centered 16th-order derivative applied to the sampled displacements. Use the same derivative at 10−h, 10 and 10+h on known carrier projections. Calibrate every shell with the original two unforced first-site rates. Form the signed half-difference of the two perturbations in each clock before subtracting the clocks. Analyze 15000 to 29996 excluding the upper endpoint to preserve the velocity stencil. Find the first-site peak between .004 and .03 in angular frequency after detrending and Hann weighting. Measure each shell's own peak and complex coefficient divided by the original first-site coefficient at the original peak. Check the raw hashes and original R1383 measurements and report the derivative discrepancy at the first site.
+
+Predict at β=.32 on every mesh the radius-10 peak falls within one bin of the first-site peak, with a positive real coefficient ratio and modulus between .5 and 1.5. Require the first-site derivative ratio within .01 of unity for this comparison. The spatial coverage is sparse and cannot determine the full radial mode.

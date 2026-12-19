@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="612" viewBox="0 0 1250 612"><rect width="100%" height="100%" fill="#fbfbfa"/><g fill="#13273d" font-family="Arial, sans-serif">
+<text x="48" y="51" font-size="32" text-anchor="start" font-weight="bold">The phase shift can look static while the wave front still affects motion</text>
+<text x="48" y="95" font-size="21" text-anchor="start" font-weight="normal">Measured or predicted response divided by the static approximation</text>
+<rect x="777" y="80" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<text x="805" y="95" font-size="19" text-anchor="start" font-weight="normal">Retarded field</text>
+<circle cx="995" cy="88" r="6" fill="#b14a23"/>
+<text x="1015" y="95" font-size="19" text-anchor="start" font-weight="normal">Full simulation</text>
+<text x="245" y="165" font-size="23" text-anchor="middle" font-weight="bold">Central phase shift</text>
+<text x="83" y="476.0" font-size="17" text-anchor="end" font-weight="normal">0.8</text>
+<path d="M95 470.0 L395 470.0" stroke="#d0d8e2" stroke-width="1"/>
+<text x="83" y="429.2" font-size="17" text-anchor="end" font-weight="normal">1.0</text>
+<path d="M95 423.2 L395 423.2" stroke="#566981" stroke-width="2"/>
+<text x="83" y="382.40000000000003" font-size="17" text-anchor="end" font-weight="normal">1.2</text>
+<path d="M95 376.40000000000003 L395 376.40000000000003" stroke="#d0d8e2" stroke-width="1"/>
+<text x="83" y="335.6" font-size="17" text-anchor="end" font-weight="normal">1.4</text>
+<path d="M95 329.6 L395 329.6" stroke="#d0d8e2" stroke-width="1"/>
+<text x="83" y="288.79999999999995" font-size="17" text-anchor="end" font-weight="normal">1.6</text>
+<path d="M95 282.79999999999995 L395 282.79999999999995" stroke="#d0d8e2" stroke-width="1"/>
+<text x="83" y="242.0" font-size="17" text-anchor="end" font-weight="normal">1.8</text>
+<path d="M95 236.0 L395 236.0" stroke="#d0d8e2" stroke-width="1"/>
+<text x="83" y="195.2" font-size="17" text-anchor="end" font-weight="normal">2.0</text>
+<path d="M95 189.2 L395 189.2" stroke="#d0d8e2" stroke-width="1"/>
+<rect x="112" y="415.01259056877853" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="136" cy="424.9505246730621" r="6" fill="#b14a23"/>
+<text x="128" y="499" font-size="18" text-anchor="middle" font-weight="normal">4.5</text>
+<rect x="190" y="415.00020578673127" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="214" cy="424.99959826939215" r="6" fill="#b14a23"/>
+<text x="206" y="499" font-size="18" text-anchor="middle" font-weight="normal">8.5</text>
+<rect x="268" y="420.29440188957074" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="292" cy="429.784964163167" r="6" fill="#b14a23"/>
+<text x="284" y="499" font-size="18" text-anchor="middle" font-weight="normal">4.5</text>
+<rect x="346" y="418.4864445994863" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="370" cy="428.1593736275807" r="6" fill="#b14a23"/>
+<text x="362" y="499" font-size="18" text-anchor="middle" font-weight="normal">8.5</text>
+<text x="167" y="537" font-size="18" text-anchor="middle" font-weight="normal">d = 44</text>
+<text x="323" y="537" font-size="18" text-anchor="middle" font-weight="normal">d = 56</text>
+<path d="M100 511 L234 511" stroke="#d0d8e2" stroke-width="1"/>
+<path d="M256 511 L390 511" stroke="#d0d8e2" stroke-width="1"/>
+<text x="650" y="165" font-size="23" text-anchor="middle" font-weight="bold">Phase slope</text>
+<text x="488" y="476.0" font-size="17" text-anchor="end" font-weight="normal">0.8</text>
+<path d="M500 470.0 L800 470.0" stroke="#d0d8e2" stroke-width="1"/>
+<text x="488" y="429.2" font-size="17" text-anchor="end" font-weight="normal">1.0</text>
+<path d="M500 423.2 L800 423.2" stroke="#566981" stroke-width="2"/>
+<text x="488" y="382.40000000000003" font-size="17" text-anchor="end" font-weight="normal">1.2</text>
+<path d="M500 376.40000000000003 L800 376.40000000000003" stroke="#d0d8e2" stroke-width="1"/>
+<text x="488" y="335.6" font-size="17" text-anchor="end" font-weight="normal">1.4</text>
+<path d="M500 329.6 L800 329.6" stroke="#d0d8e2" stroke-width="1"/>
+<text x="488" y="288.79999999999995" font-size="17" text-anchor="end" font-weight="normal">1.6</text>
+<path d="M500 282.79999999999995 L800 282.79999999999995" stroke="#d0d8e2" stroke-width="1"/>
+<text x="488" y="242.0" font-size="17" text-anchor="end" font-weight="normal">1.8</text>
+<path d="M500 236.0 L800 236.0" stroke="#d0d8e2" stroke-width="1"/>
+<text x="488" y="195.2" font-size="17" text-anchor="end" font-weight="normal">2.0</text>
+<path d="M500 189.2 L800 189.2" stroke="#d0d8e2" stroke-width="1"/>
+<rect x="517" y="414.52087010673483" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="541" cy="427.3873918450059" r="6" fill="#b14a23"/>
+<text x="533" y="499" font-size="18" text-anchor="middle" font-weight="normal">4.5</text>
+<rect x="595" y="414.76344423691876" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="619" cy="427.68749460568836" r="6" fill="#b14a23"/>
+<text x="611" y="499" font-size="18" text-anchor="middle" font-weight="normal">8.5</text>
+<rect x="673" y="288.4898901848557" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="697" cy="292.7059479859248" r="6" fill="#b14a23"/>
+<text x="689" y="499" font-size="18" text-anchor="middle" font-weight="normal">4.5</text>
+<rect x="751" y="308.06355330458393" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="775" cy="309.9547215174342" r="6" fill="#b14a23"/>
+<text x="767" y="499" font-size="18" text-anchor="middle" font-weight="normal">8.5</text>
+<text x="572" y="537" font-size="18" text-anchor="middle" font-weight="normal">d = 44</text>
+<text x="728" y="537" font-size="18" text-anchor="middle" font-weight="normal">d = 56</text>
+<path d="M505 511 L639 511" stroke="#d0d8e2" stroke-width="1"/>
+<path d="M661 511 L795 511" stroke="#d0d8e2" stroke-width="1"/>
+<text x="1055" y="165" font-size="23" text-anchor="middle" font-weight="bold">Intensity displacement</text>
+<text x="893" y="476.0" font-size="17" text-anchor="end" font-weight="normal">0.8</text>
+<path d="M905 470.0 L1205 470.0" stroke="#d0d8e2" stroke-width="1"/>
+<text x="893" y="429.2" font-size="17" text-anchor="end" font-weight="normal">1.0</text>
+<path d="M905 423.2 L1205 423.2" stroke="#566981" stroke-width="2"/>
+<text x="893" y="382.40000000000003" font-size="17" text-anchor="end" font-weight="normal">1.2</text>
+<path d="M905 376.40000000000003 L1205 376.40000000000003" stroke="#d0d8e2" stroke-width="1"/>
+<text x="893" y="335.6" font-size="17" text-anchor="end" font-weight="normal">1.4</text>
+<path d="M905 329.6 L1205 329.6" stroke="#d0d8e2" stroke-width="1"/>
+<text x="893" y="288.79999999999995" font-size="17" text-anchor="end" font-weight="normal">1.6</text>
+<path d="M905 282.79999999999995 L1205 282.79999999999995" stroke="#d0d8e2" stroke-width="1"/>
+<text x="893" y="242.0" font-size="17" text-anchor="end" font-weight="normal">1.8</text>
+<path d="M905 236.0 L1205 236.0" stroke="#d0d8e2" stroke-width="1"/>
+<text x="893" y="195.2" font-size="17" text-anchor="end" font-weight="normal">2.0</text>
+<path d="M905 189.2 L1205 189.2" stroke="#d0d8e2" stroke-width="1"/>
+<rect x="922" y="413.97880221342393" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="946" cy="423.6016872053722" r="6" fill="#b14a23"/>
+<text x="938" y="499" font-size="18" text-anchor="middle" font-weight="normal">4.5</text>
+<rect x="1000" y="415.19472654919804" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="1024" cy="424.42223660295883" r="6" fill="#b14a23"/>
+<text x="1016" y="499" font-size="18" text-anchor="middle" font-weight="normal">8.5</text>
+<rect x="1078" y="245.01586211191656" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="1102" cy="249.7149970364688" r="6" fill="#b14a23"/>
+<text x="1094" y="499" font-size="18" text-anchor="middle" font-weight="normal">4.5</text>
+<rect x="1156" y="225.27631421992857" width="16" height="16" fill="none" stroke="#065c62" stroke-width="3"/>
+<circle cx="1180" cy="233.0959563612746" r="6" fill="#b14a23"/>
+<text x="1172" y="499" font-size="18" text-anchor="middle" font-weight="normal">8.5</text>
+<text x="977" y="537" font-size="18" text-anchor="middle" font-weight="normal">d = 44</text>
+<text x="1133" y="537" font-size="18" text-anchor="middle" font-weight="normal">d = 56</text>
+<path d="M910 511 L1044 511" stroke="#d0d8e2" stroke-width="1"/>
+<path d="M1066 511 L1200 511" stroke="#d0d8e2" stroke-width="1"/>
+<text x="625" y="588" font-size="20" text-anchor="middle" font-weight="normal">Each pair compares probe widths 4.5 and 8.5 at a fixed distance d from the source.</text>
+</g></svg>

@@ -1,0 +1,3 @@
+# Source-free offset
+
+R152's calibrated reference profile showed a nonzero free shift, up to 0.43% of the direct change. Keep the original absolute contamination threshold of 1% for raw shifts and all unmodified tests. Also report a secondary paired displacement and velocity comparison using the measured difference between the active and source-free runs at every tested distance. Use the old R150 lower active minus free response at the calibration point, multiplied by exactly the frozen source weight and geometry. Require .20 relative error in the difference and track matched upper/lower ratios. The original reference is repeated in this run to apply identical controls.

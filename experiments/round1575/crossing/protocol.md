@@ -1,0 +1,3 @@
+# Check each sealed crossing forecast as the corresponding trace arrives
+
+Sections 3 and 7. A small error in predicted charge can shift the first crossing by a large time near a local maximum. Use the identical R1533 warning, thresholds, censoring and both orders for each available R1534 angle separately. Read only R1533's retrieved traces and their sealed forecasts. Verify the seals, all three archived drift peaks and the integral identity. Do not change training, thresholds or the grouped R1533 evaluation. Keep the probe levels separate. Individual angles are interim observations of one preparation.

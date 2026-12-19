@@ -1,0 +1,5 @@
+# Does a wider temporal average rescue the missing-channel fit?
+
+Sections 2 and 11. R1396 found no high-noise recoveries at h=.25 across 250 masks. Spatial differentiation raises the detector noise amplitude as h⁻². The decoder averages its transformed force equations with an identical linear kernel for every term. In the absence of noise and truncation this preserves their linear relationship. Wider averaging can also suppress the modes needed for identification.
+
+Repeat all R1395 masks, inputs and thresholds. Replace the original kernel half-length 6 samples by 8, 10, 12 and 16, retaining 6 as a replay. Apply (1−(j/k)²)^6 and normalize at each half-length k. Discard k samples on each edge after the original derivative stencil. Keep the reconstruction feature and clean target averaged with the same kernel. Require reference agreement to 10⁻⁷. Predict that k=10 recovers at least two of four h=.25 high-noise records without a wrong graph acceptance, while retaining all low-noise records. Report each setting separately and record abstentions, wrong graphs and feature error. Small sample diagnostic, no per-case tuning.

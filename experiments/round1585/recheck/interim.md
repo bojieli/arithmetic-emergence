@@ -1,0 +1,5 @@
+The provisional minimum squared speed on seed 3907 at .003 was −.01222. Conditional fitting gave λ=1, unconstrained stationary point 1.000124. A new complete fit recovered the identical graph with minimum preliminary coefficient .18269, minimum refitted coefficient .24182 and margin .98543. Maximum relative speed error was .1941%. All twelve original arms across seeds 3901 and 3907 passed. Sections 2 and 4. The endpoint can mask bias. Apply the frozen test to R1578 interior values before generalizing.
+
+Six R1566 batches at h=2/3 now cover seeds 3901 and 3904–3908. Joint fitting recovered all 36 high-noise cases across .003, .006 and .01, including four missed in the original procedure. The interior test remains pending.
+
+The complete h=2/3 native set now passes 48 of 48 cases. The first interior seed 4101 passes all six cases across three coefficients, including both .53125 arms. Sections 2 and 4. An endpoint alone cannot establish continuous coefficient recovery. Continue with the remaining independent interior seeds.

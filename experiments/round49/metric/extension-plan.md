@@ -1,0 +1,7 @@
+# Follow-up after the five-probe calibration tests
+
+The first sweeps showed nonmonotone time convergence near zeros of U. The original lapse expression s/r need not stay close to one for a soft launch because log derivatives can be large near zeros. Test signed decreasing sources (+/− factors 0.1 through 0.0001 of the original excess amplitude on the original grid), including zero amplitude. Hold amplitude fixed within each five-probe comparison. Record extreme values of N at every tick. Check where the response is perturbative and whether the lapse discrepancy survives. This extension varies launch energy, so do not compare across amplitudes as if their initial energies were identical.
+
+The preregistered comparisons used frozen dispersion only. As an extra check use explicit scalar actions with pure lapse (A=1) and conformal (A=N) coupling. Hold N²=s/r as in the original calibration. Use the graph flux discretization of
+∂t(A³/N ∂t v)=div(NA ∇v)−NA³ r v
+with arithmetic averages on spatial links and time edges. These minimally coupled actions introduce metric derivatives. Under conformal coupling an alternative model with a curvature counterterm and rescaled field could still produce the same additive predictions, so do not generalize these action tests to all possible geometries. Use both signs of weak sources and include the original source strength. Run full nonlinear finite-difference checks on a smaller graph without sector reduction.

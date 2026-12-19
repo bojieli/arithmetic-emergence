@@ -1,0 +1,3 @@
+# Test on a single realizable lattice history
+
+Initial data vary along u=x+2y−w with period 100 in physical units. Evolve the exact periodic microscopic equations with all five counter values and all spatial residue classes. Each class occupies just one of five offsets in u. At time 4 spectrally interpolate each class to common points before applying the geometric test. Compare a naive calculation ignoring offsets. Check h=1,1/2,1/4,1/8,1/16 with two time steps. Use random profiles with nonzero mean and no imposed geometry. Compare the one-form and potential weights in candidate spacetime dimensions 3,4,5. These selected histories test finite-time convergence in one direction with nontrivial shifts along all three axes.

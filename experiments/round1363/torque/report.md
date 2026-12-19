@@ -1,0 +1,3 @@
+# Local torque increases late
+
+Under section 3's discrete rotation, the linear force cannot change total charge. At radius 10 radial transport contributes even to a symmetric theory. Comparing 13500–15000 with 6000–7500, unforced internal RMS torque rose 4.29–4.32 times, exceeding the predicted twofold increase on all three grids. The second component grew 5.30–5.34 times and radial torque about 1.055 times. All .006 histories also exceeded twofold internal growth. Maximum relative RMS derivative discrepancy was 5.47×10⁻⁶. RMS discards sign, so R1403 integrates the source and core flux separately. R1365 tests whether the second component tracks twice the first frequency.

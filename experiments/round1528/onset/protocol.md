@@ -1,0 +1,7 @@
+# When does the launch prediction fail?
+
+Sections 3, 6 and 7. R1527 found seed 3204's error remained above 1.48 relative RMS even after omitting any additional direction. If higher-order phase drift accumulates during evolution, the discrepancy should be small early. The differential age can conceal an error shared by both clock readings.
+
+Recompute the two signed odd age changes separately on R1466. For each time sample fit the R1525 model on the other seven directions. Verify the full late difference against R1524 and the same aggregate error against R1525. Split 0–30000 into twelve 2500-unit blocks, assigning samples on internal boundaries to the following block. Measure RMS prediction error in each clock, in their mean and in their difference. Compare absolute and relative differential errors and errors relative to the sum of norms of the two forecast contributions. Record the first block with relative differential error exceeding .25 and the first with absolute RMS error over .0001.
+
+Predict seed 3204 relative differential error below .25 in the first block and a larger absolute error in the last than the first by at least tenfold. Predict the central carrier has larger late error than the ordinary one for at least six directions per grid. Report the time-dependent correlation between carrier errors. These blocks are diagnostic and have no independent statistical interpretation.

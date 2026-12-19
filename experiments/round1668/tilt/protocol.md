@@ -1,0 +1,7 @@
+# Can a tilt prevent handedness reversal?
+
+Section 7. R1667 fit the effective equation dS/dt=(χX,0,δ) cross S. It conserves H/δ=Z+χX²/(2δ). At a reversal X=0 so |H/δ|≤1 is necessary. Freeze χ/(2δ)=−.99 at the core and −.96 at the sensor from the first R1649 .01 fits. For a near-circular orbit the model is close to the boundary between crossing and retaining handedness. This is an empirical effective law whose invariance must be tested on the actual wave.
+
+Let a=√((1+z)/2) and b=√((1−z)/2). Prepare the first rhythm with patterns a r0+b i0 and −a r0+b i0 for position and velocity. At the internal frequency f0 the launch Stokes coordinates are X=√(1−z²), Y=0 and Z=z. The physical readout frequency m0 differs from f0, so also measure the coordinates directly. Use z=0, −.12, +.12, −.30, +.30. All arms start with the same two pattern norms, same second rhythm and same .01 hidden perturbation as R1649. At zero tilt the first rhythm starts a quarter of a right angle ahead of R1649. The changed relative phase can affect nonlinear energy. Check initial charge, separate pattern norms, total energy spread and all original gates.
+
+Predict no negative trailing 48-unit signed power before 19196 at −.30, but at least one crossing at +.30 at both sites for six coarse directions. Report the smaller tilts and zero separately, including observed H variation and any false prediction despite initial exclusion. Also score scalar readability independently of the reversal test. Keep all three meshes separate.

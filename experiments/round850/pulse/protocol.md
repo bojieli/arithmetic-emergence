@@ -1,0 +1,3 @@
+# Does the clock still respond after the incident field has gone?
+
+Subtract a fast quintic step centered at 420 from R848 fast at 300. The empty signal returns to zero at 450. Compare to the isolated R791 records for 540–720, secondary 600–720. A purely instantaneous common response predicts zero differential rate. Require peak absolute empty signal under 1 ppm for the primary window. Flag a surviving response if magnitude exceeds 5 ppm and the R28, R36 and R42 differences agree within 1 ppm. Also check the paired history agrees with R848 fast prior to the return front, allowing for the receiver extent, at 0–240. Any residual can include a lasting change in the receiver state and its own field, and must be compared with a first-order waveform prediction.

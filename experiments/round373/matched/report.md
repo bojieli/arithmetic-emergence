@@ -1,0 +1,11 @@
+# Equal measured speed, unequal phase rates
+
+At standard amplitude the two different carrier branches agreed to .000310 in the ratio at speed .22 and .000027 at .31. The half-step counterparts were .000353 and .000097. The initial gradients were chosen using position histories alone. The speeds refer to linear fits over the late interval. No packet was contracted or assigned a target ticking rate. Four gradient attempts per moving setting were sufficient to reach the .00002 speed tolerance.
+
+The predeclared agreement threshold of .001 failed across preparations. At standard time step the six ratios spanned .002780 at .22 and .003941 at .31. Restricting to the four and three remaining compact moving packets still left spreads .002646 and .003346. Individual fractional rate errors nevertheless stayed under 1%. A narrow agreement claim therefore depends on which initialization is admitted. The weaker launches all failed the compactness test. The stronger second-harmonic mover at .31 also missed retention with .79895. The strongest first-harmonic movers contracted to .80 and .76 of their original RMS radii, so compactness does not establish internal stationarity.
+
+## Do different speed histories explain this?
+
+A follow-up uses a local quadratic smoothing of the trajectory (31 samples), sums sqrt(1−ΔW²) from launch, evaluates the rest phase by cubic interpolation at that elapsed time and fits the late slope relative to the ordinary rest slope. Subtract this predicted ratio from the observed ratio. For the stronger first harmonic, the positive residuals rose from .002602 to .002956 and from .003429 to .004014. Smoothing windows of 15 and 61 leave the conclusion unchanged, as do centers based on energy and inner signal. This controls kinematic drift, without assuming identical microscopic states during the moving and resting launches. The residuals could still reflect breathing, incomplete relaxation or lattice dynamics. See ../strong for a further check.
+
+Replay with bash check.sh and bash history.sh on cloudml. History columns give setting, compactness flag, residual using constant late speed, history residual using the primary position, its range across windows, and history residuals using inner and energy positions. The secant trials are a numerical search for speed. They are not independent replications.

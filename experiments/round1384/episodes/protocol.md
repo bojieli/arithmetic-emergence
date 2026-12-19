@@ -1,0 +1,5 @@
+# Which excursion sets the 25-site charge maximum?
+
+Section 3 and R1345. Keep the pure Gaussian and all four R1345 discretizations to 15000. Measure the largest absolute accumulated charge change in successive 100-unit intervals. Clear only the maximum at each boundary. Keep the signed integral from launch. On each grid use two groups (.99,.995,.9975,1) and (1,1.0025,1.005,1.01) times A. Verify the repeated baseline interval series and the reconstructed running series at .99, 1 and 1.01 against R1345 to relative error below 10⁻⁸.
+
+Define E through 4800 and L thereafter, using interval maxima. A single weak coefficient would make L/E independent of amplitude. Predict L/E > 1.05 at one or more new interior points on both fine-step meshes, and L/E < 1 at both outer points. Report maxima, interval ends and L/E. Flag any change of winning episode or over 10% change in ratio on refining either step. A switch only identifies a change in the largest excursion. This cannot determine a resonance width or establish a mechanism.

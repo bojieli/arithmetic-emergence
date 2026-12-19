@@ -1,0 +1,7 @@
+# Is the first charge crossing an oscillation or a sustained offset?
+
+Sections 3 and 6. The article tracks a maximum, so a brief excursion counts. R1361 found threshold crossing near 9440 on the unforced controls. By 15000 the signed fractional change is negative. The derivative can contain large rapidly oscillating terms whose integral is almost zero. Do not infer a permanent loss from a running peak.
+
+On R1357 and R1370 use probes zero and .006. Check hashes and reproduce the raw peak to 10⁻⁹. For each half-unit sample form the signed fractional change relative to launch. Record the first crossing, the longest continuous run of samples at or beyond .001 in magnitude with one sign, and the signed mean of the final 1200 units. On every full trailing interval of 120 and 600 compute the signed mean by trapezoid, recording the first endpoint reaching .001 in magnitude and the largest magnitude. Evaluate the mean of the absolute value on the final 1200 as a cancellation diagnostic. Report the fraction of that window above threshold. Replicates of the unforced R1357 trajectory count once per mesh.
+
+Predict every R1357 unforced grid reaches .001 in the 600-unit mean before 15000, with a later first endpoint than the raw crossing. Predict a negative final 1200 mean below −.001 for at least six of eight .006 seeds on each mesh. Compare R1370 as the central amplitude is reduced. These are diagnostics with a fixed launch reference. Keep all original peak decisions.

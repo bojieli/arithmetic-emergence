@@ -1,0 +1,25 @@
+# How many spatial directions can timing measurements resolve?
+
+At 0.1% timing noise, a noise-calibrated estimator recovered two, three and four dimensions on all 50 full-width arrays of each type. When the last direction was only 2% as wide as the others, it missed that direction in every trial. A fourth coordinate invisible to the signal gave exactly the same observations as three-dimensional space. Good predictions of detector timings establish the dimension of the accessible geometry only within the tested spatial and noise models.
+
+## Observables and assumptions
+
+The earlier radar calculation supplied three dimensions. Here the estimator searches one through six. We still assume a homogeneous Euclidean metric, identified detectors, calibrated timing noise and isotropic continuum group speed $v=\sqrt{1-1/4^2}$ for a unit-mass rotor signal at angular frequency 4. Synthetic round-trip durations are $T=2d(1+\sigma Z)/v$ with an independent standard Gaussian Z per link. This isolates geometric inference after dispersion calibration. A single unknown common speed would multiply all lengths by the same factor, leaving the inferred dimension unchanged. We do not model turnaround delay, reflections, finite-size packets, lattice anisotropy, or detector motion.
+
+Each array contains 34 sites. Generate four independent coordinates uniformly on [−1,1], then scale each coordinate by its designated width, allowing zero widths. Ten labeled anchors have unknown positions. Fit their 45 mutual timings and the 240 links from all remaining detectors to anchors. Use a separate set of 12 detectors to choose dimension via their 66 mutual timings. The last 12 detectors supply 66 test links, whose mutual distances never enter fitting or selection. Links across these two sets are unused. All detectors participate in links to the anchors.
+
+## Recovering the rank
+
+Write $D_{ij}=(vT_{ij}/2)^2$. Subtract the row and column means over anchors from each entry, add back the anchor grand mean, then multiply by −1/2. For true Euclidean distances, expanding the squared norm gives the inner product of each point with each anchor in a frame centered at the anchor mean. The resulting anchor block B is a Gram matrix. For an eigenvalue λ and unit eigenvector u of B, the coordinate vector of all sites in this direction is the full rectangular inner-product matrix times $u/\sqrt{\lambda}$.
+
+Use a Jacobi eigensolver. Drop nonpositive eigenvalues and any below $10^{-12}$ of the largest. Retain at most six. A pilot on seeds 153617–153666 revealed frequent overfitting when minimizing validation error without a noise threshold. We then required eigenvalues to exceed $\sigma\|D_{\rm anchors}\|_F$, retaining at least the largest. This is a heuristic noise scale. At leading order, each squared distance fluctuates by roughly twice its value times σ, and conversion to inner products includes a factor one half. The threshold is not a probability guarantee. Among the eligible ranks choose the one minimizing the validation residual norm divided by the norm of the validation distances. Report the analogous error against exact distances on the test links, averaged over 50 new arrays. This metric weights longer links more heavily than the average of individual relative errors.
+
+## Fresh validation
+
+The recorded seeds are 729314 through 729363. We reuse the same draws for paired comparisons across shapes and noise levels. The 1,600 runs cover eight configurations and four noise levels. All noiseless observable ranks were recovered with test error below $10^{-9}$.
+
+At σ = 0.001 the full three-dimensional arrays gave 0.179% mean held-out error. On full four-dimensional arrays the error was 0.235%, against 20.53% using only the three largest eigenvectors. Unscreened validation recovered the correct full-width ranks in 45, 42 and 40 of 50 cases for ranks two, three and four. The noise threshold improves these full-width results but can suppress a real direction. For a fourth axis at 10% width, the screened estimator identified four dimensions 17 times, compared with 40 without the threshold. At 2% width, all screened predictions chose three. Reducing σ from 0.001 to 0.00001 recovered that thin fourth direction in 47 cases. These rates are specific to this protocol.
+
+A stronger ambiguity survives even perfect timing. In the invisible-coordinate control, the signal sees only the first three coordinates of a four-dimensional array. The data and estimated ranks agree exactly with the three-dimensional comparison. At 0.1% noise the predicted distances differ by 0.179% against signal distances yet 20.85% against full geometric distances. A physically distinct probe would be needed to infer the last coordinate. The code asserts equality of the measured-model summaries under the matched noise draws.
+
+Run python3 run.py with the standard library. The saved results include thresholds through the eligible rank, raw validation choices, test curves, selection counts and paired controls.

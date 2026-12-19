@@ -1,0 +1,3 @@
+# A quotient experiment and its limitation
+
+The small pair of unit-link graphs has 2,500 states each and 5,000 versus zero closed walks of length five. The two graphs act identically on fields of period five in x. The small graph with five-periodic W contains odd cycles and cannot by itself support the alternating background. It can be used for the recurrence of deviations, whose coefficients have already removed the sign. The stronger R205 test uses two even graphs so the entire background can be prepared. Its report gives the proof and the corrected first-step calculation. The original simplified prediction here missed the short W wrap and the scalar restoring term. See summary.txt.

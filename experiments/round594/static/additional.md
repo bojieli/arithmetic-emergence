@@ -1,0 +1,7 @@
+Check the R482 orientation Hessian via the same R482 Schur projection at finite binding for native and altered equilibria. Continue the fixed action calculation to .412 and .414 using R486 N4 profiles. Expected weak mixed shift is negative, decreasing rapidly at small binding, because the modified interaction contributes at quartic order.
+
+After the odd Schur minimum changed sign on the altered mixed branch at fixed Q, check its persistence on a finer radial grid and at N=3,5. Continue in ω toward .390 and bracket the new crossing. Solve the full projected odd determinant with kinetic correction at imaginary γ on the stable side. Hold outgoing ghost values fixed at γ=0, as in R482. The small dissipative part is unresolved in this treatment.
+
+Weak scaling test. R482 normalization gives ΔE_local = Δλ∫u⁴. At small binding u scales as Q² and r as Q⁻¹, giving Δω/ω ≃ 5 Δλ∫u⁴/(m²∫u²). Test .412 and .414 mixed shifts already seen, then predict .415 and .4153. For pure the leading quartic effect cancels, so expect cubically small response in binding, and a smaller absolute magnitude. Use R466 seeds for pure and continuation via Coulomb scaling to weak endpoints. No restriction to positive or negative sign for the pure controls.
+
+The smallest pure shifts change sign near .415. Tighten static stationarity from 1e−9 to 1e−12 and action constraint to 1e−10. Also re-solve native states at the same tolerance before comparison.

@@ -1,0 +1,3 @@
+# Does transverse resolution explain the site B anomaly?
+
+R990 repeat P rest and both signs at h=.04 dt=.02, transverse spacing halved to 1. Same 65000 word location. Volume samples every other row for the same physical detector spacing. R36 480–680 primary. Compare projected and overlap odd residuals with lab ratio and both even residuals, rest drift and speed. Declare transverse sensitivity if either odd residual changes by over 2 ppm. Report both signs and aperture sensitivity. R1026 showed that this spacing mattered in a different, stationary early-time signal. Directional residuals at site B were +9.776 ppm projected and +11.346 ppm overlap.

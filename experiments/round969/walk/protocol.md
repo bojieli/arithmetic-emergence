@@ -1,0 +1,7 @@
+# Does a finite clock respond to a neutral impulse in the arithmetic medium?
+
+Use the aperiodic R962 walk with all counters initially zero for the axial bonds. Bond at z=0 uses emitted vertex 35000. All three experiments for each profile use the same static word. Apply the leading cell correction to both displacement and initial velocity by centered differences. The primitive bond law supplies the axial speed through the walk. Cylindrical radial gradients still use c² explicitly, so this is a mixed geometry. The clock launch, corrector and plane wave use the predicted c. This tests whether motion and slowing survive finite spacing along a nonuniform axis. It does not derive the clock preparation.
+
+R945 opposing neutral steps at ε=±.008 and rest. Use R36 over 480–680, with R28 and R42 checks. Subtract the matched rest trajectory before estimating the velocity. Project odd velocity by half-difference and even clock shift by half-sum. For each species require odd speed within 2% of .008 and even rate shift within 2 ppm of the mean square-root shift at the two measured relative speeds. Test odd clock drift below 2 ppm separately and report each sign with rest motion. Require spread of odd speeds below 1% of .008 across species. A successful signed mean can hide directional failures. A failure at h=.04 does not disprove the h→0 statement.
+
+The simulation uses h=.04, dt=.02, dr=2 and 720 time units. Half-box exceeds 1.45 times duration plus 178. The pilot checks only execution. Actual data analysis requires matched 720 histories.

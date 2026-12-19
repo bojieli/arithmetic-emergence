@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><title>Five local speeds, one long-wave limit</title><desc>Independent walks in the plane give a shared effective speed around 0.8474. A correlated construction keeps a 4.70% directional speed gap.</desc><rect width="1600" height="900" fill="#fcfaf5"/>
+<text x="80" y="102" text-anchor="start" font-weight="400" letter-spacing="0" fill="#122f42" font-family="Georgia, serif" font-size="72">Five local speeds, one long-wave limit</text>
+<path d="M80,145 L1520,145" fill="none" stroke="#122f42" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="85" y="228" text-anchor="start" font-weight="700" letter-spacing="3" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="34">LOCAL SPEEDS</text>
+<text x="903" y="228" text-anchor="start" font-weight="700" letter-spacing="3" fill="#087f76" font-family="Avenir Next, sans-serif" font-size="34">INDEPENDENT WALKS</text>
+<path d="M800,200 L800,685" fill="none" stroke="#c5d0cd" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="197" y="320" text-anchor="end" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="46">0.45</text>
+<path d="M250,304 L358.5,304.0" fill="none" stroke="#ba4c2c" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="389.5,304 356.5,324.46 356.5,283.54" fill="#ba4c2c"/>
+<circle cx="250" cy="304" r="11" fill="#ba4c2c" stroke="none" stroke-width="0"/>
+<path d="M923,304 L1154.694,304.0" fill="none" stroke="#087f76" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1185.694,304 1152.694,324.46 1152.694,283.54" fill="#087f76"/>
+<circle cx="923" cy="304" r="11" fill="#087f76" stroke="none" stroke-width="0"/>
+<text x="197" y="407" text-anchor="end" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="46">0.65</text>
+<path d="M250,391 L420.5,391.0" fill="none" stroke="#ba4c2c" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="451.5,391 418.5,411.46 418.5,370.54" fill="#ba4c2c"/>
+<circle cx="250" cy="391" r="11" fill="#ba4c2c" stroke="none" stroke-width="0"/>
+<path d="M923,391 L1154.694,391.0" fill="none" stroke="#087f76" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1185.694,391 1152.694,411.46 1152.694,370.54" fill="#087f76"/>
+<circle cx="923" cy="391" r="11" fill="#087f76" stroke="none" stroke-width="0"/>
+<text x="197" y="494" text-anchor="end" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="46">0.90</text>
+<path d="M250,478 L498.0,478.0" fill="none" stroke="#ba4c2c" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="529.0,478 496.0,498.46 496.0,457.54" fill="#ba4c2c"/>
+<circle cx="250" cy="478" r="11" fill="#ba4c2c" stroke="none" stroke-width="0"/>
+<path d="M923,478 L1154.694,478.0" fill="none" stroke="#087f76" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1185.694,478 1152.694,498.46 1152.694,457.54" fill="#087f76"/>
+<circle cx="923" cy="478" r="11" fill="#087f76" stroke="none" stroke-width="0"/>
+<text x="197" y="581" text-anchor="end" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="46">1.10</text>
+<path d="M250,565 L560.0,565.0" fill="none" stroke="#ba4c2c" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="591.0,565 558.0,585.46 558.0,544.54" fill="#ba4c2c"/>
+<circle cx="250" cy="565" r="11" fill="#ba4c2c" stroke="none" stroke-width="0"/>
+<path d="M923,565 L1154.694,565.0" fill="none" stroke="#087f76" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1185.694,565 1152.694,585.46 1152.694,544.54" fill="#087f76"/>
+<circle cx="923" cy="565" r="11" fill="#087f76" stroke="none" stroke-width="0"/>
+<text x="197" y="668" text-anchor="end" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="46">1.45</text>
+<path d="M250,652 L668.5,652.0" fill="none" stroke="#ba4c2c" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="699.5,652 666.5,672.46 666.5,631.54" fill="#ba4c2c"/>
+<circle cx="250" cy="652" r="11" fill="#ba4c2c" stroke="none" stroke-width="0"/>
+<path d="M923,652 L1154.694,652.0" fill="none" stroke="#087f76" stroke-width="12" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1185.694,652 1152.694,672.46 1152.694,631.54" fill="#087f76"/>
+<circle cx="923" cy="652" r="11" fill="#087f76" stroke="none" stroke-width="0"/>
+<path d="M1215,285 L1215,674" fill="none" stroke="#087f76" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="1250" y="477" text-anchor="start" font-weight="700" letter-spacing="0" fill="#087f76" font-family="Avenir Next, sans-serif" font-size="54">≈ 0.8474</text>
+<text x="1250" y="533" text-anchor="start" font-weight="400" letter-spacing="0" fill="#122f42" font-family="Avenir Next, sans-serif" font-size="42">all modes</text>
+<path d="M80,736 L1520,736" fill="none" stroke="#c5d0cd" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="80" y="825" text-anchor="start" font-weight="400" letter-spacing="0" fill="#122f42" font-family="Avenir Next, sans-serif" font-size="46">One correlated pattern leaves a</text>
+<text x="755" y="825" text-anchor="start" font-weight="700" letter-spacing="0" fill="#ba4c2c" font-family="Avenir Next, sans-serif" font-size="48">4.70%</text>
+<text x="922" y="825" text-anchor="start" font-weight="400" letter-spacing="0" fill="#122f42" font-family="Avenir Next, sans-serif" font-size="46">directional speed gap.</text>
+</svg>

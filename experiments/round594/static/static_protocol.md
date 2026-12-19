@@ -1,0 +1,3 @@
+# R592 equilibrium transfer check
+
+Use the actual R486 harmonic balance and R494 source profiles. Change M only for harmonic indices divisible by five, replacing nearest-neighbor horizontal steps with doubles. Predict the R592 shift using new equilibria at fixed Q with an unchanged charged orientation initially and free orientation within inversion symmetry. Compare before reading any altered R592 trajectories. The orientation may move to another branch, in which case direct radial rest evolution is needed. Also test the weak quartic interaction change via the neutral-channel inverse on projected fundamental intensity and the leading weak amplitude coefficient. 

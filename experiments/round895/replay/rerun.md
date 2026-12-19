@@ -1,0 +1,1 @@
+After scoring R791's text streams I found R840's exact rerun with fixed-site data. Verify each moving R36 phase against R791 at 1e−8, then repeat unchanged on the raw fixed channels. Include weaker source strengths as secondary with their own R36 references.

@@ -1,0 +1,3 @@
+# Exploratory period check
+
+The 10k medians in the degree-three extension began alternating after t=40k. After looking through approximately t=112k, use a constant, linear trend and a single sinusoid fitted on 40–100k to the squared R100 tangent amplitude relative to launch. Search 1–600 cycles per million in unit increments, then refine the winning frequency by scalar minimization within one grid spacing. Compare 100–150k residual RMS to the fixed 40–100k mean. This is a retrospective diagnostic. The split does not make this a blind test. Report separate period fits on each interval. There is no identification of the oscillation as a specific normal mode.

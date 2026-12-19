@@ -1,0 +1,3 @@
+# Additional exact microscopic spectral control
+
+The original frozen rotations mix labels of equal harmonic coefficients, which do not necessarily have the same two microscopic rows. Before inspecting any rotated readout scores, add one control per ID with seed 1096 and random rotations restricted to labels with identical ordered pairs of bond stiffnesses. Use all calibration and test launches in the validated reduced solver and the same six refinements. Check T112 and full linear conjugacy by both microscopic commutators. This is a stricter match of the linear operators. The simulated gate still uses homogenized propagation.

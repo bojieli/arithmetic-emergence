@@ -1,0 +1,3 @@
+# Do the inferred rhythms give the same obstruction?
+
+Section 7. Replay the R1349 detector without changing its calibrations, training noise or gating. Select half-duration 576, control and both .02 signs. Compare the actual calibrated age increments in each paired window, allowing any additional positive gains shared between arms at that start. Validate against saved detector age errors and endpoints. Exclude unreadable or unidentified pairs and report coverage against all 24 batches at each noise level. Predict both signs against control exceed 500 ppm at 32 and 120 for every low-noise pair somewhere during the full record. Predict neither reaches 500 after 2600 at low noise. Compare the clean witness start without reselecting the peak. High noise is secondary.

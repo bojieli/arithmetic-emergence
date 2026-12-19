@@ -1,0 +1,1 @@
+W R1062 and R1066 rates and ages with dt=.01, h=.04 dr=2, one matched rest to 980. Test whether absolute changes of corrected relative errors are below .1 percentage point at R36, retaining opposite pass/fail on the 1% criterion. Check role of the velocity estimate and the timing change across 450. Original W outcomes known.

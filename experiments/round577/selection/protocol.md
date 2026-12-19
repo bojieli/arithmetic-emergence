@@ -1,0 +1,3 @@
+# R577 spectral selection
+
+Test whether equivalence of linearized spectra about arithmetic vacua requires equal speeds in the homogeneous continuum limit, allowing noncommuting sign transformations. Work with the actual H5 × Z5 graph M=L/8 and real fixed principal coefficient B, scalar time kinetic term. Compare uniform to one flipped sign, and test sign suites with insufficient resolution. Use bottom eigenvalue derivatives, two finite nonzero momenta, trace perturbations and direct spectrum checks. Try to build stable controls defeating partial information. Include near-equality sensitivity and check a field-dependent alternative. CPU only.

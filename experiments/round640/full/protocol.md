@@ -1,0 +1,2 @@
+# Release all 625 internal fields
+R629 assumed independence of W. Add an independent perturbation with zero W mean to the same R629 launches. Compare to R629 at dt=.05 and h1, monitor nonuniform W mode norm inside R60, 100-fold growth and E100 loss. Compare a no-added-W mixed launch to R629 early before divergence. Nonzero W cannot change the leading W mean through linearized dynamics. This probes possible transverse instability, still restricted to radial spatial solutions.

@@ -1,0 +1,7 @@
+# Can the two samples cancel first-order resonance without removing local curvature?
+
+R88/​​hierarchy lets us project the two carrier magnitudes independently. For order one the contributions of the A and B force curvatures to resonant coupling are collinear. Multiplying the second derivative only at the smaller magnitude by −.9932388495541742 cancels the leading first-order coupling. Keep the same carrier orbit, force slopes, cubic and higher Taylor coefficients. Use the same smooth taper as R86. This correction is engineered and does not preserve the exact logarithmic extension identity.
+
+At the original resonance phase Θ/2 test ±3, ±10, ±30 and ±100 ppm detunings for eight predicted growth times of the unmodified law. Compare the original force, cancellation halfway between the original curvature and prescribed ratio, and the prescribed ratio. For ≤30 ppm expect observed log singular gains near 8, 4, 0 respectively within .25. This would test the local resonance calculation. It does not guarantee stability elsewhere.
+
+In the R84/shellseed cases at both sizes and all three gains, predict peak mean <.001 and worst gradient error under 1% in all windows, if first-order cancellation also reduces the long-wavelength drift. Preserve all R86 measurement windows. Record any departure from the full-strength Taylor neighborhoods. This second check is an extrapolation from a particular mode.

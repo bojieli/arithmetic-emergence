@@ -1,0 +1,5 @@
+# Is the error on spatial refinement slow or oscillatory?
+
+Sections 6 and 7. R1431's one-unit table transferred across time steps yet left a gap up to .184 at half spacing. At the final observer sample the difference was only about .01. A constant slope error alone cannot generate a larger earlier peak. For all low-noise .006 archives at 29400, reconstruct R1431 and check both gap and rate peaks. Separate the signed gap into a centered trapezoid mean over 120 units and the remainder where the interval fits. Report the largest magnitude of each and the full signed error at the original peak. On the final 14400 units detrend linearly and Hann transform the signed gap. Locate the dominant angular frequency and fraction of power below .05 and above .3. Verify Parseval.
+
+Predict at half spacing the remainder peak exceeds the smoothed peak for both locations in at least six of seven transfer records. Report the seed 145 controls separately. Smoothing is a diagnostic and cannot change the original decisions.

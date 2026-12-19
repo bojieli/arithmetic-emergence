@@ -1,0 +1,11 @@
+# Check localized scattering with retarded spheres
+
+The continuum coefficients in R196 predict a negative fitted delay on the center line. This check asks whether independently propagating the neutral output by a retarded integral reproduces the result and whether it requires any source outside the causal cone. Use the same source and induced matter equations. Change only the final scalar propagation algorithm. Compare point receivers at b=0, W=20, avoiding comparisons between a disk average and a point.
+
+For zero initial displacement and velocity, the solution of ∂_t²u−c²Δu=F in three dimensions is
+
+    u(t,x) = ∫₀ᵗ (t−s) ⟨F(s,x+c(t−s) n)⟩_{unit sphere} ds.
+
+At an axial receiver the spherical mean is the mean over μ=cos θ in [−1,1]. Use midpoint quadrature in μ, trapezoidal time integration and bilinear interpolation of the density and feedback accelerations on each cylindrical grid. Compare the unmodified direct staggered solver with 64, 128 and 256 μ samples at mesh spacings .4, .2 and .1. The output uses e-independent continuum time. Compare the R196 amplitude-orthogonal delay and the L² waveform over the nominal ±5 window. Require the finest point delay and traces of Z, J, Z+J and Z+(2/3)J to agree to within 5% of the larger absolute component scale and the 128→256 angular difference below 1%.
+
+The neutral perturbation starts at t=0 relative to launch, supported at −29<W<−11. The induced charged response has the same characteristic speed c. Every continuum perturbative source therefore vanishes where |W+20|>9+ct. A receiver at W=20 has no influence before t*=31/c. Use this condition at the actual quadrature point to form a second integral that discards numerical leakage outside the source cone. The fast nominal front is independent of any fitted peak displacement. Record maximum residuals before t*, and first signals at two thresholds relative to the maximum scattered correction. The unmasked discretized wave can have small precursors because its finite stencil propagates farther than the continuum characteristic. Require the masked integral to vanish before t*, and masked and unmasked shifts to agree within 1% of the component scale. Preserve failures and check whether refinements reduce precursor sizes.

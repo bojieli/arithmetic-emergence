@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 898" width="1400" height="898">
+<rect width="1400" height="898" fill="#faf9f5"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="52" y="67" font-size="41" fill="#132c43" font-weight="700" text-anchor="start">Two waves can lose the same amount for different reasons</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="54" y="112" font-size="24" fill="#132c43" font-weight="400" text-anchor="start">First-harmonic action in the moving core, measured as a percentage of the initial action across the whole box.</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="54" y="154" font-size="21" fill="#617588" font-weight="400" text-anchor="start">14,464 ticks   •   500 × 500 × 1,000 spatial sites   •   Varying the launch amplitude only</text>
+<rect x="173" y="192" width="25" height="25" fill="#0e7167"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="211" y="214" font-size="23" fill="#132c43" font-weight="600" text-anchor="start">Remaining in the core</text>
+<rect x="535" y="192" width="25" height="25" fill="#536d88"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="573" y="214" font-size="23" fill="#132c43" font-weight="600" text-anchor="start">Net outward transport</text>
+<rect x="982" y="192" width="25" height="25" fill="#c04426"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="1020" y="214" font-size="23" fill="#132c43" font-weight="600" text-anchor="start">Net nonlinear loss</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="145" y="265" font-size="19" fill="#617588" font-weight="500" text-anchor="end">Amplitude</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="145" y="311" font-size="25" fill="#132c43" font-weight="600" text-anchor="end">50</text>
+<rect x="172" y="277" width="155.7603891490159" height="51" fill="#0e7167"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="249.88019457450795" y="311" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">13.8%</text>
+<rect x="327.7603891490159" y="277" width="934.6306790616545" height="51" fill="#536d88"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="795.0757286798432" y="311" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">83.1%</text>
+<rect x="1262.3910682106705" y="277" width="8.858803779259334" height="51" fill="#c04426"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="1281" y="311" font-size="22" fill="#c04426" font-weight="600" text-anchor="start">0.8%</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="145" y="385" font-size="25" fill="#132c43" font-weight="600" text-anchor="end">60</text>
+<rect x="172" y="351" width="785.1080131593229" height="51" fill="#0e7167"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="564.5540065796615" y="385" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">69.8%</text>
+<rect x="957.1080131593229" y="351" width="287.7226093685552" height="51" fill="#536d88"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="1100.9693178436005" y="385" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">25.6%</text>
+<rect x="1244.8306225278782" y="351" width="26.419249462051685" height="51" fill="#c04426"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="1281" y="385" font-size="22" fill="#c04426" font-weight="600" text-anchor="start">2.3%</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="145" y="459" font-size="25" fill="#132c43" font-weight="600" text-anchor="end">70</text>
+<rect x="172" y="425" width="446.8829723951657" height="51" fill="#0e7167"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="395.4414861975829" y="459" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">39.7%</text>
+<rect x="618.8829723951658" y="425" width="251.60147534793666" height="51" fill="#536d88"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="744.6837100691341" y="459" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">22.4%</text>
+<rect x="870.4844477431025" y="425" width="400.76542424682674" height="51" fill="#c04426"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="1070.8671598665157" y="459" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">35.6%</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="145" y="533" font-size="25" fill="#132c43" font-weight="600" text-anchor="end">80</text>
+<rect x="172" y="499" width="158.3639027047564" height="51" fill="#0e7167"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="251.1819513523782" y="533" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">14.1%</text>
+<rect x="330.3639027047564" y="499" width="351.83250432819824" height="51" fill="#536d88"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="506.28015486885556" y="533" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">31.3%</text>
+<rect x="682.1964070329547" y="499" width="589.0534649569738" height="51" fill="#c04426"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="976.7231395114416" y="533" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">52.4%</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="145" y="607" font-size="25" fill="#132c43" font-weight="600" text-anchor="end">100</text>
+<rect x="172" y="573" width="209.9396683284965" height="51" fill="#0e7167"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="276.96983416424825" y="607" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">18.7%</text>
+<rect x="381.9396683284965" y="573" width="229.2505351604564" height="51" fill="#536d88"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="496.5649359087247" y="607" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">20.4%</text>
+<rect x="611.1902034889529" y="573" width="660.059668500975" height="51" fill="#c04426"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="941.2200377394404" y="607" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">58.7%</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="172" y="666" font-size="21" fill="#617588" font-weight="400" text-anchor="start">Each bar sums to 97.7%. The remaining 2.3% was already outside the core at launch.</text>
+<rect x="52" y="697" width="1286" height="1" fill="#aabac4"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="52" y="745" font-size="28" fill="#132c43" font-weight="700" text-anchor="start">At amplitudes 50 and 80, about 14% of the initial action remains in the core.</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="52" y="792" font-size="23" fill="#617588" font-weight="400" text-anchor="start">Transport accounts for nearly the entire loss at 50. At 80 the nonlinear source accounts for most of it.</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="52" y="835" font-size="22" fill="#617588" font-weight="400" text-anchor="start">These are signed action balances for one counter harmonic. They cannot measure the total energy of a particle.</text>
+</svg>

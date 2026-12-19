@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 670" width="1220" height="670"><rect width="100%" height="100%" fill="#fbfbfa"/><g font-family="Arial, sans-serif" fill="#15283d">
+<text x="44" y="52" fill="#15283d" font-size="32" font-weight="bold" text-anchor="start">Finer spacing weakens the outward response in the blended law</text>
+<text x="44" y="95" fill="#15283d" font-size="22" font-weight="normal" text-anchor="start">Mean acceleration divided by the predicted inward acceleration of a point probe</text>
+<path d="M262.0 178 L262.0 576" stroke="#d9dce2" stroke-width="1"/>
+<text x="262.0" y="609" fill="#15283d" font-size="18" font-weight="normal" text-anchor="middle">-1.25</text>
+<path d="M345.0 178 L345.0 576" stroke="#d9dce2" stroke-width="1"/>
+<text x="345.0" y="609" fill="#15283d" font-size="18" font-weight="normal" text-anchor="middle">-1</text>
+<path d="M428.0 178 L428.0 576" stroke="#d9dce2" stroke-width="1"/>
+<text x="428.0" y="609" fill="#15283d" font-size="18" font-weight="normal" text-anchor="middle">-0.75</text>
+<path d="M511.0 178 L511.0 576" stroke="#d9dce2" stroke-width="1"/>
+<text x="511.0" y="609" fill="#15283d" font-size="18" font-weight="normal" text-anchor="middle">-0.5</text>
+<path d="M594.0 178 L594.0 576" stroke="#d9dce2" stroke-width="1"/>
+<text x="594.0" y="609" fill="#15283d" font-size="18" font-weight="normal" text-anchor="middle">-0.25</text>
+<path d="M677.0 178 L677.0 576" stroke="#354251" stroke-width="2"/>
+<text x="677.0" y="609" fill="#15283d" font-size="18" font-weight="normal" text-anchor="middle">0</text>
+<path d="M760.0 178 L760.0 576" stroke="#d9dce2" stroke-width="1"/>
+<text x="760.0" y="609" fill="#15283d" font-size="18" font-weight="normal" text-anchor="middle">0.25</text>
+<path d="M843.0 178 L843.0 576" stroke="#d9dce2" stroke-width="1"/>
+<text x="843.0" y="609" fill="#15283d" font-size="18" font-weight="normal" text-anchor="middle">0.5</text>
+<path d="M926.0 178 L926.0 576" stroke="#d9dce2" stroke-width="1"/>
+<text x="926.0" y="609" fill="#15283d" font-size="18" font-weight="normal" text-anchor="middle">0.75</text>
+<path d="M1009.0 178 L1009.0 576" stroke="#d9dce2" stroke-width="1"/>
+<text x="1009.0" y="609" fill="#15283d" font-size="18" font-weight="normal" text-anchor="middle">1</text>
+<text x="457" y="150" fill="#ae461b" font-size="21" font-weight="bold" text-anchor="middle">Outward</text>
+<text x="842" y="150" fill="#00695d" font-size="21" font-weight="bold" text-anchor="middle">Inward</text>
+<text x="44" y="200" fill="#15283d" font-size="20" font-weight="bold" text-anchor="start">Full interaction</text>
+<text x="124" y="238" fill="#15283d" font-size="20" font-weight="normal" text-anchor="start">ε = 1</text>
+<rect x="677" y="218" width="278.8313658703512" height="30" fill="#00695d"/>
+<path d="M978.1055409397259 213 L978.1055409397259 253" stroke="#15283d" stroke-width="3"/>
+<text x="949.8313658703512" y="209" fill="#15283d" font-size="18" font-weight="normal" text-anchor="end">+0.840</text>
+<rect x="299.9256783422616" y="218" width="377.0743216577384" height="30" fill="#ae461b"/>
+<path d="M270.0855285938191 213 L270.0855285938191 253" stroke="#15283d" stroke-width="3"/>
+<text x="305.9256783422616" y="209" fill="#15283d" font-size="18" font-weight="normal" text-anchor="start">-1.136</text>
+<text x="124" y="330" fill="#15283d" font-size="20" font-weight="normal" text-anchor="start">ε = ½</text>
+<rect x="677" y="310" width="260.1234807663468" height="30" fill="#00695d"/>
+<path d="M971.950533136333 305 L971.950533136333 345" stroke="#15283d" stroke-width="3"/>
+<text x="931.1234807663468" y="301" fill="#15283d" font-size="18" font-weight="normal" text-anchor="end">+0.784</text>
+<rect x="306.24283271441965" y="310" width="370.75716728558035" height="30" fill="#ae461b"/>
+<path d="M257.6835978059603 305 L257.6835978059603 345" stroke="#15283d" stroke-width="3"/>
+<text x="312.24283271441965" y="301" fill="#15283d" font-size="18" font-weight="normal" text-anchor="start">-1.117</text>
+<text x="44" y="413" fill="#15283d" font-size="20" font-weight="bold" text-anchor="start">One/four blend</text>
+<text x="124" y="451" fill="#15283d" font-size="20" font-weight="normal" text-anchor="start">ε = 1</text>
+<rect x="677" y="431" width="251.62318059291727" height="30" fill="#00695d"/>
+<path d="M960.20562799299 426 L960.20562799299 466" stroke="#15283d" stroke-width="3"/>
+<text x="922.6231805929173" y="422" fill="#15283d" font-size="18" font-weight="normal" text-anchor="end">+0.758</text>
+<rect x="630.2506915638066" y="431" width="46.74930843619336" height="30" fill="#ae461b"/>
+<path d="M624.4742015628802 426 L624.4742015628802 466" stroke="#15283d" stroke-width="3"/>
+<text x="636.2506915638066" y="422" fill="#15283d" font-size="18" font-weight="normal" text-anchor="start">-0.141</text>
+<text x="124" y="543" fill="#15283d" font-size="20" font-weight="normal" text-anchor="start">ε = ½</text>
+<rect x="677" y="523" width="231.5331207413858" height="30" fill="#00695d"/>
+<path d="M951.655134583392 518 L951.655134583392 558" stroke="#15283d" stroke-width="3"/>
+<text x="902.5331207413858" y="514" fill="#15283d" font-size="18" font-weight="normal" text-anchor="end">+0.697</text>
+<rect x="665.7304619446127" y="523" width="11.26953805538733" height="30" fill="#ae461b"/>
+<path d="M663.68719843739 518 L663.68719843739 558" stroke="#15283d" stroke-width="3"/>
+<text x="671.7304619446127" y="514" fill="#15283d" font-size="18" font-weight="normal" text-anchor="start">-0.034</text>
+<path d="M251 365 L1100 365" stroke="#d9dce2" stroke-width="1"/>
+<text x="610" y="650" fill="#15283d" font-size="18" font-weight="normal" text-anchor="middle">Orange indicates the upper band, green the lower band. Dark ticks mark the finite-packet predictions.</text>
+</g></svg>

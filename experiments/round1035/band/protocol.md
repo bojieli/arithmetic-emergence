@@ -1,0 +1,3 @@
+# Does broadening the computed response basis resolve cancellation errors?
+
+R1031 has large residuals for R1008, including an even late bias in P. Add four random zero-area trains to the four original synthetic inputs. Each train consists of 16 pairs of opposite sin⁶ bumps with widths 60–190 and separation 40–165. No actual exposures enter the model. Symmetric synthetic calibration only, same ridge and detectors. Compare with R1031 on all original scores and with the R1033 nonlinear adversary if available. Require halving both R1008 metrics relative to raw and retaining both broad successes in dense and irregular data. Outcomes of previous methods are known.

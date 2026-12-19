@@ -1,0 +1,7 @@
+# Separate arrival time from interaction of successive pulses
+
+Section 7. The same elapsed lapse need not guarantee the same internal state. The R1703 map trained with pulses at 12000 passed isolated arms on two directions, but the two-pulse prediction from a single frequency assumes that changing arrival time changes only phase. A direct test of linearity requires an isolated measurement of each later pulse on an undisturbed clock of the same age.
+
+Keep the R1676 control. Launch ±F at 13695 and ±F at 14260 individually using coefficient .02 and width 576 as in R1692. Require agreement through 13000 with control, and check hashes, control, physical gates, scalar readability and R1703 timing at minima 600 and 1200. No refitting.
+
+On 14900 through 19184 compare each pair's calibrated elapsed age relative to control with the sum of its isolated signed contributions. Define the sign-odd response as half the separation between the two orders. The linear prediction is the first odd response minus the later one. The even prediction adds both even responses. To handle cancellation normalize by the sum of the two isolated odd RMS magnitudes. Predict odd residual below .05 at both gaps and sites on six coarse directions. Report the relative residual against the actual pair, even part, both orders and uncalibrated phase. Test the independent prediction that all isolated arms pass the 600 criterion in six coarse directions.

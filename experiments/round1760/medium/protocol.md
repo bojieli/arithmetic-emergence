@@ -1,0 +1,7 @@
+# Can a clock persist when stiffness varies from bond to bond?
+
+Sections 4 and 11. Start from the same disturbed standing clock at scale 1.25 in five radial media, with no external pulse. Uniform stiffness B=.95/4 is the reference. Use five levels B/(1+.1(q−2)), q=0 through 4. Arms 1–3 cycle through the levels every five radial bonds with offsets zero, internal Z coordinate, or internal X coordinate. Each label sees harmonic mean B. Arm 4 fixes q=Z across space so its labels keep different coefficients. This periodic radial test isolates averaging. It does not reproduce the article's walk or establish a signal front.
+
+Use a symmetric flux on the original radial energy bonds, a domain sized to the fastest level, eight fresh seeds and h=.5,.25,.125 with dt=h/4. For gradient energy remove the best spatially common slope in the bond-weighted norm. Track charge as a diagnostic because the heterogeneous coefficients need not preserve it. Require total energy drift ≤1e-5, retention ≥.5 and both core and detector rhythms legible. Report raw phase disagreement separately. The smooth launch has no microscopic gradient correction.
+
+Predict at least six of eight seeds retain readable clocks in every periodic arm on the finest mesh. For each periodic arm predict normalized core trace RMS discrepancy from the uniform arm through 1200 decreases on each refinement and is below that of arm 4 at the finest grid for at least six seeds. Report the full 9600 duration separately. Neither template fitting nor late alignment is allowed.

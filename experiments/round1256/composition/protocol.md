@@ -1,0 +1,5 @@
+# R1256 prospective transfer across two modal ratios
+
+Repeat R1255 precisely for each of two fresh reduced equilibrium launches. Use R1249 exact.equilibrium with multipliers (4/3,2/3) or (2/3,4/3) of R1240 squared radial norms, ordered ordinary then central. Target ratios 2:1 and 1:2 at unchanged summed norm. Check via integration. These are reduced equilibrium initial data, not native equilibria. No change of delays or signal conventions. Launch original 25-component radial equations at h=1 then .5, dt=h/4 with L=0,360,720, both signs until 3072. Independent full rest calibration until 3104 for each profile and grid.
+
+Import R1255 criteria for rates (500 ppm), age (.05) and retention (.5) across both signs, grids and full records. Include late 1200–3072, sign odd/even and RMS attenuation to below .2 of both control delays for late odd ordinary age. Same positive primary and raw secondary. If phase condition fails, document first failure instead of inverting that record. Hypothesis is qualitative preference for 360 with uncertain success across both ratios.

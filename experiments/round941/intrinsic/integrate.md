@@ -1,0 +1,3 @@
+# R941 test without any reference readings at inference
+
+Interpret correction g as excess rate. Given only exposed 125 real channels in order, map phase through precomputed species→C table and estimate g by R939 or intrinsic coefficients. Emit cumulative trapezoidal integral of dC/(1+g) vs C. Verify prefix equality. Compare resulting raw and corrected rates to an independently held isolated clock only in evaluation. Score historical quiet windows and phase-only preselected windows C/(2π)∈[35,46],[39,46],[47,58],[58,69], omitting last two for short records. No exposure intervals or arrival in tracker. Verify synthetic dilation ±.0031655 via 7th-degree interpolation. Assess sensitivity to independent masks, calibration sparsity and correction during exposure.

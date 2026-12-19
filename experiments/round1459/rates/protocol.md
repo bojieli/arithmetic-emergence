@@ -1,0 +1,7 @@
+# Can a short calibration predict the later common shift?
+
+Section 7 asks whether the clocks retain a history of the disturbance. A persistent frequency change gives a phase shift linear in time, while bounded oscillations bias a single endpoint estimate. If the rate settles early, averaging over the calibration window should be sufficient.
+
+Use R1458 first-site shifts from R1415. From each width's own ±.003 pair predict both ±.006 common shifts through 4800 using the odd and even expansion. Fit a straight line through zero by least squares separately for each sign. Also use the local endpoint at 4800 and the R1458 reference endpoint divided by the squared width ratio. Forecast from just after 4800 through 30000 without recalibration. Include the full local weak-pair prediction as a diagnostic. Report the worst absolute common error over both signs, error of each individual shift using the same common correction, and largest common rate error over all sliding 1200 windows wholly in the forecast. The .05 scale is a diagnostic here and does not replace the original differential gate.
+
+Predict local least squares beats the reference endpoint on at least five of seven nonreference widths per mesh and keeps common error below .05 at both 1.375 and 1.5. Report local endpoint wins too. Check reference errors over the R1458 interval against its line column. No late data enter the three short calibrations. The coarse reference errors are already known.

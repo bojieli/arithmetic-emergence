@@ -1,0 +1,3 @@
+# Delayed loss following relaxation
+
+Measure the R778 zero-start radial W clock on exactly the common-sponge R657 solver, through 100 million time units. Use the original references for W at .05 and .025. Keep two independent dt values. R778 initially suggests more internal mode contamination after the outgoing pulse and near restoration of the original carrier, energy and width. Test the direction of the first 1% and 10% energy loss times relative to matched W. Use R657 median E100 over 30000–120000 then the first 20-point rolling mean crossing. Report differences at both steps even if signs disagree. No damping inside 400. This is a radial reduction, not a full 3D stability test. The 39.5M figure from a preliminary R778 mode is exploratory only.

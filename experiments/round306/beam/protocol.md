@@ -1,0 +1,3 @@
+# R306. Does a finer grid or smaller box change the beam verdict?
+
+Repeat the corrected R260 signed model and score unchanged. Use d2 and d3 at side 80, N=800 and 1200, each with on/off source and both signs. Compare d2 with earlier sides 110,120 and 130. The smaller side leaves only four units to the source support edge. Image effects are plausible and will be reported. Predict inward tilt and centroid in both cases with the source-off diagnostic below 1% of each. Expect weaker absolute angles at d3. Use no d3 continuum claim without an independent volume check. The same ±10 gate, sensitivity gates and diagnostic alternatives apply. Record memory guard and free host capacity.

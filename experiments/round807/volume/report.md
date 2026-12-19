@@ -1,0 +1,3 @@
+# Does volume tracking restore the fast XY response?
+
+All twelve axis records reproduce R801 and R802 exactly. With a tapered radius 55 and mean-subtracted displacement plus backward-velocity variance, the fast XY acceleration is 10.08% below the clock prediction. Across radii 40, 55 and 65, with or without the velocity term, the deficit spans 10.04–10.34%. At .30 the primary error is +.24%. Balanced gives −.23% and −1.09% at .30 and .50. The fast failure is robust across these volume detectors. Comparing with the 5.55% axial deficit shows substantial dependence on which part of the object is tracked. No uniquely conserved center is identified. [Design](protocol.md) and scores (`latest.log`).

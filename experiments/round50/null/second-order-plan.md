@@ -1,0 +1,3 @@
+# Follow-up to the many-source null test
+
+At low amplitude the balanced response appears proportional to the square of the launch amplitude. To check independently of subtracting close values, propagate the first and second variations of the background and the first mixed variation of each probe. Average the exact leading forces over the same three random placements on sides 40,80,160,240. Compare with the finite data. Also decompose the limiting response into the spatial mean restoring shift and correlation part. For one-sign launches compute the finite-time weak limit analytically from the unperturbed recurrence. Reuse the pre-analysis statistics. This extension concerns the derivative at zero amplitude at fixed finite time.

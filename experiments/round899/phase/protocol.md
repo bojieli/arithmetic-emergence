@@ -1,0 +1,3 @@
+# Transfer the phase dependence to full nonlinear source histories
+
+Keep the R791 receiver fixed. Shift the source counter by 1,2,3,4 modulo five for both mw and ww. Shift zero uses R791, already inspected. The R843 radial linear prediction has a known late bias for shift zero. Compare the difference of each shifted M−W slope from shift zero against the predicted differences in the first three windows. Require RMS error below 1 ppm across twelve contrasts and positive correlation above .8. Separately compare phase means to the scalar prediction, and report the full late window. Use R860 isolated references throughout. This tests phase-dependent variation without assuming the baseline is correct.

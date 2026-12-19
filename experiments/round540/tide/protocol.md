@@ -1,0 +1,7 @@
+# R540 · Blind transfer to BAB at separation 260
+
+Transfer R529 charged residual calculation unchanged, with D=260 and companion emission sampled out to r=400 to cover the A patch. B outer rotation reversed on each side, common j=0,1,2,3,4 corresponding to 0,1,2,−2,−1. Supply the full R488 B and the predeclared taper of B counter mode k1 at r100…160. Receiver A in ordinary orientation. CPU h=2 dt=.05, ℓ through 8, R80/88/96, t900…1100, matching uniform. Compute the neutral baseline at each shell and use its isolated slope for the charged correction. Compare observed complex W₂/W₀ at t400…1080 and r20,40,60 as in R529. Primary model uses cubic interpolation, r102 taper and 10-unit width. No D260 measurements consulted until predictions archived. Assess signed mean, shift SD and per-j RMS. A natural target given R529 errors is within .25 ppm on the mean and 10% relative complex shape RMS. Repeat at D300 without changes if measurements authorized.
+
+## Post hoc overlap radius
+
+After D260 full −.761±.287 versus forecast −.650±.264, vary the support of the projected incident fields to test sensitivity to the restricted interaction region. Keep ℓ=8, and the same independent B model. Extend the B projection grid near the axis and out to 480 to cover the receiver patch. Compare taper onset r102,140,180 width 10 with receiver support r198. Separate the interpolation cutoff effect from source and angular truncation. Primary archived scores remain unchanged.

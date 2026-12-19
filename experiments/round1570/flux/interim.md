@@ -1,0 +1,3 @@
+Seed 4001 at h=2/3 reproduced the R1569 control and passed all five shared and independent calibration tests. At equal initial energy and charge the outer RMS was .002964 against .000810 inside. Both final common and relative differences had opposite signs between regions. The larger integrated outward flux alone does not explain these signs. Section 7 motivates comparing the entire temporal shape with a signed gain and keeping late times separate.
+
+All six available matched h=2/3 cases showed the same ordering for total, centered, common and differential RMS. Median outer RMS was .002964 against .000864 inside. Section 7 motivates a quantitative prediction before observing the combined launch. R1628 seals the signed sums for each direction.

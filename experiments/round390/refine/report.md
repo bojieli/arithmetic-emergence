@@ -1,0 +1,5 @@
+# Spatial resolution and physical volume answer different questions
+
+At t=32 the nested, rotation and momentum defects at spacing one were .02827, .03532 and .04404. At half spacing they were .00310, .00405 and .00451. Halving the integration step changed each by less than .000009. The twelve-width and eighteen-width boxes at unit spacing agreed on these three defects within .00001. At t=64 the nested defect was .07976 at unit spacing and .00699 at half spacing. The energy and translation diagnostics are separate from these errors. The first spatial refinement improves all three in this test.
+
+The finer h=.25 runs are longer. At t=8 the nested defects across all three spacings are .003607, .0002169 and .00001371. This early trend is close to fourth order. The primary t=16,32 comparisons require corresponding time-step checks before estimating an order there. The coefficient G/h² changes. This tests a discretization limit on a particular two-coordinate sector. It does not establish a clock rate or a continuum limit for arbitrary initial data.

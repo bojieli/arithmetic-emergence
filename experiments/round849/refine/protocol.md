@@ -1,0 +1,1 @@
+Repeat R844 fast W trials with dt=.005. Match R814 W rest. Compare primary causal fixed square-root residual with R844 using R806 rest, 40–200. Test changes below .0002 in rate residual and speed and .002 in retention. Also compare tracker sensitivity and 60–180.

@@ -1,0 +1,3 @@
+# Does scalar response transfer to more compact clocks?
+
+Run the R750 oppositely signed gradient test on both internally uniform and mixed .394591845 profiles in the same 125-step layered medium. Use R750 tests, replacing .407 by the corresponding rest frequency. Require relative acceleration error under .05 at rest and in motion, moving phase curvature error under .05 on the finest grid. Separately test whether the difference between profile responses is under .02 of the nominal acceleration and phase curvature for like motions. Larger changes may reflect finite size, material gradients, readout, or discretization. This does not measure active gravity.

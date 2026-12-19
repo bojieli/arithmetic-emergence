@@ -1,0 +1,9 @@
+# Can the weak shift be extrapolated to the packet amplitudes?
+
+Use the exact 400-value source-free plane reduction of round 89, q=2π/40 on both bands. Bare two-slice linear launches are primary because those match the finite Gaussian protocols except for the slight q offset and the envelope. Also test the second-order initial data. Use amplitudes 1,4,10,20,25,30,35,40,45,50,55,60,65,70,75,80,90,100,120,140,160.
+
+Observe every eight ticks to 2048 ticks. Measure the phase after removing the predicted linear frequency using the fundamental projected cell. Check projection amplitude normalized to launch, frequency shift slopes over first and second halves independently, the fraction of counter variance in harmonic 1 and the occurrence of any instantaneous sign inversion relative to the unperturbed checkerboard over all ticks. The original cubic expansion assumes the modulation is much smaller than the minimum carrier magnitude ~35.
+
+A trace is called coherent here if the projected amplitude at every observation lies between half and twice launch, the harmonic-1 fraction stays above 0.7, and the unwrapped phase advances by less than 0.8π per observation. Treat a nonfinite or runaway trace as a failure. A coherent shift is called cubic-compatible only when its whole-window g differs from the round 89 prediction by under 10% and the difference between the two half-window estimates is under 10% of that prediction. Test whether the bare upper band remains compatible at all amplitudes 50 through 100, and whether its coherent effective shift per squared amplitude decreases in that interval. The finite-packet improvements are already known for width 7.5. No fit from them is used.
+
+The field here is spatially extended and has no envelope. Strong harmonic loss or a modified shift can invalidate extrapolation of the weak theory, but saturation alone would not establish stable matter.

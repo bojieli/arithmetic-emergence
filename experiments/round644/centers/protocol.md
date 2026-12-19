@@ -1,0 +1,1 @@
+Repeat R642 launches in R629 doubled domain with a nonzero outer displacement matching the monopole. Compare effective vacuum offset and the absolute carrier frequency. Shared trajectories required to match R629 when available.

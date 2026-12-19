@@ -1,0 +1,1 @@
+At half gradient, the .48 axis acceleration residuals are −4.915% and −7.741% against −5.577% and −7.890% at full gradient. The primary change of .662 percentage point exceeds the .50 cutoff. The discrepancy persists. The later phase response also misses the 5% threshold by 1.24 points, subject to the R855 filter bias. Results (`latest.log`)

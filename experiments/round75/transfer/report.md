@@ -1,0 +1,9 @@
+# A second tuned law on a larger volume
+
+We repeated the R74 point experiment on 500³ sites with five counter labels. We changed the nearest link weight to .20890894205034952, used the original time step .2 and doubled the strength of the external drive. The transverse comb was displaced five microsteps along x. All four changes were applied together. This tests transfer, without attributing differences to any single change.
+
+All 25 products passed at 20 ticks after the second write at both signs and all three cutoffs. Every missing-input control abstained at that time. At all 25 input pairs the profile inferred from the two drive signs met the criteria. RMS relative error against the inverse-distance profile was below .200% and the largest single relative error below .358%.
+
+Across all 254 postwrite ticks the primary cutoff 2 × 10⁻¹⁰ yielded 6,276 correct of 6,350 per sign, 70 abstentions and four misclassifications. It also produced 83 and 86 false detections on positive and negative controls. The prespecified secondary cutoff 10⁻⁹ removed every false control reading and every misclassification but left 110 abstentions per sign. The original 10⁻¹² cutoff had 1,095 false detections per sign. Only the stricter secondary detector rejected all controls throughout. The primary test thus passed at the scheduled time but failed as a continuous detector. These are repeated deterministic observations.
+
+Run python3 run.py. File layout matches R74 point. In results.json the detector records before thresholding are pairs of root magnitude and decoded class. The axial comparison divides the difference between drive signs by four, incorporating the doubled source. The wave, source, detector and readout time are prescribed. There is no evidence that free matter creates the same drive.

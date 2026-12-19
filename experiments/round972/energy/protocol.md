@@ -1,0 +1,5 @@
+# Body speed via the canonical energy current
+
+Retrospective R945. Use R946 odd dipole at unit infinitesimal impulse. Integrate stress, momentum and energy-density first moment over spherical regions at rest in initial coordinates. Include the full scalar field and graph interaction. Outside the step at r<(t−375) the plane drive vanishes. Fit energy-centroid slope in 480–680 for R36, plus radii 28 and 42. Compute a second velocity using the exact stress boundary term for a boosted isolated spherical background on the same fixed-time slice. Compare spread with the known 1.29% and the 1% target. Check momentum flux, first moment and energy balances, time windows and grid response. Test later coasting. This uses no production k2 phase data.
+
+Followup after initial estimate. Integrate the first-order axial momentum flux through the fixed sphere from launch, including the incident plane. Compare its impulse to direct stress-corrected momentum. Check finer steps .02 and h=.24 on the profile grid. Replace the approximate pressure denominator by direct matching of boosted currents for a sphere at fixed lab time.

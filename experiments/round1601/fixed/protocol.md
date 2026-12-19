@@ -1,0 +1,3 @@
+# Can four fixed appointments expose disagreement?
+
+Use R1600 seed 145, h=.5, dt=.0625, low noise. For positive and negative signs respectively choose 1946 and 2074 at length 32, 1995 and 1875.5 at length 120. Reuse these times on every R1600 pair. Compare the bound at the chosen time, its minimum within ±4 units on the half-step lattice, and the bound obtained from averaging each age increment across 49 starts within ±12 before taking ratios. The last diagnostic defines a different observable. Expect the central choices to exceed 500 for every low-noise pair. Count the design case separately. This is a retrospective robustness check.

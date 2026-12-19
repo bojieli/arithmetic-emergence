@@ -1,0 +1,3 @@
+# Four physical readings under the same map
+
+Sections 7 and 8. Apply R1777 to R1771 and R1782. The correction depends on the incident map alone. If this common transformation explains the drift, both signs should improve for every size pair. Compare the maximum over all six pairs and four individual readings at each site separately, including elapsed differences. Require ≤500 ppm over every interval of at least 600 time units and ≤.05 elapsed error and spread. Report the 300-unit test separately. Compare arms 1 and 2 to arms 3 and 4 respectively. Require six of eight fine preparations to pass both signs and both sites before claiming transfer. A common external multiplier alone cannot establish emergence.

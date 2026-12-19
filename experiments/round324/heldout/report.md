@@ -1,0 +1,13 @@
+# An unknown launch label can be recovered. Small contamination breaks the test.
+
+The new detector found the correct hidden launch label on all twelve noiseless target records and accepted none of 1,008 negative records. It abstained on twelve negatives. Mixing 5% into an adjacent label made it reject every target. The result holds for a specific label preparation and sensor model.
+
+We used the nonlinear five-state rule on a repeated grating, with an unknown launch center at label 3. Every measurement contains all five labels at the same point over 257 times. The rule test is whether a unit square changes the label by a constant nonzero amount. We tested one target and 84 alternatives on the panel of representatives, at d=24 and 48, signed amplitudes .03,−.03,.1, and two gain patterns. One pattern used equal sensors and the other varied the five gains from .43 to 1.55. These repeated settings are deterministic tests of a finite family. They do not represent independent draws from a population.
+
+The R322 absolute threshold had admitted weak wrong-center signals. Here the detector ignores candidate centers whose largest early amplitude is below 20% of the strongest channel, normalizes each candidate by its own early amplitude, and fits two unknown side gains. Weak fitting matrices and decisions near the threshold trigger abstention, using the limits in protocol.md set before the trials. The center scan excludes time zero from amplitude calibration. It still needs a known time origin and the time-zero reading in the dynamical consistency calculation.
+
+Pure-target residuals ranged from .000238 to .001253 against the acceptance limit .001546. The noiseless scan selected the single correct center in every successful target trial. With independent uniform sensor error up to 10⁻⁵ of launch amplitude the detector passed all 48 pure-target records. At 10⁻⁴ it passed 44, abstained on three and rejected one. At 10⁻³ it passed two and at 10⁻² none. There were no false acceptances of pure negatives in these runs. A low false acceptance count does not imply high sensitivity.
+
+At mixed fractions .05,.25,.5 every noiseless positive was rejected, including with the true launch center supplied. The initial label vector is part of the prior used to predict the detector traces. This motivates the Fourier receiver in R326, which assumes a known cyclic basis and uses the observed initial vector.
+
+Run sh replay.sh for scoring from saved counts. FULL=1 sh replay.sh requires clang++ and NumPy and regenerates the microscopic records and seeded errors. Scores for each sensor realization are in scores.json.

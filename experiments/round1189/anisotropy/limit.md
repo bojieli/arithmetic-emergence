@@ -1,0 +1,1 @@
+At L=6 heavy whole residual predictions have moved by more than 1500 ppm in R1182. Repeat at L=10 and L=12 before assessing k2 R1182 or R1187. Use identical h and dt. The largest centrifugal factor at i=1 is 156/h². Even with the radial second derivative its product with dt² is below one. These runs test angular sensitivity, not the rest-frame preparation.

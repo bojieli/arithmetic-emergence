@@ -1,0 +1,5 @@
+# Does a shared phase explain cancellation in the unperturbed frame?
+
+Section 7. For each full or reflected pair write M=(z₊+z₋)/2, D=(z₊−z₋)/2 and u=D/M. The odd phase is Im atanh(u) on the continuous branch. An arbitrary shared complex factor cancels exactly. Compare four linear approximations for this odd phase. The original uses D/z₀. The second divides by |z₀| with the phase of M. The third divides by |M| with the phase of z₀. The fourth uses u. Include Im(u+u³/3) as a series check. Keep the unwrapped odd phase as ground truth. Verify all raw digests, record the minimum relative denominator and maximum |u|. Flag |u|≥1 for series interpretation.
+
+Reuse the same launch subtraction, frequency normalization, odd reflected-minus-full contrast, late interval, L and K as R1573. Predict the phase-only change reduces the RMS discrepancy between its K and the exact K more than changing amplitude alone. Predict the normalized u correction alone reduces the total linear error by at least half in six of eight seeds per grid. Report all ratios and errors. The pair mean uses both signed runs and gives no single-trajectory time reference.

@@ -1,0 +1,1 @@
+Solve both stationary equations with the R125 Newton solver archived by R352. In D3 rescale length by S/g², Φ by g³/S² and ψ to unit radial norm, giving quintic coefficient β=g⁸/S⁶. Use g=1, .5, .25, .125, S=1 and 4π. Test the relation Q=4K, static flux, bound on its loss and convergence under halving logarithmic mesh. This calculation does not test uniqueness of a ground state.

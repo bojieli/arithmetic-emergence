@@ -1,0 +1,3 @@
+# Testing the optimized stencil on the exact periodic arithmetic cell
+
+Retain every setting, input and detector from R83/decode except the edge stencil. Use the R85/dispersion optimizer and average all axis-power orders equally, equivalent to equal weights on X then Y and Y then X since W commutes. Test q=1 with 0,2,4 controls. The transformation argument predicts the same product phase when the magnitude exceeds threshold. Forecast 25/25 for q=1,2,4, 20 silent nonzero-a entries at q=0 and no false controls on the scheduled tick at 10⁻⁹. Report failures over all ticks at all three original cutoffs. Exact no-drive reduction only.

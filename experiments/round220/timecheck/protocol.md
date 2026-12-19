@@ -1,0 +1,5 @@
+# Temporal check after R203
+
+The R203 prediction is retained as originally frozen at mesh .25, dt=.0625. On side 150 a same-step spatial comparison showed much smaller changes than a simultaneous time and space comparison. This follow-up changes only dt to .03125 for all fourteen speed and volume choices on mesh .25. Repeat dt=.015625 on the two highest-speed preparations at each volume to estimate the order of convergence in the cases that gave the original seven exceptions.
+
+Compare absolute impulse changes relative to the original stationary prediction at the same law and distance. Require all 112 new single-halving discrepancies below .5%. Require no changes of sign across the new halving. Where the single-halving discrepancy exceeds .0001 of static and both halvings are available, test whether log₂ of the absolute discrepancy ratio lies in [1.8,2.2]. Report all exceptions and a Richardson estimate of residual error at original dt under the second-order hypothesis. These estimates supplement R203 and do not replace its fixed comparison against the refining lattice.

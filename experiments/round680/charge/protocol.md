@@ -1,0 +1,3 @@
+# R680 · Active charge in finite windows
+
+Derive a continuum balance for a stationary finite spatial weight in the canonical unpinned orig equation. Test it on CPU without simulation reruns of the long R675 cube. Primary independent data will come from radial evolutions of the R654 forming launch without initial tail. Compare the raw integrated force, near-field Gauss flux, kinetic and stress corrections, energy flux and the measured scalar profile. Include spatial and temporal grid checks. Use unmodified archived R675 text to expose limitations of single-point inference. Provide an instrumented R675 variant or implementation recipe for fresh GPU runs. No GPU use in this round.

@@ -1,0 +1,7 @@
+# Numerical amendment before analysis
+
+The first L=1 fine run, case 4, exited at the finite-value guard with code 4. Its empty diagnostic and partial stream are retained in interruptions. The original protocol, mesh, source, and scripts are preserved. At the original spacing .25 and physical dt=.125 the scalar fourth-order spatial stencil has maximum eigenvalue 16/.25² in three dimensions before multiplication by αW. Thus the squared CFL number is 16αW(.125/.25)²≈4.84, above the leapfrog limit of four even for the unshifted massless field. The failure is expected for these parameters. The seven other launches at the same unstable discretization are omitted.
+
+For L=1 only, use dt=.0625 for both .25-mesh carrier conventions, indices 4–7 and 16–19. Use the existing .5-mesh shifted run at .0625 for the same-time spatial comparison. Keep the .5-mesh .125 and .0625 comparison as the time check. The unshifted and shifted tests continue to share a time step at each mesh. The unused original .125 fine-mesh L=1 observations cannot be reported. All L≥2 cases and all precision thresholds are unchanged.
+
+This amendment was written after the failed launch, during execution of the other stable cases and before inspecting any R207 trajectory responses. It changes only the eight unstable run settings and their matched comparison. The signed forecasts in limit.json remain frozen. Run sh run.sh to generate all archived coefficients. The original run launcher alone cannot process the amended fine records. The replay verifies both hash manifests.

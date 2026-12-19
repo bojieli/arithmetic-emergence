@@ -1,0 +1,7 @@
+# R1156 | Forecast before either refined target
+
+Only a 2×2 design is available per clock. Denote by P the pair of rest and moving unwrapped carrier phases and let U=P(1,.05), X=P(.5,.05), T=P(1,.025). Predict joint P(.5,.025) = X+T−U and independently do the same with inverse-rest calibrated age series. Test whether signed common-interval discrepancies between either prediction and the actual age stay <1 ppm on Δτ≥1000, and absolute matched-age slope and endpoint prediction errors stay <.3 ppm. Apply independently for k1 .5 and k2 .3. Preserve original nominal time, matched age and pairwise criteria. These are forecasts of numerical refinement using other trajectories, not a prior clock calibration supplied to the observer.
+
+Use R1123 rest and R1126 moving, R1135 static and R1139 axial5, R1141 rest and axial for k1. Use R1124, R1136, R1142 rest with R1158 moving for k2. A matched full reference is required for final claims. Compare R1149 radial as a supplementary stationary reference for k2. Differences in axial walls 6000 vs 7000 complicate numerical orders, and two-level changes do not determine temporal or spatial convergence independently.
+
+Report pointwise mixed term (new−X−T+U) for both modal phases and for inverse age. Use nominal 4th- and 2nd-order spatial exponents with quadratic time in conditional Richardson estimates. Explicitly account for interaction in each and compare to a separable prediction. Record projection and amplitude checks at each grid.

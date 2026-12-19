@@ -1,0 +1,3 @@
+# Late-start observer
+
+The 100-sample strategy needs 792 prior ticks. Compare analytic solutions for the final 25 and final 50 samples ending at the recognized event, recomputed from the same linear equations using exactly the same SVD prescription. The support lengths are 193 and 393 ticks. A separate new set has ±25% amplitudes and common random phase, all 625 active inputs with independent sensor starts uniform in ticks 6…605. Use the longest available filter. Test omission and zero coupling controls as before. Also include 25 starts uniformly from 606…796 with limited history. These must refuse the arithmetic but can flag the time. Scores use the same amplitude correction and tolerance. Keep 100-sample observations separate.

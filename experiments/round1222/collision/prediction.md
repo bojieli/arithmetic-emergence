@@ -1,0 +1,3 @@
+# Second-order prediction after the main experiments
+
+Use the precise second-order difference between the additive and original product cases to isolate the spacetime overlap, and integrate a forced first-variation equation about the free massive carrier. Check the sign and coefficient against new δ=±.02, ±.01 runs at h=.125 without fitting. Use even part of t=240 residual against product, so finite-h first-order errors cancel. Test 1% relative accuracy for the quadratic coefficient at .01. Predict t=240 absolute excess ∼.001 and .0009 at that setting based on the original .05 scores. Validate the phase correction as an independent computation from continuum Fourier propagation, not a regression.

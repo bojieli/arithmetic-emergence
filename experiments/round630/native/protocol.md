@@ -1,0 +1,1 @@
+Refine h=.5 for R623 at fixed dt=.05. Additional .1 and .025 for pure and weak profiles. Check persistence of 10% E100 losses and estimate threshold sensitivity to grid. Short step weak profile is critical for deciding whether 1% loss is physical.

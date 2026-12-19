@@ -1,0 +1,3 @@
+# Follow-up checks
+
+Remove the global centroid from initialization by starting at the known source location and scanning across signed slopes in [−1,1], with independent shear search. Ensure wave presence from local power. Use mismatched preparations from R740 naive Gaussian and no-scalar controls, where expected age-rate agreement should fail. Use charged phase-only and neutral-mean reflection where appropriate. Add offset and reversed copies to check that sign and detector translations behave correctly. Inspect the sensitivity to phase calibration and a rest history with unknown starting cycle. These are diagnostic follow-ups to the primary test.

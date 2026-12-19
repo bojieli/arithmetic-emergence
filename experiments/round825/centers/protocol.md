@@ -1,0 +1,3 @@
+# Does the tracker account for the R813 acceleration spread?
+
+Use all 21 R813 and R806 histories. Refit all signed responses with the R813 regression, varying only the center observable. Retain the R813 phase as the nuisance regressor and recompute velocities at the changed centers. Compare reported mass plus kinetic tracker, projected k2 displacement, mass displacement, and centered one-interval kinetic power after time alignment. Test if M−W and P−W signs and relative acceleration shifts in percentage points stay within .2 of the original in both windows. Report plain quadratic fits separately. This analysis was prompted by the R813 results.

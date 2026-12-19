@@ -1,0 +1,7 @@
+# Does the late central shift come with a change of amplitude?
+
+Sections 6 and 7. A constant perturbation of a carrier frequency rotates a complex signal while preserving its modulus. An excitation changing the partition between modes can affect both. R1459 found a large late central departure at width 1.125. Remove the common phase by differencing the two calibrated shifts. Independently divide each strong modulus by its unforced counterpart and subtract its initial log ratio. Compare the two signs by their half-difference, which rejects even effects.
+
+Use R1415 first-site complex signals. For each width and mesh measure RMS and peak odd log amplitude for each carrier, and odd differential time shift, over (18600,24300] and (24300,30000]. Use equal windows around the end of R1458 support at 1.125. Record the unforced modulus floor relative to launch and the unforced log modulus scatter for each carrier. Verify the two strong differential peaks and both original core checks over the full run.
+
+Predict at 1.125 that the central odd log amplitude RMS and the odd differential time RMS each grow by more than a factor of two between windows, and the central amplitude growth exceeds the ordinary growth. Predict neither candidate width has both doublings. A change of modulus alone cannot distinguish a changed envelope from motion along a preexisting oscillation. This single-seed diagnostic was selected after the coarse forecast errors were known.

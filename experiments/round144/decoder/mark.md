@@ -1,0 +1,3 @@
+# Transverse clock gradient as a registration mark
+
+Use the independently stored full R snapshots of the five symmetry counterexamples at t=40 and 50. Aggregate C(x)=sum_W R(x,1) conjugate(R(x,0)). Infer physical x as twice round(arg C / δ) modulo five, as motivated by the known ψ winding. Try all cyclic x relabelings and an unknown common counter phase. Test the compensating site-dependent rephasing as a negative control. This receiver uses a common counter phase convention across y and a known transverse orientation. Reuse the calibrated template estimator on registered masses. The test cannot resolve a gauge ambiguity unless the additional convention is physically justified.

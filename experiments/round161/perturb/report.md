@@ -1,0 +1,11 @@
+# Absolute predictions for a moving source
+
+R161 expands the real update into a free charged source, an emitted neutral field, a free detector and the detector's response. The two filters, all magnetic phases and the perturbation of the current operator are retained. No normalization to measured data enters. The R157 observations were already available. R162 tests new preparations with predictions frozen first.
+
+All 72 signed velocity changes agree with the order-γ² prediction to .116% or better. Median relative error is .00194%. Displacements agree within .0469% with no sign errors in either observable. The largest gradient discrepancy is .697% in two reflected cases whose gradients are only .534% of the stationary magnitude. The largest absolute gradient error over all 72 cases is .0165% of the matched stationary gradient, within the prespecified tolerance. Charge leakage is at most 7.25×10⁻¹⁹ relative and the current identity residual at most 6.29×10⁻¹⁸ in velocity-coefficient units.
+
+At q=.04 and d=24 the full and blended paired changes are −2.01220×10⁻⁸ and −3.88630×10⁻⁸. The predictions are −2.00988×10⁻⁸ and −3.88597×10⁻⁸. These yield normalized ratio 2.11759 against 2.11534 observed. A launch-strength ratio misses this case. The full law's detector-weighted mean gradient is positive while its impulse is negative. The field model predicts both signs. A finite-wave detector measures more than this simple gradient average.
+
+The small-grid check in microtest.py independently compares real five-component propagation with complex perturbation theory. Maximum errors in the normalized fields fall by factors 4.0000–4.0012 on each coupling halving and symmetry residuals remain below 1.31×10⁻¹⁶. The result tests the algebra of this interaction at fixed finite times. It supplies no evidence that a physical gravitational law has emerged.
+
+Run `sh replay.sh` for a Python 3 standard-library replay of the numerical scoring from forecast records and evaluation.json. The latter is the archived R157 results.json, reproducible separately in R157. Run `sh microreplay.sh` for the independent small-grid calculation. Recomputing the large-grid forecasts requires CUDA and is separate from scoring. See derivation.md for conventions.

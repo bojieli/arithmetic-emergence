@@ -1,0 +1,11 @@
+# Continuum forecasts depend on what is held fixed
+
+The independently reduced model predicts opposite signs near d=24 for one of the two velocity conventions. On side 150, at the fixed laboratory speed .40 times the original reference speed, the impulses are +1.300×10⁻⁸ and −2.108×10⁻⁸ for the full and blended interaction respectively. At .40 times the continuum reference speed they are +2.206×10⁻⁷ and +1.448×10⁻⁷. All receding high-speed responses on this side are positive. The launch amplitude is .05 throughout. The smallest signals are sensitive to moderate changes in source speed and detector geometry.
+
+The two interactions remain distinct. On side 150 the normalized ratio D at .60 of the continuum reference speed is about .67 at d=−30. A constant ratio passes only 5 of 12 comparisons at each side and velocity convention. The initial bond ratio and velocity expression each pass 10 of 12 at a fixed fraction and 11 of 12 at a fixed laboratory speed, using tolerance .10. The same counts hold at side 120. These are approximate relations. The full retarded calculation resolves two emission channels, two reception channels and three internal modes.
+
+Keeping only the uniform neutral mode changes 54 of 112 signals by more than .5% of static, with a maximum change of 6.69%. This cutoff test concerns a finite-width source and detector. It does not establish the importance of each mode under a separate dilation. R207 tests that limit.
+
+Seven of 112 mesh-and-time comparisons exceed the .5% stationary-scale criterion. The maximum is .873%. All seven occur at d=30, the highest speed, under one of the two matching conventions. Four of 56 side-150 temporal checks alone exceed .5%, with maximum .867%. At fixed dt=.0625 the same side's .5 versus .25 spatial mesh discrepancy is at most .0138%. The earlier failures are retained. A separate temporal control is needed to assess the finest-grid residual. The adjoint detector calculation agrees with direct propagation to 2.67×10⁻¹⁵ in its independent small periodic check.
+
+These forecasts were frozen before R198's refined runs. R212 performs the cross-comparison without changing the finest-grid predictions. Run `sh replay.sh` for the standard-library archive check and `python3 adjoint.py` for the independent detector identity. The CUDA launcher is separate.

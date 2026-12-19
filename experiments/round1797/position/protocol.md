@@ -1,0 +1,5 @@
+# Is the short-interval error in the field angle or its velocity?
+
+A local dilation at the center maps a complex position q to a q(F), where a=F′ is positive. The angle of q transforms exactly by composition. Velocity transforms to a² v(F)+a′ q(F). Hence the phase of q−i v/m with a fixed rest mass need not transform by composition even in a perfect dilation. This matters because R1796 found brief rate errors of order 3000 ppm without averaging even in the broadest pulse.
+
+Use only the complex projected position angle in each mode, at the center and radius ten. Keep the same undisturbed phase inverse and monotonicity, relative amplitude, physical and endpoint checks. No smoothing, background estimate, response fit or velocity in this alternative reading. Repeat the unsmoothed canonical phase as a control. Predict a reduction by at least a factor of two in the worst pair error over all intervals of at least 32, compared with the canonical phase, for the longest pulse on six of eight coarse preparations, requiring both signs and sites. Report the original absolute and pairwise rate and elapsed gates independently. If position is not readable, count it as failure.

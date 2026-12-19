@@ -1,0 +1,3 @@
+# R603 protocol
+
+Independently audit R600 and R601 in the common 125 and 625 graphs. Check the modular separation via exact characteristic polynomial and resolvent rather than imported pole code. Seek counterexamples preserving canonical kinetics, pointwise nonlinearity and every one-port linear measurement while relaxing whether the port picks out one label. Use matched orthogonal circulant input and output on the Abelian control, quantify distance from a delta and whether both nonlinear observables can match at once. Explore calibration and multiplicity-based controls. Determine how many internal species suffice for full equivalence under an Abelian action at fixed total size. CPU only.

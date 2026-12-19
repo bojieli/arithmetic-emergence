@@ -1,0 +1,3 @@
+# R682 dynamic charge and central energy
+
+Use the validated R675 main and outgoing-only launches. At h4 dt .25 from 0 to 40000, compare smooth enclosed energy E, integrated active source S, radial Gauss flux Q and inverse-distance estimate A using R680 weights over radii 80–160. During 30–40k ask whether each late time average of S,Q differs from E by under 5% and whether active source tracks E within 5% even during 0–50 when the field has not propagated. Report source, Gauss and energy residuals. Check E50, E100, total, quadrupole, and field observables against R675 every 50. These are finite-time charge diagnostics in a reflection-symmetric octant.

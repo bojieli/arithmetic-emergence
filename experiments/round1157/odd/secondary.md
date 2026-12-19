@@ -1,0 +1,3 @@
+# Exploratory distinction between the second mode and highest mode
+
+The primary mixed control seeds K=(N−1)/2 at fixed amplitude ratio .1. After the primary runs, separately check seeding k=2 at the same ratio for N=7 and N=9. In these larger cycles 1+2+2 no longer wraps around the cycle. Minimal degree of an all-positive wrap using 1 and 2 is (N+1)/2, so predict fractional powers (N−3)/2 and last halving ratios 4 and 8. Require the last two ratios at dt=.05 within 2%. This differs from the N=5 control only through N and graph spectrum. Also repeat the smallest pure launch with a stationary cosine and vanishing velocities as a reflection control, measuring absolute charge in units of the corresponding circular launch because its initial charge vanishes.

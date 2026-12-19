@@ -1,0 +1,1 @@
+The pilot failed before producing data because the cubic coefficient replaced the stiffness array. Renamed it and refreshed the source hash before restarting. The frozen trace and criteria are unchanged.

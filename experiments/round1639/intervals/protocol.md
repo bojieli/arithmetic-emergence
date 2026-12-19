@@ -1,0 +1,5 @@
+# Can independent age maps cover every interval of at least 1200?
+
+Section 7 asks what makes clocks agree. R1638 showed why testing one duration can hide drift. Keep both absolute and differential errors against simulation time, known projections, native R1596, and every half-step endpoint from 1204 through 9596. Test independent polynomial maps of degrees 3, 5 and 8. Fit separately per record and site. A success is an existence test. Predict cubic failure at the core in six of eight coarse runs even after refitting. Report physical qualification separately.
+
+At a trial worst error E ppm, define f = ±10⁶ times the elapsed error minus E times simulation time. Each interval requires f(end) ≤ f(start). For each end take the smallest prior value at least 1200 earlier. Add the worst violating endpoints of each sign and error type to a finite linear program and repeat. An excess of δ ppm times time units bounds the rate above E by δ/1200 ppm. Save a sparse lower witness from the dual, including a basis for repairing roundoff, and check forward movement separately. Bounds refer to sampled binary64 data.

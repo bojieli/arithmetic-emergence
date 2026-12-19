@@ -1,0 +1,13 @@
+# A local wavelength supplies a length standard
+
+The R254 comparison measures phase ticks while leaving distances in grid units. Here each standing wave is retuned to the same number of cycles per charged rest-clock period in opposite uniform biases. Its node spacing then supplies a length unit. This is an interpolated resonance from nine integer Fourier bins, with two reference clocks and three types of wave. It does not demonstrate a bound measuring instrument.
+
+When the wavelength is long compared with the grid spacing, the two laws give different lengths and the same absence of a leading speed shift. The predicted logarithmic slope of the length is zero in the full law and β/α≈1.00177 in the blend. Across 36 smooth combinations at refinement 128 the maximum error was .000063. For velocity in these lengths per rest-clock period the slope predicted by both laws is zero. The largest observed magnitude was .000127. The standing-wave length increases in the blend in proportion to the rest-clock period. This explains why the difference between a neutral phase speed and a charged clock frequency in fixed grid units does not by itself contradict a common local kinematics.
+
+The inference depends on scale. At fixed 25 or 50 sites per wavelength all 24 velocity slopes exceeded .002 in magnitude. The full-law neutral velocity slope at 25 sites was .47571. A separate calculation from the derivative of the microscopic dispersion predicted all 24 to .00000433. The maximum change after doubling the periodic length or halving the bias was .000030 across all 120 slopes. In a smaller nonlinear five-counter calculation all 56 projected transfer measurements agreed with the first variation to .00000178.
+
+The speed here is the group speed of the same retuned mode that defines the node spacing. This common use introduces a mathematical cancellation when the dispersion changes by a rescaling of units. The test concerns the form of the local dispersion. It does not independently time a pulse, demonstrate that all observables share the same geometry, or determine a field equation. The two smooth outcomes are consistent with a weak lapse perturbation and a weak conformal perturbation respectively.
+
+Run `sh replay.sh` for standard-library scores and interpolation and `sh direct_replay.sh` for C++17 nonlinear standing-wave controls. The numerical procedure and the velocity-slope identity are in protocol.md and derivation.md.
+
+The replay comparison allows an absolute score difference of 10⁻¹⁰ across platforms. The largest difference observed between macOS and Linux Python 3.12 was below 4×10⁻¹². This allowance applies to replay arithmetic only. The original scientific thresholds, archived results and hashes are unchanged.

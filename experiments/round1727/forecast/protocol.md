@@ -1,0 +1,5 @@
+# Prospective transfer to earlier pulses
+
+Section 7. After the R1716 ordering failure, R1724 combined power and polarization with phase. It passed six observed single-pulse and two paired directions, but all observed disturbances started at 12000 or later. Freeze the R1724 model, including its single reference and all coefficients. Move the F pulse five or four and a half candidate periods earlier, to 6350 or 6915. Keep both signs, .02 coefficient, width 576, R1664 control and all original directions and grids. Check pre-arrival agreement through 5500. The longer post-pulse history stresses accumulation errors.
+
+Predict every arm at both sites passes all three errors ≤500 ppm for every interval ≥600 between centers 1204 and 19176 with all physical, phase range and forward gates in six of eight coarse directions. Separately require both shuffled sensor noise levels there with the original R1725 gates. Report 1200 and late ≥600 from 7600. No adjustments after the outcomes. R1724 transfer to finer grids is an independent test and remains uncertain.

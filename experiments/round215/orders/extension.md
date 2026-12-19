@@ -1,0 +1,3 @@
+# Repair after seeing order-three failures
+
+Four-step enumeration on the infinite plane with a finite central order gives two central endpoints at multiplicity four for order at least four. At order three four diagonal endpoints also have multiplicity four. Six-step counts at those diagonals are 76 versus 84 for the central pair. At order two there is exactly one endpoint at multiplicity eight. Select the maximum multiplicity among four or eight, and if more than two remain select those with highest six-step counts. Accept singleton units only for involutions. Check all graph constraints again. The old data test a repair. Also test fresh moduli and a new nonprimitive shift on a different layout.

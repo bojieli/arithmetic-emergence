@@ -1,0 +1,7 @@
+# Why does preserving the initial carrier mean square change the clock?
+
+Sections 6 and 7. Two normalized R1486 runs have a mean age gap near .30 even though their launch energies agree with spherical controls to .05%. The actual age is the phase increment P after 1200 divided by the initial rate r over 0 to 1200. With subscript 0 for the spherical control, the difference equals (P−P₀)/r₀ + P(1/r−1/r₀). The first term isolates later phase evolution on the common reference scale. The second measures the effect of changing the rate used for calibration.
+
+Compare both terms at the actual peak of the combined age error, selecting the same time and component among both carriers and their difference. Also report the maximum over the common-rate trajectory, and compare after exchanging the order of substitution. Verify exact closure to 1e−8 and R1486 mean and weighted errors and hashes. Compare every normalized run against R1377's matched sign, mesh and allocation using the same weighted pole-equator signal. Keep this separate from the direct angular mean comparison until both matched R1486 traces arrive.
+
+Predict normalized runs have larger weighted error than the corresponding unnormalized .15 run on both grids and both signs. Predict the common-rate peak drops below half the calibrated peak in at least six of eight normalized runs. A spherical comparison is a diagnostic using an external control.

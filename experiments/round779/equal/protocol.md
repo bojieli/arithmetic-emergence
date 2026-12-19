@@ -1,0 +1,5 @@
+# Same source comparison
+
+Repeat R767 with the internally uniform compact P profile replacing M. Keep the right source W and compare the left acceleration of P, M and W relative to the matched isolated receiver. W/W is from R766. All starts have disjoint support and zero neutral displacement and velocity. Fields after launch can differ due to back reaction. These are finite-mass pairs. Two known results inform this experiment. R767 suggested a few percent acceleration mismatch, and R751 found a similar response for P and M under an imposed gradient.
+
+Use R36 and 480–720, fit acceleration with twice the measured pair phase and a quadratic envelope as in R774. Calibrate age by inversion of the isolated receiver phase as in R773. Score D=200,240 and h=.04. Require the max minus min divided by mean for the three inward accelerations below .10 and the inferred age rate range below .00010 at both D. Require minimum central amplitude above .7 of launch and width below 1.3 times launch. Check changes over 540–720, R28 and R42 and h=.08. Record signed P minus M and P minus W. Small differences alone cannot establish universal free fall.

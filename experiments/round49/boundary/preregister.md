@@ -1,0 +1,3 @@
+# Boundary influence on the nonlinear response
+
+Test when a finite spatial box becomes inadequate on a uniform oscillating background. Four background amplitudes (0, .5, 1, 2), axial and transverse lengths varied separately around a 320 by 320 by 321 reference, fixed counter period five. Source and probe as in round46/box. Measure last-60-tick interaction RMS deviation relative to reference at ticks 240, 480, 840, 1440 and 1800. A 1% relative difference flags disagreement. Compare 160 and 320, and an intermediate length 240. Include a source halved in amplitude as a separate comparison. No infinite-domain claim beyond the causal window. Test the hypothesis that the shortest side suffices to predict the safe window. Save detector time series only.

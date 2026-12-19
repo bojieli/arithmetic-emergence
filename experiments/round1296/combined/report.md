@@ -1,0 +1,5 @@
+# Finite shape and internal disturbances together
+
+Sections 6 and 7. All 96 deformed trials maintained at least 55.21% of launch nonneutral energy within 24 and usable forward readings through 4800. Every deformed trial lost raw readability. Net inward transfer through 24 was 9.69–11.11% of total launch energy by 1200 and 3.50–5.28% by 4800. Maximum relative energy drift was below 1.16 × 10⁻⁸. Angular cutoff changes shifted minimum retention by at most 2.23 × 10⁻¹⁶ and joint spatial and temporal refinement by under .000087. The 24 spherical controls matched R1292 retention at common sample times within 5.89 × 10⁻¹⁵ and the projections within 1.27 × 10⁻¹⁴.
+
+The nonlinear force can mix both disturbances even when each alone has zero angular or internal mean. That mixing could affect phase before energy retention changes appreciably. [R1299](../../round1299/interaction/report.md) compares the paired phase changes. Axial and equatorial symmetry remain imposed. [Protocol](protocol.md) · Measurements (`summary.csv`) · Checks (`snapshot.txt`)

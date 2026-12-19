@@ -1,0 +1,3 @@
+# Neutral control comparison
+
+The first freeze attempt stopped before generating moving signals. The original equality assertion compared all eight columns of the neutral control. Six columns were bitwise equal, including center coordinates, energies and neutral quadratures. Two tag quadratures changed at most 2.29 times 10⁻¹⁶ because the same neutral field is projected against a different residue frequency. These analytically zero readouts have different floating-point cancellation. The corrected assertion checks exact equality on the six shared columns and bounds the difference of tag quadratures at 10⁻¹⁴. No rate, amplitude threshold, measurement rule or forecast formula changed. The original files and hashes are in registered/.

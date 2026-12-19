@@ -1,0 +1,5 @@
+Both cases present before sealing gave similar first-half gains at h=2/3. For seeds 4001 and 4007 these were −3.608 and −3.621. Relative errors over the later half were .020 and .060. After centering they were .021 and .075. The differential component alone gave .036 and .362 before centering, so agreement of the dominant common shift can hide weaker agreement in the relative reading.
+
+Section 7. Superposition of signed responses would let us cancel the dominant change by opposing the two contributions at launch. Scale the signed outer velocity difference by 1/3.6 while retaining its norm and charge. A common contribution from a changed cosine component remains. R1614 is a fresh test of the response, with both tuning seeds flagged.
+
+Seed 4006, the first case outside tuning at h=2/3, gave gain −3.488 and late relative error .0302 (.0564 centered). Its separate differential error was .1043. Keep the R1614 launch divisor at 3.6. This supports a shape prediction on one additional direction and does not verify cancellation in a combined launch.

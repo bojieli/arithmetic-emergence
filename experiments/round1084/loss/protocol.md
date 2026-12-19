@@ -1,0 +1,3 @@
+# When whole detector traces are lost
+
+Extend the full-class R638 certificate. Retain the source. Allow arbitrary missing detector sites, fixed across the six resets, and independent permutations per band. Test one missing at 23 bits using separation and parity. With two or three missing, use parity and bound the remaining hidden pair by the zero-sum defect. With four or five missing, use the second-moment defect too. Report sufficient budgets, including when they fail, for 125 and 625. Explore higher precision and tighter frequency envelopes without fitting to outcomes. All candidates have R638 dynamics and spectral assumptions. Use exact rational and interval comparisons. Separate a conditional group certificate from R1083's sparse template test.

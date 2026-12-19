@@ -1,0 +1,1 @@
+Initial generator inserted launch scaling twice, including the time loop. Charge balance check stopped the first run. Discarded seven rows. Restrict the replacement to the first occurrence. Original generator in faulty.py.

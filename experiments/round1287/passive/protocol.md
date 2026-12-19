@@ -1,0 +1,9 @@
+# Can one uninterrupted clock reveal its internal graph?
+
+Sections 2 and 11 of the article ask whether an observer can identify the hidden arithmetic in a system that also sustains a clock. R1204–05 used repeated interventions. R1285 found that the clock retained energy and both rhythms with a small y-dependent disturbance. Here replay just one positive .01 trajectory per trial without resets or changes during observation. No differencing against another trajectory is allowed. Test the unperturbed background separately as a negative control. Its groups of five identical channels must prevent unique recovery. Use the same eight seeds and three grids as R1285. Measure all 125 positions with one fixed random permutation shared across time and the three adjacent radii 10−h,10,10+h, every .5 through 1200. The supplied wave equation, spacing and degree-four uniform coupling are known. The initial pulse, label map, forces and velocities are hidden from the estimator.
+
+For position X at radius r, let L be the centered second difference of rX divided by r. The force law gives
+
+    4 X_i² + 16 (X_i'' − .95 L X_i)/X_i = Σ_neighbors X_j².
+
+Estimate acceleration from centered position samples. Fit sums of four distinct other channels. Require every row to be reciprocal and recover exactly all 250 undirected edges. Do not use the group table to repair rows. Record any abstentions or incorrect rows, including the symmetric control. Test clean data first. Once a solution is found, vary measurement precision with independent bounded errors and record the loss of recovery. Compare baseline clock projections against R1285 at the first radial site separately from inference. Graph recovery uses more measurement access than Section 2. Identification of the group requires the assumptions of the earlier graph proof.

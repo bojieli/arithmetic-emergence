@@ -1,0 +1,1 @@
+Extend reverse pulse through 1080. Use R860 isolated references with t≤1079 for common signs. Compare odd part of 720–900, 900–1079 slopes to R858 negative predictions, tolerance 4 ppm. Verify matched prefix against the shorter runs, and even residual <20% of odd in both windows.

@@ -1,0 +1,3 @@
+# Fine radial detector comparison
+
+Run D=200 with the same detector as R789, dr=1 at h=.04. Compare XY and tour to each other and R789 dr=2. Run uniform as a control for absence of axial layering. Compare volume motions after 560 and 600 using twice the isolated frequency .407 and a quadratic envelope plus unmodulated diagnostic. Compare relative RMS versus nominal 2c³Q/D² after separation correction. Check that the observed XY to tour acceleration ratio shifts by less than 2% under radial refinement. This is a single separation. Only projected power and approximate velocity power contribute to the centroid.

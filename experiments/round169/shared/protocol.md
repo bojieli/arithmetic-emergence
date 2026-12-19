@@ -1,0 +1,5 @@
+# Updating only one operand
+
+Use R167 except both A pulses have frequency 0 and the second B uses 2. Use equal A labels in both slots. Every leading opposite-side term at the second target now contains the correct A and new B. B1−B0 is 1 and A1−A0 is 0. This makes an early A with a later B potentially usable and predicts an ambiguous omission of the second A. The protocol is a reused input, not two arbitrary products.
+
+For all 25 a,v with first b=2, observe a·2 then a·v at T=29.4 and 37.4. The second reading must use the same thresholds, unchanged relative phases and local first-mode references as R167. Require at least 20 of 25 reliable second mean labels. Test clock separately. Include independent second-only runs for a=2 and all v, omissions and disabled interaction. Score absent second A twice, as invalid for two complete launches and, descriptively, with an earlier A counted as a stored operand. Confirm integrated separation. Compare mismatched A labels for the five v at a=2. Retain full failures. Matched noise pattern, no random inference.

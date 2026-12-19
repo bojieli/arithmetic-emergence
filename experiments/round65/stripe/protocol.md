@@ -1,0 +1,3 @@
+# Boundary direction
+
+A finite square with L=50 loses the answer after tick 36. Keep the original R64 core preparation, change each of x and y separately to uniform profiles. Include both-uniform and both-tapered. Compare m=150 to m=300 in x,y at the original n=300. Both boxes use identical longitudinal histories. Include L=25 and 50, all 25 pairs. The first input by itself depends only on z−by when both transverse profiles are uniform. With only an x envelope it is still p-periodic in y, so it cannot contaminate the first spatial harmonic. With only a y envelope it can contaminate the harmonic. Predict smaller B-only leakage with only x tapered. Test whether this also protects correct nonzero products through 60 ticks. No assumptions on preservation of the mixed phase.

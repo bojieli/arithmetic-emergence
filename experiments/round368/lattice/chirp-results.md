@@ -1,0 +1,5 @@
+## Does a concentrated initial state suffice?
+
+Perturb only the phase of the unseeded carrier, using Φ=χr²/(2R²). Adjust the initial momentum by the small label alias correction in chirp.md to keep the initial local J profile fixed. At R20 the extra energy in units A/tB was .431, 1.718 and 6.752 for |χ|=1,2,4. The leading kinetic prediction was .429χ². The signs distinguish inward and outward motion. No external field is applied.
+
+At R20 the retention averaged over 7–10 tB was .984 at χ=0, .901 and .863 at −1 and +1, .096 and .156 at −2 and +2, and .035 and .030 at −4 and +4. The most strongly inward launch first put .976 of the initial J inside R during .2–.5 tB. That high transient concentration did not predict long survival. R16 showed the same qualitative separation. The |χ|=1 cases had substantial rebound between 3–4 and 7–10 tB. The data are compatible with a binding energy of order A/tB. They do not locate an exact threshold, characterize a basin of attraction, or test capture from generic initial fields.

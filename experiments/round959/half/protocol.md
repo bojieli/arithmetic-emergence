@@ -1,0 +1,3 @@
+# Independent time-step check for paired P−M
+
+R955 showed that matching the radial time step changes the apparent post-return composition dependence at D240. Halve the full nonlinear production step to .01 at the same spatial resolution and run MM, MP, PP with matched isolated M and P. MP supplies both orientations by reflection. At each source compare the measured P−M differential rates against R920/R928 at .02, using each step's own calibration. Require differences below .5 ppm in the 40–160 post-return and 900–1072 windows for both sources at R36. Report R28 and R42 controls, individual age and rate changes and the resulting residual with the R955 one-way forecast held fixed. This check does not bound spatial truncation error.

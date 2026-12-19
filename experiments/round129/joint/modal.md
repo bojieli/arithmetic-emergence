@@ -1,0 +1,3 @@
+# Check the departing waves without differencing two large clock values
+
+Apply the R126 residual method to all departure settings. After factoring the common axial ramp exp(iρW) out of the first charged mode, its residual has period five. The neutral and second charged mode remain period five because the neutral source contains separately squared charged differences and each charged pair evolves linearly at fixed neutral field. In this reduction only axial differences in the first harmonic carry new phases, including exp(±5iρ) inside the free operator. Compare the weak phase and intensity modulation against the full length real array and the analytic first source. No change of thresholds or times.

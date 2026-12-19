@@ -1,0 +1,3 @@
+# Additional check after scoring the original 42 exchanges
+
+Test dependence on detector sampling assumptions on existing records, no new trials. Discard random local samples independently at A and B, with intervals from one to five solver steps. The density varies randomly. Keep transmitting triggers and their locally stored phase markers intact. Fit each pulse peak against local phase alone via three points, then query the local momentum detector from the same thinned phase grid. Repeat for interval range one through twenty. Peak phase fitting here is a readout refinement on a previously generated trajectory. The actual trigger electronics still operated at full resolution.

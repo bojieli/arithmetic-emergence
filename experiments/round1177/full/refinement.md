@@ -1,0 +1,1 @@
+After observing the original panel, extend the same two packet positions to 32 and 64 repeated blocks. Compare linear, A₀/32, A₀ and 2A₀, dt=h/2. The original 16-block floor exceeds the homogeneous C5 deviation at A₀ by a factor of about five. Test whether it falls below this value or a different scaling sets in. Keep times and acquisition identical.

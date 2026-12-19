@@ -1,0 +1,5 @@
+# Modes outside the launch subspace matter for timing
+
+Interim review of the first 50 matched batches. At the worst window of the unperturbed fine run, the quadratic term evaluated on the four measured quadratures gives −904 ppm. Restoring all other internal modes changes that term by −3383 ppm. The cubic terms contribute +561 and +28 ppm respectively. The four terms sum to R1302's nonlinear residual within 3 × 10⁻¹⁰ ppm across this sample. The additional modes include harmonics created by the undisturbed evolution. The term is already large without a transverse probe. Current comparisons (`snapshot.txt`).
+
+Section 7 asks whether a common law can enforce agreement. The purely algebraic decomposition identifies a large correction to mean-field dynamics but cannot determine what happens when the interaction changes. [R1304](../../round1304/coupling/protocol.md) uses a family of potentials to test the combined effect, including the response of the spatial profile. The two interventions differ. Restricting a snapshot to the launch projections removes extra modes, whereas varying the potential changes all nonlinear forces between internal deviations.

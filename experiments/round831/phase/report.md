@@ -1,0 +1,3 @@
+# Discrete relative phase leaves the age difference positive
+
+At D200 R36 over 480–720 the mean of five M−W age differences is +25.628 ppm. Individual values range from +24.746 to +26.362 ppm. For 540–720 the mean is +23.926 ppm and the range width 2.011 ppm. Both satisfy the prespecified robustness criterion. Mean accelerations in millionths are 8.3882 for W and 8.1704 for M in the primary window. The five shifts are exact permutations of the source's internal labels. They cannot exclude effects invariant under the discrete translations. See validation (`validation.log`) and scores (`latest.log`).

@@ -1,0 +1,7 @@
+# Does matching the age of the concentration improve width scaling?
+
+Sections 6 and 7. R1415's first two widths 1.625 and 1.75 missed the inverse-square tolerance for the strongest late differential peak. Keep that test unchanged. With r scaled by λ=s/1.25 the radial Laplacian and the shallow potential each acquire λ⁻², so a slowly evolving envelope should have age τ=t/λ². A fixed observation window could select different stages of evolution.
+
+Use the R1415 ±.006 differential half-difference and the unforced ordinary log amplitude. Compare each against the 1.25 control on its own grid. Use 3600≤τ<11600 in half-unit steps, which fits every record. Sample at λ²τ using linear interpolation. Compare against a fixed physical window t=τ of identical length. Detrend, Hann weight and normalize the angular frequency magnitudes on .0015–.04 to unit Euclidean norm. Compare cosine similarity to the control, without fitting a peak, free phase or exponent. Also record the strongest bin and the distance to the control bin. Verify the original R1415 late peaks and raw hashes. 
+
+Predict the scaled differential spectrum beats the fixed window on at least five of seven new widths and has median similarity above .8 on every grid. Score the envelope separately as a diagnostic. Exclude the two motivating widths in a second count. These windows contain fewer cycles than the original. Spectral agreement cannot establish phase accuracy or distinguish the excitation mechanism.

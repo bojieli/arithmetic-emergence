@@ -1,0 +1,3 @@
+At h=1 and dt=.125 neither direction met the half-error prediction using only the paired linear observation. Error ratios were 2.529 and .507. Changing only the reference phase beat changing only its magnitude in one case. Including the cubic atanh term gave .201 and .057 versus .124 and .057 with exact phase. R1572 also found a detrended error ratio of .057 for 3207. Section 7 motivates retaining the exact phase when predicting timing. Check the remaining seeds and meshes before inferring an amplitude law.
+
+At eight coarse seeds, phase alone improved on magnitude alone in three and the pair correction halved error in one. These results leave the exact phase as the stronger baseline.

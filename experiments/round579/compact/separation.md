@@ -1,0 +1,9 @@
+# Distance ambiguity diagnostic
+
+After freezing the estimator and before any blind R579 acquisition, compute the minimum RMS distance between each pair of simulated affine response spaces. The calculation uses only the templates, with eight unconstrained real nuisance-response coefficients per candidate. Let P and Q have centers b and c and design matrices X and Y. Their distance over N samples is the least-squares residual norm for [X,−Y] against c−b, divided by √N. Any physical nonnegative or product constraints on the nuisance variables can only increase this separation for the same affine expansion.
+
+A conditional certificate follows from the triangle inequality. If the observed response is within ε RMS of a point in one model and twice ε is strictly smaller than its separation from every other model, no competitor can fit as closely. After model choice a separate certificate is half the gap between the fitted RMS and the next-best RMS, a stability bound against observation perturbations with the models held fixed.
+
+Apply the minimum half-separation as an additional diagnostic threshold before examining new cases. A measurement within this threshold of any candidate is compatible with only one of these candidate spaces at that tolerance. A measurement farther away is outside that narrow compatibility region. A rejection is not proof that the true distance is absent. It can arise from the model, spectral truncation, noise, misalignment, and other assumptions. No general identification follows for arbitrary continuous distances.
+
+The pre-existing D260, D290 and D300 data in sanity.txt were used for development checks. The distance threshold itself is computed from simulated templates alone. A D300 case can still have a large winning margin even though the nearest template is wrong. This diagnostic supplements the frozen forced-choice estimator.

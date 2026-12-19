@@ -1,0 +1,3 @@
+# Prospective generalization checks
+
+Extend the blind search to all bins from 1 to 30, and test fresh wavelengths 72, 120, 180, 360. Freeze all other settings including the 360-sample receiver. Use arbitrary shifts 0, 7, 43, 137, 301. Also use a delayed second launch by two ticks, separately. For the original synchronized cases expect every decoding to remain valid and corrected maximum amplitude prediction error below 0.01%. Include omissions. The first-front amplitude uses the same law as the smaller periods. Delayed launches can produce multiple contacts, with no success criterion. Round the sensor sums at 12,11 and 10 decimal places. These are observation errors on sums only.

@@ -1,0 +1,5 @@
+# Check the spatial term directly
+
+Section 7. The phase rate in R1324 was computed from measured velocity histories. A residual could contain derivative or integration error. Repeat the scale-one case 3 at dt=.125, h=1, keeping the second radial node. At the first site the radial Laplacian of the projected field is q_weighted(2)−2q_weighted(1) with the origin fixed at zero. Multiply by .95, integrate the phase correction and compare with R1324. Require identical first-site history to 10⁻¹⁰, peak closure within 10 ppm and the directly measured spatial term within 5 ppm of the residual for each branch and pair across all sliding windows.
+
+If confirmed, test a small relative change of radial scale between the two carriers. Uniform dilation changes both their common binding and duration. Relative dilation changes the two spatial curvatures in opposite directions while preserving the integrated squared amplitudes to continuum leading order. The common scalar field will no longer be exactly matched to the changed launch.

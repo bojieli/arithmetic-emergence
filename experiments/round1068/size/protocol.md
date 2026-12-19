@@ -1,0 +1,3 @@
+# Blind predictions of two new pulse widths
+
+Only protocols of R1062 and R1066 may be read through forecast freeze. Use the R951 perturbation equations on the original isolated profiles, densities and onset times with width changed to 60 and 200. R36 primary. Forecast centroid at 450 and 960, trend speed from 800–960, overlap and launch-projected ages and the .046 shape correction, direct path error and fraction of excess over the R1058 bound in 880–960. Use h=1 and dt=.0625, degrees 1 and 3. Verify at width 120 against existing R951. Further mesh or angular checks secondary. CPU only, no remote.

@@ -1,0 +1,3 @@
+# Does the sixth-power correction matter for actual three-dimensional clocks?
+
+At each site let S be the counter mean. Add λ S⁶/6 to the counter-averaged energy and λ S⁵ to each counter force gradient. Test λ=0,1,0.1,10 on identical resting and moving inputs at k=.115,.15 for species 1,2. Follow R387 amplitude and time settings, use N540 first. Include half steps and N700. Check λ=0 against R386 stationary references. Compare core energy, charge, width and phase versus integrated proper time with no phase fitting, retaining speed changes. Stationary data have the original prepared tail. Changes in the energy of that tail are part of the intervention. Distinguish finite sensitivity from improvement shared across both clocks.

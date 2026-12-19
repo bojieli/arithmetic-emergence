@@ -1,0 +1,7 @@
+# Where does the sustained charge difference come from?
+
+Sections 3 and 6. R1404's coarse β=.5 unforced launch has a final signed 1200-unit average of −.000626. With .006 it is −.01123. Comparing torque budgets at different first-crossing times would confound the source and the duration. At the same final interval compare the two histories after normalizing each by its own initial charge. The average of the accumulated signed change equals the integral of the source times a weight equal to one until 28800, then falling linearly to zero by 30000. For the core include the radial flux. For global charge the internal source alone contributes.
+
+Use every R1403 zero and .006 history. Verify hashes, the fixed-grid time average against R1404, and the same integration against global and core changes. Compare nine-point integration on four-unit panels with composite Boole on two-unit panels. Flag discrepancies over 1% of the corresponding maximum absolute change, including differences of the paired histories. Retain R1403 flags separately. Report signed excess cubic and quartic torque and inside and outside contributions. Report the sum of absolute component magnitudes divided by absolute net excess. Treat near-zero differences cautiously.
+
+Predict at β=.5 on every valid mesh that inside 24 contributes more than outside to the absolute signed excess, with the inside term negative. Predict a negative excess of magnitude above .005. This is a source decomposition along two solutions. It is not a causal intervention on an individual force.

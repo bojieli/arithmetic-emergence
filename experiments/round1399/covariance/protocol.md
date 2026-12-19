@@ -1,0 +1,7 @@
+# Do shared measurement errors bias the two inferred bond speeds?
+
+Sections 2 and 4. On the half-spaced R1356 mesh the known-force graph was exact in every low-noise case but local speed recovery failed in all. In the known-graph refit, regress Y = acceleration − graph force on L=cL(Xleft−X) and R=cR(Xright−X). The same center measurement appears with a minus sign in both predictors, in the second time difference, and in the graph force. Treating measurement error as independent of the predictors can bias even a very long fit.
+
+For the R1356 independent uniform errors with supplied variance σ², subtract σ²‖w‖² times [[2cL²,cLcR],[cLcR,2cR²]] per row from the predictor Gram matrix. Subtract the response covariance −σ²(cL,cR) times [w·(w∗D)−Σw²∂F/∂X] with centered acceleration stencil D and original smoothing weights w. Evaluate the force derivative at measured values. This is a leading-order adjustment with a known noise law. Reject indefinite corrected systems or nonpositive speeds. Keep the original graph selection and abstentions. Check raw hashes and reproduce unadjusted speed errors. Reevaluate the combined decision with the same readout, timing, energy, retention and charge requirements.
+
+Predict at least six of eight low-noise .15 half-spaced trials recover all speeds and the graph after correction. Report losses at high noise, where the linearized correction can fail. This retrospective test cannot alter the R1356 verdict.

@@ -1,0 +1,1 @@
+Can the R654 Gaussian core assemble with W nonuniformity? Lift four profiles to 625 fields. Compare E100 acquisition at t30–40k and retention in last 100k to R654 at matched T6M. Look for 95% retention at E14 selected, onset of 10% loss on the random branch. Same spherical restriction.

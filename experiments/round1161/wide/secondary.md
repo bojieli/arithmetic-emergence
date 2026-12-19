@@ -1,0 +1,2 @@
+# Test for space–time interaction
+Before retrieving intermediate h and fine dt, predict phases by adding the measured h=1 time-step effects to the h=2/3 baseline. Compare to adding directly on age traces. If the peak forecast interval error is less than half the error of carrying the h=2/3 dt=.05 curve alone, count this as useful transfer. Also examine a separate fourth-order spatial and second-order temporal extrapolation. This requires smoothness and asymptotic orders on both grids. Its maximum is a sensitivity scenario and carries no certified continuum bound.

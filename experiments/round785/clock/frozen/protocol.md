@@ -1,0 +1,9 @@
+# Same W source age transfer
+
+Retrospective R766/R767 (R773 already analyzed M and early W) and pending R779. This analysis was specified before reading any R779 outputs. No pair observations train the predictor.
+
+Primary observable is the slope of isolated-phase-inverted age minus lab time in ppm at 480–720 R36 h=.04, left receiver X = W, M, P with right W. Compare raw phase rate ratio, h=.08, aperture R28/42, window shifts, 390–440, center-front ±40, and a late window ending before shell padding. Report M−W, P−W, P−M, predicted vs observed and differential residuals. As a practical benchmark use R779's 100 ppm range, flag signed deviations whose magnitude does not exceed grid or readout sensitivity. No statistical independence assumption. 
+
+Use R767 W-alone incident scalar deficit H and inward gradient G on left, and X-alone inward gradient on right (mirror W via reflection approximation). For each body v=c²∫G and x=∫v. Accumulate H + Gx + (v/c)²/2 + (H/D + H'/c)x_source(ret) + H v_source(ret)/c for delay, retarded by D/c. This is a point, outward monopole, weak-field expansion. The only receiver-dependent point term is W motion. Equal acceleration or equal age is not assumed of the data. Include spherical-gradient and zero-source-motion ablations.
+
+Finite-size sensitivity via spherical mean of free incoming field and gradient weighted by initial radial k2 intensity. Also vary physical radii by ±25%. Extend final incident H and G by previous 30-frame means for means beyond the recording. Report late timing and front timing separately. Static 1/r's shell average inside D equals its center exactly. Transient effects, anisotropy, backreaction, time-dependent response weights or changing oscillator shape can violate this proxy. Differences do not establish or falsify a universal proper-time law.

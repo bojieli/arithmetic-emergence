@@ -1,0 +1,1 @@
+At h=.04 and dr=2, halving dt from .02 to .01 changes the R36 M−W age difference from +26.30810 to +26.30629 ppm and the acceleration difference from −.197303 to −.197286 in millionths. The timestep check passes. The h=.02 comparison remains open. Scores (`latest.log`).

@@ -1,0 +1,13 @@
+# R517 | Is free-fall timing universal?
+
+Reanalyse archived orig rates. Already viewed report summaries and data coverage. All design choices fixed here before evaluating comparisons. At fixed supplied worldlines and source tails compare observed ppm to gG+bK, G retarded scalar and K kinetic including cross term from R496. b≈1/c² for small v, conditional on independently known signal speed in G. No source velocities fitted from phases. Fit models with both coefficients common, with both receiver-dependent, with one coefficient fixed to unity and the other varying by receiver, no kinetic with common or receiver scalar coefficient, and fixed (1,1). Check whether clocks require different coefficients by out-of-sample performance. No iid error bars on repeated deterministic trajectories.
+
+Fit only ordinary aligned D220 h2 dt=.1 width40 R496 and R502 in all disjoint windows with retarded times available, use diagonal pair left only. Test ordinary nonzero phases and reversed R504, D260 aligned R496/R502, D260/300 every phase R509, reporting both raw and translation-mean errors with aligned D220 overlap excluded. Compare late t900–1100 to all-window fits. Repeat at .05 with available pairs. Fit AB/BA at D220 averaged over five translations and test extrapolation to D260/300 on same measurement grid. Compute timestep effects by comparing matched .1 to .05 and Richardson extrapolation. Report correlations, design rank and residual tradeoffs and compare h controls. Test aperture. Distinguish physical speed and coupling from diagnostic coefficients by deriving exact observational degeneracies in the absence of worldlines or scalar calibration.
+
+## Follow-up removing worldline data
+
+With only phase timing, known initial D and static scalar charge table, test leading weak-infall expansion. The unaccelerated source delay correction adds +q_s q_r/(2D²) to the negative scalar shift to leading order in acceleration. Fit all aligned D220 with and without the delay term and test the same separation and phase groups. Include an extension by integrating the Newtonian inverse-square fall and its retarded prediction with no measured worldlines. Do not interpret residuals below model truncation uncertainty. 
+
+## Joint signal and kinematic speed check
+
+With measured histories recovered from compact arrays, let c enter both retarded delay, velocity factors and kinetic time dilation. Profile common g analytically at each trial c. Fit least squares c∈[.8,1.25], requiring all retarded times nonnegative. Test compact-only, B-included, and late-only. Frequency ratio measured against isolated slope stays fixed. This goes beyond the linearized diagnostic b.

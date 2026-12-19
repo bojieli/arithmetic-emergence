@@ -1,0 +1,5 @@
+# Does the autonomous radial clock transfer?
+
+Section 7. Use the R1806 Hamiltonian, fine spacing .125, step .0625 and both signs. Independently change the pulse exponent from 6 to 4 at the same peak derivative .02 and change the two initial transverse velocities by factors .85 and 1.15. Cases 40, 61, 41 and 60 encode exponent and whether velocities change. Keep the profiles and unforced calibration matched. The symmetry predicts the same agreement even for noncircular orbits if they remain legible and localized.
+
+Score the three sites and all R1806 gates without changing the criteria. Primary test uses half-unit observations throughout. Repeat with .125 observations and identical minimum interval 32 to identify interpolation errors from rapidly varying angular speed. Count failures of monotonicity or retention as failures even if rates are small. Require both signs at the first sample and the moving scalar level. Verify case 60 reproduces R1806. A finite-site failure can reflect spatial displacement, loss of binding, numerical dispersion or the calibration.

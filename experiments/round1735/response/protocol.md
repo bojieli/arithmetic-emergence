@@ -1,0 +1,5 @@
+# Can a single harmonic predict two new arrival phases?
+
+Section 7. On 4401 the pure time translation in R1711 failed, while the quadrature sum in R1733 missed the half-period response by 3–7%. A periodic background can change both excitation phase and gain. Let the late sign-odd observable be R(θ)=A(1−cos θ)+B sin θ. Freeze A=R(π)/2, B=[R(π/2)−R(3π/2)]/2 using only R1693 and R1711 on the same grid and direction. Do not fit a gain or adjust the period. Compare against B equal to a right-angle rotation of A for the oscillatory coefficients.
+
+Repeat R1710 with gaps 1553.75 and 2118.75, phases 3π/4 and 7π/4 modulo a 1130 period. Evaluate the four fitted linear-phase coefficients and the two slopes separately for the 14900–19184 window. Normalize each Euclidean error by the corresponding R(π) norm. Predict both coefficient and slope errors below .15 at both phases and both sites on six coarse directions. Also report calibrated phase, the rotation baseline, physical and overlap checks. Keep failures in the denominator. Score R1724 independently without retuning.

@@ -1,0 +1,2 @@
+# Independent amplitude predictions
+Use R646 conditions with seeds 650–655 and noise amplitudes 1e−6, 3e−6, 3e−5 in pairs. Freeze the R641 forecasts before launch. Compare time to first 1% energy loss relative to the median t5000–20000, target absolute errors under 5% on each. Compare mean absolute fractional error to the R629 baseline 934000 and report signed errors. Do not fit an offset to the holdout.

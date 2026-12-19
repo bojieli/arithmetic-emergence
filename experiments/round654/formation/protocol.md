@@ -1,0 +1,1 @@
+Propagate six R649 Gaussian preparations with varied orientation and rotation to T10M in the R629 125-field radial model. Compare median E100 at 30–40k with last 100k and time to a sustained 10% decline using 100k block means. Include nonstationarity and compare E50 and E150 to check mass redistribution. No claim of arbitrary formation or stability.

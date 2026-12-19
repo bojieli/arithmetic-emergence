@@ -1,0 +1,3 @@
+# Localized moving clock sensitivity
+
+All six full-axis replays completed. R744's h=.04 corrected boost has ratio residual +.00028914 with subsampling and +.00032776 with full axial sampling. Halving dr at full sampling changes the latter by 1.71×10⁻⁸, and halving dt changes it by 1.43×10⁻⁶. Maximum corresponding changes in projected RMS radius ratio and moving-ball fraction across both preparations stay under .000027. All [criteria](protocol.md) pass. Data (`results.log`). This gives a numerical sampling scale at h=.04. It does not bound the sampling error on the finest mesh, whose sampling stride differs.

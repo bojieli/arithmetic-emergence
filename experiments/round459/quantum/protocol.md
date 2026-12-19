@@ -1,0 +1,9 @@
+# R459 static one-loop test, rev
+
+Check R445 radial extension against the full tree Hessian determinant on **constant** 625-component backgrounds sampled from rev radial profiles. Use per-component energy, vacuum X_i=1, unit loop strength. MS-bar massless quartic couplings set to the specified rev potential at GW scale, chosen to cancel vacuum tadpole. Sum all y,w blocks with multiplicities. Check direct 625×625 at representative points, trace, exact ray and U(1). Use the real log absolute-mass prescription and report negative tree curvatures and the imaginary magnitude separately. These diagnose failure of a homogeneous local approximation, never a computed decay rate.
+
+Sample R445 radial CW profiles at binding, ω=.37,.33,.30. Report loop energy, radial-only estimates, gradients along u and uniform Y, spatial integrals using R445 finite volumes, steps .25 and .125 and doubled R. Compare off-ray terms to the tree scale and binding margin. Check low-charged-mode static gap shift via centered differences. Counterterm controls include changing renormalization scale with and without the matching log compensation and a quartic in the counter-two norm that leaves the uniform vacuum and its Hessian fixed. The extra coupling represents different finite matching data. Neither profile relaxation nor a rotating or inhomogeneous fluctuation determinant is included.
+
+After detecting the static charged gap shift, repeat with an added invariant −δm² s q₂/2, q₂=mean(u²) and s=mean(Y²+u²), to hold the projected charged vacuum curvature fixed at first order. Compare s vs s−q₂, two choices differing only by a Hessian-invisible quartic. Include gap subtraction from vacuum determinant in the unadjusted comparison. Verify the phase derivative at smaller steps. Track the location of negative curvatures.
+
+The derivative checks scan charged amplitude. Phase invariance is verified separately.

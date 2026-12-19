@@ -1,0 +1,17 @@
+# Two waves can remove dependence on an axial origin
+
+In the [earlier calculation](../../round86/selfreference/report.md), four prepared harmonics generated two low-frequency outputs. Relaxing the condition on their temporal frequencies lets two prepared harmonics suffice. A single counter harmonic shifted by a whole rectangle cannot work alone with counter-uniform companions. Its shift is just a relabeling of all five counters, which the counter average cannot detect at any subsequent time. This limited statement of minimality assumes the path shifts the entire harmonic.
+
+## A tuned background
+
+Set t = 2πw/(5L), δ = 2π/5. Add two cosine waves of amplitude e with arguments P = 4t + δz and Q = 3t + 2δz on both time slices. Traverse a rectangle on the first wave only. This adds α = δab to P. Average after one update over counters and both background signs. Linear terms vanish and even powers of the perturbation cancel between signs. At cubic order, the first two neutral terms have arguments 2P−Q and P+2Q. These are waves with one and two cycles over L sites. Their phases, including origin shift θ, are 2α+θ and α+2θ. Each leading signed amplitude is −h²e³/(40A²) with background peak A.
+
+Writing Z₁ and Z₂ for the two complex coefficients, the phase of −Z₁² conjugate(Z₂) is 3α to leading order. Round to fifths of a turn and multiply by two modulo five. All 25 inputs at seven periods from 6 to 36 passed over all starting positions. The largest phase discrepancy was below 0.0000011 radians. At L=4 the second mode aliases with its conjugate, and only 340 of 500 position and input pairs passed. Single-wave omissions, a common shift, a flat counter and reversed paths behaved as predicted. The [protocol](protocol.md) fixes the thresholds.
+
+## Removing the background
+
+All zero-carrier controls failed the original phase decoder. We subsequently derived the positive sign of the two coefficients for the original untuned update. Write v = e(cos P + cos Q). The term surviving counter averaging is 0.2h² v log|v|, with v log|v| defined by continuity. Factor the cosine sum as twice the product of cosines at the half-sum and half-difference. The Fourier series for log|2 cos x| then gives leading amplitudes +h²e/20 at the two frequencies. Unlike the tuned calculation this scales linearly in e. Higher harmonics can coincide with the two measured frequencies after averaging and sampling. They do not disappear at small amplitude.
+
+For e=.25 at the original step h=.2, the leading amplitude is 0.0005. The [second protocol](bareprotocol.md) uses the positive product Z₁² conjugate(Z₂), one transverse position and the original six-neighbor rule. All inputs and positions passed at ten new periods. A rational bound in bare.py covers every integer L≥5, including maximum absolute post-update errors of 5 × 10⁻⁷. Its worst phase bound is 0.62416 radians, just below π/5. The [independent audit](../audit/report.md) gives a tighter certificate and explains why uncalibrated common phase offsets cause an exact ambiguity. For an arbitrary real axial offset, each Fourier component changes phase. The absolute alias bounds are unaffected.
+
+Run python3 run.py, python3 bound.py and python3 bare.py. The first two protocols retain the failure and correction separately. The two waves here already share a site, and the experimenter supplied the rectangular operation. The [separated-input experiment](../../round89/collision/report.md) removes that instruction.

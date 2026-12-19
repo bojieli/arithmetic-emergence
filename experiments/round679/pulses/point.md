@@ -1,0 +1,3 @@
+# Follow-up on local emission
+
+Restrict the source to one microscopic n, acting equally on the 25 transverse residues. Apply a running momentum increment proportional to the change in sin⁸(πu) with u local unwrapped phase since trigger divided by 2.6 cycles. Use 2A/h for the proportionality based on integrated 1D wave Green function. No spatial stencil writing or integration clock enters source scheduling. Take the source phase halfway through its waveform as the transmit event. Both sources emit symmetrically in space. Retain existing peak detector, first with localized k2 clocks, then coherent reference. Score against simultaneous phase at the two B events as before. These are experimental transducers, powered and preprogrammed by assumption.

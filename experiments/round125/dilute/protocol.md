@@ -1,0 +1,3 @@
+# Is there binding at arbitrarily weak action with nonzero flux?
+
+Use d=3, p=5 in the R125 variational energy with radial mass N=M/(4π). Scale r by 1/N and ψ,Φ by N². Predict a surviving weak bound state with fractional loss of flux proportional to N⁶. Solve coupled equations, starting at N=1 then .5,.25,.125,.0625, compare the linear mediator. Test convergence of E/N³, N times rms radius and integrated nonlinear sink/N against the scaling prediction. For p=3 compare the interior only at N=1,.5,.25 under an explicitly truncated Coulomb boundary. Increase log radius at fixed resolution to distinguish true flux from a slow decay. Use an independent integral of the field equation. No microscopic stationarity claim.

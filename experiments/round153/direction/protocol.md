@@ -1,0 +1,3 @@
+# Separate the source of the three asymmetric failures
+
+Freeze the failed input regime u=.5, v=1.5. If a direction-dependent single-sender lag explains the discrepancies, pair minus sum of the isolated shifts will stay below 1% of the pair for all three input pairs. First test at k=−.075. Then test at ±.05 and ±.10. Predict that the negative sign gives a smaller second sender shift at both magnitudes. Record the shift by input and the first labels without any threshold adjustment. Compare the residual product dependence with the observed directional difference. Calculating the shifts using moving controls is diagnostic and cannot establish an independent clock.

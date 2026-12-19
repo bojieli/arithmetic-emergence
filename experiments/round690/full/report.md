@@ -1,0 +1,3 @@
+# Formation without mirror planes
+
+The rotated and odd-perturbed orig Gaussian in the full h4 cube gave E50=11.509 at 1500 and mean E100=11.123 over (30000,40000], from launch energy 14.0025. The late mean recentered shape spread was .04554 versus .07980 at launch. All three R690 checks pass. This compares means to the initial value, with no monotonicity claim. The center of energy within radius 100 moved 14.14 from the origin by 40000. E50 measured at the origin dropped to 9.265 as the object moved. The run retains the W-uniform restriction and absorbing boundary, and gives no asymptotic stability guarantee. R698 and R700 test step size and resolution. Measured values (`results.log`), [protocol](protocol.md) and [validation](cpu.md).

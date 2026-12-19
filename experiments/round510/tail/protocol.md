@@ -1,0 +1,11 @@
+# R510 — Does the initial radiation tail seed the clock discrepancy?
+
+D220 h2 dt=.1 width40. Repeat R504 AB and CB all five shifts changing only the B preparation. Taper k=±1 in B from r=100 to 160 physical, preserving scalar and carrier. This removes the pre-existing second harmonic near A or C. Compare tapering k=±2 alone or both. Test a second taper and dt=.05. No ongoing absorber, applied force or change in dynamics. Predict suppression of the very early relative field response in the first counter harmonic across shifts and measure how much late phase slope spread survives. No assumption that initial radiation determines the entire history. A taper generates its own transients. Reuse R504 uncut and vacuum data. For B's own timing compare to a matched isolated control before interpreting changes to phase-averaged rates.
+
+## Strictly separated preparations
+
+After the first AB evidence, set both profiles' entire nonzero-counter deviations exactly to zero outside r=100 with a cos² taper from 70. Interior neutral tails remain. D=220 gives an initial gap 20 and minimum center-to-partner support distance 120. Test all shifts and one counter reflection, dt, h controls. Predict identical center evolution before 120 in continuum. Distinguish the exact finite-difference dependency bound (two grid cells per step) from the macroscopic cone. Track the threshold arrival of center differences with grid refinement. Check whether the velocity-scaled slowdown survives when clocks have no shared charged field initially. Each leg must be checked against a matched isolated preparation. Test D=300 for increased range. This is a deliberate change to the incident fields.
+
+## Independent cutoff on the outgoing channel only
+
+The strictly disjoint test cuts both carriers at 70–100, changing B strongly. Isolate whether regenerated m1 reaches A along the outward wave path by scanning the cutoff of k=±1 on B only over 40–100, 70–130, 100–160, 125–185 and 140–200. Keep cutoffs in physical units. For h2 dt=.1 D220 use previous data when possible. Compare first harmonic across initial translations at multiple detection thresholds, plus late residual amplitudes. Confirm at h1 dt=.1 for the 70–130 case. A finite threshold arrival can be delayed beyond the continuum lower bound because the outer edge is smooth.

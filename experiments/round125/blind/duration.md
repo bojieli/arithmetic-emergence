@@ -1,0 +1,5 @@
+# Distinguish a short physical window from true loss of information
+
+The calibrated 40-tick record requires at least 157 absolute bits to guarantee distinction of d=5 and d=7 at ε=1/128 when s=35 and b=1. This window shrinks in physical time. Test the same pair at fixed physical time T=8 using n=40/ε microscopic ticks, for ε=1 through 2⁻¹² and in the limit. Use an impulse with current slice ε and previous zero to keep the macroscopic response bounded. Compute the return by spatial spectral trace and the four-step transfer. Compare at ε=1 against the independent exact count-based impulse record. Estimate sufficient bits from this single final sample when the two candidates and calibration are known. Do not infer blind identification of all parameters from this two-hypothesis test.
+
+Also measure immediate leakage into fast modes when the detector prepares a stride-component-uniform impulse but does not repeatedly project. Check the second-step return difference using the microscopic edges. Include the all-time neutral-access obstruction and orientation ambiguity. These distinguish information-theoretic limitations from the failure of a particular algorithm.

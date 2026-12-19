@@ -1,0 +1,5 @@
+# Does the crossing warning survive a change of angle?
+
+Sections 3 and 7. On the eight training angles, sin(4θ) vanishes. At all R1494 midpoints cos(4θ) vanishes. Choose opposite pairs at 11.25° and 123.75° so both fourth components enter and the cosine changes sign between pairs. The sine remains unidentified. Higher harmonics can alias into the observable cosine.
+
+Freeze R1493 orders 1–3 and an additional order 3 plus the sampled cosine coefficient at frequency four. Seal both probe forecasts per grid and direction before retrieving R1534 signed traces. Primary test uses unchanged R1532 order 3, radius from orders 3 and 2, five-unit width, .001 and the same two threshold ranges. Predict over half retained on every range and angle and zero retained errors above 100. Report retained censoring separately as a failure. Secondary test changes only the center by adding the cosine term. Compare mean absolute crossing error per band including the first sample beyond the record for noncrossings, checked by integrating clipped peak differences. All times use half-unit samples. These tests reuse one preparation.

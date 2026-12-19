@@ -1,0 +1,3 @@
+# Translation in the fixed bond array
+
+Known R969 W/M/P and R990 P speeds through 480–680. R985/R1004 data unavailable at initial design. Use the R1001 initial field, with the box primitive held fixed and the weighted prescription recomputed at each translation for R1004. Compare translation gradient of full launch energy, potential alone, and potential minus kinetic (trial variation at fixed internal action, upon phase averaging). Examine energy as a function of continuous location at fixed bonds. Use the rest energy scale for inertia and a 580-time-unit impulse as a diagnostic only. No fits. Verify location-zero energy with R1001, derivative stability, phase dependence, transfer and body weight effects.

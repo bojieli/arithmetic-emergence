@@ -1,0 +1,60 @@
+#include <array>
+#include <vector>
+#include <cmath>
+#include <cstdio>
+#include <cstdlib>
+#include <algorithm>
+using namespace std;
+constexpr double B=.95/4,m[]={.4156269377774534,.4156269377774534,.3594356706798569,.3594356706798569};
+struct Cell {double z[4]{},p[4]{},y=0,v=0,H=1;};
+int main(int argc,char**argv){
+ if(argc!=4)return 1;
+ double s=atof(argv[1]),h=atof(argv[2]),dt=atof(argv[3]);
+ int N=int(ceil((sqrt(B)*2400+120)/h));vector<Cell>a(N+1);
+ vector<array<double,2>> tab(8193);
+ FILE* f=fopen("../../round1784/local/profile.txt","r");if(!f)return 2;
+ for(auto &q:tab)if(fscanf(f,"%*lf%*lf%lf%lf",&q[0],&q[1])!=2)return 3;
+ fclose(f);
+ auto metric=[](Cell& c){c.H=1;for(int k=0;k<4;k++)c.H+=m[k]*m[k]*c.z[k]*c.z[k]/B;};
+ for(int i=1;i<=N;i++){
+  double r=i*h,x=16*r/s;auto& c=a[i];
+  if(x<8192)for(int j=0;j<2;j++){
+   int b=int(x);double u=x-b,om=j?.33543409304812521:.38490113128504772;
+   c.z[2*j]=r*((1-u)*tab[b][j]+u*tab[b+1][j])/(s*s*sqrt(2.));
+   c.p[2*j+1]=c.z[2*j]*sqrt(m[2*j]*m[2*j]-(m[2*j]*m[2*j]-om*om)/(s*s));
+  }
+  metric(c);c.y=a[i-1].y+2*h/(c.H+a[i-1].H);
+ }
+ auto drift=[&](double d){for(int i=1;i<N;i++){auto& c=a[i];for(int k=0;k<4;k++)c.z[k]+=d*c.p[k];metric(c);}};
+ auto shear=[&](double d){for(int i=1;i<N;i++){auto& c=a[i];double v=c.v/c.H;c.y+=d*v;
+  for(int k=0;k<4;k++)c.p[k]+=d*m[k]*m[k]*c.z[k]*v*v/B;}};
+ auto step=[&](double d){
+  drift(d/2);shear(d/2);
+  for(int i=1;i<N;i++){
+   auto& c=a[i];auto& l=a[i-1];auto& r=a[i+1];
+   double L=(c.y-l.y)/h,R=(r.y-c.y)/h;
+   c.v+=d*B*((r.H+c.H)*R-(l.H+c.H)*L)/(2*h);
+   for(int k=0;k<4;k++)c.p[k]+=d*(B*(r.z[k]-2*c.z[k]+l.z[k])/(h*h)-.5*m[k]*m[k]*c.z[k]*(R*R+L*L));
+  }
+  shear(d/2);drift(d/2);
+ };
+ double E0=0,I0=0,Q0[2]={},b=1/(2-cbrt(2.));
+ for(int t=0;t<=lround(2400/dt);t++){
+  if(t%lround(8/dt)==0){
+   double E=0,I=0,J=0,Q[2]={},C[2]={};
+   for(int i=0;i<N;i++){
+    auto& c=a[i];auto& r=a[i+1];double g=(r.y-c.y)/h,H=(c.H+r.H)/2;
+    double w=0;
+    for(int k=0;k<4;k++){double z=(r.z[k]-c.z[k])/h;w+=.5*(B*z*z+c.p[k]*c.p[k]);}
+    double U=w+.5*B*(1-1/H);I+=U;
+    E+=U+.5*c.v*c.v/c.H+.5*B*H*(g-1/H)*(g-1/H);
+    if(i*h<24)J+=U;
+    for(int j=0;j<2;j++){int k=2*j;double q=c.z[k]*c.p[k+1]-c.z[k+1]*c.p[k];Q[j]+=q;if(i*h<24)C[j]+=q;}
+   }
+   if(t==0){E0=E;I0=I;for(int j=0;j<2;j++)Q0[j]=Q[j];}
+   printf("%.1f %.12g %.12g %.12g %.12g %.12g %.12g\n",t*dt,E/E0-1,Q[0]/Q0[0]-1,Q[1]/Q0[1]-1,J/I0,C[0]/Q0[0],C[1]/Q0[1]);
+  }
+  if(t==lround(2400/dt))break;
+  step(b*dt);step((1-2*b)*dt);step(b*dt);
+ }
+}

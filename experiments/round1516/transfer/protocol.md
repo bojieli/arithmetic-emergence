@@ -1,0 +1,7 @@
+# Can one frozen clock procedure transfer to new directions and strengths?
+
+Sections 2, 5 and 7. R1515 restored 7/8 .003, 8/8 .006 and 8/8 .01 standard high-noise decisions on the intermediate grid. These cases informed the graph and elapsed-time methods. One .003 failure involved a large fitted response, giving a gap of .07151 where fixed calibration gave .04216. The early phase errors can masquerade as a stronger disturbance.
+
+Run the R1434 evolution at the same physical settings on all three grids for seeds 3701–3708 with zero, .002, .0045, .008 and .012. Reuse the same directional perturbation across the four strengths per seed. Retain both noise levels, baseline identification and physical metrics, original time horizons and fixed calibration. No training updates. Preserve all raw histories for R1517.
+
+Primary test via R1517 is the R1515 high-noise 4800 graph and force fit, restricted to eight candidates, with the unchanged 6000-age fit and elapsed-time target on both locations. Use all original gates through 29400. Predict at least six of eight full passes at each of .0045 and .008 per grid. Predict fewer .002 recoveries than at .0045 and larger median late individual errors at .012 than .008. Count missing cases against coverage, include fixed calibration, and flag wrong accepted graphs. Report jointly readable matched errors. These probes use the original radial profile and a reference clock on the training data.

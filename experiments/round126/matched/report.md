@@ -1,0 +1,3 @@
+# Matched expansion controls
+
+The original free control used the undisturbed wave. We repeated it with the same 10% dilation of ψ in each arm. At time 160 the coupled trajectories retained .99677 to .99709 of the original action inside radius 25. The matched free controls retained .16436 to .16781. Volume and grid changes stayed below .00002 within each pair of action and coupling settings. With c=1, N=1, outer radius 320 and step .1, the two readings were .996773 and .167784. See the R126 dynamic report for boundary conditions and the reduced radial equations. Run python3 run.py after ../dynamic/replay.sh. The script compiles a temporary specialization of the same integrator with matched initial profiles.

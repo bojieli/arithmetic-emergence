@@ -1,0 +1,11 @@
+# Can the timing correction predict an oblique trajectory?
+
+Yes for these two laws and the two oblique orientations. The forecast was archived before any R308 trajectories arrived. The two vectors of carrier velocity enter the retarded integral, with the time-step change to the group speed, the population of each temporal branch and their approximate interference all fixed by the initial data. Only the positive Y preparation is scored. Its reflected copy would count the parity control twice. The signed quantities are step differences divided by the separate U and SU references.
+
+At L=16 the first halving from 1/16 to 1/32 produced RMS changes of .007205 under either law. Correcting only group velocity left .004241. The two branch populations reduced the residual to .00002499 for full and .00002554 for blend. Including coherent overlap reduced it again to .00001829 and .00001866. The maximum pointwise residuals for those last two models across the laws were .00004697 and .00003776.
+
+On the next halving the unchanged, velocity-only, population and coherent RMS errors respectively were .001793, .001051, .000007526 and .000005141 for full, and .001793, .001051, .000007641 and .000005219 for blend. The largest pointwise errors for the last two models were .00001325 and .00001035. Adding the coherent term reduced RMS in all four comparisons. The full correction improved on zero step dependence by factors of 344 to 394.
+
+At zero step the independent retarded integral agreed with the oblique reference within 1.12×10⁻¹⁶. The cutoff shift was below 3.29×10⁻¹². Each group contains eight records from two orientations, two harmonic assignments and two offsets. The response is calculated in a weak perturbative model using a centered update. These results concern the difference between numerical steps. They do not imply convergence to a unique physical law or improve the raw acceptance scores of R308.
+
+Run sh replay.sh for standard-library verification of archived observations, forecasts and scoring. Recomputing forecasts with python3 -B predict.py requires C++17. Use a disposable copy for that check since platform-level floating point differences can change the archived hashes.

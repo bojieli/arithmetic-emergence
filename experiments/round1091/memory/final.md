@@ -1,0 +1,1 @@
+After R3200 d=1 flipped and d=4 changed magnitude. Hold fixed the primary W70 peak experiment except d=1 R44000 h2 dt.1 without any sponge to see the neutral drop without return before the readout horizon at physical wave speed. d=4 use h=.5 dt=.05 R3200. Same criterion per sign. Control for stress on GPU slots by using only these 4 runs.

@@ -1,0 +1,9 @@
+# Separate resource control for physical latency
+
+Plan frozen after inspecting the first direct-route failure and before computing any echo trajectory. This secondary test adds preprogrammed global velocity reversal. For each of the ten physical .2 intervals in a routing window, apply the prescribed elementary permutation, evolve .1 by velocity Verlet, reverse velocities on both arms, evolve .1, and reverse again. Even an identity layer is pulsed. There are twelve windows, for a total of 24 physical time units spent in the echo. The label-independent clock schedule is identical for all signals and pilots. No nearest-edge movement occurs more frequently than every .2. The reversal gates act on site. They are an additional resource requiring synchronization and physical time-reversal control.
+
+1. Keep v=.35 launch and read at elapsed 84, corresponding to 60 free units and nominal displacement 21. Also inspect t=60, when the dynamics has experienced only 36 free units. Test the same unchanged t=60 positional target to reveal latency failure.
+2. Keep the t=60 readout, but launch at v=.35×60/36=7/12. This is a fixed timing compensation. It cannot give uninterrupted uniform motion. The position target at t=60 remains 21.
+3. Compare a preprogrammed reversal imperfection (multiply each of the 240 reversed velocities by .9999) on both arms for one nonzero extreme case. Report waveform discrepancy and pilot motion rather than assuming exact reversibility.
+
+Use the direct 9/10-layer global schedule at X motion. Run a=1 and all b=−2…2 for both ideal timing options, and (−2,−2) for the two imperfect options. Score nominal aperture, displacement and relative pilot fidelity at the reported endpoints, with the same sign and pilot methods as the original experiment. This is a resource-control experiment, not a success of the unmodified slow protocol.

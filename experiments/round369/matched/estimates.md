@@ -1,0 +1,3 @@
+# Conditional estimates on new gradients
+
+The six final launches will use the additional local readout from the diagnostic solver, with stretch exactly one. The dynamics and measured speed are unchanged. This permits application of the already frozen stationary calibration and three variants in the persistence comparison with no new fitting. Use the diagnostic stationary records for the estimators, checking the matched rest frequency against an independent repeated launch in this study. Compare absolute point-phase ratio errors to speed only. These six gradients are selected on speed. Neither the root finder nor the pilot analysis uses their clock outcomes.

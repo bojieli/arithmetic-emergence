@@ -1,0 +1,3 @@
+# R695 finite aperture isotropic response
+
+R686 gives the continuum susceptibility Tr I/3=E+Hp/3 under a boost of the entire history. Measure Hp directly for R682 selected and R687 random66514 h4 dt .25 on the same aperture. Reuse R688 diagnostic except column 19 (zero-based field array entry, file index 20), now Hp. Compute the predicted S/I discrepancy before and after Bdt. Compare to ideal static exterior (about .25% relative), to finite endpoint and stress corrections, and between orientations. Test a positive mismatch for both, and whether the static exterior agrees within .001 absolute ratio. This is a stress-based inference with assumed Lorentz covariance. R694 tests independent boost derivatives.

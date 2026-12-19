@@ -1,0 +1,3 @@
+# Direction and launch-time transfer of asymmetric writing
+
+Keep the R68 isolate fourth case, an initial impulse B plus the independent additive two-slice A profile at .04. Test b=1 and a=0,1,2 as representatives for each frequency group. Verify against .35 and apply to .23, .27, −.35, .40, .45. Repeat with carrier ages 54 and 66 instead of 60 at .23 and .35. Match rest and blanks by age. Retain R66 criteria, at least one nonzero case required for useful transfer. A detector-centered local mean rate and spatial pass at age 60 might depend on a special oscillation phase. This tests nearby choices without optimizing a trigger.

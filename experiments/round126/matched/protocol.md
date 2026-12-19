@@ -1,0 +1,1 @@
+The earlier free run used an undilated wave. Start both comparison trajectories at the same 10% expansion. For both N at c=1, compare coupling on/off through t=160. Predict over .98 vs below .20 of the normalized mass within 25. Require volume and grid changes below .01 in the fraction. Use R=160,320, Δr=.2,.1. No alteration to the scalar initial data.

@@ -1,0 +1,7 @@
+# Peak amplitude did not predict the rate correction
+
+See protocol.md for the hypotheses. On eight matched comparisons, the main compression estimate H2 increased the absolute error in every case. Point-readout RMS of the fitted residual rose from .002208 to .005866. The time-varying error also rose from .003296 to .007609. In the six comparisons with durable endpoints, the corresponding fitted RMS rose from .001741 to .005281. Both alternate phase readouts confirmed zero wins for H2. The correction overpredicted the rate in all eight tests.
+
+Correcting the measured intensity for the leading velocity factor (H3) reduced the pooled error relative to H2, but still performed worse than leaving the transported phase alone. Using just the local scalar (H1) reduced pooled bias RMS slightly while worsening the instantaneous rate RMS and the compact-only fitted RMS. The test rejects this simple shape model for these evolving packets. It does not exclude curvature, radiation, counter-mode exchange, or finite-volume effects. Measuring spatial derivatives on each trajectory is the next check.
+
+Reproduce the original eight cases with bash reproduce.sh using archived trajectories. The 31-sample derivative comparisons omit the last 15 points to avoid end extrapolation. All reported runs use dt .25. Run bash run.sh for the growing live sample. No random replication or uncertainty estimate is implied.

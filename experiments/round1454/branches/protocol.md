@@ -1,0 +1,7 @@
+# Does the dominant clock switch as the preparation widens?
+
+Sections 6 and 7. In R1415 the late spectral ratio of ordinary to central shift is about 11 in magnitude at width 1.5 and below .02 at 1.625. Subtraction can select different oscillations. R1442 improves spectral similarity at matched ages in all six available comparisons, but four scores below .61 already preclude the predicted .8 median on the coarse mesh.
+
+Use the original 15000–30000 window and .0015–.04 angular-frequency band. At each width take the strongest Hann-weighted detrended peak in each clock's signed odd time response separately, without searching around the scaling prediction. Compare these frequencies with the corresponding 1.25 peaks rescaled by (1.25/s)² and with fixed frequencies using the original one-bin plus 10% tolerance. Record each clock's amplitude at its own maximum and at the difference maximum, the cancellation factor |F0−F1|/(|F0|+|F1|), and the ratio of its amplitude at the difference maximum to its own maximum. Verify the R1415 peak and complex ratio. Classify the larger contributor at the difference maximum without claiming it is a distinct eigenmode.
+
+Predict the larger contributor is ordinary at 1.5 and central at 1.625 on both finer grids. Predict the central clock alone passes inverse-square scaling at least five of seven widths per mesh. Report ordinary separately. This is a follow-up prompted by the first mesh and does not replace the original failed peak test.

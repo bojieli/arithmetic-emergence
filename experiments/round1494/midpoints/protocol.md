@@ -1,0 +1,3 @@
+# Midpoint injections at fixed magnitude
+
+Sections 3, 6 and 7. Test R1493's frozen first, second and third harmonic predictions with new injection angles 22.5°, 202.5°, 112.5° and 292.5° in that order. Keep both R1369 directions and the same magnitude .006, normalization, case 3, seed 158, width 1.25, three grids, five external probes, both noise levels and original physical and observer tests through 15000. Check orthogonality and reconstruct each launch from R1369 axial means and differences. Retain all original decisions. Use R1493's signed charge-history predictions and thresholds at zero and .006. Each worker is queued after R1486 and R1493 only collects signed test histories after the corresponding forecasts are stored. This reuses one physical preparation.

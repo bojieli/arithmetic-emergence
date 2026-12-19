@@ -1,0 +1,3 @@
+# Does the reunion depend on how the body center is measured?
+
+After observing R947 high W and low P and before volume production, freeze the R980 shell integral using R951 dipole traces at h=.5 dt=.0625 for high W M P. Compare the simultaneous R957 volume estimator at primary R36 width 2 to these forecasts. Require absolute differences below .005 at 450, .003 at 960 and .00001 in slope 800–960. Preserve the original R947 point motion criteria. W is predicted to miss 5% at R36, to pass at R28, and reverse the sign of its late slope relative to axial. Volume can reject a pure octupole explanation of the reversal displacement. Check equality of the original axial records.

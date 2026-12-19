@@ -1,0 +1,3 @@
+# The simple harmonic prediction fails
+
+Section 3 allows quadratic forcing of index two by two index-one factors. That label rule does not fix the frequency of the full solution. At radius 10 all three unforced late spectra peak near −.397935 rather than twice −.347670. Only .265–.276% of power lies in the predicted band, far below half. The reverse band carries about .0026%. The .415627 mass subspace carries 97.63–97.67%. Repeated controls count once per grid. R1367 tests coherence with the ordinary carrier and R1368 separates the two launch changes. Equal linear masses alone cannot mix distinct central labels.

@@ -1,0 +1,3 @@
+# Envelope check for R1107
+
+Use the same inverse curve receiver for all symmetric-domain moving preparations with corresponding symmetric reference. Prior to inspection, predict axial contraction has lower maximum ≥1000-unit error than isotropic shrinkage at v=.2 and .3, because it is closer to a boosted profile. The reference scalar field and its time derivative on a boosted equal-time slice would already be evolving at different proper times, so it is not an exact analytic boost. Keep the original wall positions and time steps in each pair. Report both the whole interval and every window threshold in R1106, including all misses.

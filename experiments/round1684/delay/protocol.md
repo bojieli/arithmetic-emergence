@@ -1,0 +1,3 @@
+# How much latency buys shorter clock readings?
+
+The article asks for agreement under disturbances. A finite average suppresses rapid phase fluctuations, but can hide a genuine change in lapse. First test the undisturbed R1664 sine arm with frozen R1683 one and four harmonic maps. With known half-unit cadence average 1+2W samples over W = 0, 12, 24, 48, 96, 192, 384. Timestamp the midpoint, delay W/2 plus four at the sensor. Compare all intervals of at least 600 and 1200 between common centers 1204 through 19004. Score reports the worst ppm over either absolute rate and their difference for each W. Require physical and monotonicity gates and at most 500 ppm. Directions beyond coarse 4401 test transfer. No claim about changing lapse until tested against unfiltered truth.

@@ -1,0 +1,5 @@
+# Inferring the link rule within an assumed family
+
+For paired cases the transformation x→−x maps q→−q and the input columns to −a and −c. Each measured average is invariant. All 1,250 paired waveforms agree to 4.48×10⁻¹⁸ per observation or better. The observer therefore tests only magnitudes 0,1,2. It knows which counter frequencies the senders ordinarily use. The QR solver discards numerically dependent columns, estimates start and distance separately in each family, and chooses the smallest residual. No key enters blind.py. As in R199 its gate reads only the first 53 time samples.
+
+The class, timing, shift and forecast criteria pass in all five groups of 625 complete launches. Three groups are independently drawn and two are reflected counterparts. At q=0 the arithmetic detector deliberately abstains. A zero label is distinct from a missing answer. In the other four groups, the measured q(ab−cd) modulo five is correct throughout. All 500 omissions abstain and retain the correct class. All 25 coupling-off observations are rejected. R203 demonstrates why class magnitude depends on knowledge of the sender harmonics.

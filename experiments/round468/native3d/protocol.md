@@ -1,0 +1,3 @@
+# Does the approximate orig core survive beyond radial evolution?
+
+Compare R466 native harmonic data with rev single-pair data at the same input frequency, both evolved under orig on a periodic cube with homogeneous mode pinned. Test the early Q swing and fixed radius energy. Track I and peak position separately. Repeat dx and dt refinements, report initial E mismatch and compare noise on/off. Use no neutral relaxation on either prepared state. Apply the same taper near half box length. Compare first t≤1200 with R466, no lifetime estimates. A fivefold or greater reduction of Q peak-to-peak at two steps with E50 width reduced supports a preparation effect. A continuum or nonradial stability claim requires much longer and transverse runs.

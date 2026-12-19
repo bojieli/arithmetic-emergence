@@ -1,0 +1,1 @@
+Apply the R813 joint tests at measured speed to stronger W kicks with signed imposed gradients. Use R844 as zero-gradient controls, R806 at rest. Keep the separate .90 projected retention threshold. Compare both windows without refitting.

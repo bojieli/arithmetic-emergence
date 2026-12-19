@@ -1,0 +1,5 @@
+# Protocol
+
+Check the R379 numerator on random conserved stresses, away from its pole and in the radiation limit. Reconstruct it as one scalar, a transverse traceless wave, and constraints. Seek the dimension of the constant, rotationally invariant, symmetric instantaneous 1/|q|² ambiguity on unrestricted stress components left by the normalized moving diagonal. Test the candidate ambiguity basis 2(ρ tr S−|J|²), S:S−(tr S)². Verify identically on 4096 random uniformly translating flows. Compare static and radiative weights with λ=.6 and μ=0 for the first and second additions. Use an unmodified scalar plus tensor strength β=2 so d=1. Check absolute errors <1e−10 for algebraic identities.
+
+Search for spacelike signaling using two orthogonal conserved pulse moments with shell radius .2, centers separated along z by R=2,3,4, duration 1, common envelope sin⁴(πt). Require rank two for the leakage matrix at relative tolerance 1e−9 after column normalization, and agreement with the radial mean formula to relative 1e−8 by final quadrature. No microscopic pulse preparation assumed. These are effective-kernel computations on synthetic stresses.

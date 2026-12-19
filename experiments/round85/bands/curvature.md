@@ -1,0 +1,5 @@
+# Exploratory simplification of the dispersion coefficient
+
+After reviewing the first primary matched pair and independently calculating band shifts for four kinematic settings, use one additional model on the remaining trials. The frozen primary models and criteria are unchanged. Restrict the prospective comparison here to speeds 0.58 and 0.73, which have no acquired data at this stage.
+
+The dominant diagonal term in the two-band expansion is almost a constant shift of the bare spatial eigenvalue λ. Its transfer into clock frequency brings in ∂ω/∂λ, which also controls the transverse curvature Dx because λ has no first transverse derivative at the launch momentum. If the remaining factors are nearly independent of band, β Dx is proportional to Dx². Predict B as Bcal (T/Tcal)(Dx/Dxcal)². This formula uses only the measured vacuum profile, the prescribed field template, vacuum dispersion curvature and the first calibrated response. Use identical holdout scoring as the primary test. Report variation of β/Dx as well as transfer error. Check β and Dx independently by analytic perturbation of the temporal eigenvector and the transverse cell vector.

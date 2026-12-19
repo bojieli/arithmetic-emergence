@@ -1,0 +1,1 @@
+At 15/24 histories, h=1 only, β=.50 on both time steps passes both predictions. The last 6000 contribute 104% of the signed total because earlier changes oppose them. Regional compensation accounts for .038–.039 at 300, .671–.675 at 600 and .716 at 1200. Sections 3 and 6 motivate testing whether arbitrary boundaries affect the interpretation. R1499 shifts every origin.

@@ -1,0 +1,3 @@
+# Three-dimensional transfer
+
+Keep the localized round 62 quadrature background and launch, replace separate settings by a spatial phase ramp 2πky/25, k=1 or 2. At each w in the nominal radius-five moving window, sum x from −10 to 10 and take the cos z projection on y=5j for −4≤j≤4. Primary detector uses central five lines j=−2,…,2, equal weights at frequency k/5. Secondary detector uses nine binomial weights and removes an affine and quadratic trend in j by weighted least squares before demodulation. Pool complex squares over w. Same 1e−12 root magnitude threshold. No control subtraction, no b or a supplied. Report nonzero products separately, blank and B-only leakage. Rectangular aperture, no claim of spatial confinement. Frozen prior to measurements.

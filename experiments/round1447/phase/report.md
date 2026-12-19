@@ -1,0 +1,5 @@
+# Small readings make phase integration sensitive to sampling
+
+Sections 5 and 7. All 24 R1368 batches completed the check. Each of the seven trajectories flagged by R1378 has at least one reading below 1.18% of its initial magnitude. The worst case, the unforced ordinary increase corresponding to β=.50 on the finest mesh, falls to .082% and includes 126 negative phase steps across the two clocks. Its maximum individual phase-integration discrepancy drops from 5759 ppm to 59.0 with eight subdivisions and .369 with sixteen. Every flagged trajectory improves more than tenfold. Neither interpolation density detects an extra winding in these seven cases.
+
+A small denominator in Im(z′/z) can make its quadrature inaccurate even when a velocity estimate appears stable. This test uses the same saved endpoints and derives the interpolant slopes from the local equation. It cannot independently validate the intermediate motion or restore a failed readout. Keep the exclusions when evaluating candidate clocks.

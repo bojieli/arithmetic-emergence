@@ -1,0 +1,3 @@
+# Follow-up after observing tick-three recovery in a subset
+
+Change Y to 40 for both p=9 preparations to remove the size confound. At ε=0 retest original d=2 on 10 active pairs and two single-input controls. Predict all silent. At ε=1/8 and 1/32 test all original p=9 pairs and omissions through tick 6. Test p=5 at the same ε values with all pairs and omissions. Expect at least some delayed correct products. Report all premature errors, not just successes. At ε=1/128,1/512,1/2048,1/8192 also test p=9 with 10 active pairs plus two omissions up to tick 16. Compare both angle conventions separately.

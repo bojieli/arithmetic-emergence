@@ -1,0 +1,7 @@
+# Additional discriminants after primary runs
+
+The primary quartic timing residual −517 ppm narrowly missed 500 ppm, rest drifted by about one length unit, and moving total energy was 14.58319 versus γ × 14.00020 ≈ 14.289. Keep the primary results unchanged. Test the following interventions.
+
+1. Symmetric axial walls at ±3200, transverse radius 2400, unchanged cubic absorption length 800. Repeat rest and moving, dt=.1 h=1. Expect rest intensity peak drift below .01 after imposing reflection symmetry.
+2. Under the primary geometry, replace moving amplitude by A/√γ (the leading energy correction when introducing motion without contraction). Keep k,ω and W. Predict the timing residual becomes less negative and |residual|<500 ppm, with E100 retention above .50. Compare energy with γ times the initial rest value. No assertion that this adjustment produces exact boosted data.
+3. For all pairs compare q at the nominal path and at the measured peak of |q| along z on the ρ=10 detector line. Compare nominal γ to γ using observed velocity from a linear fit to that peak. Evaluate a path-dependent clock using proper time obtained from a smoothed peak velocity and the rest phase interpolated at corresponding age. Record both RMS timing deviation and terminal phase difference. Distinguish effects of changing velocity in the dilation factor from changing the detector track itself. Keep the late timing slope score and extra trajectory diagnostics separate.

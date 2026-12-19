@@ -1,0 +1,19 @@
+R598 finite-window periods from radial evolution already known. Test late frequencies by solving the linearized Floquet sideband pencil with outgoing boundary conditions at complex frequency. Start Newton at 2π/707 or 2π/732 from the native R513 nonlinear profiles. Select a root through the response to dilation of the fundamental. Compare native to alternate at fixed action. Expect mixed change around −1.9% in period×carrier frequency, pure around +.2%. Verify with longer nonlinear or tangent evolution and small truncation, mesh, radius changes. An outgoing sideband resonance is not a neutral eigenmode of a closed system.
+
+Mixed alternate gave a candidate with damping 100 times larger than native and long Newton convergence. Test multiple starting frequencies around this candidate and use the inverse derivative of the scalar response for a relative residue in the fundamental dilation.
+
+Damped and anti-damped roots near period 694 suggest a Floquet instability in the new mixed state. Test direct radial late rest differential ±.0002 width on the alternate mixed core to T=50000, h=1 dt=.1 and dt=.05, R450 outgoing. Track time evolution of the oscillation amplitude, expecting a component growing at ~.0001 if this is real. Compare to the native reference if possible.
+
+The altered breathing resonance has growth at h=.5. Recompute at .25 using root_0.25_4 and vary the family ω by offsets ±.0005, ±.001, ±.002, +.003. Follow both roots with ± real seeds. Query each sideband's contribution to the conserved signed symplectic norm to test a collision between opposite-action resonances. Perturbing the native equilibrium by an intermediate linear mixture of operators need not preserve the linear spectrum and is avoided.
+
+After dt=.1 gave γ≈7.6e−5 and T≈700, forecast numerical time step dependence via the discrete-time Floquet pencil. R571 discrete equilibrium at fixed Q, compatible fourth-order radial correction, and spatial ghost held at second order. Test shifts under dt=.05, .1, .15, .025 and small dt. Compare with direct measurements over t=18000…48000.
+
+Control after discrete predictions. Test dt=.025 and dt=.15. The latter should fail to show the strong instability because the discrete shift detunes the resonance. Use t=18…48k. The .15 evolution will output every 7 steps if unmodified, so change sampling to three-unit cadence and interpolate or explicitly use times.
+
+Resolve the ω interval of the new unstable mode near .394263 by Newton around a linear estimate for the central sideband frequency. As ω grows, expected uncoupled +2 sideband deviation increases near 2ω minus its bound-state frequency. The breathing deviation decreases. Use signed norm to separate these roots. This is an exploratory continuation after the fixed-action point is known.
+
+Check whether native has a nearby unstable band by scanning the same radius, h, N3 around its own mixed point. Adjust guesses for both branches allowing near-resonance. The distinction of interest is whether the matched-action comparison crosses a band. This test cannot exclude other instabilities.
+
+N3 native nearby continuation found positive growth for ω=.393292…393892 and damping on both sides for a breathing-like root. Test ω=.393591845 native unforced ±.0002 width at h=1, dt=.05, R450, T50000. Compare same ω alternate and a common .3955 control. Predict native positive growth of order 10⁻⁴ at .393592 and absence of similar growth in three controls. Continuation seeds are inversion even, so odd excitations vanish up to roundoff.
+
+Check for the second branch at the band edges. Use seeded Newton at slope +.15 and center .00906 with small offset ±.00005 to separate the coupled roots. Compute the signed action and report the sign of its damping. Outside the strong resonance, weak positive growth of the second root is possible in the outgoing approximation.

@@ -1,0 +1,7 @@
+# Can agreement conceal a large common timing error?
+
+Sections 5 and 7. R1507 uses the early discrepancy to calibrate the two readings. Adding the same offset to both clocks leaves their difference unchanged. The midpoint of two calibration ages may already have a shared bias.
+
+Compare R1507's midpoint map with a map to elapsed time on exactly the same knots. A training knot is one unit apart at each location and the test sampling interval is half a unit. Time origins are each location's own readout start. Neither elapsed time on the test trajectory nor an external pulse enters the fitted coefficient. The second map uses reference time on the two training grids. Repeat with the frozen .006 coefficient to separate the effects of changing the target and changing the strength estimate.
+
+Report peak absolute individual time error and peak absolute mean error after 6010, peak differential age, 1200-window rates and all original gates. Check R1507 prefix coefficients and full gap and rate. Validate the decomposition max(|e₁|,|e₂|)=|mean error|+|difference|/2 per sample. Require missing readings to fail. At .01 predict the R1507 peak common error exceeds the late gap by a factor above ten and that the elapsed-time target lowers the late peak individual error by a factor above two in at least six of eight directions per group. Check for clock disagreement or rate failures after changing the target. This compares to the simulation time coordinate, which has no guarantee of being observable.

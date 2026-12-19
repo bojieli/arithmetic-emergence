@@ -1,0 +1,5 @@
+# Is the remaining response concentrated at one frequency?
+
+Section 7. R1689 on 4401 left .92424 of the late sensor G RMS despite nearly eliminating carrier power. Its projection .92423 suggests a nearly unchanged trajectory apart from scaling. If one spectral line dominates the width 72 sign-odd G response then the gain for spacing s is (1−sin⁴(sω/2))². Thus x=sin²(4ω)=√(1−√gain) determines the gains at spacing 16 and 24 without resolving the frequency aliases. The corresponding squared sines are 4x(1−x) and x(3−4x)².
+
+Keep R1689 coefficients and controls. Use only G at both signs for each new spacing. Predict the entire late trajectory by multiplying the matched R1671 G trace by the gains inferred from R1690 for each direction and site. Require RMS error below .10 relative to the unfiltered signal at both spacings and sites in six coarse directions. Count gains outside [0,1] and failed gates against eight. Also report measured gains, projections and timing. This is a test of a single dominant frequency for G at one width, with linear response assumed.

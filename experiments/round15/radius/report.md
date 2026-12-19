@@ -1,0 +1,9 @@
+# Does varying the internal length bend light?
+
+Take the constrained-pair continuum dispersion and vary the internal circumference as $12 e^g$. A mode's rest frequency becomes $m_j e^{-g}$. In the geometric optics approximation its Hamiltonian is $E=\sqrt{|\mathbf p|^2+m_j^2e^{-2g}}$. The variable g and its field energy $|\nabla g|^2/(8\pi)$ are additional assumptions. A fixed ensemble with rest density ρ contributes $\rho e^{-g}$, so a static minimizer obeys $-\Delta g=4\pi\rho e^{-g}$. This is a re-interpretation of the scalar weight-zero coupling from round 8. It changes the meaning of the mass parameter. It does not change the energy accounting.
+
+A Gaussian source with integrated bare density 0.1 gives a monopole coefficient 0.092892, with total energy 0.096311. We solve by repeated spherical shell summation and match the exterior analytically. The code compares gradient energy to the integrated static equation over 16 cases. Matter is held in place.
+
+Separately take the exterior $g=\mu/r$, with μ = 0.0001. At impact parameter 4, run Hamilton's equations from X = −48 to 48. Use modes 1, 3, 6 in units of the first rest frequency and speeds 0.2, 0.6, 0.9 specified by incoming momentum in flat space. Normalizing the momentum by mass removes j exactly. At 0.6 the deflection is 0.000088579 radians for all three. Halving the RK4 step from 0.1 to 0.05 changes angles by less than $10^{-10}$ radians. The leading small-field prediction is $2\mu(1-v^2)L/(b v^2\sqrt{L^2+b^2})$ at half-length L. It follows by integrating the transverse gradient on the straight ray.
+
+The zero harmonic has $E=|\mathbf p|$ everywhere and therefore zero deflection exactly. The common mass scaling gives an effective conformally flat metric, which leaves the paths of null rays unchanged. A universal fractional change of the massive frequencies does not explain light bending. This is a test of a neutral massless scalar proxy, not a construction of Maxwell theory.

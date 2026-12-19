@@ -1,0 +1,2 @@
+set -eu
+tar cf - *.bin lane.sh move.cu energy.cuh init.py worker.sh reduce.py run.sh |mier-connect ssh cloudml3 -- 'set -e;mkdir /public-tools/r876 && cd /public-tools/r876 && tar xkf - && for tag in mixed pure;do mkdir "$tag";(cd "$tag";ln -s ../*.bin ../*.sh ../*.py ../move.cu ../energy.cuh .;ln -s ../../r839/$tag/profile.npz profile.npz;test -r profile.npz;if test "$tag" = mixed;then prior=r874 sh lane.sh 1 balanced .48 0 6 balanced .48 .0003 7 balanced .48 -.0003;else prior=r874 sh lane.sh 0 balanced .48 0 2 balanced .48 .0003 3 balanced .48 -.0003;fi);done'

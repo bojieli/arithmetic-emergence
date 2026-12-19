@@ -1,0 +1,3 @@
+# Infinite-array bound and controls after isolation
+
+All eight compact patches from the earlier t=160 selections, including substepped preparations, satisfy the analytic Jensen energy test in floating point. Verify with rational outward bounds for the patches as stored. Use identical largest-site selection and 27-site mask on linear, defocusing, and Haar focusing controls for L=30 seeds 11–14. Assess all extracted patches as initial data for the same continuous focusing Hamiltonian on the infinite graph. This follow-up tests a sufficient condition for non-dispersion of extracted data, with no conclusion of dispersal from failure of the bound.

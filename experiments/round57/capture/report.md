@@ -1,0 +1,7 @@
+# Do wider inputs or velocity measurements fix the spatial failures?
+
+We retained the extended 1,000-site longitudinal slab, collecting 85 integer times from 36 through 120 after the second input. The first write changes the current frame alone. The alternative changes both stored frames identically. A second instrument adds squared centered velocity to the squared magnitude of the projected field at each position. It also tests phase decoding with the stronger of the displacement and velocity signals.
+
+For the current-frame write, all 25 phase answers decoded at all 85 times at each of the three radii. The number of times all 25 passed the joint test was 42, 57 and 63 at radii 4, 6 and 8. Including velocity gave 35, 47 and 60. Changing both frames gave 0, 1 and 10 passes with the field alone, and 0, 0 and 3 including velocity. The alternative phase choice did not change any of these pass counts. Even at radius eight, adding velocity gave only seven complete passes in the last 25 readings.
+
+The repeated radius-four detector values agreed with the original magnitude and squared-signal results within 2.3×10⁻¹⁶ absolute. The comparisons share the solver. Different masks and velocity observables can change the classification. None demonstrated uninterrupted storage. Run python3 run.py using samples.txt alongside the sibling slab results. generate.py derives the CUDA code from the slab solver. launch.sh optionally generates fresh trajectories.

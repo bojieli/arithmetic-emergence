@@ -1,0 +1,3 @@
+# Calibrate amplitude corrections against variation at rest
+
+R1722 missed 500 ppm on one of six sensor directions, and an initial offset adjustment gained only 1 ppm. Keep the one R1722 reference, adding the unforced 4404 through 4408 records to R1719 training, with both F signs still only from 4401. Fit the same four corrections by the same all-interval maximum. No paired traces enter the fit. Score the other single-pulse arms and both paired protocols, including later directions and grids, with the new coefficients unchanged. Those first six directions have been inspected, so this is exploratory. Predict lower worst R1676 sensor error on those six while keeping paired errors under 500 ppm. Check transfer separately.

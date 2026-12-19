@@ -1,0 +1,3 @@
+# Prospective amplitude transfer
+
+Use three new histories from wave.py and baseline R1263 calibration. For each sign, force the full model at 5% of target amplitude (target .02 times the waveform). Save half the difference of weak age residuals multiplied by 20 before either strong run. Same meshes and scoring as R1263. Primary success requires relative L2 error ≤.20 for each two-reading sign-odd trajectory from 1200–3072 at h=.5. Also report h=1 and the error of using this odd prediction alone on the two individual signs pooled. No fitting or replacement. Predicting the odd part does not imply that the clocks agree with each other or that this procedure is cheaper than direct simulation.

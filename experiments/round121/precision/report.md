@@ -1,0 +1,7 @@
+# Precision in physical units
+
+At T=.8 the smallest successful k (fractional bits) was 33,34,36,37,38,39,40,41 for d=1,2,...,128 in powers of two. At T=1.6 it was 31 through 38. With k=36 at d=128 all 25 products were blank both times. At k=41 and T=.8 all 200 products and 288 controls passed. Each row of results.json records k, correct products, blanks, false controls and a sufficient margin flag.
+
+The planned stronger criterion, success at every finer grid through k=60, fails for d≥8 at .8 and d≥2 at 1.6. At d=128, T=.8, k=60, 25 controls trigger. Tying threshold to rounding step exposes residuals of the simulated trajectories and Fourier summation. Exact symmetry predicts zero. Treating a finer detector as a more precise simulation is unjustified.
+
+Let h=2^−k. Each sample moves by at most h/2, so each normalized Fourier average moves by at most h/2. A coefficient of magnitude R>1.5h remains above threshold, and its angle changes by at most asin(h/(2R)). The two angle bounds plus the measured product phase error modulo π must sum to less than π/10. For a null at least one coefficient of size ≤h/2 suffices. With stored unrounded coefficients treated as exact inputs the first sufficient k is 34 through 41 at .8 and 32 through 39 at 1.6. All flagged grid tests passed. These geometric estimates omit roundoff inside the Fourier transform and errors upstream. They are conditional margins, not interval proofs of trajectories. Run python3 measure.py after ../lift.

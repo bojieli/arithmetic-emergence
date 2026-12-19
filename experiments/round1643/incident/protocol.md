@@ -1,0 +1,5 @@
+# Can a compact calibrated clock survive an incoming wave?
+
+Sections 6 and 7. R1640 passed the undisturbed native records. R1637's first weaker clock showed odd response scaling near the time-moment prediction. Combine these tests. Preserve the R1642 .01 arm exactly. Add both signs of R1637 F′ and G′ at center 2000, width 288, coefficient .02 and the compact physical speed sqrt(.95/4). The pulse is common to all labels. The two pulses have equal continuum energy in isolation. Use paired seed directions 4401–4408 and all three meshes. Check the unforced trace against R1642 and control physical gates on every arm.
+
+Use the unchanged R1640 periodic map and compare true simulation time, plus incident-wave lapse at each location separately. Report all intervals ≥1200, distinguishing those starting after 2600. Measure the sign-odd response against control after the pulse. Predict smaller late odd RMS with G than F at radius ten in six of eight coarse records. Expect failures against simulation time across the pulse because it deliberately changes local rates. The launch and the native clock differ from R1637, so compare shapes within this family.

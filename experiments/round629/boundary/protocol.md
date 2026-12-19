@@ -1,0 +1,1 @@
+Native R623/R626 controls at double radius and sponge onset 400. Continue massless 1/r tail beyond R400 and impose flat extrapolation on r times the displacement at R800 via even reflection. Test whether 10% loss persists by T2.2 million, especially with zero explicit noise. A joint domain and boundary change. Original boundary compression or radiation may seed instabilities.

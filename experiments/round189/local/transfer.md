@@ -1,0 +1,3 @@
+# Transfer after the horizon sweep
+
+The 250- and 300-sample single-site windows succeeded on the extension set. The smallest-norm preselected 400-sample one failed. Test the shorter successful fixed filter on a new nonlinear ensemble with reversed twist q=−1. Use the same amplitude, gains, launch permutations and decoder as the original positive-twist set, changing only phases, shuffle, and q. Targets are now −ab and −cd and their difference modulo five. Require all 625 ordered pairs and differences, 500 omissions and 25 uncoupled blanks, and preserve any errors. Also rephase every recorded coefficient by +δ at readout and predict that both recovered labels advance by one, leaving the difference unchanged. This last check is algebraic and uses the same trajectories.

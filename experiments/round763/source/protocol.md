@@ -1,0 +1,3 @@
+# Is the unseeded far field quadratic in charged amplitude?
+
+Scale the R762 source only, both displacement and velocity, by .25, .5 and 1.25 on the same zero-mean slice. Use D=200 and 240 in the h=.08 layered case and D=200 in uniform .04. Compare with unscaled R762. Require normalized mean at the distant empty location from 390–440 divided by amplitude squared to differ by less than 15% from the unit source. Also compare first large signal times relative to each amplitude's late value, source center charged amplitude and possible spreading. This is a finite-time radiation test. No bound state, equality of gravitational charge with energy or permanent field is assumed.

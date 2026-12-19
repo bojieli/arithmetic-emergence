@@ -1,0 +1,3 @@
+# Can the new radial states minimize energy against all cell directions?
+
+At fixed signed rotation charge J normalized to weight one for the r=2 pair, evaluate second variation of E−ωJ after minimizing the kinetic square. Include the missing y-residue phases. The w phases add a nonnegative term to the primitive Laplacian and are omitted for the first search. For y momentum 1 or 2 mod 5 the constraint has zero linear variation, so a negative direction excludes a constrained local minimum. Count negative eigenvalues by the block tridiagonal inertia of the radial finite difference operator with Dirichlet endpoints, varying mesh. A negative direction alone need not give an exponentially growing mode in a rotating system.

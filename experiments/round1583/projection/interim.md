@@ -1,0 +1,3 @@
+At h=2/3 the single graph fit passed 11/12 arms across seeds 3901 and 3907. The unequal .003 case on 3907 failed graph acceptance at estimated λ=.9253. R1577 passed 12/12 using the final endpoint fallback on four unequal cases. Only one of the two .01 unequal trials reached the preliminary .03 tolerance. These cases motivated the analysis.
+
+Sections 2 and 4. Channel-specific force balance supports initial graph recovery without trying preset strengths in five of six unequal cases. The coefficient estimates remain sensitive to noise. Compare at interior interactions in R1578 when the first outputs arrive. Keep failures of initial screening separate from errors after graph-conditioned fitting.

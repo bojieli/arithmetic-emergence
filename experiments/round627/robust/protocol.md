@@ -1,0 +1,3 @@
+# R627 robustness protocol
+
+Test deterministic maximum entry discrepancy after optimal row permutation (bottleneck) in units of K_j divided by rank, compared with exact native. Support exact integer bound certificates using R600 intervals. Keep regular action, real orthogonal projectors and ranks exact. Seek strongest practical tolerance with direct group constraints, accounting for 625 stabilizer and kernel, 1D character alternative, and exponent-25 overlap phases. Compare explicit close models by optimizing order-125 normalized vectors via reproducible CPU least squares and smooth max objectives. Report conservative lower and constructive upper bounds separately from calibration and experimental errors.

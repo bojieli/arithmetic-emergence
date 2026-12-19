@@ -1,0 +1,10 @@
+# Output layouts
+
+All arrays here use a whitespace separator. Each strobe is four microscopic ticks. Ensemble identifiers 0,1,2 are uniform on the complex sphere, equal modulus and independent phases, and low-frequency Gaussian. Controls 3,4 are a point launch and frozen-hopping point.
+
+* runsL has L, seed, ensemble, g, duration, worst relative charge error, relative eight-step reverse error (zero placeholder outside seed 0), initial and largest cube fraction, time of maximum, late cube mean and standard deviation, largest point fraction, initial, late maximum and late mean N·IPR, longest any-center and fixed-center cube runs, best return fidelity from 32 onward, time of best return. Late starts at half the duration inclusively.
+* holdL_r and refineS have L, harmonic, seed, ensemble, g, substeps, duration, initial peak density, selected density, site index, minimum and mean selected density, minimum and mean fifth-step star power, mean nearest star power, counts of density≥30 and fifth-star≥60, corresponding longest runs, counts of all sites≥30 at 160 and 320, modulus and argument of the mean unit phasor of one-step phase increments, worst sampled charge error. Site and star summaries span 160 through 320.
+* isoS has seed, intervention (0 coherent focusing, 1 linear, 2 phase scrambled), substeps, site index, density before isolation, isolated Q, initial H/Q, maximum sampled absolute change in H/Q, minimum retained fraction, mean late retained fraction, mean late global peak fraction, maximum relative charge error.
+* patches and controls have preparation substeps or a negative control code, seed, three coordinates in fifth-step units relative to the center, real and imaginary amplitude. Negative codes −1,−2,−3 mean filtered free, filtered defocusing and unfiltered sphere focusing.
+* returns gives L, horizon, maximum expected linear Haar return over times beginning at 32, time attaining it. This supplementary check is computed from the full spectrum.
+* impulse reports the norm difference for a point launch. score, bound and certify have headings. The bound and certificate scripts consider isolated patches as initial data on their own.

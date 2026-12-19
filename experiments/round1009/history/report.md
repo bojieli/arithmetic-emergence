@@ -1,0 +1,7 @@
+# Rest drift evolves during coasting
+
+The P launch at 65000 moves progressively even without incident waves. Six successive 120-unit fits (`drift.log`) yield axial speeds −70, −214, −373, −603, −840, −1093 in millionths of wave speed. Volume values −66, −216, −375, −584, −823, −1083 track the same evolution. At 32500 P stays between −67 and +51. These are centroid velocities. Cumulative R36 rest displacement at 65000 is −.429 in wave coordinates. A static velocity subtraction could miss part of the history.
+
+Time-dependent velocity control (`lab.log`) fits quadratic trend plus second and fourth phase harmonics with local quadratic coefficients. Integrate the instantaneous laboratory square-root ratio and subtract the predicted directional component from both clock readings. Vary fit width from 49 to 121. Over 480–680, projected P directional residuals are −8.51 ppm at 32500 and +9.78 ppm at 65000, changing by less than .004 ppm across widths. At 65000 the volume alternative gives +9.84 ppm. The residual survives both halves and both locations. M at 32500 has only −.37 ppm projected residual across the full interval but +3.23 ppm in the second half. These are diagnostic calculations after the primary scores.
+
+Base (`base.log`), shifted (`offset.log`) and weak (`weak.log`) include all four readouts. At 65000 the fixed-site P projection changes sign relative to tracking. At 32500 both detectors show a negative directional response. Motion of the rest centroid alone cannot account for this location dependence. The cause remains open.

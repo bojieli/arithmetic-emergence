@@ -1,0 +1,156 @@
+from pathlib import Path
+import json,math
+def svg(name,head,sub,draw):
+ s=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 455" font-family="Arial" fill="#123547"><rect width="1000" height="455" rx="18" fill="#f2f7f8"/>']
+ def label(x,y,t,size=22,c='#123547',a='start',weight=400):
+  s.append(f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{a}" font-weight="{weight}" fill="{c}">{t}</text>')
+ label(34,46,head,31,weight=700);label(34,83,sub,21)
+ draw(label,s);Path('art/'+name+'.svg').write_text(''.join(s)+'</svg>')
+teal='#006f69';orange='#ad441e'
+def phase(label,s):
+ for j,k in enumerate((1,5)):
+  label(34,144+134*j,['Slow waves','Coherent steps'][j],23,teal,'start',700)
+  label(34,177+134*j,['25 of 25','5 of 25'][j])
+  for i in range(25):
+   x=236+29.7*i;y=144+134*j
+   s.append(f'<circle cx="{x}" cy="{y}" r="12" fill="{teal if i%k==0 else "#cddcdf"}"/>')
+   if i%5==0:label(x,y+44,i,21,teal,'middle')
+ label(34,375,'Each dot represents a counter harmonic, indexed 0 to 24.',24)
+ label(34,416,'The five surviving phases distinguish products modulo five.',24,teal,'start',700)
+svg('selection','Two restrictions from the same multiplication rule','25 counter states    /    long step of length 5    /    unit twist',phase)
+def clock(label,s):
+ for j,(h,n) in enumerate([('Time 0.8',0),('Time 3.2',150),('Time 3.2',30)]):
+  y=146+94*j;label(35,y,h,24,weight=700);label(35,y+28,['10⁻¹² rad','10⁻¹² rad','10⁻¹⁰ rad'][j],21)
+  s.append(f'<rect x="210" y="{y-17}" width="578" height="33" rx="5" fill="#d4e2e5"/><rect x="210" y="{y-17}" width="{578*n/150}" height="33" rx="5" fill="{orange if j==2 else teal}"/>')
+  label(819,y+9,f'{n} / 150',26,teal,'start',700)
+ label(35,419,'All 282 missing-input or interaction-off clock controls stayed silent.',23)
+svg('clock','When could the clock read the product?','Correct phase readings at two observation times and two detection thresholds',clock)
+def flux(label,s):
+ data=json.loads(Path('../../round125/dilute/results.json').read_text())
+ for p,c in [(5,teal),(3,orange)]:
+  pts=[]
+  for v in data:
+   if v['N']==1 and v['p']==p and v['h']==.01:
+    x=150+29*(v['hi']-9);y=336-194*v['flux'];pts.append((x,y))
+    label(x,y-16,f"{100*v['flux']:.1f}%",22,c,'middle',700)
+    if p==3:label(x,371,v['hi'],21,'#123547','middle')
+  s.append(f'<polyline points="{" ".join(f"{x},{y}"for x,y in pts)}" fill="none" stroke="{c}" stroke-width="4"/>')
+  for x,y in pts:s.append(f'<circle cx="{x}" cy="{y}" r="7" fill="{c}"/>')
+  label(805,pts[-1][1]+7,'Sixth power' if p==5 else 'Fourth power',22,c,'start',700)
+ label(34,424,'Horizontal axis shows log of outer radius relative to the starting width.',21)
+svg('flux','How much of the original source is visible far away?','Fraction of radial flux remaining in three dimensions at fixed scaled action N = 1',flux)
+def retention(label,s):
+ data=json.loads(Path('../../round126/matched/results.json').read_text())
+ for j in [100,75,50,25,0]:
+  y=350-2.17*j
+  label(87,y+7,str(j)+'%',19,a='end')
+  s.append(f'<path d="M100 {y}H930" stroke="#c7d5db"/>')
+ for k,c in [('7',teal),('8',orange)]:
+  pts=[(100+830*r['t']/160,350-217*r['core']) for r in data[k]]
+  s.append(f'<polyline points="{" ".join(f"{x},{y}" for x,y in pts)}" fill="none" stroke="{c}" stroke-width="5"/>')
+ for t in range(0,161,40):label(100+830*t/160,383,t,20,a='middle')
+ label(100,425,'Coupled at t = 160     99.68%',23,teal,'start',700)
+ label(550,425,'Free at t = 160     16.78%',23,orange,'start',700)
+svg('retention','How much of the wave stays within radius 25?','Same 10% expansion at launch    /    N = 1    /    time in scaled units',retention)
+def compare(label,s):
+ for j,(title,shade) in enumerate([('Original',orange),('Revised',teal)]):
+  data=json.loads(Path(f'../../round{128+j}/boost/results.json').read_text())
+  data=[r for r in data if r['r']==1 and r['fraction']==1 and r['speed']==.68]
+  for i,r in enumerate(data):
+   x=120+i*222+88*j;y=352-24*r['binding_ratio']
+   s.append(f'<rect x="{x}" y="{y}" height="{352-y}" width="78" rx="4" fill="{shade}"/>')
+   label(x+39,y-8,f"{r['binding_ratio']:.3f}",22,shade,'middle',700)
+   if not j:label(x+85,382,'1'if i==0 else '1/'+str(round(1/r['eps'])),21,a='middle')
+  label(123+259*j,429,title,23,shade,'start',700)
+ label(615,429,'Target     0.7332',23,weight=700)
+ s.append('<path d="M60 334.4H954" stroke="#16354b" stroke-width="2" stroke-dasharray="5 6"/>')
+svg('binding','Do bound waves keep the same time when moving?','Binding phase correction relative to rest at 0.68c, by scale ε',compare)
+def lens(label,s):
+ data=json.loads(Path('../../round130/exchange/lens.json').read_text())
+ cases=[r for r in data if r['speed']==.8 and r['n']==2048][::2]
+ for i,(r,t) in enumerate(zip(cases,['Same direction','Across the ray','Opposite direction'])):
+  y=138+i*92
+  label(34,y+17,t,21,weight=700)
+  for j,(v,c) in enumerate([(r['original'],orange),(r['cov'],teal)]):
+   w=71*v;yy=y-17+j*32
+   s.append(f'<rect x="268" y="{yy}" height="23" width="{w}" fill="{c}" rx="3"/>')
+   label(278+w,yy+19,f'{v:.2f}×',21,c,'start',700)
+ label(34,423,'Energy alone',22,orange,'start',700);label(352,423,'Energy, momentum and stress',22,teal,'start',700)
+svg('lens','How does a moving source change ray bending?','Source speed 0.8c    /    each prediction divided by its static result',lens)
+def collision(label,s):
+ rows=json.loads(Path('../../round134/encounter/arrival.json').read_text())
+ label(37,140,'Initial distance',21,weight=700)
+ label(272,140,'Peak signal by row b, divided by threshold',21,weight=700)
+ for j,D in enumerate([5.5,7,9]):
+  y=195+68*j
+  label(40,y,D,26,weight=700)
+  for b in range(5):
+   v=max(max(r[2] for r in rs)for job,rs in rows if job[-1]==D and job[2:4]==[2,b])*1e12
+   x=266+134*b
+   s.append(f'<rect x="{x}" y="{y-35}" width="123" height="52" rx="6" fill="{teal if v>1 else orange}"/>')
+   label(x+61,y,f'{v:.3g}',25,'white','middle',700)
+ for i in range(5):label(327+i*134,384,f'b = {i}',21,a='middle')
+ label(37,430,'Teal exceeds the threshold. Orange gives no reading by time 14.',22)
+svg('collision','How far can the product travel?','Fixed first input a = 2    /    coupling 0.25    /    clock intensity at 0.1 time intervals',collision)
+def packet(label,s):
+ rows=json.loads(Path('../../round139/transport/focus.json').read_text())
+ for j in [0,1]:
+  r=next(rr for job,rr in rows if job[2:5]==[2,2,1]and job[-1]==j and job[6])
+  color=[orange,teal][j]
+  pts=' '.join(f'{100+24*x[0]},{367-235*x[6]}' for x in r)
+  s.append(f'<polyline points="{pts}" stroke="{color}" stroke-width="4" fill="none"/>')
+  label(160+350*j,432,['Unfocused','Focused'][j],24,color,weight=700)
+ for i in [0,.5,1]:
+  y=367-235*i
+  label(86,y+7,str(int(i*100))+'%',21,a='end')
+  s.append(f'<path d="M98 {y}H925" stroke="#345364" stroke-width="1" stroke-dasharray="6 4"/>')
+ for i in [0,5,10,15,20,25,30]:
+  label(100+24*i,397,i,20,a='middle')
+ label(935,397,'Time',20,a='end')
+ s.append('<path d="M793.6 115V367" stroke="#345364" stroke-width="2" stroke-dasharray="4 5"/>')
+ label(780,132,'Focused reading at 28.9',19,a='end')
+svg('focus','How much of the clock stays near the detector?','Fraction of signed charge within four units of its center    /    2 × 2 modulo 5',packet)
+def joint(label,s):
+ z=json.loads(Path('../../round141/local/sensitivity.json').read_text())
+ for i,(row,text) in enumerate(zip([z[0],z[5],z[4]],['Primary test','Half as often','100× threshold'])):
+  y=154+87*i
+  label(36,y+6,text,23,weight=700)
+  for j in range(25):
+   c=teal if j<row['enclosed'] else orange if j<row['correct'] else '#c8d6db'
+   s.append(f'<rect x="{252+j*24}" y="{y-17}" width="20" height="33" rx="4" fill="{c}"/>')
+  label(878,y+6,str(row['enclosed'])+'/25',24,weight=700)
+ label(36,400,'Teal    correct and concentrated',22,teal,weight=700)
+ label(487,400,'Orange    correct but dispersed',22,orange,weight=700)
+ label(36,435,'Gray    no confirmed answer by time 34',20)
+svg('agreement','How sensitive is the result to the detector?','Identical field histories    /    one block per input pair, grouped by result',joint)
+def received(label,s):
+ z=json.loads(Path('../../round143/delivery/groups.json').read_text())['ordinary']
+ rows=[w for w in z if w['want']!=5 and w['job'][2]==2]
+ for k in range(27,33):
+  x=200+145*(k-27)
+  s.append(f'<path d="M{x} 130V360" stroke="#c7d9da"/>')
+  label(x,388,k,20,a='middle')
+ for j,r in enumerate(sorted(rows,key=lambda w:w['job'][3])):
+  y=154+46*j
+  b=r['job'][3]
+  u=r['normal'][0]
+  label(34,y+6,f'2 × {b}  →  {r["want"]}',21,weight=700)
+  a,c=[200+145*(u[t]['time']-27)for t in ['source','report']]
+  s.append(f'<path d="M{a} {y}H{c}" stroke="#689293" stroke-width="5"/><circle cx="{a}" cy="{y}" r="8" fill="{orange}"/><circle cx="{c}" cy="{y}" r="8" fill="{teal}"/>')
+  label(c+18,y+6,round(u['report']['time'],1),19,teal,weight=700)
+ label(40,428,'Orange    samples taken',22,orange,weight=700)
+ label(434,428,'Teal    answer available to the observer',22,teal,weight=700)
+svg('received','When could the observer know the product?','Five input pairs    /    elapsed time from launch    /    products modulo five',received)
+def timing(label,s):
+ data=json.loads(Path('../speed/results.json').read_text())
+ trials=[x for x in data if x['g'] and x['a']==2 and x['k']]
+ for i,title in enumerate(['Isolated reference','Reference with senders']):
+  label(35,167+i*130,title,23,weight=700)
+  for j,(color,law) in enumerate([(teal,'Square root'),(orange,'Quadratic')]):
+   val=1000*math.sqrt(sum((x['age'][i]['measured']-x[['D','Q'][j]])**2 for x in trials)/len(trials))
+   y=118+i*130+j*49
+   label(342,y+24,law,21,color,'end')
+   s.append(f'<rect x="363" y="{y}" width="{val*84}" height="32" rx="5" fill="{color}"/>')
+   label(378+val*84,y+24,f'{val:.2f}',22,color,weight=700)
+ label(35,409,'Shorter bars indicate smaller errors. The preferred formula changes.',24,weight=700)
+svg('timing','Which formula fits the final clock reading?','RMS error in thousandths of a time unit    /    10 moving trials    /    time 30',timing)

@@ -1,0 +1,3 @@
+# Operational check of the recovered capacity
+
+After decoding from unlabeled adjacency alone, allow two named positive and negative short controls in the projected dynamics and check that the inferred d is the exact number of distinct directed-loop outcomes. This access is additional to the blind tomography. Use the same 80 graphs, one random start per graph, and compare every d² rectangle with the sequence of repeated unit commutators. The endpoint of a projected step is a uniform distribution on a support. Read only equality of endpoint distributions, with no raw counter label. Require distinct unit commutators through d and a return at d+1. The comparison is to a controlled transformation experiment, without a claim about excitation amplitudes or disjoint writes.

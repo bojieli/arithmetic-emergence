@@ -1,0 +1,9 @@
+# The launch and detector both contribute to the timing error
+
+At dilation 16 and physical time step .0625, the 32 scaled impulses differ from the continuous large-size prediction by .002765 RMS in units of the limiting static signal. Using the prediction for a centered time step gives .002358 RMS. The worst discrepancies are .00756 and .00663 respectively. No signs disagree. On the twelve moving cases the ratio D differs from 1−v²/(αW) by .000218 RMS and .000588 at most. Both predictions are uncalibrated and use the retarded Fourier calculation of R207.
+
+A centered wave update with a supplied initial derivative excites two temporal branches. Its group velocity differs from the continuous velocity. Correcting only the group velocity predicts the change in impulse on halving dt from .125 to .0625 with RMS error .001672. Including both incident branches and the receiver’s modified phase and current sensitivities gives .000168 RMS and .000420 maximum error. This separates a numerical timing effect from the physical width dependence. The first halving itself exceeds .005 of static for two fastest cases.
+
+At the highest incident speed an additional halving to .03125 changes the impulse by at most .002414 at L=16 and .002375 at L=8. Eight changes across the two dilations meet the size criterion for an order check. Their observed orders range from 1.9966 to 2.0006. These are ratios of measured changes. They do not bound the remaining continuum-model error.
+
+Use `corrected_results.json` for these numbers. The R302 correction to the spatial reception weight was fixed before these simulations. Earlier L=2 and 4 discrepancies motivated the time-step prediction. The L=8 time-step comparison was unexamined at forecast time. The new L=16 cases are prospective. Run `sh replay.sh` to verify both the original and corrected diagnostics. See derivation.md for the discrete carrier calculation.

@@ -1,0 +1,3 @@
+# Independent time and axial checks
+
+The M−W age difference at D200 R36 over 480–720 is +26.30810 ppm on the R791 grid, +26.30629 after halving dt and +26.30570 after also halving h. Each change is below .002 ppm. Corresponding acceleration differences in millionths are −.197303, −.197286 and −.197267. The separate [radial refinement](../../round794/radial/report.md) moves the age gap by .205 ppm. This is a resolved difference between these finite preparations and detector readings. It need not survive changes of duration, separation or the limit of small receivers. [Design](protocol.md) and results (`latest.log`).

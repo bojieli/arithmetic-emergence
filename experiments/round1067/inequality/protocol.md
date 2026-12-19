@@ -1,0 +1,3 @@
+# R1067 · Tracked clock readouts and all-path exclusion
+
+Condition on the analytic free plane and unit conformal proper time. Test R945,947,970 indexed times and both available strengths, with archived R36 launch projection and fixed +.046 amplitude correction relative to R860/R863. Compare every prefix age to an endpoint-optimized upper bound from Cauchy in null coordinates. No position or velocity inputs. Report maxima, runs and times. An age below the bound is inconclusive. As an additional diagnostic, test whether all observations can share one path by propagating feasible endpoint intervals. Examine uniform empty-field discretization and time-subsampling sensitivity. This is retrospective.

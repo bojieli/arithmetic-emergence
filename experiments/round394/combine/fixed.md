@@ -1,0 +1,3 @@
+# Remove pair-dependent sizing
+
+Freeze four counters of sizes 60,72,84,120 before constructing any pair. Use all distinct orders from 4 to 30 dividing each counter. Keep pair-dependent phases and noise seeds fixed across counter sizes. The initial counter phases are periodic without rounding. Test the original clean and noisy classification and the difference between the coupled mean and the sum of separately evolved means. Test the subset where the predicted period is strictly less than the supplied counter size and compare the trivial predictor n. The period is necessarily a divisor of n. This is a divisibility experiment on a chosen cyclic space.

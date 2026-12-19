@@ -1,0 +1,5 @@
+# Measuring distance with acoustic packets
+
+In the neutral W sector of the linearization at ψ = 1, form a right-moving density wave by taking the real part of a positive-frequency superposition with $K=4\sin^2(k/2)$ and $\omega=\sqrt{K(K+2)}$. Use a Gaussian spectral amplitude of width 0.01 for center 0.06 and 0.02 for centers 0.8, 1.5 and 2.5. Truncate at seven widths and retain positive wavenumbers. The conjugate quadrature is fixed by the linear equations. At sites 256 and 768, scan 0 to 1200 every four time units and refine around the largest analytic envelope power by ternary search. Doubling the periodic length from 4096 to 8192 changed the inferred speeds by less than 0.00001.
+
+The true separation is 512 graph edges. Multiplying the measured delays by the long-wave sound speed √2 gives 510.821, 395.002, 340.068 and 590.334. Differentiating the dispersion relation instead predicts each measured packet speed to within 0.0004. This is a calculation using the exact linear propagator. It demonstrates calibration dependence. Gaussian envelopes have tails from the start and their peaks are not causal fronts.

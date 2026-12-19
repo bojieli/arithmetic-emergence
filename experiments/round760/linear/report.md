@@ -1,0 +1,3 @@
+# Linear transfer does not reproduce the generated scalar
+
+All nine controls completed. In the layered medium at h=.04 the largest absolute pair-minus-isolated mean divided by cQ/D is .00431, and its late average is below .000034 in magnitude. At h=.08 the peak reaches .0804, with late average below .00486. Uniform linear controls have peak below 2.2×10⁻¹³. All specified upper bounds pass. The inherited positive-response tests in scores (`results.log`) fail as expected. No 10% delay can be defined. Projected center norms fall to about .32 of initial, so the controls also lose localization. Linear propagation can mix modes at finite scale. Its leakage is small compared to [R759](../../round759/zero/report.md).

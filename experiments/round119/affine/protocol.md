@@ -1,0 +1,9 @@
+# Affine force and a quadratic contact
+
+Use the revised R118 bond energy with γ=.001 and the exact affine deviation update f′(carrier)d inside the unit interval in each carrier neighborhood. Record every peak, reject any record leaving this interval. Use R117 p=9 N=80 on Y=40 with d=10. Use e=.1, ε=1,1/8,1/32, all cases and omissions at the first two scales with the revised launch, and selected probes for remaining controls. Retain the 10⁻¹⁰ two-bin threshold and the prior summed receiver. Test the old cubic bins 3,13 and new quadratic bins 1,9 by first activation through tick two. Include reverse twist, no twist, no interaction, chirality and omissions. Compare the original R109 impulse minus its mean to the full impulse, keeping the B wave unchanged. Nonzero b should produce quadratic signal only on tick two. For the full impulse, b=0 can now couple through the filtered neutral component of A, potentially at tick one. Test without inferring zero from a blank. The five-state legacy launch occupies disjoint counter modes, test representative pairs with and without twist.
+
+For b≠0 the proposed readout is 2[9 arg Z₁−arg Z₉], rounding after division by δ=2π/9, times (16d)⁻¹ modulo 9. Squaring cancels arbitrary real signs. At e=.1 expect all b≠0 products to decode for γ=.001. Test b=0 separately. A magnitude forecast for bins k=1,9 is the absolute value of
+
+    (10/p) τγ e²/ε (1−λₖ/C) H² [τ²(λ₄+λ₅−λₖ+12(K+H)+2 Σ νᵣ)−2τ(d₄+d₅)].
+
+Here dⱼ=2+τ(f′(U)−λⱼ) and νᵣ=2K(1−cos(bδqr))+2H(1−cos(5bδqr)) for r=0,5,10. Check the complex phase dqabδ with the same signed coefficient. This expression uses only the leading perturbation. Expect less than one percent relative discrepancy on nonzero b at ε=1 and 1/8. Test .05 and .025 scaling for one case. For b=0 do not assume a signal. Logarithmic nonlinearities are absent throughout valid records, including all control arms.

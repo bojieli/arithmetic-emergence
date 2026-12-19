@@ -1,0 +1,5 @@
+# Predictions frozen before R260 microscopic runs
+
+The aperture-weighted ray integral at radial steps .2, .1, .05 gives angles −2.300206, −2.300019, −2.299972 μrad and centroid shifts −49.0064, −49.0019, −49.0007 in units of 10⁻⁶. The weak finite-beam propagation at spacings .5 and .25 gives −2.41843 and −2.35357 μrad with centroid shifts −54.7538 and −51.8346 in those units. The centroid changes by 5.63% of its finer magnitude, triggering the .2 calculation. This gives −2.34579 μrad and −51.4982. The last mesh changes are .332% and .654%.
+
+Score the ray .05 and wave .2 predictions separately using b=+16, d=2, no diagnostic medium weight, ±10 gate and side 120. The ±7 and ±5 gates give weak-wave tilts −2.3390 and −2.3066 μrad and centroid shifts −51.1263 and −49.2327. The predicted ηₓ is −2.37385 μrad for ±10. At the level of these estimates a timing tilt of a plane wave need not reproduce the result for a finite aperture. The two earlier calculations did motivate testing an inward sign.

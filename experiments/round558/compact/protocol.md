@@ -1,0 +1,7 @@
+# R558 · Blinded unequal-amplitude challenge
+
+Two independent amplitudes L,R from uniform radius [.3,1.1] and uniform argument [0,2π) using remote OS randomness, fresh nonce, SHA256 committed before launch. No disclosure of the values, scalar mean, centroid or raw waves before forecast freeze. The intervention is identical to R554 except for independent left (negative z) and right (positive z) complex multipliers. All measurements use five common shifts j=0,1,2,−2,−1 at D260 h2 dt=.05 T1100.
+
+Provide centered R88 timing and fixed-sphere d=W1/W0, s=W2/W0 complex angular ratios at t400…1080, r20,40. The same internal positive k2 observable as R554 is used. Only the independent scoring agent receives blind arrays. Test both amplitude errors <.02 and mean error <.025 ppm. Compare oriented pair recovery and recovery up to exchange. Even data alone cannot distinguish exchanging the two sources by reflection. At first order a sum-only response underdetermines separate contributions. A signed odd observable can separate them if the response has sufficient independent real directions.
+
+Also compute a separate direct empirical linear inversion for S=(L+R)/2 using centered scalar rates and D=(R−L)/2 via the translation harmonic of the complex dipole calibrated on R547 opposite. Compare predicted mean with and without |D|². Bound sensitivity to scalar and waveform perturbations via the template norms. Use the same angular sign convention and X,P multiplier before reversal. No signal from the hidden means enters the forecasts.

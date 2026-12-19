@@ -1,0 +1,5 @@
+# R1191 · Unequal affine slopes
+
+Extend the compensated square model R1188 with one fast edge coordinate for each physical axis and internal edge. Use B=.95, total squared slope .25, maximal internal eigenvalue near .9045085, plus representative other graph eigenvalues. Compare wave vectors confined to axes, oblique propagation at fixed slope (s,0,0), and equal and freely optimized distributions of that total slope. Distinguish this normalization from using s=.5 per axis.
+
+Predict in the small-rate limit the supremum speed approaches √(B+μ max sᵢ²). At finite rates the optimum may leave the axes owing to lattice dispersion and angular differentiation of hybrid mode polarization. Test both branches and assess whether unequal slopes exceed the best equal-slope threshold. Check any successful witness against independently differentiated eigenvalues. Examine the conical crossing for zero strain along the wave normal. The static relaxation, continuum limit and support front are separate issues.

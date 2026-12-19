@@ -1,0 +1,5 @@
+# A flat preparation reproduces an apparent product
+
+With only fifth links, define h=x[(y−8)−((y−8) mod 5)]. Changing the counter to z−h removes every twist on the 50×50 periodic plane modulo 25. It leaves A alone and gives B a phase 10bx in units of 2π/25. The neutral field is unchanged under counter relabeling. Thus even the complete neutral record cannot separate these two preparations. This is an equivalence of encoded experiments. It requires a spatial phase pattern available to the flat sender.
+
+All four preparations followed their expected answers for every pair at ε=0,1/8,1/2. The flat uniform and precompensated twisted launches read zero. The flat patterned and ordinary twisted launches read the product. No omission control triggered. The maximum early record difference for the first matched pair of preparations was 3.56×10⁻¹⁵ at zero. On the selected pairs at 1/32 and 1/16 the differences were 2.32×10⁻⁸ and 9.29×10⁻⁸. The short edges break equivalence at order ε² at fixed tick. This comparison says little about a time of order 1/ε. The slow experiment in ../../round121/lift uses precisely that time scale. Run python3 run.py.

@@ -1,0 +1,5 @@
+# Impulse in finer arithmetic medium
+
+Repeat the R969 tests for W and P on cloudml2, h=.02 and dt=.01. Only half spacing on the nonuniform axis. Preserve the 1.45 safety extent and use the same zero-counter walk with the origin at step 70000 instead of 35000. This changes microscopic phases. It does not give a pure time discretization error. Keep R969 axial speed and timing tolerances for each profile. The full three-way range requires M. Report W and P pair differences and R957 spherical velocity for these new histories. Also record rest drift and signed rates. Compare against R969 magnitudes, particularly odd residual drift. No R969 production scores were available at design. A single step of refinement and one word origin at each spacing cannot establish convergence.
+
+Include M on cloudml3 after reunion for a complete three-profile test. Use relative spread below 1% on both detectors, reporting them separately. Angular readout center for the clock stays axial. The medium is shared across the nine records.

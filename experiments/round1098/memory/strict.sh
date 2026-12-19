@@ -1,0 +1,2 @@
+set -eu
+COPYFILE_DISABLE=1 tar cf - strict0.bin strictplan? | mier-connect ssh cloudml -- 'cd /dev/shm/arithmetic-r1098 && tar xkf - && while read i name seed bit pid;do test "$(wc -l < "$seed.$bit.result")" = 1604 || exit 2;test "$(nvidia-smi -i "$i" --query-gpu=memory.free --format=csv,noheader,nounits)" -ge 12288; CUDA_VISIBLE_DEVICES=$i nohup ./dense strict0.bin <strictplan$i >strict$i.out 2>strict$i.err & echo "$i $!" >>strictpids;done <pairs;cat strictpids'

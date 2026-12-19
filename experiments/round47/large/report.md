@@ -1,0 +1,5 @@
+# Changing the internal period on 659 million field values
+
+The base has sizes 160 by 160 by 161. The period takes values 20,40,80,160. Use the compact source, probe, and three evolutions of round 46 box. At each detector sum the joint wave minus the separate waves over all counter values. Compare cumulative Euclidean error with period 160. Through 240 ticks the errors for periods 20,40,80 are 39.40%, 14.29%, and 5.03%. Through 80 ticks the period 80 mismatch is below $2\times10^{-10}$ as a fraction. Period 160 is a comparator, with no assumption that the infinite-period result has been reached. All four graphs have the original Y shift. The number of states and the phase associated with a fixed harmonic both change.
+
+Compile large.cu with nvcc -O3 --fmad=false -arch=sm_90 and run the resulting program with one integer argument from 0 through 3 for each period. Concatenate standard output in that order to samples.txt. Run python3 run.py to analyze the archived measurements. GPU runs used double precision on CloudML.

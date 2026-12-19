@@ -1,0 +1,5 @@
+# Is projection a pure conversion test?
+
+At fixed carrier u and any neutral profile S compute the exact λ-dependent part of the energy, average over the counter, and check its sign versus compression. Use canonical profiles and R381 launch at rest and moving, both species, both amplitudes. Compare direct term against initial total energy and nominal weak binding m action converted by the R20 scale. Compress the resting shape by factors 1.25 and 2 at fixed L² norm, with a factor 0.8 expansion as a control. Include both a cell approximation and the full stencil for localized profiles. No claim of following a dynamically admissible stationary family.
+
+In a separate weak-amplitude test on a uniform cell, compare fixed harmonic to a statically relaxed harmonic and to the finite-frequency particular solution. Test signs by summing the complete set of bands and verify nonzero overlaps numerically. Treat large resonant corrections as a limitation on the approximation. All comparisons with R381 trajectories are post hoc.

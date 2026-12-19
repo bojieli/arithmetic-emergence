@@ -1,0 +1,3 @@
+# Sharpening the all-support estimate
+
+The independent extrema of Y₁/Y₂ and Y₄/Y₂ over all sub-source offsets gave an inconclusive upper estimate of 4.5376 on one 4D geometry. The convex hull of the pair of ratios is exact for mixtures of positive atoms in the transformed signal. Check the full hull with a pointwise minimum by concavity of log score and an edgewise maximum. Preserve the initial loose bounds. A posterior numerical check will bound the analytic transformation error separately from floating-point effects. Compare Gaussian quadrature refinement and the direct first-variation records. These are not formal interval calculations.

@@ -1,0 +1,2 @@
+# Can prepared matter distinguish the R614 carry group?
+Transform R494 states by U and evolve with UMUᵀ and the unchanged pointwise orig force. This preserves the full lightest-pair mixing data but changes products across the charge wrap. Compare resting shifts with 50 ppm sensitivity in both R602 windows and trackers. Test carrier timing at .2% with minimum half amplitude. This sudden state transfer does not match the new equilibrium. Check native returns and compare shifts to R602 commuting transfer.

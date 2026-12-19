@@ -1,0 +1,3 @@
+# R535 — Scrambled observations and unknown force ratio
+
+Supply only the two R515 acceleration shapes, allowing separate unknown positive coefficients. Set the nonlinear coefficient to one as the time convention. Ask whether independent cells recover the middle of three randomly permuted frames, the two intervals up to reversal and the gradient coefficient. Use 60 triples from each of two fresh starts, gaps .05–.15 and .5–1.5, with and without additive noise 1e−5. Test unit gradient and a changed .64 gradient. Record invalids and ambiguous triples, counting both as failures. For mixed data expect at least 95% unique orders and median coefficient error under 1% on short clean records. A single mode could be ill conditioned. Use the same four solves as R534.

@@ -1,0 +1,3 @@
+# R1257 • Timing of a second scalar cycle
+
+Derive the sign-odd ordinary forward-clock RMS residual minimum over 1200…3072 on .5 cadence. Use two b=.01 quintic R1244 cycles delayed from each other by 0…720 inclusive in .5 increments. This keeps the second return complete before the comparison window. Include 360 and 720, the first low-delay minimum if distinct, and 360/scale² as a weak-binding prior. Report h=.25 corrected R1250 tangent, check equilibrium tail sensitivity and h=.5. Use R1249 equilibrium(scale=.8 or 1.2) default X=44, opposed to longer domain controls. Freeze before seeing new nonlinear runs.

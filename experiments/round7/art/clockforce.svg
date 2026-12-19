@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800"><rect width="100%" height="100%" fill="#fafaf6"/>
+<text x="48" y="52" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#112b43">Reversing the source leaves the deflection unchanged</text>
+<text x="50" y="86" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#4c6881">Moving packet in a driven lattice    /    First harmonic    /    Matched trials with source strengths +10, 0 and −10</text>
+<text x="80" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#112b43">1    Applied transverse gradient  × 1,000</text>
+<polyline points="100,352.0 575,352.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="88" y="358.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">-6</text>
+<polyline points="100,308.0 575,308.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="88" y="314.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">-3</text>
+<polyline points="100,264.0 575,264.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="88" y="270.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">0</text>
+<polyline points="100,220.0 575,220.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="88" y="226.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">3</text>
+<polyline points="100,176.0 575,176.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="88" y="182.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">6</text>
+<text x="100.0" y="375" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">0</text>
+<text x="218.75" y="375" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">16</text>
+<text x="337.5" y="375" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">32</text>
+<text x="456.25" y="375" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">48</text>
+<text x="575.0" y="375" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">64</text>
+<polyline points="100.0,257.5299048848436 111.875,256.584731709656 123.75,255.46273732627088 135.625,254.12425909901066 147.5,252.54091514868298 159.375,250.6480612454875 171.25,248.40171475147406 183.125,245.71555121946267 195.0,242.53429638175072 206.875,238.757221278418 218.75,234.31649771244741 230.625,229.14400445878942 242.50000000000003,223.22312847090768 254.375,216.60101448767756 266.25,209.4551991354813 278.125,202.13777463470922 290.0,195.20270414603917 301.875,189.37725619090094 313.75,185.43279650922707 325.625,183.97797191431647 337.5,185.25575425819122 349.375,189.0378609027078 361.25,194.72594152707973 373.12500000000006,201.56001924690827 385.00000000000006,208.8165546753234 396.875,215.9367145419128 408.75,222.5594394816048 420.625,228.49391434512142 432.50000000000006,233.679511830944 444.37500000000006,238.13482297852403 456.25,241.9205023011918 468.125,245.1134581578084 480.0,247.80331882439185 491.87500000000006,250.06163326773682 503.75000000000006,251.96844192359848 515.625,253.57497454411092 527.5,254.94041359075771 539.375,256.08965632979437 551.25,257.06646082842593 563.125,257.8912061799689 575.0,258.59348677922515" stroke="#00786b" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<polyline points="100.0,270.47009780882297 111.875,271.4152681144667 123.75,272.53725040682366 135.625,273.8757601917926 147.5,275.4591759214182 159.375,277.35200545098047 171.25,279.5982647641094 183.125,282.284383841086 195.0,285.4657063950327 206.875,289.24272635767267 218.75,293.68316142250933 230.625,298.8556498564212 242.50000000000003,304.7770537440638 254.375,311.400071944818 266.25,318.54575163895913 278.125,325.8619188838758 290.0,332.7954918016148 301.875,338.6213450745572 313.75,342.5674932583802 325.625,344.0238997124868 337.5,342.745661838296 349.375,338.9619225843441 361.25,333.27241651895906 373.12500000000006,326.43871025824967 385.00000000000006,319.1835783479727 396.875,312.06456022084717 408.75,305.4415354766875 420.625,299.50604082394705 432.50000000000006,294.31976096100834 444.37500000000006,289.864664548144 456.25,286.07949334942754 468.125,282.8867703738506 480.0,280.1968142146469 491.87500000000006,277.93837558659607 503.75000000000006,276.0315462335839 515.625,274.42503868596845 527.5,273.0595816095499 539.375,271.91029297327646 551.25,270.93348576412336 563.125,270.10879087762163 575.0,269.4065454855297" stroke="#b14419" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<text x="100" y="157" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00786b">+10 source</text>
+<text x="270" y="157" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#b14419">−10 source</text>
+<text x="565" y="157" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#4c6881">time →</text>
+<text x="680" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#112b43">2    Transverse displacement  × 1,000,000</text>
+<polyline points="700,352.0 1175,352.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="688" y="358.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">-20</text>
+<polyline points="700,308.0 1175,308.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="688" y="314.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">-15</text>
+<polyline points="700,264.0 1175,264.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="688" y="270.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">-10</text>
+<polyline points="700,220.0 1175,220.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="688" y="226.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">-5</text>
+<polyline points="700,176.0 1175,176.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="688" y="182.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">0</text>
+<text x="700.0" y="375" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">0</text>
+<text x="818.75" y="375" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">16</text>
+<text x="937.5" y="375" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">32</text>
+<text x="1056.25" y="375" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">48</text>
+<text x="1175.0" y="375" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">64</text>
+<polyline points="700.0,176.00000000001336 711.875,176.00309117540158 723.75,176.03254207559522 735.625,176.07660132068426 747.5,176.1633889272503 759.375,176.28381825303396 771.25,176.4713854410041 783.125,176.7291285695197 795.0,177.08629255357616 806.875,177.56744343093564 818.75,178.19862502220988 830.625,179.02536222009692 842.5,180.070356425376 854.375,181.38730799143437 866.25,183.0028653877584 878.125,184.96751512898678 890.0,187.30959139479586 901.875,190.0641670057433 913.75,193.2501666861507 925.625,196.88261348569392 937.5,200.9663089114219 949.375,205.49704108441543 961.25,210.4593104997823 973.125,215.82871199060668 985.0,221.57451970742648 996.875,227.66345965303267 1008.75,234.05746177031503 1020.625,240.71999026780804 1032.5,247.60999491545124 1044.375,254.6960920031181 1056.25,261.9428868702612 1068.125,269.3259234687819 1080.0,276.82107977453023 1091.875,284.4009981654597 1103.75,292.06557384017157 1115.625,299.770091997999 1127.5,307.55207529617496 1139.375,315.3355723569895 1151.25,323.19746395525317 1163.125,331.0349897809522 1175.0,338.947214514063" stroke="#00786b" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<circle cx="700.0" cy="175.99999999997178" r="4" fill="#b14419"/>
+<circle cx="735.625" cy="176.07660132340297" r="4" fill="#b14419"/>
+<circle cx="771.25" cy="176.47138534110172" r="4" fill="#b14419"/>
+<circle cx="806.875" cy="177.5674431171587" r="4" fill="#b14419"/>
+<circle cx="842.5" cy="180.07035614180143" r="4" fill="#b14419"/>
+<circle cx="878.125" cy="184.9675150128626" r="4" fill="#b14419"/>
+<circle cx="913.75" cy="193.25016639052285" r="4" fill="#b14419"/>
+<circle cx="949.375" cy="205.49704080893991" r="4" fill="#b14419"/>
+<circle cx="985.0" cy="221.5745193552425" r="4" fill="#b14419"/>
+<circle cx="1020.625" cy="240.71998976230157" r="4" fill="#b14419"/>
+<circle cx="1056.25" cy="261.94288641831866" r="4" fill="#b14419"/>
+<circle cx="1091.875" cy="284.4009979430206" r="4" fill="#b14419"/>
+<circle cx="1127.5" cy="307.55207501432847" r="4" fill="#b14419"/>
+<circle cx="1163.125" cy="331.0349897127667" r="4" fill="#b14419"/>
+<circle cx="1175.0" cy="338.947214416353" r="4" fill="#b14419"/>
+<text x="700" y="157" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00786b">+10 line</text>
+<text x="865" y="157" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#b14419">−10 dots</text>
+<text x="1165" y="157" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#4c6881">time →</text>
+<text x="80" y="437" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#112b43">3    Outward velocity change  × 10⁷</text>
+<polyline points="100,661.0 575,661.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="88" y="667.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">0</text>
+<polyline points="100,610.7142857142858 575,610.7142857142858" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="88" y="616.7142857142858" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">2</text>
+<polyline points="100,560.4285714285714 575,560.4285714285714" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="88" y="566.4285714285714" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">4</text>
+<polyline points="100,510.14285714285717 575,510.14285714285717" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="88" y="516.1428571428571" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">6</text>
+<text x="100.0" y="684" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">8</text>
+<text x="218.75" y="684" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">12</text>
+<text x="396.875" y="684" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">18</text>
+<text x="575.0" y="684" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">24</text>
+<polyline points="100.0,499.9599079539193 218.75,526.8573510727305 396.875,601.3937688506106 575.0,642.9461241148052" stroke="#00786b" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<circle cx="100.0" cy="499.9599079539193" r="4" fill="#00786b"/>
+<circle cx="218.75" cy="526.8573510727305" r="4" fill="#00786b"/>
+<circle cx="396.875" cy="601.3937688506106" r="4" fill="#00786b"/>
+<circle cx="575.0" cy="642.9461241148052" r="4" fill="#00786b"/>
+<polyline points="100.0,532.8265854642071 218.75,551.7015407240749 396.875,609.6147221231018 575.0,643.3799265624907" stroke="#34549c" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<circle cx="100.0" cy="532.8265854642071" r="4" fill="#34549c"/>
+<circle cx="218.75" cy="551.7015407240749" r="4" fill="#34549c"/>
+<circle cx="396.875" cy="609.6147221231018" r="4" fill="#34549c"/>
+<circle cx="575.0" cy="643.3799265624907" r="4" fill="#34549c"/>
+<text x="100" y="467" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00786b">Tangent field</text>
+<text x="255" y="467" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#34549c">Ray estimate</text>
+<text x="575" y="467" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#4c6881">offset →</text>
+<text x="680" y="437" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#112b43">4    Peak phase difference in radians</text>
+<polyline points="700,661.0 1175,661.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="688" y="667.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">10^-13</text>
+<polyline points="700,617.0 1175,617.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="688" y="623.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">10^-11</text>
+<polyline points="700,573.0 1175,573.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="688" y="579.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">10^-9</text>
+<polyline points="700,529.0 1175,529.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="688" y="535.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">10^-7</text>
+<polyline points="700,485.0 1175,485.0" stroke="#ced8d8" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="688" y="491.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4c6881">10^-5</text>
+<text x="700.0" y="684" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">1</text>
+<text x="858.3333333333334" y="684" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">3</text>
+<text x="1016.6666666666667" y="684" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">7</text>
+<text x="1175.0" y="684" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#4c6881">13</text>
+<polyline points="700.0,490.73335655833694 858.3333333333334,573.0326025542265 1016.6666666666667,638.5207699989128 1175.0,640.0919933374063" stroke="#b14419" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<circle cx="700.0" cy="490.73335655833694" r="4" fill="#b14419"/>
+<circle cx="858.3333333333334" cy="573.0326025542265" r="4" fill="#b14419"/>
+<circle cx="1016.6666666666667" cy="638.5207699989128" r="4" fill="#b14419"/>
+<circle cx="1175.0" cy="640.0919933374063" r="4" fill="#b14419"/>
+<polyline points="700.0,492.71963375052474 858.3333333333334,492.71990584010786 1016.6666666666667,492.7204471560642 1175.0,492.7212586586399" stroke="#00786b" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<circle cx="700.0" cy="492.71963375052474" r="4" fill="#00786b"/>
+<circle cx="858.3333333333334" cy="492.71990584010786" r="4" fill="#00786b"/>
+<circle cx="1016.6666666666667" cy="492.7204471560642" r="4" fill="#00786b"/>
+<circle cx="1175.0" cy="492.7212586586399" r="4" fill="#00786b"/>
+<text x="700" y="467" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#b14419">Sign sensitive</text>
+<text x="867" y="467" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00786b">Even</text>
+<text x="1170" y="467" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#4c6881">sites averaged →</text>
+<text x="50" y="738" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#112b43">The packet bends away for either source sign. Averaging over nearby sites removes almost all of the signed phase.</text>
+<text x="50" y="772" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#4c6881">Panels 1, 2 and 4 use the nonlinear field at transverse offset 12. Panel 3 uses a weak probe and an approximate dispersion model.</text>
+</svg>

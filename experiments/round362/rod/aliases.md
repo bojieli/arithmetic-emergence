@@ -1,0 +1,3 @@
+# Folded-zone check
+
+The principal-axis finite-k tests used the neutral branch and two charged Harper blocks with the W alias set to zero. Imaginary order-seven interpolation errors can survive for W aliases. Compare every one of the 625 folded branches with and without twist, along (1,2,3) at the five registered momenta. Predict that all gapped modes have the same exact rest-clock coefficient. At finite k the maximum gapped error has order four under the first gradient and may have order seven under the improved gradient. Verify the dimension and number of acoustic zero modes separately. Arithmetic is changed at fixed couplings.

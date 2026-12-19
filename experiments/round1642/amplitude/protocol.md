@@ -1,0 +1,3 @@
+# Transfer under changing perturbation size
+
+Section 7 asks whether different rhythms agree under disturbances. R1640 passed six coarse native directions with the same .01 amplitude. Hold native coupling and compact launch fixed and vary the same direction through 0, .01, .02, .04 and .08 in eight new seeds 4401–4408 per grid. With zero projection at first order a quadratic perturbation could exhaust the transfer margin rapidly. Record the original R1596 physical gates and raw linear bounds. Apply the unchanged R1640 map separately to every arm across all intervals at least 1200. Predict both sites pass at .02 in six coarse seeds and fewer pass at .08. Count invalid groups separately and against the prediction.

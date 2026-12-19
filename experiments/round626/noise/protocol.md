@@ -1,0 +1,1 @@
+Vary explicit launch noise at fixed dt=.05 for R623. Include zero explicit perturbation, which still has intrinsic discretization error. Test sensitivity of 1% and 10% central losses. Compare first to 1e−5 controls.

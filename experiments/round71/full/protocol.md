@@ -1,0 +1,3 @@
+# Full alphabet at phase-selected times
+
+R70/phase selected age 56.6 at nominal .35. The nearest measured phase modulo π occurred at age 60.6 for .23 and 57.8 for .40. Replay the complete 25 input grid of the fourth isolate recipe for all three with matching stationary and empty-field preparations. Require clock tolerance, all 600 products and all 61 spatial tests. This checks symmetry and implementation. All three ages were in the earlier scan and the choice is retrospective. At each chosen age record maximum discrepancy between actual center-mean fields for different b at fixed a, testing whether arithmetic information is accessible to the neutral clock.

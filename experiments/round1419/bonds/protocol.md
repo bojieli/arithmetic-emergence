@@ -1,0 +1,5 @@
+# Which launch term increases the denominator?
+
+Sections 4 and 7. On each bond the kinetic and gradient terms of the common displacement are subtracted. If the preparation multiplies a smooth gradient g by 1+aσ to make the flux uniform, even a label-independent gradient now differs between labels. The total gradient term J can fall while G=J−(Σ B_j g_j)²/(2 Σ B_j) rises. This is a physical change of preparation within the existing energy convention.
+
+Replay only the launches of R1356 and R1360 using the original code on a CPU, extracting the sums of kinetic, spatial gradient and graph potential energies and both common terms. Verify against R1418 total and internal energies to 10⁻⁸ for both protocols. Predict J decreases and G increases on all .15 cases and that G accounts for over half the internal increase. Also check whether the decrease in the common gradient term exceeds the entire decrease in total energy. Repeated initial data at different time steps are identical by construction.

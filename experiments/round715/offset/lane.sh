@@ -1,0 +1,11 @@
+set -eu
+export TMPDIR=$PWD
+/usr/local/cuda/bin/nvcc -O3 -arch=native run.cu -o relay
+while [ $# -gt 0 ];do
+ export CUDA_VISIBLE_DEVICES=$1
+ nohup sh -ec 'while :;do used=$(nvidia-smi -i "$CUDA_VISIBLE_DEVICES" --query-gpu=memory.used --format=csv,noheader,nounits) && [ "$used" -lt 50 ] && break;sleep 5;done
+ for h in .1 .05;do for d in 100 180 280;do ./relay "$d" "$h" "$1" >"${1}_${d}_$h.txt";done;done' runner "$2" >gpu$1.log 2>&1 </dev/null &
+ echo "$1 $! $2" >>pids
+ shift 2
+done
+cat pids

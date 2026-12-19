@@ -1,0 +1,3 @@
+# Predict the dependence on intervention radius
+
+Before collecting R903/R904 modified outputs, apply their same physical taper to the R911 tangent calculation. At the W source replace the fraction inside the mask of the dipole force by the free graph force acting on scattered dipole alone. This follows by differentiating G(S)+G(A−S) about A=S with the scalar incident dipole in the graph nullspace. Retain the unchanged final clock response. Check zero-mask equality and both grids. Compare the six changes versus the original pair at R36. Assess whether this beats the radius-independent complete removal of R911 by RMS across six rates. This secondary mechanism test retains the original R903/R904 criteria.

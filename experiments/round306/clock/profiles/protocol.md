@@ -1,0 +1,18 @@
+# Does the same clock calibration transfer between different packet shapes?
+
+Use a distinct family of launched waveforms on exactly the same finite graph, with identical interaction γ=.032, physical side, spacetime step, focused laboratory time, positive frequency branch and amplitude normalization. The common R209 reference has a real radial spectrum A(q) supported in |q|≤P=2π/5. Compare two additional profiles on that same support.
+
+* Tapered witness B(q)=A(q)[1−½(|q|/P)⁴].
+* Gaussian C(q)=exp[−|q|²/(2σ²)] with σ=.50. This is chosen without the optimization that produced A.
+
+Apply the same boosted and translated preparations to each profile, recomputing the rest energy mean entering a translation. Keep the cutoff, common summed absolute displacement coefficient .4 and phase focus at 34.35. This normalization does not ensure equal energy. The boosted preparation incorporates Lorentz transformation of spectral weights. The clock's center and phase remain the outputs of the observer.
+
+## Schedule and comparisons
+
+On cloudml2 devices 2 and 3, follow the main R306 queue only after the corresponding GPU is free. Use d6 L36 and d4 L36 first. Include d8 L26 and d6 L26 only as time allows. One GPU is assigned to B and the other to C. Within each panel start the stationary record followed by a boost .35, boost .20, translated .35, and held-out boosts .275 and .125. The A records come from the main panel. Never alter the schedule from acceptance results. If late, finish earlier scheduled panels first and record incompleteness. End by 06:25 UTC.
+
+Use all nine displaced sensors and the independent blind candidate selector as in the initial protocol. The primary comparison uses the sensor at the center with the five-template pilot. At the same grid and geometry, compare its measured age under three stationary libraries generated from A, B and C at that same center. For each moving packet use only its own stationary profile as the paired confinement reference. Changing the calibration library never changes this test. Check both canonical intensity and signed charge over all 100 times. Score terminal delay accuracy, maximum age error, monotonicity, timelike motion and every positive duration using the prior thresholds. Report the results for all pairings including calibration failures.
+
+As an exploratory receiver without a profile label use H,W at the first inferred position. Among all admissible stationary H crossing candidates, choose the profile with smallest absolute W residual before reading the second moving phase. Treat discrepancies within 10⁻¹⁰ as a tie and reject. Hold the chosen library fixed throughout. Report profile identification, all timing checks and translation false positives. Do not choose a calibration from the observed delay score. Also try leaving out the true library and choosing among the other two with the same rule. This explicitly tests whether the aperture has enough information to select its own calibration or merely matches one of several close curves.
+
+Expect the blind Y-residue choice to be more stable than the elapsed clock score. With the correct stationary profile, anticipate smaller timing errors than under transfer from a different profile on at least one boosted speed. Predict that a Gaussian packet can lose enclosure despite close timing and that at least one translated case will fail the relative-delay threshold. Unknown profile detection is less certain, especially with a tapered version of the same optimized spectrum. The tests remain deterministic. There is no claim about an unmodeled receiver or natural profile formation.

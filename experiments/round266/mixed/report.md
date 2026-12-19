@@ -1,0 +1,13 @@
+# A smooth background changes the interaction of localized packets
+
+The [previous collision experiment](../../round257/pulses/report.md) predicted the change in corrected energy using a cubic calculation about a zero background. On adding a smooth positive field of peak .1, this prediction missed by 1.31%, outside the 1% tolerance. We repeated the test at three probe amplitudes, two interaction strengths, two grid sizes and two refinements, including positive, negative and absent backgrounds and controls with no cubic coupling.
+
+The original preparation gave errors of 1.311%, 1.331% and 1.330% as both packet amplitudes increased by factors of 1, 2 and 4. The negative background gave .851%, .846% and .846%. Halving the coupling lowered the positive errors to .676–.696%. These comparisons use the maximum discrepancy across eight times divided by the corresponding peak vacuum prediction. The prediction was computed separately for each spectrum.
+
+Across all nonzero-coupling conditions the change in the measured response after dividing out the cube of the input amplitude was below .045% of the vacuum peak for the corrected energy and .048% for the free energy. Both passed the .1% scaling criterion. The signal missed by the cubic approximation therefore persists even as the simultaneous probe amplitudes change. A comparison of positive and negative backgrounds provides a second check. For the largest probes, halving the coupling reduced the background-odd part of the normalized corrected discrepancy by factors of .4998–.5014 across the four boxes. The odd part is half the difference under background reversal. Its sign at peak response depends on the launch spectrum.
+
+The corrected observable failed the vacuum threshold for 3 of 48 nonzero-background, nonzero-coupling conditions. The free quadratic failed in 17 of 48. In the uncoupled controls the sixth-power restoring term remains active. The signed detector's absolute peak stayed below $1.37\times10^{-20}$, even though the raw free energy of a single trajectory changed by as much as $2.11\times10^{-5}$ of its initial value. This distinction matters because the phase reversal cancels most background energy.
+
+The experiment comprised 96 conditions and six sign combinations each. The grid side lengths were 1,920 and 3,840 with n=4 and 8. The envelope widths stayed fixed in grid sites, and choosing the nearest resonant wave number changes the detuning between boxes. This is a replication at distinct spectra. It cannot isolate the infinite-volume effect from changes to detuning and physical width.
+
+[Protocol](protocol.md) · Analysis (`analysis.json`) · Scored records (`results.json`) · [Reproduction](replay.md)

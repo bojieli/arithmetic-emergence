@@ -1,0 +1,3 @@
+# Exchange transfer correction
+
+Test a local low-momentum expression at leading order ε=H²/24. Canonical transfer D has exact staggered counterpart d. Try α=1−ε(D₀²+|Dspace|²), Λ=I with additional Λ₀ᵢ=Λᵢ₀=−ε D₀ Dᵢ. Forecast dᵀΛ=αDᵀ and d²=α²D² through order ε. Test a replacement hard vertex α Λ T_cont Λᵀ divided by both external amplitude weights, using the original propagator. Predict n⁻⁴ convergence of hard free divergence, effective amplitude and angular skew on 12 random R335 balanced moving configurations at n=8,16,32,64. Compare turning off the boost and the scalar factor separately. This tests a hard-vertex change at smooth momenta only. It remains to supply a universal interaction respecting the scalar Ward identities at every momentum.

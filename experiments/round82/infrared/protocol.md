@@ -1,0 +1,7 @@
+# Does a larger box permit spatial instabilities even after eliminating the mean?
+
+On the N-site periodic x direction let y,w remain exactly uniform apart from checkerboard parity and keep all counters equal. Select odd perturbations of the alternating amplitude under reflection accompanied by sign reversal and a transverse translation. This invariant sector excludes the spatial mean. A sine mode never aliases into a uniform contribution under this symmetry. Use the previously tested κ=.25, h=.19671567867310397. Initial two slices are identical at tuned amplitude times .999, 1 or 1.001. Add a sine with one cycle across the box to both.
+
+First compute tangent amplification for the sine across N=400,600,800,1000,1500,2000,3000,4000,5000,6000,7000,8000,10000,12000,16000,20000,30000,50000,100000 at 24576 ticks. Compare the mean and the first nonzero mode. From continuity in spatial eigenvalue and known mean amplification, predict at least one first-mode gain >1000 for each detuning, while N400/600 and tuned controls stay below 1000. This finite-time gain does not by itself prove asymptotic instability.
+
+Then freeze a small set of examples for independent nonlinear evolution within this exact symmetry reduction. Compare the fundamental mode over the initial growth interval at two launch strengths. Test the prediction of growth without an excited uniform mode. Test whether tightening the detuning reduces the effect. Keep the time interval and the initial amplitude explicit.

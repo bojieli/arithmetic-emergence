@@ -1,0 +1,3 @@
+# Follow-up after the vacuum derivative test
+
+Keep the reference clock N=(1+χ/2)/(1−χ/2) in the R362 harmonic field coordinate χ. Compare v=(dN/dχ)² with the reference v=(1+χ/2)/(1−χ/2)³. For χ=−.2,−.1,.1,.2 solve the same radial problem independently. Predict normalized B/N and RN/v equal to one for the first case and (1−χ²/4)^−2 and 1−χ²/4 for the second. Compare the coefficient of (μ/b)² in ray bending for the two laws. The inverse speeds differ at second order, giving 7π/2 versus 15π/4. Use signed ray integrations and extrapolate. These are analytic stress tests of an imposed static profile. They do not infer a metric from data.

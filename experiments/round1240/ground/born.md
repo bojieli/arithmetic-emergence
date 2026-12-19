@@ -1,0 +1,3 @@
+# R1240 | Omitted harmonics
+
+Compute exact residuals of the two-carrier profile in the 25-component continuum equations by symbolic convolution in both phases. Project omitted harmonics on each graph mass. Use the free outgoing Green function at the corresponding combination frequency to estimate which open channels are most strongly driven, with the sources frozen at the launch profiles. Scale the envelope length by 1/s and amplitudes by s² to check the weak-binding trend. This diagnostic ignores the long-range mean potential, near-threshold dressing, radiation reaction, and any nonlinear phase evolution. It cannot forecast decay times reliably. Compare both exact and quadratic residual power on the two-carrier ansatz.

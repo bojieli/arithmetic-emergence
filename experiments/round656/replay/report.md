@@ -1,0 +1,5 @@
+# R656 recovery record
+
+During disk cleanup I deleted the remote run directories for R632, R633, R636, R642 and R644 without first verifying complete archives. R636 on cloudml4 was still writing. Its open file descriptors allowed recovery of the .025 data through the normal endpoint, with 96,000,000 raw bytes and 6,001 energy rows. For the others I regenerated the traces from the saved launches. The .1 member of R636 now resides on cloudml5. These are replacements, never additional observations.
+
+Verification (`verify.log`) gives round, host, file, regenerated or recovered rows, original rows available for comparison and maximum absolute discrepancy. All 26 comparisons give zero at recorded precision. The six 6M histories have 6,001 energy samples and 600 records per spectral channel. Pre-deletion comparisons cover only the retained prefixes in those histories. R642 and R644 energy comparisons cover the full records. Raw sizes are recorded in the analysis logs under data by round and host. There were no original raw checksums, so byte identity cannot be inferred. Recheck with sh check.sh and Python verify.py.

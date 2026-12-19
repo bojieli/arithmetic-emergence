@@ -1,0 +1,3 @@
+# Independent prediction of free clock contamination
+
+With no interaction the transverse template is an exact eigenvector with eigenvalue 2−2cos(δ). Propagate only its axial complex coefficient and the independently initialized sideband coefficient. No first counter or mean signals enter this calculation. Use the recorded detector sites to compare the predicted intensity contrast to the scalar solver's observations at every 0.1 interval, through the full [26,31] encounter. Check all three averaging lengths and both perturbed carrier phases. Forecast maximum absolute error below 10⁻¹⁴ in normalized contrast for cases with clock-sector excitation. Numerical roundoff in the two projections will prevent exact equality.

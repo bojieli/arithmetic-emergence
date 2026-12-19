@@ -1,0 +1,11 @@
+# Blind transfer predictions and coupling controls
+
+Four previously untested lower-source launches were evaluated at six signed stations under two laws. The 48 predictions for each observable and coupling share histories and control runs. We froze every transfer coefficient before starting the five-component propagator. R161 derives the order-γ mean and order-γ² impulse and displacement. No amplitude or velocity calibration used the responses here.
+
+All 48 signed impulses at γ=.032 agree with the leading calculation to .169% or better, median .00230%. At .008 the largest relative error falls to .0106% and the median to .000144%. Every displacement and detector-weighted gradient also passes the .5% criterion at both values. At all stations the .008/.032 ratio is consistent with 1/16 for impulse and displacement and 1/4 for gradient. Worst relative discrepancies are .159%, .0833% and .0540% respectively. Reducing the coupling fourfold reduces the median relative impulse error by 15.96 times. This is consistent with the next even Taylor term. No signs differ at either coupling.
+
+At γ=0 the largest absolute change is 1.38×10⁻¹⁵. Reversing γ=.032 leaves impulse and displacement unchanged and reverses the gradient, with maximum absolute discrepancy 7.93×10⁻¹⁶. Relative detector charge drift stays below 5.56×10⁻¹⁶, coefficient leakage below 1.19×10⁻¹⁸ and current-identity residual below 2.32×10⁻¹⁵.
+
+The stress test at γ=.128 fails the pointwise criterion four times. For the full law, q=−.055 and d=−27, the three relative errors are 2.70%, 1.42% and .921% in impulse, displacement and gradient. For q=.05, d=27 the displacement error is 1.03%. The peak-normalized errors remain below .169% and signs remain correct. This bounds accuracy in these preparations and demonstrates why a small trajectory-wide error need not imply accurate prediction near a zero.
+
+These tests validate transfer within the specified equations. Both calculations know the same periodic geometry, interaction and detector design. No independent observation of gravity, observer universality or infinite-volume limit is supplied. Run `sh replay.sh` with Python 3 to verify archives and recompute all scores. The first-coupling subset supports `python3 score_primary.py`. CUDA production and the SSH launchers are separate.

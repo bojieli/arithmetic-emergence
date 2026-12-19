@@ -1,0 +1,3 @@
+# Profile transfer replay
+
+Run `sh replay.sh` here with Python 3. Input samples retain the full pilot, later brackets and concentration measurements needed by the fixed detector. Geometry d6L36, poses origin, y and far. The waveform profile label is used for the paired concentration test and withholding one calibration. The blind choice uses only the initial measurement and stationary reference bank. A missing or tied choice counts as a failure. See volume.md and register.md. This package recalculates timing and profile choice from archived observations. It does not generate new field trajectories.

@@ -1,0 +1,5 @@
+# Weak amplitude scaling beyond 101 sites
+
+Use the pure radial R1267 launch at T=100, A/32, A/64, A/128 and A/256. Test N=31,51,75,101,111,125,151,175,201,225,251,301, with dt=.025,.0125,.00625,.003125 and two fixed rescalings .008 and .012. Compare log10 peak fractional torque integrals with available unscaled controls through 101 at matching step and amplitude. Flag differences over 1e-5 decades between representations. Predict A/64 to A/128 slopes within .1 of N−2 on the finest two steps. Report all failures and step dependence of absolute levels separately. No claim of spatial convergence.
+
+Store mode j divided by s^|j|. Each convolution term with input orders a,b and output j needs a factor s^(|a|+|b|−|j|). For the wrapped pair whose indices sum to N−j store q divided by s^(N−j), then multiply by s^(N−2j) when adding to the ordinary pair. Thus p times q is torque divided by s^N. Restore N log10(s) after taking the logarithm. Initial charge uses unscaled amplitude. High powers in subleading corrections can underflow, so compare two scales. The same s applies at every amplitude. No slope is inserted into the amplitude ratio.

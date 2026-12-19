@@ -1,0 +1,3 @@
+# Does the static charge follow binding energy?
+
+Fix g=S=1 and vary total matter action A. The spherical static branch rescales length by 1/A and field by A², so β=A⁶, E=A³E₁(β) and charge divided by A is the rescaled limiting flux. A universal proportionality of static charge to a candidate total energy mA+E requires charge/A affine in E/A for constant m and coupling. Fit endpoints A=1/4 and 1. Hold out A=1/2 and 3/4, test convergence of the deviation on three logarithmic grids and extend the outer domain. Measure the ratio of fractional screening to fractional binding in the dilute limit. A failure addresses this candidate energy in this model, not all possible completions.

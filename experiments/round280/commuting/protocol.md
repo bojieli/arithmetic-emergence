@@ -1,0 +1,13 @@
+# R280. Does the generated signal require a noncommuting translation?
+
+The R250 interaction obtains the central shift Z from the commutator of spatial X,Y. In a commuting control that commutator equals the identity, so its projector would send every field into the neutral sector. Instead supply an independent cyclic counter translation Z, and choose the same P=Σ Zʲ/5 sector projection. The modified algebra is abelian and the dynamics use the same two interactions as R250. This extra sector selector is part of the control. No assertion that the original arithmetic law remains intact is possible.
+
+Use the R252 signed neutral sheet, generated charged source, timing and slope estimators at side 120 and d1,d2. Remove the magnetic phase on every Y edge. Test the following initial charged profiles. Write χ for the magnetic cell mode with χ₀=1, M=⟨χ²⟩ and θ=2π/5. Give each variant the rest predecessor matching its own eigenvalue.
+
+1. Matched. Use √(2M) cos(θX) and change the short-link X coefficient to Kₓ=λ/(2−2cosθ) at d1, scaled by d⁻². Here λ is the original lowest cell eigenvalue at d1. Change the long-link X weight to 1+K₀−Kₓ. This keeps the d→∞ principal spatial speed fixed, and matches the original charged eigenvalue and leading mean bond energy at each d. The Y,W weights are unchanged.
+2. Untuned. Use the same cosine and the original isotropic weights. This tests whether a larger mean bond energy leads to more delay.
+3. Flat. Use √M with the original weights. The rest eigenvalue vanishes. Only smooth envelope differences and higher orders can drive a signal.
+
+For the original variant use archived R252. Require the matched d2 center and three tilts on both axes to agree to 15% of the original values. Expect the untuned center to be larger and the flat signal to diminish with refinement. Require the d2 flat center below 10% of the original. Use the original signed vacuum and uniform references since the W stencil and equations for transversely constant neutral fields are unchanged. Validate matched d1 directly in both of these controls with the R252 criteria. Keep d1 of all three and d2 matched as first priority. Run the remaining settings in order untuned then flat within the GPU deadline.
+
+The strict weak continuum forecast is an independent calculation. No new optical coefficients may be tuned. Predict that the matched delay and slope agree with the original to .1% or better, up to the changed neutral cell harmonics in the small saturation term. This prediction concerns one observable under one matched preparation. It is neither a statement about every observable nor a symmetry of the original operator. Compare with the unretuned case to make the changed assumptions explicit.

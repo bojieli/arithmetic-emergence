@@ -1,0 +1,7 @@
+# 3D internal growth at pinned mean
+
+Define sustained as 51 consecutive observations spanning 500 time units above 10 times launch rms, an analysis choice added after the runs began. In the four-harmonic .394591845 preparation this starts at 12080 and 12470 for dt .2 and .1 on the 192³ box. Both peak above 1400 times launch rms but E50/E0 stays near .97 at 20k. Reducing y-dependent launch noise tenfold yields the same relative onset 12080. The wider 256³ box reaches the sustained threshold at 12760. The single-harmonic and symmetric controls never reach comparable absolute amplitudes through 20k.
+
+At .407 and .412 the two 192³ steps have no growth above launch rms by 20k. The .412 E50 decline from .642 to .609 also occurs with Y frozen, and the wider Y-independent N320 run ends at .644 from .643. The wide .414 control ends at .337 from .338 while the smaller ends at .0049 from .344. Volume matters. R477 fixes seed 1 and pins the uniform mode. The run named bigger has only an initial record and is excluded. I interrupted the .407 and .412 wideY controls at 14750 and 14740 respectively to reallocate the two GPUs to R682. Both had remained below launch rms after the initial sample. I interrupted the .394591845 run at 15960 to run R687 after it sustained the growth criterion and reached 290 times launch rms. All wideY runs are truncated and provide no 30k endpoints. These measurements do not test an open domain.
+
+Energy histories summary (`results.txt`) · Growth thresholds (`growth.log`) · [Design](protocol.md)

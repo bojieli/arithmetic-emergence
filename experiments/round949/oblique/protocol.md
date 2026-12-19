@@ -1,0 +1,3 @@
+# R949 · Oblique limiting speed
+
+Use the actual R942 balanced tour independently along three axes with matching layer spacing and the full internal mass graph. Test sup Euclidean group velocity as the word shrinks, including arbitrarily changing Bloch point, band and polarization. Attempt the growing-parent variant at fixed physical side. A componentwise cap alone allows √3 times the desired speed. Seek a bound in terms of the elastic energy of each axis. Check with exact separable product sums, degeneracy controls and reduced finite-graph calculations if useful. Distinguish isotropic upper speed, phase and true support.

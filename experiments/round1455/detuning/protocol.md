@@ -1,0 +1,7 @@
+# Does the measured binding frequency account for the width dependence?
+
+Sections 6 and 7. R1454's coarse ordinary peak followed inverse-square width scaling at seven of seven new widths, but the central peak passed only two. Rescaling the initial profile does not fix its relaxed potential. For a weakly bound carrier with frequency ω below its free mass m, the inverse spatial decay length squared is (m²−ω²)/B. A family of similarly shaped bound states has characteristic energy splittings proportional to this quantity to leading order.
+
+Estimate ω separately for each unforced carrier by the least-squares phase slope during 7500–15000 excluding the upper endpoint. Predict each R1454 late odd peak by its own width-1.25 value times the ratio of m²−ω² to the control value on the same grid. Check the control slopes against R1408 within 1e−9. Count nonpositive binding estimates as failures. Use R1454's frequency band and tolerance of 10% of the prediction plus one bin. Keep width scaling as the comparison. Record slopes also during 15000–30000 as a diagnostic only.
+
+Predict the central median absolute error of the early binding estimate is smaller than the width-only error and at least five of seven pass per mesh. Report both branches separately. This calibration uses one reference per mesh and the unforced early history of each preparation. Neither a fit to the late target nor a claim of a common eigenmode is intended.

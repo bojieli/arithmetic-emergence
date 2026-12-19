@@ -1,0 +1,3 @@
+# Additional launch-based prediction
+
+Treat the preparation phase gradient k as the total momentum per action of a single surviving branch. This is exact in the continuum envelope at launch, but neither continuous momentum conservation on a lattice nor the absence of recoil is guaranteed. Compare a free prediction u=k/√(m²+k²) with the smallest positive stationary root k=mγu+F′(u)/tB at each launch, no fitted mass. Report missing roots. This diagnostic was proposed after the clock-response slopes and some trajectory speeds were known. Track all signs of errors. A separate empirical check compares the projected clock ratio with the free fixed-k ratio; do not condition that check on the late speed.

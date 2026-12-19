@@ -1,0 +1,3 @@
+# R947 secondary cumulative readout
+
+Freeze before inspecting any R947 production records. Use the unchanged R941 intrinsic ten-turn fit and R950 readout-specific isolated phase inversion on both tracked R36 and fixed sites. No reset or alignment after launch. Primary tracked. Compare the mean absolute age gain over 880–960 to the R947 point prediction at 960. Same criteria as R947 applied separately to uncorrected and corrected R941 rates integrated from launch, each species within 15% of predicted gain and range below 10%. Report high/low age ratios vs 4, pre-pulse error, age shifts at 300,510,720 and 960 and slopes 800–960. Keep both site estimates even on failed return. This does not evaluate trajectory closure, which is the R947 primary criterion.

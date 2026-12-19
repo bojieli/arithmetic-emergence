@@ -1,0 +1,3 @@
+set -eu
+ssh cloudml3 'cd /public-tools/r513; mkdir -p amp; cd amp; cp ../*.bin .; sed "s/v\[c+j\]\[i\]=u\[c+j\]\[i\];q\[c+j\]\[i\]=p\[c+j\]\[i\];/v[c+j][i]=u[c+j][i];q[c+j][i]=p[c+j][i];for(int n=0;n<5;n++){v[c+j][i]-=(u[c+n][i]-H*v[c+n][i]*(n<j))\/5;q[c+j][i]-=(p[c+n][i]-H*q[c+n][i]*(n<j))\/5;}/" ../breath.cpp > breath.cpp; g++ -O3 -march=native -ffast-math breath.cpp -o breath; sed "s/size/amp/" ../run.py > run.py; OPENBLAS_NUM_THREADS=1 python3 -c "from run import *;list(ThreadPoolExecutor(6).map(run,[(f,1,.05,400,6500,e) for e in (0,.005,-.005) for f in (\"pure\",\"mixed\",\"weak\")]))"'
+ssh cloudml3 'cd /public-tools/r513; tar -cf - amp/*.npz amp/*.cpp amp/*.py'|tar -xf -

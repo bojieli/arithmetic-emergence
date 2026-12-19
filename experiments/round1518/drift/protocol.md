@@ -1,0 +1,7 @@
+# Does the early fit mistake clock-rate error for a physical response?
+
+Sections 5 and 7. A noisy initial rate produces an age discrepancy proportional to elapsed age. R1515's .003 seed 3304 fit gave a weight 5.409 instead of the low-noise .382. If the fitted response is also nearly linear in time, the two effects can be confused.
+
+Use identical histories and both detector noise levels. With d the differential age at the .003 map, s the .006 minus .003 differential age and t the mean uncorrected age, the fit minimizes ‖d+ws‖². Measure the fraction of s power explained by t. On the shared prefix through age 6000 split the high-minus-low change in d into its projection on the low-noise t and a remainder. Predict the unconstrained weight change from the projected part alone using the low-noise s. Report the actual unconstrained shift and discrepancy. This paired calculation is diagnostic.
+
+Separately remove a linear nuisance term from both d and s on the high-noise prefix alone before estimating w. Use the same bounds and apply only w to the original clock readings. Check the solution against a two-column least squares fit. Verify baseline weights and elapsed-target metrics. Keep every R1515 gate. Predict at .003 that the projected component explains the weight shift within .5 for at least six of eight standard directions and that removing it restores seed 3304. Report loss of signal, all lost passes and performance at stronger levels without changing R1517.

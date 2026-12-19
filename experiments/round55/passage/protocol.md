@@ -1,0 +1,17 @@
+# Delayed product inside a moving carrier
+
+Local prospective record before R55 output. The earlier late-input experiment verified computation on an empty lattice. R52 established moving contrast and a carrier. This experiment asks separately whether an interaction is readable in that moving field and whether the product remains readable later near its center.
+
+## Geometry and timing
+
+Use the primary R52 arithmetic graph, physical grid 300 × 120 × 300 micro-sites at h=.2, long coefficient 1, short coefficient .25, dt=.2, moving speed parameter .35, internal amplitude +.004 along W, X and the equal X–W diagonal. Advance the undisturbed field to T=60. For each direction take the nearest x,w grid site to the background energy centroid from R52 at that time. This common site defines x=o and w=w0, with y=0 and initial counter s=0. Use absolute x in the Y shift. All offsets below are micro-sites.
+
+At relative tick 0 add a unit impulse at (o+a,0,w0,s), keeping the previous slice fixed. Advance once before B is injected. At tick 1 add a unit impulse to each site (o+j,b,w0+3−|b|,k), j=−2…2. This includes b=0. Select a and b independently from −2…2 and k independently from 0…4. For each k measure joint minus A alone minus B alone plus background, summed over all sites at relative tick 3. At this first interaction all changed sites fit in the detector ball. Compare with an empty background, negative A, negative B, both negative, omitted impulses, flattening or removing short edges at injection and a local linear evolution. The controls may use exact first-contact arithmetic.
+
+The decoder chooses k with largest absolute connected sum. Require top absolute magnitude to exceed the runner-up by more than 10⁻¹². Subtract the simultaneous matched a=0 winning k modulo five. Abstain on either tie. Also report original signed-maximum accuracy. The primary local criterion is correct recovery of all 25 ordered inputs in each direction under the absolute decoder. The first-contact calculation will use causal support, an independent high-precision CPU stencil from the checkpoint, and full double precision trajectories. Separately test s=1…4 in the local calculation.
+
+## Later aperture
+
+For the original positive impulses use all 125 joint trials, 5 A controls, 25 B controls and background per direction. Keep all three directions. Report the same two decoders at ticks 3, 5, 25, 50, 100 and 120 (elapsed .6, 1, 5, 10, 20 and 24 time units). A radius-five physical ball is centered on the independent undisturbed trajectory from R52, linearly interpolated between unit samples when necessary. The detector sums u over all residues and positions in the ball. Compare to a ball fixed at the injection center. There is no late fitting, sign-dependent tuning or recentering using the operands. Correct decoding from the moving ball at both 20 and 24 for all inputs is the persistence criterion. Split zero and nonzero products. A matched reference uses the same geometry and timing. Positive first-contact computation is insufficient to count as persistence.
+
+The protocol provides external impulses, multiple phase settings, counter preparation, multiple controls, a synchronized detector and a reference trajectory. It probes one arithmetic operation modulo five. Information inaccessible to this decoder may still be present elsewhere. The periodic domain, finite time and deterministic inputs preclude independent-trial probability claims.

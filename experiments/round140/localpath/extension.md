@@ -1,0 +1,3 @@
+# Generalization to all residue pairs
+
+Following the successful five R139 active cases and single-row controls, keep the identical path, launch coordinates and decoder. Add the other 20 active cases, eight missing omitted-operand cases and 24 nonzero-input-index pairs at zero coupling (i.e. the remaining 24 of 25 complete pairs). No decision criterion changes. Require 25 active correct first triples, 11 moving omissions silent, 25 zero-coupling complete pairs plus the rest reference silent. Report coverage and timing including failures. A residue of zero is an active input, while minus one denotes omission.

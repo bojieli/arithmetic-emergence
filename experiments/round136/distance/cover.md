@@ -1,0 +1,3 @@
+# Exact finite propagation comparison
+
+Starting data at distance D occupy |X|≤D+2.5. Both the force and the initial kick extend the support by at most 14 sites per update. At t=14 for D=9 this gives |X|≤207.5. A period of 420 therefore reproduces the infinite axial cover throughout the first 14 time units. Keep d=8 and γ=.25. Forecast that changing the period from 80 to 420 changes the absolute complex reading by less than 10⁻¹⁶ and leaves all threshold crossings unchanged. Test a=2 and every b, plus omission of A. Compare every observation, including subthreshold samples. This result will address only axial periodic images.

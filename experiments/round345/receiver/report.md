@@ -1,0 +1,17 @@
+# A finely tuned ambiguity can disappear under refinement
+
+For the particular R336 launch at d=8, the normalized origin discrepancy between 01234 and 01214 was 0.872 millionths in the linear calculation. At amplitude ±.001 the independent nonlinear values were 1.091 and 1.096 millionths. At ±.01 they rose to 3.059 and 3.138 and at ±.1 to 22.747 and 23.596 millionths. Averaging the two signed trials after division by their own signed amplitude recovered 0.872 millionths in all three cases. This averaging removes the leading term even in the unnormalized response. It requires controlled opposite launches.
+
+At d=16 the **same launch** already gave 4.118 millionths linearly. The profile was optimized at d=8, so its disappearance under refinement does not contradict the continuum ambiguity in R338 or the existence of different profiles at d=16. Worst-case separation across a class and the separation of one fixed pair answer different questions.
+
+## Second receiver
+
+Keep a second receiver at W=8. The compact transverse period is exactly five, and the W domain is periodic with side 120. All times through 32 enter the calculation. The first two nontrivial harmonics at each receiver are divided by the source amplitude and free period-four factor. Their largest imaginary leakage is below 7×10⁻¹⁴. The discrepancy uses their real parts. The second-site gain may differ between hypotheses, with the larger gain fixed at .5 and the smaller between zero and .5. For fixed second-site histories u,v, the feasibility of |uᵢ−r vᵢ|≤δ for every i is the nonempty intersection of the corresponding intervals on r∈[0,1]. We bisect on δ and check both orderings. The primary discrepancy is the larger of the origin peak and half that fitted second-site peak.
+
+For the common d=8 launch the second detector raises this discrepancy above 2816 millionths at every amplitude. A second, more difficult pair used signed W coefficients with variation two. We fit different spectra to the two rules for the continuum equal-gain observations on the side-120 frequency grid, froze them and ran the nonlinear lattice. Their two-receiver discrepancies stayed above 30.52 millionths at d=8 and 22.58 millionths at d=16, even with gain uncertainty and including the paired and stress conditions. The third launch was the unmodulated k=0 cosine. It stayed well separated.
+
+## Limits and checks
+
+All trials use a pure initial label and the repeated transverse grating, not a fully localized packet. The five-state nonlinear update has γ=.032. There are three profiles, two rules and seven preparations at each of five resolutions. These 210 direct simulations do not bound the full set of possible nonlinear launches. The continuum optimizer used sampled times rather than continuous upper bounds. The exact finite recurrence predicts every linear harmonic trace to within 3.68×10⁻¹² in normalized units. The frozen predictions and profile weights appear in predict.json. The common launch is specified by common.json, taken from R336.
+
+Run sh replay.sh for standard-library rescoring. In summary.txt each origin list is ordered linear, then positive, negative and paired at each amplitude in increasing order. FULL=1 sh replay.sh regenerates the profile choices and linear forecasts independently in a temporary directory with NumPy and SciPy. Degenerate optimization can change the chosen profiles. No remote jobs are launched during replay.

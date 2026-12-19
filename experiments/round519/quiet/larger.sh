@@ -1,0 +1,2 @@
+set -eu
+tar -cf - larger.py journey.py boundary.py lock.py run.py design.py read.py cal.py native* |mier-connect ssh cloudml 'set -e; mkdir -p /public-tools/r519; cd /public-tools/r519; tar -xf -;export TMPDIR=$PWD;  nvidia-smi --query-gpu=index,memory.free,utilization.gpu --format=csv; for gpu in 2 3; do w=0.407; if [ "$gpu" = 2 ];then w=0.394591845;fi; nohup env TMPDIR=$PWD CUDA_VISIBLE_DEVICES=$gpu OPENBLAS_NUM_THREADS=1 python3 larger.py $w >l$gpu.log 2>&1 </dev/null & echo $!;done'

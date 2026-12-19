@@ -1,0 +1,5 @@
+# Rotor replication
+
+All eight histories completed. For R36 over 560–760, relative attraction scales with initial separation to power −2.03736 and fractional phase slowdown to −1.03193. The greatest discrepancies from the fixed 2c³Q/D² and cQ/D predictions are 7.73% and 1.90%. Removing D=200 and 240 yields 2.05051 and 1.03399 for the positive exponents. All 12 combinations of selection, aperture and window in results (`results.log`) pass the [protocol](protocol.md). They share trajectories.
+
+The launch medium uses the balanced 250-step periodic rotor table. Its imposed transverse speed and arithmetic source law match R769. The R36 minimum central amplitude ratio is .9621 and maximum width ratio is 1.0138. [R786](../../round786/speeds/report.md) finds a mean acceleration coefficient relative to the tour of .99592 after accounting for the motion of the centers and fast phase modulation. Variation across distances exceeds that small difference. [R783](../../round783/front/report.md) separately resolves a small finite-period speed change.

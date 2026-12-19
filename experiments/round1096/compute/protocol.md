@@ -1,0 +1,12 @@
+# R1096 | Is native arithmetic necessary for alternating XOR?
+
+Frozen before alternative measurements. Select ID 55 (already validated on eight easy cases by R1093) and ID 67, the two robust alternating successes in the R1093/R1095 omission checks. Use all 24 calibration, 64 fresh and 32 original test launches in R1093 alt.npz, signs, times and energies unchanged, and σ=.002. These outcomes are known for native, unseen for alternatives. Use the fixed label-wise harmonic bond stiffness, a scalar 1D lattice per label with the full 125-component pointwise quartic K, spacing .2 and fourth-order Laplacian, leapfrog step .05. Refit the affine detector separately on calibration and also apply the original R1093 detector unchanged. Validate native against all archived traces. Require both test accuracy changes <.005 and product waveform relative L² error <2% or refine the spacing before using this surrogate.
+
+Controls at each ID:
+
+1. Native M (125 labels, no W axis). The R587 W change would vanish here.
+2. R600 Abelian isospectral convolution on Z₅³, with a first-band projector launch at label zero normalized in the same way as native.
+3. Same Abelian law with exactly the native velocity vector, generally outside its lightest band.
+4. Random orthogonal conjugate Q M Qᵀ with Q independently randomized inside classes of equal unordered bond pairs, fixing the constant and native velocity vectors. This preserves the entire homogenized linear spatial dispersion, vacuum, preparation and neutral detector. It can already be tested with the exact microscopic pair using the same conjugation of the spatial fields across readout labels only when the two ordered rows also commute with Q. Check this separately. Draw seeds 1096 and 1097, fixed in advance. Verify a changed nonlinear response rather than relying on a different matrix spelling.
+
+Use the R1093 criterion ≥90% mean on both held-out panels to ask whether a nonnative law computes as reliably. Report all results and worst-sign and worst-launch scores. A transfer failure concerns a specified decoder. Passing with retraining only still supports existence. Probe time and grid error on 6 settings (indices 24, 36, 48, 60, 72, 84) at h=.1 dt=.025 and use paired differences to flag borderline cases. Check linearized null and missing-bit null algebraically. Scope is a single externally prepared operation, 1D, harmonic homogenization and signed dense couplings. No inference about all Abelian realizations from one failure.

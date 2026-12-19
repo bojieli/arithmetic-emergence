@@ -1,0 +1,5 @@
+# Persistent attraction after the initial front
+
+All six records completed. Over 480–720, the h=.04 R36 relative accelerations at separations 200 and 240 were 16.6585 and 11.4642 in units of 10⁻⁶. The predictions based on the original profile are 16.0772 and 11.1647. The fit residual RMS drops from .03757 to .01058 and .02565 to .00652 when the model includes acceleration alongside drift and twice the isolated frequency. The unmodulated quadratic alone gives 17.084 and 11.776. Over 540–720 the primary estimates are 16.850 and 11.512. All 18 combinations of two meshes, three apertures and three windows meet the [criteria](protocol.md). See full fits (`results.log`).
+
+This extends [the impulse check](../../round765/front/report.md). A constant relative velocity after passage of the initial pulse leaves a substantial smooth residual. The measurement uses the axial centroid of one internal harmonic. Slow deformation and continuing radiation can influence the inferred acceleration. These windows share data.

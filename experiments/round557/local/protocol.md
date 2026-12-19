@@ -1,0 +1,3 @@
+# R557 — Small speed splits against equal-speed controls
+
+R545 shows an 8% neutral speed difference can hide inside .2% apparent timing agreement of the main carrier. Test ±2% on mixed, T2100 h1.5 dt=.05, rest and kick. Predict opposite changes in carrier residual across the two modified models relative to R503, with each absolute discrepancy under .1% of rest, and a rise in the rest breathing period on raising neutral speed. No period interpretation without 2 cycles, <3% spread. Compare predicted and measured tracking at both detectors and both starts as R545. Use the paired speed change to estimate sensitivity while retaining the sensitivity to physical preparation. A matched unit-speed run with the same padding tests the reference calculation.

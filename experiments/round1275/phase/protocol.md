@@ -1,0 +1,7 @@
+# Can phase identify the two competing powers?
+
+Review of Section 3 of the public article and Sections 2.2–2.3 of paper 05 after R1274. For k=K−3, two high harmonics and seven fundamentals total N. The corresponding signed torque integral divided by launch charge is of order b²a⁷, with a the fundamental amplitude and b the relative added weighted amplitude. Changing the phase of k by π/2 reverses its sign. The labels k,k,−k,−k total zero, but −2k folds to 7. The term has order b⁴a² and stays unchanged with phase. R1274 showed intermediate slopes at this gap. This test chooses the gap after seeing those outcomes.
+
+Keep R1274 seed 1 and rotate its added harmonic by 0, π/2, π, 3π/2. At each time compute the mean M and alternating mean D of the four signed fractional traces. Take absolute maxima only after projection. These four samples separate Fourier phase classes modulo four. Higher terms in each class can remain. Verify the unrotated overlap at A/512 and A/1024.
+
+Run N=101,151,201,301, steps .0125,.00625, b=(.5,1,2)×10⁻⁶, a=A/2^j for j=8 through 13. Predict peak slopes 2 for M and 7 for D in a, 4 for M and 2 for D in b. Test within .1 at j=9 to 10 and at j=9 for b=.5 to 2 times baseline. Estimate equality of component peaks from their ratio at j=9. At fixed N and step use only baseline b and j=9 to predict log2(D/M) at every other setting as baseline −5(j−9)−2log2(b/10⁻⁶). Flag errors larger than .25 bits, retain all failures. Compare the two meshes in time. No assumption that the peak of the sum equals the sum of peaks.

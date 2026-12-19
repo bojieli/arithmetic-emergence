@@ -1,0 +1,5 @@
+# A local observer can follow the clock, with endpoint errors
+
+All nine histories reproduce the reference records. Starting from the supplied location, the radius-24 estimator uses current variance across labels in a neighborhood of the last measured position. At full cadence its largest position difference from the original mass tracker was .899 units. Across the six moving/rest pairs its largest change in clock ratio was .001827. Both primary criteria pass. A detector at the original site instead reads a ratio of 1.1505 on W .32 while the moving local observer reads .8752.
+
+For 100 irregular masks per endpoint and history, no accumulated phase difference reached π. The learned counter still changed the integer endpoint count on 21 W .32 masks and 20 P rest masks at 200 and 31 P .18 masks at 240. The masks share a seed across trajectories. These are deterministic sensitivities to registration. Spatial coordinates, the first location and the comparison clock remain supplied. [Protocol](protocol.md) and output (`latest.log`).

@@ -1,0 +1,5 @@
+# Does the gain in absolute compensation persist at nearby widths?
+
+Sections 3 and 6. The signed charge balance is unchanged by regrouping. If regional sources maintain opposite signs at long durations, integrating over a few extra time units should preserve the increase in absolute compensation seen in R1503. Oscillations may instead make particular endpoints exceptional.
+
+Repeat R1503 on every nested pair w,2w for w from 100 through 1200 in steps of 20, plus every four-unit width from 240 through 360. Average A = S−T over all origins and measure the share with a positive change. Predict at β=.50 that mean A grows at every width within 10% of 300, with a majority of origins increasing at each width. Report the range and frequencies of exceptions elsewhere. Check both quadratures, flag differences above .01 in the share or above .01 of the sum of both means in either mean, reproduce R1499 medians where available and R1503 endpoint means. Treat the origins as deterministic shifts of one record.

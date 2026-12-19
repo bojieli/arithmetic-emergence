@@ -1,0 +1,3 @@
+# Does slower driving reduce the differential rate for each clock?
+
+R1769 compares four readings across two sizes. Here separate those sizes and both pulse signs to avoid losing an effect common to both signs. Use only each undisturbed phase reference and the same 24-unit averaging as R1769. After 15000 measure the maximum difference between the two rhythms' elapsed shifts over 600 units, for each sign, their half-difference and their half-sum. Compare fast and slow pulses. Predict lower late sign-odd spread for the slower pulse at both sites in six coarse directions per size. Compare the two signed experiments separately with the 500 ppm target. Report changes in the sign-even component even if the sign-odd component improves.

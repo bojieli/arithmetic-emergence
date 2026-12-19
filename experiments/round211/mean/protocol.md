@@ -1,0 +1,5 @@
+# Removing the counter-resolved detector
+
+Use R209/mark at W=10, γ=.032, at the seam. Only one scalar is accessible, the average over the five counter components at x=y=w=0. Launch the original two cosines, then repeat adding π/2 to each argument at w=9 (the site across the seam), keeping all amplitudes and momenta unchanged. Observe tick 1 and a short trace through tick 16. Compare nearby x=1 in the unmodified case as a separate diagnostic. Group signals by a tolerance of 1e−13 in supremum norm. Repeat at zero coupling as control.
+
+Prediction prior to acquisition. For the original pair the mean at the origin has at most nine classes because only the signs of a+b and b are lost. The first tick should attain nine if the power weights separate the cosine sums. At x=1 expect at most fifteen classes over 16 ticks. With the second launch the relative phase should separate all 25 when combined with the first, and no cases should separate for zero coupling. A separate analytic first-step decoder will calculate means by bond powers before comparison. These preparations require a known seam. Record any failed predictions.

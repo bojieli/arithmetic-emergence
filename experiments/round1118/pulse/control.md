@@ -1,0 +1,3 @@
+# Additional controls after primary scoring
+
+Use the same grid with no clock to check the neutral pulse against exact radial propagation. Expect <1 ppm maximum absolute field error. Try σ100 and σ50 at W70 to see if finite wavelength increases discrepancies. Also compare W60 and W80 at the refined primary setting. Assess whether their final shift difference persists. Evaluate worst interval errors by direct enumeration for each. Subtract phase at launch to avoid roundoff outside interpolation support at t=0. The incident pulse is normalized by peak at the origin. The diagnostic at radius ten averages over a short retarded-time range.

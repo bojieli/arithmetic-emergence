@@ -1,0 +1,3 @@
+# Evaluate late pulse transfer
+
+Implement R1676 with frozen R1675 harmonic curves. The first completed sample is time 4, and elapsed comparisons start at 1204. The full and late tests require simulation durations ≥1200, with rates divided by analytic duration in the incident model. Also report durations ≥600. Check the control against the independent R1675 score and require pre-arrival local differences through 10500 below 10⁻⁸. Late RMS and peak follow R1646, subtracting the control elapsed trajectory. Retain the original launch, charge, retention and readability gates. Use no test-record adjustment.

@@ -1,0 +1,13 @@
+# Predicting a four-input response from the free equation
+
+Let δ=2π/5, ω=exp(iδ) and let Lₘ be the transverse graph Laplacian on complex amplitudes of counter harmonic m. Its y steps multiply by ω^(±mx). The w carrier k contributes λₖ=2−2cos(kδ). The two free waves of one pair have carriers 0 and 1. Both are real parts of their complex representations in the full simulation.
+
+The translation x→x+a, z→z+ay preserves the graph. It sends the left launch to column a at y=0. On row b the right phase changes by −mabδ, so matching the actual right input requires restoring +mabδ. Thus the leading complex response carries the product. The second pair uses m=2 and row 3d, since 2·3=1 modulo five. This is a fixed permutation of one input. At column zero, reflecting x conjugates the magnetic Laplacian so the gains are real. Simultaneous reflection of x and y identifies rows b and −b.
+
+To first order in γ the mean is forced by squared differences of free waves. Counter averaging kills products of different harmonics. For a given pair the w=1 coefficient after averaging the two oriented ends of every transverse bond is
+
+    J = Σ conjugate(A) Lₘ B / 25.
+
+Axial edges do not contribute at this order since A has zero axial frequency. The period-five pattern makes all fifth differences zero and makes a fourth difference equal to the reversed first difference. The scalar averaging filter on this coefficient is 1−Kλ₁ε²/[12(1+K)]. predict.py advances the free fields and one forced mean mode with the original four-tick coefficients and zero initial momentum. Removing γ and the square of the common launch amplitude leaves six real traces. Modified Gram–Schmidt constructs the least Euclidean norm vector h with inner product one against each trace. Its norm is 260.37 and its absolute sum is 1336.22. Calculation uses only the equation and input shapes. No nonlinear trajectories enter.
+
+At 48 samples with spacing .2, the same h applies to every input and the norm of the resulting complex value suffices for the difference. All 625 pass on original and reversed twist. Every single omission and zero-coupling control abstains. The maximum normalized complex error is .000328. The minimum primary margin permits additive error below 9.50×10⁻⁹ per complex sample, by the triangle inequality. The zero-twist case has 200 correct zero labels and 425 blanks, with normalized magnitudes varying by up to 7.67×10⁻⁵ at fixed b,d. At zero twist the leading gain loses product dependence, while higher interactions can still depend on relative column separation. With a six-degree extra offset only 145 correct decisions survive, the rest abstain.

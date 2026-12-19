@@ -1,0 +1,3 @@
+# Fraction-matched extension
+
+Matching K/Q leaves the initial modal effective fraction exp(Hmode)/N very different across dimensions. Test instead targeting exp(Hmode)/N=.10 at launch for each fresh draw by varying the same exponent, bisection on [0,64] with both sides checked. Keep the same L=20 and L=30 draws and focusing, eight substeps, D=2,3,4. Report the resulting K/Q mismatch and changes in entropy, high-density share and participation. This is a third alternative matching criterion, without a claim of simultaneous matching. D=5 remains a small-size control. Compare rankings to the first two criteria without retuning the target or rejecting any trajectory.

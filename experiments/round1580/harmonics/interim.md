@@ -1,0 +1,5 @@
+Both available coarse angles were present before sealing. At 11.25° the fifth-order forecast with four extra training angles increased broad coverage from .205 and .237 to .541 and .553 for the two probe settings. Mean errors fell from 4.72 and 7.18 to .101 and .169. At 123.75° both probes exceeded .999 coverage. Both bands improved at both angles with no retained censoring or errors above five.
+
+Sections 3 and 7. The additional angles all have the same sign of the fourth sine. The two retrospective test angles also have that sign. This leaves open whether the fit generalizes to the opposite sign. R1581 freezes complementary predictions for R1582 before retrieving corresponding traces. The old warning scores remain in R1575.
+
+At six angles, four additional coarse angles were scored after sealing. Both probes improved in both bands on all four. Across eight broad comparisons, coverage was .9827–.9997 with mean errors .00033–.1205 and maximum retained error 4.5. No retained censoring. This still reuses the same initial preparation. Continue R1582 to test the complementary angles.

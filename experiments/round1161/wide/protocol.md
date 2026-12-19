@@ -1,0 +1,3 @@
+# R1161 · Half step for the intermediate mesh
+
+Use [R1148](../../round1148/space/protocol.md) .5 speed k=2 W70 axial moving with only dt=.05 reduced to .025. Same R4800, z=±7000. Calibrate with k=2 W70 h=2/3 dt=.025 matched rest as available, verifying identical detector, launch, law and travel bound. Score all inverse intervals ≥1000 and ≥3000 lab 2000–8000 and retention, chirality, amplitude as R1148. Compare to h=1 R1140 and same mesh R1148 including temporal and spatial signed changes on the same endpoints. Predict worst ≥1000 remains above 500 ppm. Use cloudml3 GPU5 once R1141 complete and idle.

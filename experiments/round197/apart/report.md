@@ -1,0 +1,5 @@
+# Four initially disjoint signals
+
+The original field evolves on an axial period of 36 with transverse periods five, step .1 and coupling .032. Two pairs use different counter harmonics. Their centers start at ±3 and ±6 with compact cosine-fourth envelopes of radius 1.35. The left columns encode a and c. The right rows encode b and 3d, compensating the second harmonic modulo five. Each pair has a common random phase with a controlled internal difference.
+
+Five transverse averages sampled every .2 through time 12 form the record. Four single pulses and 24 pair controls determine the detector. Four self terms are nulled and twelve quadratures retained. With δ=2π/5 the normalized output targets exp(iδab)+exp(i(δcd+.181)). The acceptance radius is .09. All 625 quadruples gave both ordered residues. All 500 omissions and 25 uncoupled cases were silent. A common right phase preserves the difference in all 625 trials while only 17 ordered answers pass. The gain near 2×10⁸ in absolute weight sum motivates independent noise tests. This is a prepared finite computation.

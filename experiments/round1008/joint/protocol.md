@@ -1,0 +1,3 @@
+# One waveform for two initial states
+
+R999 waveform nulls break after R1002 restores the scalar mean. Impose both sets of 15 derivative nulls simultaneously plus zero area. Maximize the smaller of the stripped and loaded W minus P signed odd gaps. Keep R999's waveform family, continuous Bernstein peak bound, relaxed sampled upper bound, peak .0031655, late window and five readouts. Freeze before nonlinear runs. Ask whether both targets exceed 100 microtime and every nonlinear odd gap at the design step matches to 5%. Also report single exposures and repeat at .04. Calibration separately against each matched isolated state. This tests two fixed preparations, with no continuum claim.

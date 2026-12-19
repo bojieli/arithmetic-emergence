@@ -1,0 +1,3 @@
+# Does the incident wave translate existing fluctuations in time?
+
+Section 7. Model each measured age as a stationary trace sampled at t plus the incident-field integral at radius ten. Use R1349 finite-radius quadrature with the specified speed, signed .02 and half-duration 576. Use cubic splines on the unforced age samples and compare against linear interpolation. No pulse-response parameters fitted. Repeat R1603 and verify original peaks before comparing the shifted control. Predict that shifting reduces the peak paired discrepancy by more than half for a majority of low-noise 32-unit cases in each method. Record residual maxima and RMS signed log-ratio reduction. Use the same control realization for diagnosis. This does not create a standalone calibration.

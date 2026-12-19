@@ -1,0 +1,11 @@
+# Can local distortion predict the failure of a transported clock phase?
+
+Use the existing R379 N540 T420 trajectories, measured at the carrier center. The primary readout is the interpolated center point, since the measured scalar and amplitude are at that point. Keep the Gaussian and demodulated readouts as sensitivity checks. Use the positions alone to select the final speed-matched trajectories within 0.00002 of each target. Keep failures of compactness as separate diagnostics. The strong packet results and some standard ratios were known before this test. Treat amplitudes 1.1 and .9 as prospective checks, dt .125 as numerical controls.
+
+Transport the rest phase using the 31-sample quadratic filter and the usual speed integral. Let S be the center mean field. Let D be squared modulus of the center complex carrier readout. For the positive-frequency packet approximate the change in local phase rate per unit proper time by
+
+    H0 = 0
+    H1 = m ΔS
+    H2 = m ΔS + [Ω_rest − m(1+S_rest)] [(D_move/D_rest)^(2/3) − 1].
+
+Here Ω_rest is the instantaneous stationary control phase derivative and comparisons are at equal accumulated proper time. A spatially uniform field rescales the mass exactly. The second term estimates envelope curvature energy. For homologous three-dimensional compression at fixed carrier action, squared amplitude scales as inverse volume, and the leading kinetic correction scales as inverse squared length. This is an approximation, since local carrier strength can change by other mechanisms, the quadrature mixes field and velocity, and the initial data can radiate. For H3 replace D by squared amplitude divided by (1+γ)², using the measured speed, to remove the leading kinematic factor in the quadrature mQ+iP. For H4 use D (1+S) / [1+γ(1+S)]² to estimate rest action density. Apply a common 31-sample quadratic smoothing to S, D and phase derivatives. Report all coefficients without fitting. Primary comparison H2 versus H0. Require lower absolute late fitted error at both speeds on both standard and strong launches, a factor two reduction of pooled RMS, and time-resolved improvement on each species over the final half. Test sign and magnitude independently. No implication of emergence from the use of proper time to calculate test residuals.

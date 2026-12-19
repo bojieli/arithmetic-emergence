@@ -1,0 +1,3 @@
+# R1168 second time-step forecast
+
+Before inspecting the .025 arm, add the free-spectrum phase change for dt=.05→.025 at identical spacing to the measured R1159 .05 stationary and .5 traces. R1116 spectral quadrature is unchanged except that the sensor interpolation repeats every four ticks at h=2/3, v=.5. The axial detector always lands exactly at ρ=10. Count successful transfer if the maximum individual interval prediction error is below half the corresponding maximum change from R1159 directly. This diagnostic assumes smooth approximately additive temporal errors at fixed spacing. It does not give a joint space and time limit.

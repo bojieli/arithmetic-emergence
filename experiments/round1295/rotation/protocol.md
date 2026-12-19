@@ -1,0 +1,5 @@
+# Does a distorted clock keep its forward oscillations after the raw reading reverses?
+
+R1293's first long radial runs lost raw readability. Section 7 of the article separates a detector from an ideal clock. R1242 showed that displacement and velocity together can separate counter-rotating components in a spherical packet. Test whether that result survives the finite quadrupoles of R1294 and the longer time 4800. For q with positive observed phase and rate m use (q−i qdot/m)/2, fixing the two rates to the vacuum masses. Report both raw and forward readability at .5 cadence through 1200 and 4800. Require launch-relative amplitudes above .05 and forward steps below π. Compare minimum initial nonneutral energy fraction inside 24 and energy drift as in R1294. Record early overlap with the shorter run and retain failures.
+
+Use all 24 signed deformation cases plus spherical controls, L=4,6,8 at h=1 and dt=.0625, then L=8 at h=.5, dt=.03125. Report angular and radial sensitivity separately. This extrapolation tests how a particular detector loses a signal. It cannot establish proper time or stability under unmodeled azimuthal perturbations.

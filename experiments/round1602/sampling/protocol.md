@@ -1,0 +1,3 @@
+# Will a detector with an unknown sampling offset see the effect?
+
+R1601 suggests sensitivity to starting phase. Replay R1600. Take all windows from 1204 through 4796 minus length. For each stride of 4, 12, 24 and the window length, split starts into all residue classes on the half-step lattice. Report the smallest over offsets of the maximum paired lower bound, and the fraction of offsets exceeding 500. Separately average each age increment across 49 adjacent starts before comparing ratios at every valid center. Predict that every four-unit offset detects a violation at length 32 in low noise and no 24-unit moving average does. Compare lengths 32 and 120. This is a diagnostic on the same detector outputs.

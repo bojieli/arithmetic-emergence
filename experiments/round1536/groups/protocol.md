@@ -1,0 +1,5 @@
+# Can repeated channels isolate the launch disturbance?
+
+Sections 2, 5 and 7. R1535 missed every narrow-profile width at both noise levels. Two oscillations can generate additional harmonics. The unperturbed launch repeats each of 25 channel values five times, and the disturbance has zero mean on those groups. Centering each group cancels any repeated background even if its time dependence is complicated.
+
+For each channel use the five closest trajectories including itself by squared Euclidean distance on middle-shell samples .5 through 1200. Require the neighborhoods to form a partition into 25 sets. Subtract group means at launch, correct for rank 100 noise and estimate width as in R1535. Check inferred groups against the hidden permutation only after estimation. Count missing partitions as failures. Predict at least six of eight physical widths per profile within 2% at high noise and .01, and no accepted wrong partitions. Report .003 and .006, lower noise and normalized width separately. This uses known multiplicity and no neighbor labels. The narrow cases motivated the test, with remaining profiles reserved for transfer.

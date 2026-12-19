@@ -1,0 +1,5 @@
+# Where does the detector forecast lose precision?
+
+Sections 5 and 7. R1539's median peak error was 4.9% of the measured first-site peak and 23.7% at the inferred detector for narrow profiles. Hold detector location, differencing, sample range, time map, physical records and weak-to-strong quadratic forecast fixed. Contrast clean known channel projections, the same projections with the original low noise, noisy projections using the clean calibration rates only, and the full inferred readings. The clean rates and true projections are diagnostics unavailable to a blind observer.
+
+Verify raw hashes, original readout errors and mapped gaps and R1539 inferred forecast errors. Compare absolute peak errors for complete cases and report maximum waveform differences between forecast errors. Predict the noisy fixed projection differs from clean more than the inferred procedure differs from noisy fixed projection on at least six of eight narrow directions, and clean rates remove at least half the former discrepancy. Report results by profile. This tests the effect of changing individual parts of the procedure, without assuming independent or additive error magnitudes.

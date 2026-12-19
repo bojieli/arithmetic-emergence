@@ -1,0 +1,7 @@
+# Is apparent cancellation tied to the window origin?
+
+Sections 3 and 6. On the first β=.50 grid R1498 attributed .038 of total cancellation to simultaneous inner and outer contributions at 300 time units, but .671 at 600. Changing block length also moves the block boundaries. Short oscillatory contributions can be absorbed within a block before the absolute values are taken.
+
+Repeat the R1498 excess torque integral and final averaging weight. At each block length 100 through 2400 in increments of 20, slide the block origin over every possible four-unit panel offset. Clip first and last partial blocks to the measured interval. Keep every panel exactly once for every origin. Record the minimum, median, maximum and fraction of origins with (S−T)/(S−U) above .5, where S sums absolute regional integrals, T sums absolute block totals, U is the absolute full signed integral. Check all signed sums, both quadratures, and R1498's zero-origin statistics for all four original lengths. Retain parent flags. Flag any length with worst absolute fraction difference over .01 between quadratures. Report undefined fractions separately.
+
+At β=.50 predict a median above .5 at 600 and 1200 on each valid mesh and below .2 at 300. A stronger prediction is a median above .5 throughout the ±10% neighborhoods of 600 and 1200. Report those ranges and the most sensitive lengths. A single passing alignment does not establish a physical timescale.

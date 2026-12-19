@@ -1,0 +1,3 @@
+# Mesh-specific feasibility
+
+R1148 nominal .5 rises above 1300 ppm under its own direct rest calibration. Refit the same graph to that triplet at 500 and lower or higher as needed. Also refit R1140 and the h=.5 and joint triplets whenever available. Test strict interval witness sufficiency independently by brute phase nesting. These are exploratory retrospective fits within each grid using known ages. Predict R1148 and spatial half-grid triplets have a lower bound >500, and the time-only R1140 fit remains feasible at 500. No trans-grid calibration or temporal interpolation enters this diagnostic.

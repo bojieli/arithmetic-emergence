@@ -1,0 +1,5 @@
+# Distinguish frequencies with the same filter response
+
+Section 7. On R1700 4401, sensor gains at 16 and 24 were .3774 and .01496 versus .3613 and .00521 predicted by the gain at 8. The whole trace errors relative to unfiltered RMS were .0200 and .0098, though the relative error against the tiny second signal is large. These three spacings cannot distinguish ω from kπ/4 ± ω.
+
+Use the identical R1700 G experiment at spacings 5 and 11. For each site and direction take the measured spacing-8 gain g and set δ=asin((1−√g)^(1/4))/4. Consider kπ/4 ± δ between 0 and π. This band is a modeling restriction, with further aliases beyond it. The smooth pulse should favor the smallest frequency. Predict that δ, near .115 on 4401, wins at both sites in at least six coarse directions and has errors below .10 at each spacing. Use H=(1−sin⁴(sω/2))² times the unfiltered G trace without a new fit. Rank aliases by sum of squared errors normalized by unfiltered RMS squared over both spacings. Verify control identity, physical flags, readability and analytic incident timing. Keep failures in the denominator.

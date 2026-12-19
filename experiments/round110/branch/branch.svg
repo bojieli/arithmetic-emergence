@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"><rect width="1280" height="720" fill="#fff"/><g font-family="Arial, sans-serif" fill="#18283b">
+<text x="60" y="66" text-anchor="start" fill="#18283b" font-size="32" font-weight="700">Two packets with the same initial energy spread at different rates</text>
+<text x="60" y="105" text-anchor="start" fill="#18283b" font-size="22" font-weight="400">Both generate a scalar field. The slower packet stays closer to the static point prediction.</text>
+<line x1="65" y1="152" x2="111" y2="152" stroke="#b33e21" stroke-width="5" stroke-dasharray=""/>
+<text x="125" y="159" text-anchor="start" fill="#b33e21" font-size="21" font-weight="700">Lower band</text>
+<line x1="415" y1="152" x2="461" y2="152" stroke="#006b68" stroke-width="5" stroke-dasharray=""/>
+<text x="475" y="159" text-anchor="start" fill="#006b68" font-size="21" font-weight="700">Upper band</text>
+<text x="110" y="222" text-anchor="start" fill="#18283b" font-size="23" font-weight="700">RMS radius / initial radius</text>
+<line x1="110" y1="510.6470588235294" x2="595" y2="510.6470588235294" stroke="#d6dfe7" stroke-width="1" stroke-dasharray=""/>
+<text x="95" y="516.6470588235294" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">1</text>
+<line x1="110" y1="428.88235294117646" x2="595" y2="428.88235294117646" stroke="#d6dfe7" stroke-width="1" stroke-dasharray=""/>
+<text x="95" y="434.88235294117646" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">1.5</text>
+<line x1="110" y1="347.11764705882354" x2="595" y2="347.11764705882354" stroke="#d6dfe7" stroke-width="1" stroke-dasharray=""/>
+<text x="95" y="353.11764705882354" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">2</text>
+<line x1="110" y1="265.3529411764706" x2="595" y2="265.3529411764706" stroke="#d6dfe7" stroke-width="1" stroke-dasharray=""/>
+<text x="95" y="271.3529411764706" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">2.5</text>
+<line x1="110.0" y1="527" x2="110.0" y2="535" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<text x="110.0" y="559" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">0</text>
+<line x1="231.25" y1="527" x2="231.25" y2="535" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<text x="231.25" y="559" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">16</text>
+<line x1="352.5" y1="527" x2="352.5" y2="535" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<text x="352.5" y="559" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">32</text>
+<line x1="473.75" y1="527" x2="473.75" y2="535" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<text x="473.75" y="559" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">48</text>
+<line x1="595.0" y1="527" x2="595.0" y2="535" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<text x="595.0" y="559" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">64</text>
+<line x1="110" y1="249" x2="110" y2="527" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<line x1="110" y1="527" x2="595" y2="527" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<line x1="110" y1="494.29411764705884" x2="595" y2="494.29411764705884" stroke="#364c60" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="110.000,510.647 120.609,508.124 132.734,504.580 144.859,506.349 156.984,506.729 169.109,501.407 181.234,496.823 193.359,497.246 205.484,495.178 217.609,487.821 229.734,482.222 241.859,481.352 253.984,477.415 266.109,468.505 278.234,462.081 290.359,460.048 302.484,454.708 314.609,444.965 326.734,437.945 338.859,434.782 350.984,428.596 363.109,418.576 375.234,410.923 387.359,406.680 399.484,400.008 411.609,389.944 423.734,381.671 435.859,376.450 447.984,369.572 460.109,359.674 472.234,350.883 484.359,344.862 496.484,337.907 508.609,328.263 520.734,319.030 532.859,312.268 544.984,305.233 557.109,295.813 569.234,286.269 581.359,278.853 593.484,271.725" fill="none" stroke="#b33e21" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="110.000,510.647 120.609,510.733 132.734,510.817 144.859,510.897 156.984,510.970 169.109,511.031 181.234,511.077 193.359,511.102 205.484,511.105 217.609,511.082 229.734,511.032 241.859,510.951 253.984,510.840 266.109,510.697 278.234,510.523 290.359,510.319 302.484,510.086 314.609,509.826 326.734,509.541 338.859,509.236 350.984,508.912 363.109,508.574 375.234,508.225 387.359,507.869 399.484,507.510 411.609,507.151 423.734,506.794 435.859,506.443 447.984,506.100 460.109,505.765 472.234,505.439 484.359,505.123 496.484,504.816 508.609,504.516 520.734,504.221 532.859,503.930 544.984,503.640 557.109,503.347 569.234,503.049 581.359,502.742 593.484,502.423" fill="none" stroke="#006b68" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="353" y="594" text-anchor="middle" fill="#18283b" font-size="19" font-weight="400">Simulation time</text>
+<text x="720" y="222" text-anchor="start" fill="#18283b" font-size="23" font-weight="700">Gradient RMS error (%)</text>
+<line x1="720" y1="527.0" x2="1205" y2="527.0" stroke="#d6dfe7" stroke-width="1" stroke-dasharray=""/>
+<text x="705" y="533.0" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">0</text>
+<line x1="720" y1="480.6666666666667" x2="1205" y2="480.6666666666667" stroke="#d6dfe7" stroke-width="1" stroke-dasharray=""/>
+<text x="705" y="486.6666666666667" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">5</text>
+<line x1="720" y1="434.3333333333333" x2="1205" y2="434.3333333333333" stroke="#d6dfe7" stroke-width="1" stroke-dasharray=""/>
+<text x="705" y="440.3333333333333" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">10</text>
+<line x1="720" y1="388.0" x2="1205" y2="388.0" stroke="#d6dfe7" stroke-width="1" stroke-dasharray=""/>
+<text x="705" y="394.0" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">15</text>
+<line x1="720" y1="341.66666666666663" x2="1205" y2="341.66666666666663" stroke="#d6dfe7" stroke-width="1" stroke-dasharray=""/>
+<text x="705" y="347.66666666666663" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">20</text>
+<line x1="720" y1="295.33333333333337" x2="1205" y2="295.33333333333337" stroke="#d6dfe7" stroke-width="1" stroke-dasharray=""/>
+<text x="705" y="301.33333333333337" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">25</text>
+<line x1="720" y1="249.0" x2="1205" y2="249.0" stroke="#d6dfe7" stroke-width="1" stroke-dasharray=""/>
+<text x="705" y="255.0" text-anchor="end" fill="#18283b" font-size="18" font-weight="400">30</text>
+<line x1="720.0" y1="527" x2="720.0" y2="535" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<text x="720.0" y="559" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">48</text>
+<line x1="841.25" y1="527" x2="841.25" y2="535" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<text x="841.25" y="559" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">52</text>
+<line x1="962.5" y1="527" x2="962.5" y2="535" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<text x="962.5" y="559" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">56</text>
+<line x1="1083.75" y1="527" x2="1083.75" y2="535" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<text x="1083.75" y="559" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">60</text>
+<line x1="1205.0" y1="527" x2="1205.0" y2="535" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<text x="1205.0" y="559" text-anchor="middle" fill="#18283b" font-size="18" font-weight="400">64</text>
+<line x1="720" y1="249" x2="720" y2="527" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<line x1="720" y1="527" x2="1205" y2="527" stroke="#425a70" stroke-width="1" stroke-dasharray=""/>
+<line x1="720" y1="434.3333333333333" x2="1205" y2="434.3333333333333" stroke="#364c60" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="720.000,380.180 726.063,380.714 732.125,381.789 738.188,383.405 744.250,385.570 750.312,388.265 756.375,391.427 762.438,395.002 768.500,398.983 774.563,403.336 780.625,407.965 786.688,412.799 792.750,417.840 798.812,423.063 804.875,428.374 810.938,433.714 817.000,439.101 823.063,444.524 829.125,449.886 835.188,455.110 841.250,460.169 847.313,464.967 853.375,469.286 859.438,472.884 865.500,475.517 871.562,476.866 877.625,476.625 883.688,474.682 889.750,471.081 895.813,465.955 901.875,459.587 907.938,452.303 914.000,444.303 920.062,435.723 926.125,426.780 932.188,417.680 938.250,408.467 944.313,399.159 950.375,389.885 956.438,380.774 962.500,371.815 968.563,362.985 974.625,354.387 980.688,346.129 986.750,338.203 992.812,330.596 998.875,323.403 1004.938,316.727 1011.000,310.575 1017.063,304.942 1023.125,299.898 1029.188,295.518 1035.250,291.803 1041.312,288.735 1047.375,286.334 1053.438,284.624 1059.500,283.594 1065.563,283.218 1071.625,283.481 1077.688,284.376 1083.750,285.910 1089.812,288.082 1095.875,290.863 1101.938,294.239 1108.000,298.236 1114.062,302.861 1120.125,308.052 1126.188,313.744 1132.250,319.932 1138.312,326.578 1144.375,333.534 1150.438,340.640 1156.500,347.815 1162.562,354.934 1168.625,361.748 1174.688,368.011 1180.750,373.555 1186.813,378.176 1192.875,381.605 1198.938,383.643 1205.000,384.182" fill="none" stroke="#b33e21" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="720.000,439.656 726.063,441.296 732.125,442.674 738.188,444.147 744.250,446.262 750.312,448.411 756.375,449.843 762.438,451.120 768.500,452.855 774.563,454.247 780.625,454.579 786.688,454.569 792.750,454.771 798.812,454.494 804.875,453.379 810.938,452.095 817.000,450.952 823.063,449.585 829.125,448.035 835.188,446.632 841.250,445.316 847.313,444.072 853.375,443.231 859.438,442.695 865.500,442.055 871.562,441.601 877.625,441.881 883.688,442.424 889.750,442.549 895.813,442.802 901.875,443.884 907.938,445.054 914.000,445.483 920.062,445.905 926.125,447.082 932.188,448.150 938.250,448.317 944.313,448.391 950.375,449.053 956.438,449.506 962.500,449.190 968.563,448.811 974.625,448.802 980.688,448.609 986.750,448.014 992.812,447.440 998.875,446.964 1004.938,446.369 1011.000,445.792 1017.063,445.284 1023.125,444.568 1029.188,443.776 1035.250,443.344 1041.312,442.980 1047.375,442.152 1053.438,441.291 1059.500,441.019 1065.563,440.814 1071.625,440.040 1077.688,439.309 1083.750,439.279 1089.812,439.337 1095.875,438.894 1101.938,438.576 1108.000,438.917 1114.062,439.345 1120.125,439.433 1126.188,439.660 1132.250,440.298 1138.312,440.923 1144.375,441.367 1150.438,441.850 1156.500,442.291 1162.562,442.524 1168.625,442.728 1174.688,442.822 1180.750,442.397 1186.813,441.644 1192.875,441.110 1198.938,440.464 1205.000,439.097" fill="none" stroke="#006b68" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="963" y="594" text-anchor="middle" fill="#18283b" font-size="19" font-weight="400">Simulation time</text>
+<text x="60" y="650" text-anchor="start" fill="#18283b" font-size="19" font-weight="400">Dashed lines indicate 10% growth and 10% RMS error. The right panel uses all 81 overlapping windows.</text>
+<text x="60" y="686" text-anchor="start" fill="#18283b" font-size="19" font-weight="400">The uncoupled packets spread at the same rates to the displayed precision. These runs do not establish binding.</text>
+</g></svg>

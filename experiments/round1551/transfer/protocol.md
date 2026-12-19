@@ -1,0 +1,5 @@
+# Will matching rate conventions transfer?
+
+Sections 5 and 7. On R1519 matching the observer training and measurement conventions recovered two high-noise timing failures. R1550 used calibration ratios computed only from the original R1392 and R1343 training histories. Keep them and the R1547 launch weight fixed. Apply the same 17-interval rate average to the high-noise R1516 observer. Keep the original gates plus the R1549 requirement on clean readout under the new convention. Count missing readings and missing launch weights as failures. No change to R1517, R1520 or R1547.
+
+Before R1516 results, predict at least six full passes per grid and strength at .0045 and .008, and a smaller median gap than R1547 on common readable histories at both levels with at least six paired directions. Report .002 and .012 separately, all lost passes and any wrong accepted graphs. Check raw hashes, exact age hashes and metadata against R1517, and decisions and metrics against R1547. This remains a calibrated transfer experiment with known Gaussian shape and an external training clock.

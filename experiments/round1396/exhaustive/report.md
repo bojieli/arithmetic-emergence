@@ -1,0 +1,5 @@
+# All single-channel positions tested on a fixed preparation
+
+Four batches covered 2000 masks. All 173 numerical checks against the previous single-mask run agreed within 7.26 × 10⁻¹⁰. On each of the three original grids every one of 125 losses passed, with and without the .006 probe at both noise levels. At h=.25 the same was true with low noise. At high noise the observer abstained for all 250 fine-grid masks. No wrong graph was accepted. The maximum relative RMS error in the recovered smoothed feature over all accepted cases was .163% or less.
+
+Section 2's missing exact band readings and these missing noisy channel histories are distinct. The latter depend on resolving the spatial term. On reducing spacing the variance of independent measurement noise in the radial second difference grows approximately as h⁻⁴. The fine-grid breakdown across positions suggests testing whether time averaging restores the graph at fixed noise. These masks share seed 153, its noise and launch, and cannot quantify robustness to arbitrary noise.

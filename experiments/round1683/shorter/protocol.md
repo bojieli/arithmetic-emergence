@@ -1,0 +1,5 @@
+# How far can the minimum duration be reduced?
+
+Section 7. R1675 transferred to coarse 4407 over all durations ≥1200, yet the single 600 reading failed. Use only R1664 coarse 4401 for fitting. Reuse the original fixed R1675 frequency search and its ranked peaks, adding pairs of sine and cosine terms for the second, third and fourth peaks successively. Compare one to four periods per rhythm with cubic baseline. Minimize the worst individual and differential time error for all intervals ≥600. Audit the dual lower bounds on stored rows. Keep only forward-moving fits as potential clocks. Test coefficients unchanged on every other record. Predict the four-period map improves on the one-period map on both coarse sites in six directions, with the 500 ppm test separate. No claim about arbitrary duration.
+
+Solver note. The initial run reached the constraint generation limit without a solution. Add the worst violation per 1800 endpoints in each pass, increase the iteration ceiling and bound the remaining excess by .002/600 ppm. The same absolute and differential optimization and rational lower checks apply.

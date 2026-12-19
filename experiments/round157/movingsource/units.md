@@ -1,0 +1,1 @@
+Before launching any R157 trial we corrected an unused diagnostic of initial velocity. The current numerator contains one spacing .2, and the signed action denominator includes the inverse time step 1/.2. Their ratio thus needs a factor of .04. This changes none of the three forecasts or launch parameters. The old candidate and checksum are archived in superseded.

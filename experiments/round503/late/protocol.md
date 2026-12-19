@@ -1,0 +1,9 @@
+# R503 — Long-run kick residuals
+
+Extend R494 to t=600 in cylindrical coordinates (still 3 physical dimensions) using the same 125 components and kicks. Check late 50–100 against Cartesian reference and compare 100-unit windows through 600. Use whole-line centroid and local maximum separately. Test whether strong-kick residuals remain near +220 ppm across preparations or undergo different oscillations. Include boost and rest throughout. Refine dt, space and volume independently. The spacetime extent exceeds the clock's past cone. Compare carrier magnitude and coherence, and spatial and action-based motion if the two velocity estimates disagree. An axial symmetry restriction excludes azimuthal disturbances.
+
+After seeing the first strong kick residual cross zero, test for recurrence of a positive phase-rate excursion and subsequent negative excursion on the mixed branch through t=1500 at h=1.5 dt=.05. Include the same boost control and slow kick. Use the same 100-unit intervals. Taper at r=400 replaces exterior by the monopole alone. Test for returning artifacts around t=400 with Cartesian comparison at earlier times and radial consistency tests.
+
+## Transfer test for internal oscillations
+
+The mixed pilot reached minima near 350 and 1150 for the strong kick and 350 and 1050 for the weak kick. A single internal perturbation would recur at longer coordinate periods in a faster object, ratio sqrt((1−.096²)/(1−.435²))≈1.105. This is exploratory given different excitation strengths. Extend through t=2100 on the three profiles. Report best-fit period of carrier amplitude and phase-rate residual independently, allowing for drifts. Test a separate small scalar perturbation on boosted objects if the two kicks yield coherent cycles. Exposure ≥2 periods is needed. Include a rest reference and prepared-boost baseline.

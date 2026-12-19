@@ -1,0 +1,3 @@
+# R679 second stage after localized failure
+
+To test mutual interference, rerun with clock B in k1 and A still in k2. Apply an A-only correction from the free nonrelativistic Gaussian envelope. The phase advance of A in cycles after time t is approximately ωt/(2π)+atan(t/(ωσ²))/(4π). Estimate elapsed t from the first term by observing A launch and return cycle difference, never the integrator count. Add the predicted midpoint excess over the endpoint mean to the inferred A midpoint. Ignore small reply latency in this correction. Evaluate the first round at D45/60/80, σ10/16, plus the existing same-mode and homogeneous records. Inputs include prepared width and the law in native units. This is a model-dependent correction and the original error target remains failed.

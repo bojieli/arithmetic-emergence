@@ -1,0 +1,3 @@
+# Test two distinct orders with the same leading weak response
+
+At modulus 12 compare r=3 (order four) and r=4 (order three), q=1. Both have zero counter mean and second moment 1/2. The +2K³ change in the neighbor term for r=4 exactly cancels −2K³ in the cubic moment. At first order in g the t⁶ signal vanishes in this comparison. At finite g the term proportional to g³t⁶ survives. Predict (M₄−M₃)/(g³t⁶) by the corrected formula with modulus 12. Evaluate at .1,.2,.4,.8 with g=.032,.25,.5. Compare extrapolation to zero t with the prediction. Include the full real field at n=1. Exclude order two due to different counter normalization.

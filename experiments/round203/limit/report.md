@@ -1,0 +1,13 @@
+# Continuum forecasts depend on what is held fixed
+
+Use `corrected_results.json` for the reported values. A later audit found that the spatial reception contribution needed its own factor W before adding the explicit endpoint current. The archived per-time, per-channel records permit an exact rescore up to floating-point reduction order. The original results and `precorrection.md` are retained. The correction was applied after the initial comparison, using the factor specified in the original equations. See `correction.md` and the direct forced check in R302/weight. Both versions run under `sh replay.sh`.
+
+The independently reduced model predicts opposite signs near d=24 for one of the two velocity conventions. On side 150, at the fixed laboratory speed .40 times the original reference speed, the impulses are +1.429×10⁻⁸ and −2.108×10⁻⁸ for the full and blended interaction respectively. At .40 times the continuum reference speed they are +2.294×10⁻⁷ and +1.448×10⁻⁷. All receding high-speed responses on this side are positive. The launch amplitude is .05 throughout. The smallest signals are sensitive to moderate changes in source speed and detector geometry.
+
+The two interactions remain distinct. On side 150 the normalized ratio D at .60 of the continuum reference speed is about .67 at d=−30. A constant ratio passes only 5 of 12 comparisons at each side and velocity convention. The initial bond ratio and velocity expression each pass 10 of 12 at a fixed fraction and 11 of 12 at a fixed laboratory speed, using tolerance .10. The same counts hold at side 120. These are approximate relations. The full retarded calculation resolves two emission channels, two reception channels and three internal modes.
+
+Keeping only the uniform neutral mode changes 54 of 112 signals by more than .5% of static, with a maximum change of 6.79%. This cutoff test concerns a finite-width source and detector. It does not establish the importance of each mode under a separate dilation. R207 tests that limit.
+
+Seven of 112 mesh-and-time comparisons exceed the .5% stationary-scale criterion. The maximum is .873%. All seven occur at d=30, the highest speed, under one of the two matching conventions. Four of 56 side-150 temporal checks alone exceed .5%, with maximum .867%. At fixed dt=.0625 the same side's .5 versus .25 spatial mesh discrepancy is at most .0141%. The earlier failures are retained. R220 tests the finest-grid timing residual. The original spatial bilinear identity did not check its normalization in the driven field equation. The independent forced test in R302 checks both.
+
+The equations and original forecasts preceded the R198 refinement comparison. The corrected numerical values were obtained later. R212 reports both cross-comparisons.

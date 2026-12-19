@@ -1,0 +1,3 @@
+# Power of the first charge-breaking term
+
+A product q z² has weight five under the counter rotation. With z initially zero and generated at second order, this and q³z terms both enter at fifth order in launch amplitude. The charge itself starts at second order. Predict an O(A³) fractional excursion before strong focusing. Test the largest absolute change on the first 100 units for W70 with both graph endpoints and amplitudes A, A/2, A/4, A/8, A/16. Require a factor of eight ±5% on each of the last two halvings. Also record the maximum over 8000 if available. The short check uses an outer radius 1400, enough to make Gaussian truncation negligible. Directly compare with the first 100 units of the full-size A runs.

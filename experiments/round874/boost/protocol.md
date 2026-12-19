@@ -1,0 +1,3 @@
+# Is the acceleration excess a consequence of a mismatched launch?
+
+Use W at nominal boosted speeds .57 and .64 in units of the prescribed transverse speed, approximately matching the energy velocities of .40 and .48 uncontracted kicks. R813 boost preparation supplies contraction and momentum. Reuse the R859b energy center and R855 regression, zero and ±.0003. Check whether the R55 acceleration excess drops by at least half relative to the corresponding kick on both windows, and if it falls below 2%. Also measure R40 and R65. The wave speed used for predictions stays fixed. Report the observed speeds and the mismatch. Compare projected intensity retention separately. A pass on boosted data is conditional on preparation.

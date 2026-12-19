@@ -1,0 +1,5 @@
+# R590 · Five off-grid blind cases
+
+Repeat the R579 j0 study with independently drawn continuous source distances D uniform on [262,288], excluding |D−280|<1 and any exact integer. Source centers are placed at ±D by evaluating the radial spline at each grid point's true distance. No coordinate rounding. R579 amplitude prior and nonce commitment. The only blind data transferred before inference are one unnormalized real counter's spatial dipole and quadrupole on r20,40 t400…1080. Case IDs, array dimensions and archive metadata are independent of the hidden input. Retain a separate matched uniform and both-zero control per hidden distance, strictly withheld until forecasts are hashed.
+
+Test error <1 distance unit, <.02 maximum complex amplitude, <.025 ppm actual timing and correction errors. Compare pure projected interpolation and prior empirical calibration separately. Independently check radial sampling at odd, fractional and even distances, including distance reflection, profile validity near r=0 and accuracy of a subgrid center estimate. This tests the launch. Dynamics still use the h2 dt=.05 radial-axial grid.

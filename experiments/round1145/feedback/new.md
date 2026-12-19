@@ -1,0 +1,3 @@
+# Predicting an unseen response
+
+For W60 and W80 test a new external transition σ400 with ±.001 amplitude. Keep the original matched h1 dt.05 sampling. Estimate both clock age shifts using the dynamic approximation, then predict their difference on every eligible interval. Before launching the direct solver freeze all values. Require the signed extrema to have the same sign, maximum absolute error <1 ppm on every interval and absolute peak magnitude error <10%. Compare to zero-difference baseline. Use the same inverse phase algorithm and quiet references of each solver. Neither the quiet phase forecast nor the R1127 external σ200 and σ600 checks guarantee transfer. Test only two end graphs.

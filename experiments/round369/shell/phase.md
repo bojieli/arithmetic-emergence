@@ -1,0 +1,3 @@
+# Sensitivity to phase on the initial shell
+
+For action multiple 3, keep q and P in quadrature but rotate the initial phase by a smooth angular pattern. Use a random symmetric traceless 3 by 3 matrix normalized so the sphere RMS of nᵀMn is one. n is the radial direction. Test .25 and 1 radian RMS, seeds 379 to 382 at N=290. The phase has zero radial derivative and the pattern is inversion even. Initial action density is unchanged; energy can rise from angular gradients. Compare to coherent controls at equal action and the free evolution of each phase pattern. Record initial energy and fractions inside R and 2R, same 600–800 gate and thresholds. This is a test of low angular harmonics, not uncorrelated random initial data.

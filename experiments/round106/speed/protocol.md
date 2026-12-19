@@ -1,0 +1,5 @@
+# Does approximate scattering persist at lower incoming speed?
+
+The equal-phase q=.16 trial recovered the main outgoing waveform within a phase- and shift-adjusted residual of .133. Probe a slower pair at q=.1, keeping the same periodic 500×500×1200 grid, width 9.5, launch centers ±50 and amplitudes .2 and 70. The incoming linear speed is .139925 instead of .211123. Use 3840 ticks, T=768, compared with 512 in the original test. This holds the nominal traveled distance nearly fixed but allows more interaction time and single-packet evolution.
+
+Use the same incoming T=0,80 tests. Examine T=648, 676.8, 708, 736.8 and 768, applying identical criteria for both outgoing components against their own single-packet superposition, velocity over the last 120 units and the same finite shift tolerance. Include the raw discrepancy before any fitted phase or axial shift. If the weak calibration fails, or if the scans no longer fit on separate half axes, withhold classification. This follow-up is contingent on remaining GPU time and only tests one relative counter alignment.

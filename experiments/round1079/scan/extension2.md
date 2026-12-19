@@ -1,0 +1,3 @@
+# Additional held-out width 200 witness
+
+The completed R1062 M response at width 200 exhibits a second simple exclusion. Its first excess is +66.57−3810.20c while the second mean is +18.90+792.53c in microtime. Test the signs before and after refinement, including whether the positive first intercept, negative first slope, positive second intercept and positive second slope all persist. With clearance these signs alone would contradict any constant c. Also use the two latest opposite-slope samples 958 and 959 selected on that original record. On coarse data their second-half intercepts are both above 62 with slopes +16.56 and −5.60 respectively. Check if both still bracket zero at dt=.01. Report both tests even if the pair fails.

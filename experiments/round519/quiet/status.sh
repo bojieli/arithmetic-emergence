@@ -1,0 +1,1 @@
+mier-connect ssh cloudml 'cd /public-tools/r519; date; wc -l *.log; ps -eo pid,etime,args|grep -E "[.]\/single|[.]\/matched|[.]\/quiet"|cut -c1-110|head -16; nvidia-smi --query-gpu=index,utilization.gpu,memory.free,power.draw --format=csv'

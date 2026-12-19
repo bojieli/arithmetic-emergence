@@ -1,0 +1,3 @@
+# Full timing curves during motion
+
+Use the measured R36 path and the actual free scalar traveling waves at that location. Compute ∫[(1+b)√(1−v²)−1]dt with R1058 demodulation and 45-frame smoothing derivative. Compare uncorrected projection, .046, and the optimal scalar multiplier (diagnostic only). Require RMS from first edge to measurement end below 1% of the peak absolute accumulated predicted shift, also report maximum error and active ramp RMS under the same scale. Test whether any constant could achieve the RMS threshold for all records. R28/42 motion and derivative width 21/65 as controls. The path estimate uses future data. Only the clock estimate is designed to run causally.

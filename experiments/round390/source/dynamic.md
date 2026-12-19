@@ -1,0 +1,3 @@
+# Evolving readout
+
+Use the exact y,w-uniform sector. At rest prepare A cos(2πrz/n+θ), zero momentum. For orders 4 through 31 test all reduced positive frequencies through reflection using n=m, two amplitudes A=0.2,1 and one randomized phase per case. Measure only S(x,t)=counter average at t=1,4,8,16,32,64. Repeat at dt=1/8 and 1/16 with identical phases. Use the previously specified strongest spatial Fourier peak with ideal periodic observation. This tests persistence even under favorable sampling. The period is supplied in this test. Record exact frequency and denominator separately, plus RMS contrast. Compare full and half step. No random noise here.

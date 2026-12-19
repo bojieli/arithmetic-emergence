@@ -1,0 +1,7 @@
+# Weak-launch measurements on six histories
+
+At h=2/3, permuting the same noisy measurements preserved the initial and final graphs and all six decisions. Under four fresh noise realizations per history, the first screen accepted 7/24. The staged method accepted 24/24, recovered every edge and passed every delayed speed test. These 24 observations reuse six physical histories. They do not score full timing.
+
+Sections 2 and 7. Relabeling leaves the force law unchanged when the graph and observations are permuted together. A weak launch makes a fixed candidate list sensitive to noise. Reciprocal screening and staged fitting helped here. Recheck on the finer grids, where curvature magnifies detector error as h⁻². For subsequent timing tests keep failures in detector reconstruction separate from drift that persists even at the directly observed core.
+
+All eight h=2/3 histories are now available. The first screen accepted 11/32 fresh noise realizations and the staged fit recovered 32/32 exact graphs with good speeds. The relabeling prediction failed for the discarded first graph on 3703. The original and permuted screens both had zero margin and both abstained. They had different initial hashes, then identical final hashes, exact graphs and passing speed decisions. The final graph and decision were invariant in all eight histories. Sections 2 and 7 favor keeping the margin gate and continuing mesh transfer.

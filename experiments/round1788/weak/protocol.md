@@ -1,0 +1,5 @@
+# Is the failure of a common response caused by strong driving?
+
+Section 7 used weak perturbations to predict the drift of a twentyfold stronger disturbance. R1787 fails a necessary identity for a common linear time-invariant response at .02 for widths 576 and 1152. Repeat those two pulses at .001, scale 1.25 and both signs, with the same eight coarse directions. Reserve fine replication until this pilot distinguishes the explanations. All other settings and physical checks follow R1767.
+
+A smooth nonlinear response with a stationary linear term leaves a cubic correction in the sign-odd component. Dividing by amplitude gives a leading error quadratic in amplitude. If this dominates, reducing amplitude by 20 should strongly reduce the convolution discrepancy. Require error below .2 and below half the matched strong value at both sites on six of eight directions. Report post-pulse values separately. Persistent failure warrants testing launch timing relative to the internal motion. A low signal or a numerical floor could also obstruct the comparison.

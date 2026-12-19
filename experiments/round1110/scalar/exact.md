@@ -1,0 +1,3 @@
+# R1109 transfer before inspection
+
+Predict the complete Fourier magnitude changes the ≥1000 worst error by less than 30 ppm relative to the partial magnitude. Predict worst error below 500 ppm for axial width correction with the complete scalar and for the axial kinematic control in the enlarged domain. For unchanged and amplitude-adjusted runs use only the estimators of the earlier records. Predict the mean estimate increases the worst error relative to kinematic on the unchanged launch and does not outperform the axial correction for the amplitude-adjusted launch. Compare using the same rest geometry throughout. For exact reconstruction check the common five fields agree between the two rest runs.

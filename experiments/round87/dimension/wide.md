@@ -1,0 +1,3 @@
+# Rectangular Newton correction after the square fit failed
+
+At matched polynomial degree 1128 the positive-pivot solver stalled on iteration 6. Switching to full-column row pivoting retained a maximum spatial moment mismatch 6.19 × 10⁻¹⁰ after 22 updates, above the 10⁻¹¹ target. The temporal record agreed within 7.69 × 10⁻¹⁰. Test a degree-1300 matched profile against the same 1,129 constraints. Start from constant one, and at each step use the minimum Euclidean norm correction Jᵀ(JJᵀ)⁻¹ residual. Extend the temporal holdout through tick 2304. Degree 1300 and the new continuation horizon were selected after the first fit. Use spatial period 30,000 to prevent aliasing. Retain the original moment and temporal thresholds. No dependence of the graph on this profile.

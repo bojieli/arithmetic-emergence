@@ -1,0 +1,3 @@
+# Supplement 297
+
+Start with article/article.html or article/article.pdf. The earlier research archive contains the original experiments through round 285. The present supplement includes the new launch tests, round 293, and the delayed-energy study. In each of round293/limit, round297/smooth and round297/uniform use sh replay.sh with Python 3 and C++17. The smooth sweep evaluates all phases even when related by symmetry and takes several minutes on a laptop. Saved scores and reports allow immediate inspection. The article build script uses macOS Chrome, Pandoc and rsvg-convert. The final article source and graphics are included. revise.py records the edits relative to the earlier article.

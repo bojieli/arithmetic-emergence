@@ -1,0 +1,3 @@
+# Label symmetry control
+
+Insert exp[2 γ cos(2πz/5) tanh q] multiplying the existing positive gradient energy rows at each site. With γ=1/2 all zero-background linear waves are unchanged. Positivity and time independence are preserved. For comparison use the same factor with the cosine replaced by 1, preserving label symmetry. Predict cubic median torque on J for the broken law and fifth order for the uniform law with second-character amplitudes O(a²). Compare the same primary seeds and amplitude grid. Also directly differentiate the potential by symmetric rotation in Q coordinates and compare to the analytic torque. This control deliberately changes the local interaction.

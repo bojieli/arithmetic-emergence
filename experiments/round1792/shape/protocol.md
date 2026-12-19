@@ -1,0 +1,5 @@
+# Does clock agreement survive a change of pulse shape?
+
+Section 7 asks whether agreement transfers to a different disturbance. Width 3456 at exponent six passed the original rate and elapsed gates for four coarse preparations. But widening from 576 to 1152 worsened agreement. This makes a spectral cancellation plausible. Keep width 3456, center 12000, both signs and peak fractional change .02. Replace the original displacement profile by (1−x²)ⁿ inside support for n=4 and 8, normalizing each by the maximum derivative 2n(2n−2)ⁿ⁻¹/(2n−1)ⁿ⁻½. Exponent four has less smooth edges, while eight concentrates more of the change near the middle. No intervention in the equations.
+
+Use all eight matched coarse preparations, with size 1.25 in R1792 and 1.5 in R1793. R1794 compares all four readings, all six pairs and the analytic incident time with the updated profile, retaining R1777 controls. Predict both signs and sites pass 500 ppm over all intervals lasting at least 600 and .05 elapsed for at least six directions per exponent. Repeat at duration 300 separately. Any failure limits the duration-only explanation. This comparison does not keep the incident energy fixed.

@@ -1,0 +1,1 @@
+Resolve R623 weak central losses at R800 through ten million, varying step and numerical seed. Compare to mixed at dt=.025. Look for a plateau or a late threshold crossing using E100/E150. Inspect E50 for redistribution.

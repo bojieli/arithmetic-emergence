@@ -1,0 +1,3 @@
+# First panel after a successful R16 smoke check through 240
+
+Use N=230,280 for R=16,20 respectively with unit spatial spacing. The outer pinned radius is N/2−16, and the quadratic damping ramp extends inward 1.25R. Its peak velocity damping rate is .5. Compare peak .2, N+60, free field (same s), halved time step .125, no seed and an early closed periodic control with no damping. Runs span about ten binding times and the periodic control ten R in time. Inspect first and final binding intervals before testing larger radii. Monitor buffer occupation and the minimum fractional rotational and total harmonic content. The counter characters are diagnostics, not separate conserved quantities under this Hamiltonian.

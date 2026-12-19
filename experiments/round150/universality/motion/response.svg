@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620"><rect width="100%" height="100%" fill="#fafafa"/><g font-family="Arial, sans-serif" fill="#152a3b">
+<text x="44" y="51" fill="#152a3b" font-size="32" font-weight="bold" text-anchor="start">Two lower-band probes can respond in opposite directions</text>
+<text x="44" y="91" fill="#152a3b" font-size="21" font-weight="normal" text-anchor="start">Change in velocity relative to a source-free launch, in units of 10⁻⁷</text>
+<path d="M763 85 L797 85" stroke="#006e64" stroke-width="4"/>
+<text x="807" y="91" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="start">First harmonic</text>
+<path d="M976 85 L1010 85" stroke="#ba481f" stroke-width="4"/>
+<text x="1020" y="91" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="start">Second harmonic</text>
+<text x="100" y="152" fill="#152a3b" font-size="24" font-weight="bold" text-anchor="start">Spacing 0.2</text>
+<path d="M100 482 L538 482" stroke="#d9dce2" stroke-width="1"/>
+<text x="86" y="488" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">-8</text>
+<path d="M100 424 L538 424" stroke="#d9dce2" stroke-width="1"/>
+<text x="86" y="430" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">-6</text>
+<path d="M100 366 L538 366" stroke="#d9dce2" stroke-width="1"/>
+<text x="86" y="372" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">-4</text>
+<path d="M100 308 L538 308" stroke="#d9dce2" stroke-width="1"/>
+<text x="86" y="314" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">-2</text>
+<path d="M100 250 L538 250" stroke="#5c6c76" stroke-width="2"/>
+<text x="86" y="256" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">0</text>
+<path d="M100 192 L538 192" stroke="#d9dce2" stroke-width="1"/>
+<text x="86" y="198" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">2</text>
+<text x="100.0" y="531" fill="#152a3b" font-size="19" font-weight="normal" text-anchor="middle">-50</text>
+<text x="209.5" y="531" fill="#152a3b" font-size="19" font-weight="normal" text-anchor="middle">-25</text>
+<text x="319.0" y="531" fill="#152a3b" font-size="19" font-weight="normal" text-anchor="middle">0</text>
+<text x="428.5" y="531" fill="#152a3b" font-size="19" font-weight="normal" text-anchor="middle">25</text>
+<text x="538.0" y="531" fill="#152a3b" font-size="19" font-weight="normal" text-anchor="middle">50</text>
+<circle cx="100.0" cy="472.8149974603522" r="5" fill="#006e64"/>
+<path d="M100.0 472.8149974603522 L209.5 476.18948180203046" stroke="#006e64" stroke-width="3"/>
+<circle cx="209.5" cy="476.18948180203046" r="5" fill="#006e64"/>
+<path d="M209.5 476.18948180203046 L319.0 360.73277695898616" stroke="#006e64" stroke-width="3"/>
+<circle cx="319.0" cy="360.73277695898616" r="5" fill="#006e64"/>
+<path d="M319.0 360.73277695898616 L428.5 238.37199117196485" stroke="#006e64" stroke-width="3"/>
+<circle cx="428.5" cy="238.37199117196485" r="5" fill="#006e64"/>
+<path d="M428.5 238.37199117196485 L538.0 211.36740119279108" stroke="#006e64" stroke-width="3"/>
+<circle cx="538.0" cy="211.36740119279108" r="5" fill="#006e64"/>
+<circle cx="100.0" cy="493.0328592700759" r="5" fill="#ba481f"/>
+<path d="M100.0 493.0328592700759 L209.5 435.8940213939064" stroke="#ba481f" stroke-width="3"/>
+<circle cx="209.5" cy="435.8940213939064" r="5" fill="#ba481f"/>
+<path d="M209.5 435.8940213939064 L319.0 374.5373183953782" stroke="#ba481f" stroke-width="3"/>
+<circle cx="319.0" cy="374.5373183953782" r="5" fill="#ba481f"/>
+<path d="M319.0 374.5373183953782 L428.5 302.6089816485498" stroke="#ba481f" stroke-width="3"/>
+<circle cx="428.5" cy="302.6089816485498" r="5" fill="#ba481f"/>
+<path d="M428.5 302.6089816485498 L538.0 202.58394416997038" stroke="#ba481f" stroke-width="3"/>
+<circle cx="538.0" cy="202.58394416997038" r="5" fill="#ba481f"/>
+<text x="686" y="152" fill="#152a3b" font-size="24" font-weight="bold" text-anchor="start">Spacing 0.1</text>
+<path d="M686 482 L1124 482" stroke="#d9dce2" stroke-width="1"/>
+<text x="672" y="488" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">-8</text>
+<path d="M686 424 L1124 424" stroke="#d9dce2" stroke-width="1"/>
+<text x="672" y="430" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">-6</text>
+<path d="M686 366 L1124 366" stroke="#d9dce2" stroke-width="1"/>
+<text x="672" y="372" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">-4</text>
+<path d="M686 308 L1124 308" stroke="#d9dce2" stroke-width="1"/>
+<text x="672" y="314" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">-2</text>
+<path d="M686 250 L1124 250" stroke="#5c6c76" stroke-width="2"/>
+<text x="672" y="256" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">0</text>
+<path d="M686 192 L1124 192" stroke="#d9dce2" stroke-width="1"/>
+<text x="672" y="198" fill="#152a3b" font-size="18" font-weight="normal" text-anchor="end">2</text>
+<text x="686.0" y="531" fill="#152a3b" font-size="19" font-weight="normal" text-anchor="middle">-50</text>
+<text x="795.5" y="531" fill="#152a3b" font-size="19" font-weight="normal" text-anchor="middle">-25</text>
+<text x="905.0" y="531" fill="#152a3b" font-size="19" font-weight="normal" text-anchor="middle">0</text>
+<text x="1014.5" y="531" fill="#152a3b" font-size="19" font-weight="normal" text-anchor="middle">25</text>
+<text x="1124.0" y="531" fill="#152a3b" font-size="19" font-weight="normal" text-anchor="middle">50</text>
+<circle cx="686.0" cy="442.92170208407015" r="5" fill="#006e64"/>
+<path d="M686.0 442.92170208407015 L795.5 438.6094303579777" stroke="#006e64" stroke-width="3"/>
+<circle cx="795.5" cy="438.6094303579777" r="5" fill="#006e64"/>
+<path d="M795.5 438.6094303579777 L905.0 351.95565079064295" stroke="#006e64" stroke-width="3"/>
+<circle cx="905.0" cy="351.95565079064295" r="5" fill="#006e64"/>
+<path d="M905.0 351.95565079064295 L1014.5 260.7488875611406" stroke="#006e64" stroke-width="3"/>
+<circle cx="1014.5" cy="260.7488875611406" r="5" fill="#006e64"/>
+<path d="M1014.5 260.7488875611406 L1124.0 233.96750361895346" stroke="#006e64" stroke-width="3"/>
+<circle cx="1124.0" cy="233.96750361895346" r="5" fill="#006e64"/>
+<circle cx="686.0" cy="472.4032243425267" r="5" fill="#ba481f"/>
+<path d="M686.0 472.4032243425267 L795.5 407.11168870391475" stroke="#ba481f" stroke-width="3"/>
+<circle cx="795.5" cy="407.11168870391475" r="5" fill="#ba481f"/>
+<path d="M795.5 407.11168870391475 L905.0 364.5900037384562" stroke="#ba481f" stroke-width="3"/>
+<circle cx="905.0" cy="364.5900037384562" r="5" fill="#ba481f"/>
+<path d="M905.0 364.5900037384562 L1014.5 313.8953221890337" stroke="#ba481f" stroke-width="3"/>
+<circle cx="1014.5" cy="313.8953221890337" r="5" fill="#ba481f"/>
+<path d="M1014.5 313.8953221890337 L1124.0 216.2616582252195" stroke="#ba481f" stroke-width="3"/>
+<circle cx="1124.0" cy="216.2616582252195" r="5" fill="#ba481f"/>
+<text x="610" y="581" fill="#152a3b" font-size="21" font-weight="normal" text-anchor="middle">Initial axial speed as a percentage of c. Positive means moving away from the source.</text>
+</g></svg>

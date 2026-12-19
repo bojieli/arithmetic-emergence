@@ -1,0 +1,3 @@
+# The truncated correction leaves a substantial residual
+
+In the first four coarse directions (4401, 4406, 4407 and 4408) both versions of the restricted multiplier missed the .1 relative residual test. The worst departure from rest was .3283 of the untreated departure for the exact factor and .3271 for the leading expansion. Their mutual difference was at most .00525 of the untreated departure. The two treatments agree much better with each other than either agrees with the global correction. R1785 also missed the required tenfold reduction of the reading gap. The omitted region or the transition therefore matters. The result does not support spending more runs on a higher-order expansion inside the same window.

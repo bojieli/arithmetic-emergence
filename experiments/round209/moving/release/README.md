@@ -1,0 +1,33 @@
+# Can a moving field stay concentrated while keeping time?
+
+A specially prepared three-dimensional wave kept more than half of its canonical intensity and signed charge inside a moving radius-four sphere at every one of 100 samples from t=29.4 through 39.3. A simple shift of the launch spectrum also retained the packet, but missed the calibrated timing criterion. The more accurate preparation **explicitly uses a Lorentz transformation**. This comparison tests whether a prepared signal survives finite-volume evolution, discretization and changes of receiver. It cannot independently establish the Lorentz transformation as an emergent law.
+
+## What is shared
+
+Use the free radial witness from R147, cutoff in the rest frame 2π/5 and common laboratory focus at T=34.35. On a periodic grid every occupied transverse and axial momentum is assigned the exact positive-frequency lattice branch. Its phase is θT/(4δ) for the stroboscopic eigenangle θ and step δ=.2/d. All five transverse bands are retained. The launch has zero neutral displacement and incoming charged displacement normalized by the spectral amplitude sum. No change of focus time with velocity, reset, operand or gate is applied. A stationary comparison uses the same grid and law.
+
+The boost changes the spectral arguments and their weights by the transformation in [theory.md](theory.md). The translation instead adds a single axial momentum, chosen to give the nominal charge velocity to first order as the nominal speed vanishes. Neither launch uses the measured speed to modify the dynamics. The tracked velocity is determined from the simulated field. The two observers below track different positions, even in the limiting continuum.
+
+## Direct simulation on the coarse grid
+
+At d=2, L=90 the real-space propagation evolves the neutral mean plus the real and imaginary parts of the second counter harmonic, which are an invariant subspace of the R129 affine field. A grid has 900³ visible sites and five internal counter states. The moving sphere is centered at the nearest axial grid point to the first circular moment of signed charge. This observer requires global information. Two couplings are provided, γ=0 and .032. The paired enclosure floor is the smallest of the four intensity and charge fractions of moving and stationary launches across the full observation window.
+
+For the boost the measured delay divided by the path-predicted delay is approximately 1.021 at both nominal speeds .20 and .35. For translation it is approximately 1.140 and 1.138. The enclosure floor exceeds .566 on both preparations. Despite endpoint agreement on the boosted launches, only 85 and 83 of the 99 positive-duration delay samples meet the ±5% criterion respectively. A stationary preparation can determine the enclosure floor when it is less concentrated than its moving partner.
+
+## Independent higher-resolution free calculation
+
+At d=8 and L=120 the release includes a second suite at the same nominal speed .20, encompassing rest, boost and translation. This uses free spectral powers and waveform synthesis in the actual finite box. It reconstructs the full unprojected field and momentum at every site in each tested sphere and uses full-volume Parseval denominators. It does not simulate a d=8 nonlinear field. There are no phase corrections between observations.
+
+The [local observer](local.md) has no velocity label. It estimates position and speed from the complex projected field and canonical momentum around the known axis at the first instant, then follows that line. This idealized aperture uses samples simultaneously. It does not model communication delay. The sphere inventory is used only for scoring. In the boost case the local estimate is .20011 versus .16500 for the global charge observer. The latter is near the predicted continuum charge speed .16382. A spread of group velocities causes the difference. The local measurement yields a ratio of 1.00377 and all 99 delay samples pass. Under simple translation its inferred speed is .17016, its ratio is about 1.140 and none pass.
+
+## Phase reference and acceptance
+
+Both observers use the stationary trace from t=27 to 42 for calibration. Convert negative unwrapped phase by piecewise-linear inversion, and subtract the inferred starting age. Compare the elapsed age with ΣΔt√(1−v²/c²) from the sampled trajectory. The base score requires the endpoint delay ratio in [.95,1.05], maximum age error below 1% of the predicted endpoint age, a monotone signal on a timelike trajectory and both moving and stationary fractions strictly above half at every timestamp. Relative delay accuracy at all 99 positive durations is an additional criterion. The global path also requires a concentrated circular moment. A correct endpoint does not imply that the earlier readings were accurate.
+
+The [phase control](phase.md) repeats the local measurement without an absolute phase reference. Let D=βP estimate the time derivative of the projected field U. Match H=Re(D/U)/(−Im(D/U)) to the 21 stationary observations in [28.4,30.4]. At the center of an exact boost of a radial scalar, the factor Γ in the temporal derivative cancels from H. An arbitrary constant complex gain cancels too. The initial age requires a single crossing, so this scheme still assumes coarse time registration and a nonconstant reference profile. Use only the measured phase increments after this calibration. Compare to fixed initial age 29.4 and to raw nearest-phase alignment with 16 different constant offsets. The arbitrary gains are numerical transformations of detector outputs, not new physical initial energies. This control is a test of an estimator, not a demonstration of a physical receiver.
+
+## Replay
+
+Run `sh replay.sh scores` in this directory with Python 3 alone. It verifies SHA-256 digests, unpacks data.gz into a temporary folder and rescans the trajectories to regenerate results.json. The software works offline. The archive contains the raw diagnostic text of each direct trajectory, free d8 clock and charge paths, local complex aperture samples and precomputed sphere sums. The release reproduces all scores from those measurements. It does not re-run GPU evolution or reconstruct the d8 spatial fields.
+
+The original [plan](protocol.md), [local follow-up](local.md), [sphere test](enclosure.md) and [phase test](phase.md) include the broader program. This release covers both primary d=2 speeds at L=90 with and without coupling and the first d=8 free comparison at .20. The held-out speeds, extra boxes and nonlinear local observer trials are outside this subset. All tests use deterministic records. The preparation, fixed origin, charged projection, stationary record and global synthesis are assumptions.

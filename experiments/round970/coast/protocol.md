@@ -1,0 +1,3 @@
+# Does the initial speed difference decay?
+
+Extend R945 ε=.008 with the R957 volume detector to 1080. Compare 480–680 with 900–1072 using the same frozen axial and volume readouts. At R36 predict a reduction of axial speed spread by more than half and a late spread below .5% of ε. Test absolute fractional speed error below .5% for all species late. Require the late phase rate within 2 ppm of the square-root prediction at measured axial speed in all profiles. Compare normalized displacement difference at 1072 to that at 680 and check aperture dependence. Verify early records against R945 to 720. The R946 finite-size calculations and first low P result are known. Finite-time agreement does not establish equality of asymptotic velocities.

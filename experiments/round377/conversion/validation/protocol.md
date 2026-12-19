@@ -1,0 +1,3 @@
+# Frozen reduced prediction
+
+Use N=205 and T=160, dt=.05, A=.00075, relative phase .37. Take integer momenta 4, 5 and 7, and use f=02134,03214 with all four nonzero second transverse phases. Compute the predicted transfer using the same leading-order mean field and no numerical fitting. Count settings with projected |g|>.001 as active. Require a factor 20 reduction in the complex time series error relative to the fixed-background prediction on every active setting. Report all failures and retain the suppressed cases. Also compare the direct measured mean displacement history with the formula used to predict it to within 2% of the final predicted displacement at all samples.

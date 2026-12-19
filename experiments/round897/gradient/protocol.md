@@ -1,0 +1,3 @@
+# Add back the measured scalar gradient
+
+Use counterpropagating waves with b±=(B±G)/2 at the launch plane, B the R791 empty scalar and dG/dt=c∂zB measured via the empty probe. Match both amplitude and axial gradient while omitting transverse curvature and non-scalar channels. Extend the terminal gradient linearly beyond t=720. Require empty field error <1 ppm and gradient error <.1 ppm per length. Evaluate ages with isolated R860 phases, and fit R791 acceleration and rate over 480–720. Test whether the absolute late M−W discrepancy shrinks by half from 7.579 ppm and the common acceleration is within 10% of R791 for both W and M. Compare with the original 0–280 age response and retain the R883 early RMS criterion. The center need not stay at rest.

@@ -1,0 +1,7 @@
+# R355. A genuine single-site impulse
+
+Remove the repeated grating and excite exactly one label at a single origin site. The two initial slices remain equal. Use 0<|A|≤.1. Keep the R353 nonlinear law, including unfolded ±1, ±4 and ±5 shifts. Analyze the full cubic periodic lattice, side N a multiple of five with N≥10. Require an independent N=65 control which is larger than the four-tick domain of dependence of the readout (four updates of maximum range 15, detector coordinate at most one). Derive the tick-four bound for x=±1,y=1,W=0 before scoring.
+
+Relative to R353, separate nearest transverse steps from small ±4 corrections. All transverse steps other than ±5 count as one step modulo five, while ±5 and W motion do not affect the counter or transverse coordinates modulo five. The on-site coefficient of a full, unreduced step is smaller than the one on a grating because ±5 links may leave the launch position. Treat the change in dominant range explicitly. Keep the permutation and unknown signed gain and offset per site. Predict a controlled threshold exists for the ratio of the first sorted gap to ρ² times the range, with the same ρ⁴ absolute precision scaling.
+
+Run a literal, uncollapsed CPU simulation on all 625 normalized rules at N=10, d=1,8,32 and multiple launch amplitudes. Add N=65 selected cases as independent image-free controls and compare measured path gaps, not exact equality of nonlinear fields across volumes. Include sign, additive error and permutation tests. Keep this separate from larger grating studies.

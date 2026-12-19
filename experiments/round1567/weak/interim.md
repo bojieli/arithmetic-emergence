@@ -1,0 +1,3 @@
+Seed 3708 at h=2/3 and .002 missed six directed entries in the first graph and had margin .00397. Staging alone recovered the exact graph at margin .88008 and passed delayed speed. The three prior accepted directions remain exact. Section 7 requires testing the resulting clock throughout the history. R1568 replays the observation with this recovered graph and keeps both readout gates.
+
+At six directions on h=2/3 the first screen accepted three. Two more recovered after staged pruning and the last, seed 3704, required the reciprocal candidate pool. All six recovered exact graphs and passed delayed speed. R1571 tests stability when only the order or detector noise changes.

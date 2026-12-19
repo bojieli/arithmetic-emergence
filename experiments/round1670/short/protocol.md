@@ -1,0 +1,5 @@
+# Weak compact pulse at width 144
+
+Section 7. R1653 preserved the unexpected G/F width dependence even after a tenfold amplitude reduction. A smooth response kernel on the launch family implies the sign-odd response F(W) begins with a W² term then a W⁴ term, while G(W) starts at W⁴. Halving a sufficiently short W should divide G/F by four. Use the R1651 launch with just the width changed to 144, both signs and both shapes, peak coefficient .002 and the same seeds and R1642 control.
+
+Compare R1652, R1651, R1670 and R1671 on identical evaluation windows starting at 2600 through 9596. Compare the whole G response to a forecast from F alone. Cancel the leading W² term with F(W)−4F(W/2), divide by .75 to recover its W⁴ term and multiply by the third moment ratio of G′ to F′. Predict the G/F ratio at 72 divided by that at 144 lies between .125 and .5 for six coarse directions at radius ten. Predict the F-only forecast of G at 144 beats zero in those six directions. Report each mesh, arm, physical flag, RMS, signed projection and even response separately. Lattice dispersion can change with width. The forecast tests the response to the prepared initial fields.

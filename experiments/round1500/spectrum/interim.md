@@ -1,0 +1,1 @@
+At 15/24 histories, h=1 only, β=.50 the 480–720 band accounts for just .0058–.0063% of the 300 to 600 decrease. The prediction fails. The regional cross term falls from +.26 to −.59 at 1200 as predicted. The peak is at 18.169 on both time steps. Following section 3's sampling example, R1501 returns to the original half-unit samples.

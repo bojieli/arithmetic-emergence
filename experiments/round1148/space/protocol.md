@@ -1,0 +1,5 @@
+# R1148 · Intermediate mesh for W=70, k=2
+
+Use h=2/3 at dt=.05, since h=.75 misses ρ=10. This spacing preserves sensor radius (index 15), axial and radial limits, physical apertures and scan windows. Apply the R1138 source with R=4800 z=±6000 for rest and .3. For .5 extend z to ±7000 as in R1132/R1147. Gaussian width 70, axial contraction W/γ, k=2 sector, positive chirality, phase π/7, T=8000. No other equation or launch changes. Reference at z=±6000 as R1128. Prior tests of larger rest boxes bound only numerical sensitivity to remote walls.
+
+Use every integer pair in 2000–8000 with ≥1000 or ≥3000 nominal proper units, measure phase via q2 at z=vt and ρ=10 and invert through measured stationary phase. Require monotone usable q2 with minimum relative amplitude ≥.05 on the scoring segment, at least 20/21 late positive currents and E100 >.5 of launch. Report lab, matched slope, full inverse, worst and individual failures at 500 ppm. Compare with h=1 and .5. Where possible estimate observed order from the signed phase and interval discrepancies on common endpoints. No threshold calibration on these arms. Preflight cloudml3 GPUs0,3 and GPU2 once free.

@@ -1,0 +1,3 @@
+# Smaller readout stencil after the primary results
+
+R1216 used eight-point interpolation for measurement and for steering. Keep exactly the same local phase-steering path. Compare eight, four, two and one nearest site for clock measurement alone, with the same rest reference, scoring and motion signals. Expect at least four sites suffice and a single nearest grid point fails from detector jumps. In this secondary check integrate only h=.25 and .125, both drives. Keep stencil of steering fixed even for nearest readout. Save raw local telemetry to check steering from delayed phase estimates and causality. Confirm prior-position access without anticipation. This tests how close to a point the detector can be on an actual finite grid.

@@ -1,0 +1,5 @@
+# Can averaging calibration rates recover the two timing losses?
+
+Sections 5 and 7. On repeated high-noise observations the R1547 launch estimate lost one pass relative to detrending, despite much smaller weight dispersion. The .003 seed 3302 repeat 2 and .01 seed 3305 repeat 3 have small rate errors but gaps above .05. A small denominator error accumulates across the whole record.
+
+Apply R1541's mean of 17 equal-duration phase differences within the original calibration interval to the inferred observer alone. Preserve first-site ages, time origin, original calibration tables, launch weights and graph solver. Recalculate observer error against the clean reading under the same new convention and retain the original readout gate too. Preserve every other gate. Compare all 64 R1548 observations, record changes in full decisions and worst gap, and verify the replayed readings, raw hashes, original decisions and timing errors. Predict recovery of at least one timing loss without new failures and lower median gap in at least six of eight directions per strength. Retrospective, with four repeats of each physical direction.

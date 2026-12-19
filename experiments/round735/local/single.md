@@ -1,0 +1,3 @@
+# R735 supplemental single fixed detector
+
+Use just one tap at x=15.36, without any inter-detector synchronization. Mark peak as in the primary protocol. Measure local Eulerian phase frequency by a linear fit to the phase in a ±5 frame neighborhood centered at the nearest sample. For a pure plane positive branch infer the ratio m/ω and speed magnitude c sqrt(1−m²/ω²), assuming the dispersion relation and known m. Compare those inferred clocks against the *independently tracked* R729 centroid. Use the same single-tap estimator in homogeneous continuum packets to predict finite-window bias. This is an observer conditional on dispersion and a calibrated fixed time base, not an independent measurement of clock dilation. Record all failures, including XY.

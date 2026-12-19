@@ -1,0 +1,3 @@
+# Post hoc scale-invariant center search
+
+The first scan produced false positives on nonlinear constant rules with a wrong center. A wrong channel may have very small amplitude, so an absolute threshold in launch units may accept a weak signal. Repeat the same fit on the same records, using residual divided by the maximum absolute reading of the candidate center during 0<t≤16. Keep the threshold. Exclude the t=0 value from the scale estimate. The original observer still supplies t=0 samples for quadrature, so this does not test a clock without a launch time. Treat peaks below 10⁻¹⁰ or a rank failure as indeterminate. Retain false positives and report minimum candidate amplitude and recovery at each resolution.

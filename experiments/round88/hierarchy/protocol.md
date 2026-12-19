@@ -1,0 +1,7 @@
+# Does one missing derivative split the next resonance into two bands?
+
+For a local force with Taylor terms 2 through n canceled around each signed sample, the first carrier-dependent change to its slope scales as εⁿ. Expand the nth power of a single modulated harmonic into frequencies lΘ for l = n,n−2,... positive. The spatial resonance centers should then occur near lΘ/2. Use the enclosed coefficient derivation and keep only the leading order, plus a separate forecast with the next-order diagonal and carrier phase shift for odd n.
+
+Primary n = 3. For ±1% and ±.7% offsets, each l = 1,3, center and ±.5 and ±1.5 relative half-widths, compute log singular gain over eight predicted growth times by exact tangent integration. Expect growth at center and a scaled error <10% at all corrected target frequencies using the next-order shift. Compare uncorrected predictions on those same modes. For physical sine tests set ±1% and first sine in N = 3670,3680,3690 and fourth sine in N = 4900,4910,4920. Expect equal-slice gain >100 at 3680 and 4910 for each sign and <10 at all four controls, each evaluated over eight predicted growth times for that harmonic. Then freeze a nonlinear verification.
+
+Additional n = 4. Only l = 2 at ±1%, five scaled offsets. Predict scaled gain discrepancy under 10% at eight growth times. Verify all tangent runs stay inside the local correction patch. This study does not test every band. The predicted coupling magnitude is a projection and could vanish for special parameters. No all-time theorem is asserted.

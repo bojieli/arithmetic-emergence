@@ -1,0 +1,9 @@
+# Does the same change predict wave speeds?
+
+Use the spatial coefficients from round 83 with q/q*=0,0.5,1,2 and no external source. Apply a plane perturbation ε cos(k·x) identically on both initial checkerboard slices, with ε=10⁻⁴ primary and 10⁻³ secondary. Wavelengths are 8,16,32,64. Directions are (1,0,0), (3,4,0)/5 and (1,2,2)/3. Evolve for approximately four long-wave periods (~4 wavelength/h ticks), measuring the actual spatial cosine projection every fourth tick. At that spacing infer the phase increment from the least-squares scalar recurrence y[j+1]+y[j−1]=2 cos(4ω)y[j]. Use no fitted adjustment of propagation speed. The exact invariant phase and parity reduction keeps the full nonlinear term.
+
+The predictions below use a prior expansion and a numerical evaluation of the linear transfer trace, before any nonlinear plane runs. With q=q* the angular spread of phase speeds should drop by a factor close to 16 upon doubling wavelength, versus 4 for the old rule. This follows from cancellation of the quartic anisotropy of the symbol. The common dispersive error in the axial speed should continue to fall by about 4. The intended test concerns plane phase speed only. No assertion follows about clocks or signal-front speeds.
+
+* Require absolute speed prediction errors below 10⁻⁸ for each primary launch compared with the unforced linear trace. Report the larger-amplitude comparison separately.
+* Require angular spread ratios at each doubling within 10% of 16 for q=q* and within 10% of 4 for q=0. Require the ordering of axial and body-direction speeds to reverse between q=0 and q=2q*. Compare the axial speed with the common limiting slope derived from the trace.
+* A deterministic plane reduction tests one field sector. It does not establish full Lorentz invariance or dimension selection.

@@ -1,0 +1,5 @@
+# Joint inference with one offset in space
+
+Both radii have the same unknown additive shift within ±.14. Recording begins at one of five offsets spaced by .2. Pulse amplitudes vary independently by up to 25%. A shared right phase hides the two absolute answers. Fit the first 53 five-channel samples by projection onto 16 equation-derived templates with interpolated shifts. Reserve eight samples per channel. For fitted powers p, set A=√(p₁p₂), B=√(p₃p₄). The normalized magnitude √max(0,2+(|Z|²−A²−B²)/(AB)) retains the relative phase. Require each power above .2.
+
+All 625 active trials pass arithmetic, offset, shift error below .005 and relative forecast error below .01. Maximum errors are 9.11×10⁻⁷ and 1.77×10⁻⁷ respectively. All 500 omissions and 25 uncoupled cases are silent. Timing is unconstrained for inactive records. Omission power errors compare to scheduled unmasked strengths and are unsuitable for interpreting the absent pulse. The inverse problem assumes known waveform family and sampling interval.

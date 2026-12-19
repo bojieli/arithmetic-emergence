@@ -1,0 +1,5 @@
+# R768 protocol
+Integrate the energy directly from R764's W and M initial data after zeroing the neutral pieces, at the R763 amplitude factors. Compare to scalar signals in R759 and R762–764. Use physical x volume and kinetic, spatial, graph potential contributions. Report the equivalent charge E/(4πc³) for normalization H=cQ/D. Resolve missing axial cell corrector cost via the actual layered edge weights versus homogenized energy. Include radial continuum and sampled cylinder checks, dependence on distance, window, amplitude, composition and occupied detectors. This is a retrospective comparison, CPU only.
+
+## Follow-up after seeing energy shortfall
+Estimate scalar radiation from ∫Q̇² via single-site data, assuming outgoing spherical propagation. Check matched retarded ages 80–100. Test spherical CPU evolution of the homogeneous model with no incoming boundary wave, measuring the integrated source, energy and virial endpoint terms at corresponding ages, along with the remote signal and perturbative limit. Evaluate whether ballistic dispersion at very low amplitude predicts residual charge reduction. These are post hoc diagnostics.

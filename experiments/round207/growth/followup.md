@@ -1,0 +1,5 @@
+# Additional diagnostics after primary scoring
+
+1. Distinguish imposed generator count from the measured growth plateau. Within this family only, derive the information content of the single ball count B(2). Check against the independently computed BFS histograms.
+2. Report decision sensitivity at tolerance .15 and .35, and pair each of the first three ball intervals with the next heat interval, leaving all other decision rules fixed. These robustness tests use the same data. They are not evidence for retuning the original protocol.
+3. Investigate the weighted heat exponents approaching six in the largest 3D boxes. The fifth-step subgraph at m=5 preserves all fast residues. Approximate full return by the product of fifth-only return on its component and short-only return on the fast cell of 5^(d+1) states. Enumerate the cell Laplacian and compare return and slope errors at all measured times. This is a derived approximation, not an identity. The prescribed form has no fitted parameter.

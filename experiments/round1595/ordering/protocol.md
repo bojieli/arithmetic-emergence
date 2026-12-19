@@ -1,0 +1,5 @@
+# Does the clock still meet the retention requirement when timing becomes impossible?
+
+Sections 6 and 7. A model may already have lost too much energy from the fixed aperture when the rate bound crosses the threshold. For R1560 compute the first sampled time with less than half the initial internal energy in radius 24, the first charge drift of at least .001, and the first failure of the site's original amplitude or phase-increment gate. Verify against the archived minimum and peak drift. Energy conservation is measured only at endpoints and remains a separate full-record check.
+
+Using saved core velocities and the R1591 windows, find the earliest end time when the running ratio bound exceeds 500 ppm. Compare with the earliest of the three physical gate failures. Report the bound using only windows ending strictly before that failure. Also report the minimum retention during each of the two frozen windows. Do not restart the clock on reentry. Predict that the .65625 case at coarse resolution loses retention before its first ratio obstruction. If so this is a limitation of interpreting that obstruction as a failure of an otherwise qualifying clock.

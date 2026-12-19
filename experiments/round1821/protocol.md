@@ -1,0 +1,5 @@
+# Does a small inertia mismatch predict the sign of the entire clock history?
+
+Sections 7 and 8. The R1820 comparison changes K=1+α(H−1) from α=1 to zero. A smooth equation near the common transformation should generate a linear source proportional to α−1. At each mesh use the measured departure of α=0 from α=1 to predict the departures at .9 and 1.1 by scaling it by .1 and −.1. This stronger extrapolation assumes modest nonlinear response even at zero. Independently test the local sign reversal by predicting the 1.1 departure as the negative of the .9 departure.
+
+Keep the R1820 pulse, both signs, calibration and physical gates. From 630 to 1150 take all six signed clock differences after subtracting matched rest readings, relative to 250. At each site and sign compare the full time series as a single vector. Require relative Euclidean prediction error below 10% separately in each case. Report absolute pass counts too. A sign change in the departure from the symmetric control need not mean the raw discrepancy changes sign on a finite mesh.

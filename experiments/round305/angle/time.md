@@ -1,0 +1,3 @@
+# Finite-time follow-up
+
+The original particular amplitude ratio approached .169 at θ=.2/n. A turned-on source must also excite a homogeneous response. In the single linear forced intermediate mode initialize u₀=0 and a time-symmetric zero derivative (half first force step). Evaluate the exact recurrence at times T=25.6 and 25.6 n² for the same angular scaling. Remove the drive phase in each law. Forecast convergence in relative coefficient at fixed duration and finite nonzero disagreement in the growing window. Check by direct stepping for n through 16. Compare exact denominators against an independent high-precision evaluation of the neutral symbol.

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 856" width="1400" height="856">
+<rect width="1400" height="856" fill="#faf9f5"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="55" y="65" font-size="42" fill="#132c43" font-weight="700" text-anchor="start">Does a larger box change how the wave evolves?</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="55" y="110" font-size="24" fill="#132c43" font-weight="400" text-anchor="start">The launch, microscopic rule and observation time are identical. Only the size of the periodic grid changes.</text>
+<path d="M80 161 L118 161" stroke="#132c43" stroke-width="5"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="128" y="169" font-size="23" fill="#132c43" font-weight="600" text-anchor="start">500 × 500 × 1000</text>
+<path d="M408 161 L446 161" stroke="#bd4627" stroke-width="5"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="456" y="169" font-size="23" fill="#bd4627" font-weight="600" text-anchor="start">500 × 500 × 1600</text>
+<path d="M736 161 L774 161" stroke="#13745f" stroke-width="5"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="784" y="169" font-size="23" fill="#13745f" font-weight="600" text-anchor="start">640 × 640 × 1000</text>
+<path d="M1064 161 L1102 161" stroke="#7447a5" stroke-width="5"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="1112" y="169" font-size="23" fill="#7447a5" font-weight="600" text-anchor="start">560 × 560 × 1320</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="100" y="215" font-size="25" fill="#132c43" font-weight="700" text-anchor="start">First harmonic inside the core</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="100" y="244" font-size="20" fill="#617588" font-weight="400" text-anchor="start">Action relative to initial total first-harmonic action</text>
+<path d="M100 551.0 L625 551.0" stroke="#c8d1d9" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="88" y="557.0" font-size="18" fill="#617588" font-weight="400" text-anchor="end">0%</text>
+<path d="M100 478.5 L625 478.5" stroke="#c8d1d9" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="88" y="484.5" font-size="18" fill="#617588" font-weight="400" text-anchor="end">25%</text>
+<path d="M100 406.0 L625 406.0" stroke="#c8d1d9" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="88" y="412.0" font-size="18" fill="#617588" font-weight="400" text-anchor="end">50%</text>
+<path d="M100 333.5 L625 333.5" stroke="#c8d1d9" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="88" y="339.5" font-size="18" fill="#617588" font-weight="400" text-anchor="end">75%</text>
+<path d="M100 261.0 L625 261.0" stroke="#c8d1d9" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="88" y="267.0" font-size="18" fill="#617588" font-weight="400" text-anchor="end">100%</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="100.0" y="584" font-size="19" fill="#617588" font-weight="400" text-anchor="middle">0</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="231.25" y="584" font-size="19" fill="#617588" font-weight="400" text-anchor="middle">723</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="362.5" y="584" font-size="19" fill="#617588" font-weight="400" text-anchor="middle">1446</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="493.75" y="584" font-size="19" fill="#617588" font-weight="400" text-anchor="middle">2170</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="625.0" y="584" font-size="19" fill="#617588" font-weight="400" text-anchor="middle">2893</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="362" y="623" font-size="21" fill="#617588" font-weight="400" text-anchor="middle">Elapsed model time</text>
+<path fill="none" stroke="#132c43" stroke-width="3.5" d="M100.00,267.64 L132.81,274.86 L165.62,281.12 L198.44,282.89 L231.25,288.31 L264.06,296.61 L296.88,303.68 L329.69,309.32 L362.50,314.19 L395.31,316.99 L428.12,319.80 L460.94,327.03 L493.75,341.05 L526.56,357.62 L559.38,383.65 L592.19,409.63 L625.00,435.80"/>
+<circle cx="100.00" cy="267.64" r="4" fill="#132c43"/>
+<circle cx="165.62" cy="281.12" r="4" fill="#132c43"/>
+<circle cx="231.25" cy="288.31" r="4" fill="#132c43"/>
+<circle cx="296.88" cy="303.68" r="4" fill="#132c43"/>
+<circle cx="362.50" cy="314.19" r="4" fill="#132c43"/>
+<circle cx="428.12" cy="319.80" r="4" fill="#132c43"/>
+<circle cx="493.75" cy="341.05" r="4" fill="#132c43"/>
+<circle cx="559.38" cy="383.65" r="4" fill="#132c43"/>
+<circle cx="625.00" cy="435.80" r="4" fill="#132c43"/>
+<path fill="none" stroke="#bd4627" stroke-width="3.5" d="M100.00,267.64 L132.81,274.86 L165.62,281.11 L198.44,282.88 L231.25,288.29 L264.06,296.60 L296.88,303.67 L329.69,309.72 L362.50,315.06 L395.31,319.65 L428.12,327.97 L460.94,341.20 L493.75,361.47 L526.56,390.68 L559.38,427.26 L592.19,467.66 L625.00,495.02"/>
+<circle cx="100.00" cy="267.64" r="4" fill="#bd4627"/>
+<circle cx="165.62" cy="281.11" r="4" fill="#bd4627"/>
+<circle cx="231.25" cy="288.29" r="4" fill="#bd4627"/>
+<circle cx="296.88" cy="303.67" r="4" fill="#bd4627"/>
+<circle cx="362.50" cy="315.06" r="4" fill="#bd4627"/>
+<circle cx="428.12" cy="327.97" r="4" fill="#bd4627"/>
+<circle cx="493.75" cy="361.47" r="4" fill="#bd4627"/>
+<circle cx="559.38" cy="427.26" r="4" fill="#bd4627"/>
+<circle cx="625.00" cy="495.02" r="4" fill="#bd4627"/>
+<path fill="none" stroke="#13745f" stroke-width="3.5" d="M100.00,267.64 L132.81,274.86 L165.62,281.12 L198.44,282.88 L231.25,288.27 L264.06,296.47 L296.88,304.08 L329.69,309.46 L362.50,313.71 L395.31,317.40 L428.12,322.28 L460.94,329.31 L493.75,340.66 L526.56,359.12 L559.38,387.91 L592.19,419.11 L625.00,447.19"/>
+<circle cx="100.00" cy="267.64" r="4" fill="#13745f"/>
+<circle cx="165.62" cy="281.12" r="4" fill="#13745f"/>
+<circle cx="231.25" cy="288.27" r="4" fill="#13745f"/>
+<circle cx="296.88" cy="304.08" r="4" fill="#13745f"/>
+<circle cx="362.50" cy="313.71" r="4" fill="#13745f"/>
+<circle cx="428.12" cy="322.28" r="4" fill="#13745f"/>
+<circle cx="493.75" cy="340.66" r="4" fill="#13745f"/>
+<circle cx="559.38" cy="387.91" r="4" fill="#13745f"/>
+<circle cx="625.00" cy="447.19" r="4" fill="#13745f"/>
+<path fill="none" stroke="#7447a5" stroke-width="3.5" d="M100.00,267.64 L132.81,274.86 L165.62,281.03 L198.44,282.88 L231.25,288.27 L264.06,296.42 L296.88,304.23 L329.69,309.71 L362.50,314.04 L395.31,320.11 L428.12,328.36 L460.94,340.08 L493.75,360.95 L526.56,390.15 L559.38,422.97 L592.19,451.33 L625.00,474.72"/>
+<circle cx="100.00" cy="267.64" r="4" fill="#7447a5"/>
+<circle cx="165.62" cy="281.03" r="4" fill="#7447a5"/>
+<circle cx="231.25" cy="288.27" r="4" fill="#7447a5"/>
+<circle cx="296.88" cy="304.23" r="4" fill="#7447a5"/>
+<circle cx="362.50" cy="314.04" r="4" fill="#7447a5"/>
+<circle cx="428.12" cy="328.36" r="4" fill="#7447a5"/>
+<circle cx="493.75" cy="360.95" r="4" fill="#7447a5"/>
+<circle cx="559.38" cy="422.97" r="4" fill="#7447a5"/>
+<circle cx="625.00" cy="474.72" r="4" fill="#7447a5"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="790" y="215" font-size="25" fill="#132c43" font-weight="700" text-anchor="start">Second harmonic in the whole box</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="790" y="244" font-size="20" fill="#617588" font-weight="400" text-anchor="start">Contrast relative to initial total contrast</text>
+<path d="M790 551.0 L1315 551.0" stroke="#c8d1d9" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="778" y="557.0" font-size="18" fill="#617588" font-weight="400" text-anchor="end">0%</text>
+<path d="M790 493.0 L1315 493.0" stroke="#c8d1d9" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="778" y="499.0" font-size="18" fill="#617588" font-weight="400" text-anchor="end">5%</text>
+<path d="M790 435.0 L1315 435.0" stroke="#c8d1d9" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="778" y="441.0" font-size="18" fill="#617588" font-weight="400" text-anchor="end">10%</text>
+<path d="M790 377.0 L1315 377.0" stroke="#c8d1d9" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="778" y="383.0" font-size="18" fill="#617588" font-weight="400" text-anchor="end">15%</text>
+<path d="M790 319.0 L1315 319.0" stroke="#c8d1d9" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="778" y="325.0" font-size="18" fill="#617588" font-weight="400" text-anchor="end">20%</text>
+<path d="M790 261.0 L1315 261.0" stroke="#c8d1d9" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="778" y="267.0" font-size="18" fill="#617588" font-weight="400" text-anchor="end">25%</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="790.0" y="584" font-size="19" fill="#617588" font-weight="400" text-anchor="middle">0</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="921.25" y="584" font-size="19" fill="#617588" font-weight="400" text-anchor="middle">723</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="1052.5" y="584" font-size="19" fill="#617588" font-weight="400" text-anchor="middle">1446</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="1183.75" y="584" font-size="19" fill="#617588" font-weight="400" text-anchor="middle">2170</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="1315.0" y="584" font-size="19" fill="#617588" font-weight="400" text-anchor="middle">2893</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="1052" y="623" font-size="21" fill="#617588" font-weight="400" text-anchor="middle">Elapsed model time</text>
+<path fill="none" stroke="#132c43" stroke-width="3.5" d="M790.00,551.00 L822.81,548.14 L855.62,546.45 L888.44,546.30 L921.25,546.71 L954.06,546.80 L986.88,546.24 L1019.69,545.25 L1052.50,544.19 L1085.31,542.91 L1118.12,541.52 L1150.94,537.62 L1183.75,526.18 L1216.56,505.41 L1249.38,463.69 L1282.19,423.93 L1315.00,389.32"/>
+<circle cx="790.00" cy="551.00" r="4" fill="#132c43"/>
+<circle cx="855.62" cy="546.45" r="4" fill="#132c43"/>
+<circle cx="921.25" cy="546.71" r="4" fill="#132c43"/>
+<circle cx="986.88" cy="546.24" r="4" fill="#132c43"/>
+<circle cx="1052.50" cy="544.19" r="4" fill="#132c43"/>
+<circle cx="1118.12" cy="541.52" r="4" fill="#132c43"/>
+<circle cx="1183.75" cy="526.18" r="4" fill="#132c43"/>
+<circle cx="1249.38" cy="463.69" r="4" fill="#132c43"/>
+<circle cx="1315.00" cy="389.32" r="4" fill="#132c43"/>
+<path fill="none" stroke="#bd4627" stroke-width="3.5" d="M790.00,551.00 L822.81,548.14 L855.62,546.59 L888.44,546.33 L921.25,546.73 L954.06,546.77 L986.88,546.21 L1019.69,545.40 L1052.50,544.12 L1085.31,541.50 L1118.12,535.65 L1150.94,524.95 L1183.75,503.48 L1216.56,465.52 L1249.38,419.63 L1282.19,374.34 L1315.00,352.62"/>
+<circle cx="790.00" cy="551.00" r="4" fill="#bd4627"/>
+<circle cx="855.62" cy="546.59" r="4" fill="#bd4627"/>
+<circle cx="921.25" cy="546.73" r="4" fill="#bd4627"/>
+<circle cx="986.88" cy="546.21" r="4" fill="#bd4627"/>
+<circle cx="1052.50" cy="544.12" r="4" fill="#bd4627"/>
+<circle cx="1118.12" cy="535.65" r="4" fill="#bd4627"/>
+<circle cx="1183.75" cy="503.48" r="4" fill="#bd4627"/>
+<circle cx="1249.38" cy="419.63" r="4" fill="#bd4627"/>
+<circle cx="1315.00" cy="352.62" r="4" fill="#bd4627"/>
+<path fill="none" stroke="#13745f" stroke-width="3.5" d="M790.00,551.00 L822.81,548.14 L855.62,546.45 L888.44,546.30 L921.25,546.71 L954.06,546.81 L986.88,546.23 L1019.69,545.35 L1052.50,544.26 L1085.31,542.35 L1118.12,539.75 L1150.94,535.25 L1183.75,524.09 L1216.56,499.04 L1249.38,456.01 L1282.19,410.81 L1315.00,373.65"/>
+<circle cx="790.00" cy="551.00" r="4" fill="#13745f"/>
+<circle cx="855.62" cy="546.45" r="4" fill="#13745f"/>
+<circle cx="921.25" cy="546.71" r="4" fill="#13745f"/>
+<circle cx="986.88" cy="546.23" r="4" fill="#13745f"/>
+<circle cx="1052.50" cy="544.26" r="4" fill="#13745f"/>
+<circle cx="1118.12" cy="539.75" r="4" fill="#13745f"/>
+<circle cx="1183.75" cy="524.09" r="4" fill="#13745f"/>
+<circle cx="1249.38" cy="456.01" r="4" fill="#13745f"/>
+<circle cx="1315.00" cy="373.65" r="4" fill="#13745f"/>
+<path fill="none" stroke="#7447a5" stroke-width="3.5" d="M790.00,551.00 L822.81,548.14 L855.62,546.59 L888.44,546.30 L921.25,546.74 L954.06,546.75 L986.88,546.18 L1019.69,545.41 L1052.50,544.16 L1085.31,541.11 L1118.12,536.02 L1150.94,525.78 L1183.75,502.63 L1216.56,463.67 L1249.38,419.23 L1282.19,383.76 L1315.00,362.72"/>
+<circle cx="790.00" cy="551.00" r="4" fill="#7447a5"/>
+<circle cx="855.62" cy="546.59" r="4" fill="#7447a5"/>
+<circle cx="921.25" cy="546.74" r="4" fill="#7447a5"/>
+<circle cx="986.88" cy="546.18" r="4" fill="#7447a5"/>
+<circle cx="1052.50" cy="544.16" r="4" fill="#7447a5"/>
+<circle cx="1118.12" cy="536.02" r="4" fill="#7447a5"/>
+<circle cx="1183.75" cy="502.63" r="4" fill="#7447a5"/>
+<circle cx="1249.38" cy="419.23" r="4" fill="#7447a5"/>
+<circle cx="1315.00" cy="362.72" r="4" fill="#7447a5"/>
+<path d="M55 659 L1345 659" stroke="#aabac4" stroke-width="1"/>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="55" y="709" font-size="28" fill="#132c43" font-weight="700" text-anchor="start">Extending only the axial dimension reduces final core action from 39.7% to 19.3%.</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="55" y="753" font-size="22" fill="#617588" font-weight="400" text-anchor="start">The change appears late. Through time 180.8 the two central amplitudes differ by less than 0.01% of launch.</text>
+<text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" x="55" y="796" font-size="22" fill="#617588" font-weight="400" text-anchor="start">The two plots use different measures. These finite boxes do not determine behavior in an infinite volume.</text>
+</svg>

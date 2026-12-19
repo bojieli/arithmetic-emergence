@@ -1,0 +1,3 @@
+# R1175 independent check
+
+Before exact coefficient calculations, test the R1162 integer power and leading short-time sign with the direct angular charge Taylor jets. Use exact integer homogeneous microscopic convolution in imaginary time with even integral frequencies and real Fourier launches. Include flat, nonmonotone and degenerate positive spectra, k sharing factors with N, and both pure and mixed launches at all odd sizes from 3 through 25. Scan through degree p+2 and at least order p+4 in time. Predict vanishing lower degrees and a nonzero leading change in the signed J convention with the same sign for all spectra. Seek a second derivation of the time degree by counting interaction vertices. Investigate frequency order violations separately.

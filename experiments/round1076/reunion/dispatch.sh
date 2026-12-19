@@ -1,0 +1,2 @@
+set -eu
+COPYFILE_DISABLE=1 tar cf - walk.npz init.py screen.py move.cu run.sh reduce.py worker.sh lane.sh |mier-connect ssh cloudml4 -- 'mkdir /dev/shm/arithmetic-r1076 && ln -s /dev/shm/arithmetic-r1076 /public-tools/r1076 && cd /public-tools/r1076 && tar xkf - && ln -s /public-tools/r969/pure.npz /public-tools/r1041/screened_0.04_960.npy . && test -r pure.npz && sha256sum screened_0.04_960.npy && prior=r1060 sh lane.sh 3 plus p200 .04 0 minus p200 .04'

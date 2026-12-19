@@ -1,0 +1,3 @@
+# Can a single early rest rate replace a stored phase history?
+
+Section 7 starts from rhythms calibrated at rest. R1807 uses the entire unforced inverse phase trajectory. A simpler clock counts cycles using a constant rate. For each of the four preparations use the rest phase change from 100 to 500 divided by 400. The earliest pulse reaches the observation region after this calibration. Start each reading at 500. Score every interval of at least 32 until 2300, both unforced and signed histories, at the first sample and the scalar level. Preserve the R1807 reference times and gates. Half-unit observations are primary. If even the unforced clock fails, a stationary preparation should precede further waveform sweeps.

@@ -1,0 +1,3 @@
+# How unequal strengths change the timing signal
+
+The power vector cancels a common amplitude. It still depends on relative amplitudes. For independent shifts uniform in ±.1%, ±.3%, ±1%, ±3%, counts of unique on-time triggers were 625, 558, 70 and 3 out of 625. Another 34 of the ±1% runs triggered one tick off schedule, and 521 had no trigger. Under ±1% common variation all 625 triggered on time and reported the right number. No false number appeared, although almost all strong perturbations caused abstention. The nominal 25-case long panel had one trigger per case at the right tick and no repeats over 32,001 observations. The same timing held in the uncoupled control, with no numerical output. These horizons do not exclude later recurrences.

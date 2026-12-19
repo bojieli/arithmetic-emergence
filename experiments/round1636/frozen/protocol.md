@@ -1,0 +1,3 @@
+# Transfer of six clock coefficients
+
+Section 7. Freeze each site's pair of R1635 cubics from native coarse 3801. Test independently applied maps on every R1596 seed, mesh and interaction strength. No second rhythm enters a reading after calibration. Score both absolute and differential errors relative to true 1200-unit duration, movement and physical checks. Verify the training score. Predict all three errors below 500 ppm at both sites for six of the seven other coarse native seeds. Coarse 3806–08 individual optima were already seen. Cross-grid and cross-strength use the exact same calibration. Distinguish transfer failure from a per-record capacity failure. Check a shorter duration of 600 as a separate test of window dependence.

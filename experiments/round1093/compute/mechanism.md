@@ -1,0 +1,3 @@
+# ID55 material ablation
+
+After ID55 passed, ask which effective coefficient predicts the nonlinear signals. Keep its original h=.02 detector weights. On a coarser CPU grid h=.1, dt=.02 compare the two-step medium to its label-dependent harmonic continuum reduction and a scalar uniform coefficient equal to its measured neutral curvature. Use the same first 8 fresh test cases in all three. Compare neutral waveform RMS, parity waveform relative L² errors and fixed-detector accuracy to original fine ID55, before assessing alternatives. The simple effective model hypothesis predicts lower errors for the label-dependent approximation than the neutral-only scalar model. This is an exploratory diagnostic. It uses the same test inputs, several of which are unusually easy.

@@ -1,0 +1,2 @@
+# Correct R733 bond ordering
+Repeat the 36 R733 conditions with the identical maps on each host. Map slot 0 now drives stride 1 and slot 2 drives stride n². Verify primitive adjacency along each assigned axis excluding the periodic seam. Reuse R733 criteria unmodified. Compare with prior RMS offsets and report the magnitude and sign of change without assuming size bias explains the original residual.

@@ -1,0 +1,3 @@
+## Variable path ages
+
+R1113's lower-duration edge used the last previous eligible record for each right endpoint. This covers every left endpoint on a constant-speed uniform time grid. On the centroid path, adjacent right endpoints can gain zero or multiple past records, skipping left endpoints when attaching that edge. An automated feasibility check caught the issue on the first centroid solve. For every left endpoint directly attach its edge to the suffix beginning at the first eligible right endpoint. Derive both indices from the same last-eligible array to avoid rounding mismatches. Rerun every bracket.

@@ -1,0 +1,7 @@
+# Forecast and acquisition checks
+
+R1147 uses the same method as the paired [R1142 free forecast](../../round1142/spatial/method.md), with W=70 and axial Gaussian width W√.75 rather than mass-scaled W. The free-wave shifts here use physical radial extent 1200 and 1500 axial quadrature nodes. Raising to 1550 and 1900 respectively changes free phase by at most 1.4×10⁻¹¹ radians. These free calculations are independent of both new trajectories.
+
+For the supplemental forecast, add each h=.5 minus h=1 free phase trace to the corresponding h1 nonlinear trajectory at v=0 and .5. The moving and stationary traces are advanced from the same origin phase. On the usual window criterion this gives a +888.94 ppm worst discrepancy on 2393–3548, whole +123.52 ppm, matched slope +130.49 ppm, 104,511 failures. This calculation assumes that the nonlinear preparation error and the spatial dispersion error are additive in phase. Its performance checks this approximation.
+
+A finite-grid check compares all ten detector coordinates for every integer endpoint against the on-grid raw values, validates energy within radius 100 by independent summation and compares the launch energy with the separated stencil quadrature of R1140. The reduced local data keep all Fourier components and radii. The full stationary reference has axial boundaries at ±7000. domain.py compares against the R1138 stationary cylinder with ±6000 endpoints.

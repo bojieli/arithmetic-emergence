@@ -1,0 +1,3 @@
+# Is post-pulse disagreement a lattice effect?
+
+R1819 and article section 7. The symmetric continuum trajectory has no residual once both characteristics clear the pulse. Second-order spatial errors should fall by about four when h halves. Compare width 72 and ±.08 with α=0 and 1 at h=.125 and .0625 with dt=.03125. Shorten the domain and center the pulse at 480, allowing initial support to start outside the stationary profiles. Calibrate at 50–250 and measure 250–1150. Measure late rates from 630. Compare only matched runs in this protocol. Expect a fourfold reduction for the symmetric case and a persistent residual for the uncoupled case. R1818 independently tests the original timing.

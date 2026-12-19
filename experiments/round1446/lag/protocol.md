@@ -1,0 +1,7 @@
+# Does a probe shift when the charge excursion occurs?
+
+Sections 3 and 7. In the R1445 β=.80 ordinary-only enhancement the peak of the interaction moves earlier by about 750 with the probe. Its final mean is much smaller. If the probe only seeds a growing instability, exponential growth with common rate and a different starting magnitude amounts to a time translation. Predict a lag from the first threshold crossing and test later values without fitting the maximum.
+
+Use the signed absolute-unit interaction from the four R1445 arms. Smooth each with a trailing 120-unit trapezoidal mean to reduce fast ripple. Take the first |mean|≥.01 in both histories. Match those times. Compare the next 1200 units starting 200 after the probe crossing, using the shifted unforced history versus the unshifted one. Require complete support for both, record missing comparisons as failures. No amplitude adjustment. Report RMS error and maximum error relative to peak absolute smoothed probe signal in that test interval. Recheck the original 1200-unit final mean. Repeat for thresholds .005 and .02 as sensitivity checks.
+
+Predict at β=.80 on each grid that the .01 shift more than halves RMS error and reduces relative maximum error below .25. This is a diagnostic after seeing the peak times, not an independent forecast. The other allocations test specificity. A negative result may indicate a change in waveform, growth rate or sign.

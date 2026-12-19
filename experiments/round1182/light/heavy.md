@@ -1,0 +1,1 @@
+Use the same single-object receivers as R1174 on the R1182 heavy record and the corresponding R1148 stationary reference. Keep all tests and aperture geometry. The heavy solver, nominal drift and localization analyses belong to the heavy study. Do not infer shared-path timing from two separate observers.

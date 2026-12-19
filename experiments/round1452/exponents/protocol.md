@@ -1,0 +1,7 @@
+# When does a local amplitude exponent cease to describe the data?
+
+Section 3. For a single wave on 25 sites the weak fractional change has leading amplitude exponent 23 at fixed time. If every signed history were A²³ times a common curve, taking absolute maxima within any common interval would still give 23. A changing maximum time cannot explain failure of exact proportionality on its own.
+
+Use the 150 separate 100-unit maxima from R1384. Calculate the centered log slope across .9975A and 1.0025A, repeated across .995A and 1.005A, for every interval. Also take fixed windows through 4800, 9000–11000, 11500–13500 and 4800–15000. Across all seven sampled amplitudes report the adjacent log slopes, the interval of the peak and the ratio to the baseline times the 23rd power. Check every early and late maximum against R1384. The tick at a window boundary belongs to the preceding interval.
+
+The R1384 fine-step extrema are already known. This is a retrospective diagnostic. Compare the first 100 units with the 1700 and 10000 bins, and check whether a negative slope between 1.005 and 1.01 persists within 9000–11000 without the later 12600 excursion. Flag disagreement in sign on refinement and differences above 10% relative to the finest-grid slope, using a minimum scale of one. A secant near a small or switching maximum need not approximate a derivative. No inference on the zero-amplitude limit from this finite scan.

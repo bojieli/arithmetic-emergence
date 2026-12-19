@@ -1,0 +1,3 @@
+# Filter selection checks
+
+Study translation-invariant real scalar convolution on the infinite cubic lattice. Require preservation of constants, all nonzero fifth-root tuple cancellations, real inversion symmetry and either or both notions of positivity. Compare a continuum symbol test to a periodic 20³ sampling test. Verify folded mass, first moments, support radii, symbol signs and angular damping for constructed examples. The compact alternative was found by exploratory search among residue representatives between zero and six. Reproduce the search deterministically and check the resulting autocorrelation independently. Integer checks and an analytic proof take priority over samples. No simulation fit or observed scattering is used.

@@ -1,0 +1,7 @@
+# Holding one operand fixed changes the interference
+
+The two A pulses encode the same column a at axial frequency zero. B changes from row 2 at frequency one to row v at frequency two. We use local first-mode phase references at the corresponding indices. All 25 first labels were correct in both the clock and mean. At the second time the mean gave all 25 products, passing the forecast of at least 20. The clock gave 15 correct labels and abstained on ten, all at v=2 or 3. Changing the later A from 2 to 3 gave only one of five correct mean labels and three of five clock labels. The experiment cannot accept two arbitrary pairs reliably.
+
+When the later A was absent and the earlier A encoded 2, the mean still gave (0,2,4,1,3) as v ran from 0 to 4. These are five false positives by the original complete-pair criterion, and exactly the five correct products for the alternative task of reusing the original pulse. The clock gave the correct product in three cases and abstained in two. Among the other eight invalid later inputs, the mean fired once and the clock never fired. The follow-up R170 defines the reuse task prospectively on different triples and controls.
+
+The A pulse can move beyond the origin and interact directly with the later B. Neither the readout nor the timing proves a stored number or a persistent clock. In the main panel the minimum projected intensity fraction retained at the second observation was .395 about the origin and .418 about the charge center. A measurement of the field and its phase references is still required.

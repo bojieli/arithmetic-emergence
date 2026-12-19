@@ -1,0 +1,2 @@
+set -eu
+tar -cf - evolve.cu run.py observe.py pure.npz mixed.npz weak.npz protocol.md|mier-connect ssh cloudml5 'set -eu; mkdir -p /public-tools/r613/compact;cd /public-tools/r613;tar -xf -;export TMPDIR=$PWD; test ! -f run.log; /usr/local/cuda/bin/nvcc -O3 -arch=native -std=c++17 evolve.cu -o evolve; nvidia-smi -i 2 --query-gpu=index,memory.used,utilization.gpu --format=csv;test "$(nvidia-smi -i 2 --query-gpu=memory.used --format=csv,noheader,nounits)" = 0; nohup env CUDA_VISIBLE_DEVICES=2 OPENBLAS_NUM_THREADS=1 python3 run.py >run.log 2>&1 </dev/null & echo $!'

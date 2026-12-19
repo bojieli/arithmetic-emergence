@@ -1,0 +1,5 @@
+# R238. Tightening the joint axial estimate
+
+R234's ridge choice did not certify the desired <10⁻⁶ accuracy for arbitrary axial displacement and drift at d=2,3. The actual error budget uses an ℓ¹ coefficient constraint and an ℓ² detector constraint. Try minimizing the dual expression directly over the full axial frequency class with both measured channels. Keep the R234 θ=4 endpoint, complete time series, .003 coefficient budget and s=√(8/5)×10⁻⁸ noise scale.
+
+Use a smooth cone barrier or continuation to minimize s‖w‖₂+.006‖G−Jᵀw‖∞. Select weights by the actual dual objective and retain the previous ridge result for comparison. Evaluate every proposed bound with the same independent integer interval certificate. A value below 10⁻⁶ suffices. A larger value alone is inconclusive. If an approximate primal direction is obtained, contract to ‖v‖₁≤.003 and ‖2Jv‖₂≤.9s and test ±v under the full nonlinear neutral equation coupled to an infinitesimal charged pulse. Report the operational score only for true paired detector distance ≤s and true weighted P split >10⁻⁶.

@@ -1,0 +1,3 @@
+# Sign reversal at matched source field and gradient
+
+Negate both of the incident traces in R897. Measure motion and clock response using R860 extended calibrations. Check the negative empty probe against the negative field (<1 ppm) and negative gradient (<.1 ppm per length). At R36 predict acceleration sign-odd within 10% of R791. Test whether the gradient explains the late discrepancy through an even effect. At first order a pure odd spatial field has zero symmetric central clock response in this uniform medium. Require odd rate change against R891 below 1 ppm for the three early windows and 480–720, report even change and net mismatch separately. Compare all apertures.

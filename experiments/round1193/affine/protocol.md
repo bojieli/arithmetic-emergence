@@ -1,0 +1,3 @@
+# Affine background at fixed physical times
+
+Restore the internal linearized site force omitted from R1188. Predict the sharp exterior speed over any bounded physical time range and a common compact initial region equals the homogeneous principal group-velocity supremum. Test the lower packet construction in 1D at T=2, h=1/64,1/128,1/256,1/512,1/1024. Use X=1+.5x, B=.95, r=.1, μ largest, carrier at R1188 upper maximum. Keep width 10 lattice units, packet initial state independent of h. Compare both trajectories with the full physical energy norm, predict error O(h) and positive energy fraction beyond x=cT+0.04 at finest h. Include a time-discretization check using matrix polynomial propagation with independently tightened tolerance. No nonlinear claim.

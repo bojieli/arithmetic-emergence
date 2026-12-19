@@ -1,0 +1,3 @@
+# The normalization accounts for the decline at .15 contrast
+
+Section 7 divides by initial internal energy. The prediction failed for all 24 paired histories. The minimum internal energy inside radius 24 increased slightly, adding .0000028 to .0000276 in original fractional units. The higher internal launch energy subtracted .000202 to .000285. Minima occurred around 3709–3738, well after launch. The apparent worsening at this contrast cannot be assigned to greater escape from the aperture. Total and internal launch energies can move oppositely because the energy of the common displacement is subtracted. R1419 resolves the individual contributions. Keep the original criterion.

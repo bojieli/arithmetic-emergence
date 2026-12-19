@@ -1,0 +1,3 @@
+# After passage of the front
+
+Extend R759 to t=720 on h=.08 and .04. Use the same fully unseeded data. Test late closure acceleration at t=480–720 and 540–720 with a quadratic in time plus sine and cosine at twice the measured isolated mean frequency, comparing to 2c³Q/D² for both 200 and 240. Require positive acceleration, both within 20% of prediction and their ratio within 15% of (240/200)². Test apertures 28,36,42. Report also uncompensated fit and whether a simple constant velocity is adequate. Use isolated trajectories to check phase drift. The very early response is dominated by a front impulse, so total displacement is not the test. This experiment tests persistent relative acceleration over one finite interval.

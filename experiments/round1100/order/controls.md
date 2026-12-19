@@ -1,0 +1,7 @@
+# Secondary controls
+
+After seeing the primary ages, distinguish three effects.
+
+1. Projection onto a fixed complex direction eliminates dependence of phase on which packets arrive, conditional on no missed turns. Use the first packet's unit vector as the anchor, compare each record to it, and add positive angles between successive scalar projections. Require projection magnitude at least .9 times vector norm. Repeat g1 and all bounded masks for A–E motion. Test whether mask-induced shifts are below 10⁻⁶ ppm. For D compare pass flags for this altered phase. Separately replace the entire calibration curve by one scalar positive frequency, the native rest end-to-end phase divided by 880. Report transfer and sensitivity to modulation.
+2. Compare the error against polygonal age and endpoint inertial age. The exact difference in target age is controlled by velocity variance through concavity of sqrt(1−v²). Calculate this for 0–880 and 200–880 and compare its quadratic approximation. Expect the initial launch errors for boosts to be mostly resolved by using inertial age. Expect the polygonal correction to dominate the PD shift between grids.
+3. Verify identifiability limits using two ordered harmonic streams with identical vectors yet different elapsed times. Count missed turns using independent complete data, separate launch and scored intervals. Derive an exact test on omitted frames with repeated records.

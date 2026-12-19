@@ -1,0 +1,7 @@
+# Can a delayed spatial measurement remove the bias in inferred speeds?
+
+Sections 2, 4 and 7. On the first finer R1434 cases the inferred graphs are exact but the per-channel speed gate fails. Measurement noise enters the curvature with gain proportional to h⁻². Regressing acceleration on this noisy quantity can change the slope. A valid check must preserve separate channel estimates.
+
+Reproduce the original R1514 sparse graph and use only the same high-noise 4800 prefix. The measured force residual and curvature use the original 13-point smoother and 17-point derivative. As an instrument use the mean of the smoothed curvature 32 samples before and after each retained time. This is near a rotation period of the two rhythms. These raw noise supports are disjoint since 32 exceeds 14+6 samples. For each channel separately divide the instrument times force sum by the instrument times curvature sum. Reject nonpositive coefficients or absolute normalized instrument correlation under .1 in any channel. Keep the existing .05 spread and 1% speed tests. Compare original regression, instrumental regression with the same coupling, and instrumental regression with R1552 coupling. Use no true labels in the fits. No clock verdict changes.
+
+Predict that at least six of eight directions at h=.4 and .01 meet the separate speed tests after refinement. Report weaker launches and other meshes separately, wrong graphs, bias, largest speed error, minimum correlation and losses. R1434 initial finer-grid refusals motivated the method.

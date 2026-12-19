@@ -1,0 +1,3 @@
+# R987 · Adjoint of accumulated age
+
+Compute discrete transposed radial first variation of R976 on h=1 dt=.0625, coefficient for unit neutral drive with independent center waveform b and primitive H. Validate the R941 raw and corrected age shifts averaged over 2096–2176 against R984 direct first variations for s=1,2,3 ending at 1811. Target max discrepancy below 1 microtime at nominal strength. Use analytic phase derivative, symmetric calibration slope at knots, gradient of normalized features, inverse isolated phase, all with launch fixed. Test whether a few temporal frequencies capture the cancellation of three steps. Compare corrected versus raw, assess delay/width sensitivity and calibration. In-memory checkpoints only.

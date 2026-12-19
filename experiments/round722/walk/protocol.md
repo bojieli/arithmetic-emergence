@@ -1,0 +1,3 @@
+# Untuned spatial walk
+
+Use R721 launch seed 0 with 8 independent quenched primitive walks (equiprobable X,x,Y,y) starting from identity, prefixes of lengths 2500,5000,10000,20000. The single closing bond has a periodic seam. No conditioning on visit counts. Compare to saved R721 uniform series response and to the fixed repeated XY comparator. Test whether median whole-run RMS falls by ≥40% between extreme meshes and whether every finest error is below .1. Predict a slower fall than the balanced walk. Record sample compliance scatter, individual errors and repeated measures. This tests finite-sample averaging for one-dimensional spatial disorder. It does not model a time-varying medium.

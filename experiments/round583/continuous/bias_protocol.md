@@ -1,0 +1,3 @@
+# R583 retrospective debiasing, before R579 release
+
+The continuous estimator underestimates distance in the old axial trials. For a secondary empirical correction use the primary result d and subtract a linear interpolation of median signed d−D errors anchored at the old D260 and D290 trials. This is an external calibration from prior axial histories. It should be reported separately from the primary model-only estimate. Evaluate interpolation at the newly hidden cases and extrapolation at D300. After correcting the inferred distance, re-fit u and v at the inferred continuous value. Also test a projected response with an additional D270 anchor. Do not snap estimates to a discrete grid.

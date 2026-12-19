@@ -1,0 +1,21 @@
+# Can a pair of receivers reject the source without an auxiliary run?
+
+R150/transit exposed false triggers in a single amplitude channel. The unmodulated source itself crossed half the free pulse peak. Here the emitter is nearly invariant under joint transverse inversion (X,Y)→(−X,−Y). The axial gauge preserves this symmetry when the charged source profile is inversion symmetric. A neutral signal proportional to sin(2πY/N) in grid coordinates is odd under the same inversion. Two simultaneous readings at ±b on Y can therefore cancel the emitter. The full grid evolves without imposing inversion symmetry. In particular the prepared pulse breaks inversion.
+
+## Signal and apparatus
+
+Retain the R150/transit source and t=40 pulse launch, width 3 and amplitude .0002, multiplied by sin(2πY/N) on both slices. The sender centered at W=−20 and receivers centered at W=20 are separated by 40. Read disks of radius 2 at ±b for b=4,8,…,24, with primary b=8 and 16. A single active measurement is
+
+u_n = (μ_n(+b)−μ_n(−b))/(2 A d_b e_n),
+
+where d_b is the exact positive disk average of sin(2πY/N), A=.0002 and e_n is the known four-step amplitude modulation of the neutral soft mode. No reversed launch or emitter-only trace enters this measurement. It requires synchronous readings and a prearranged subtraction across separated receivers. It still uses an external time index and a predicted vacuum template. There is no modeled readout circuit.
+
+## Calculations and thresholds
+
+The transverse phase is a free spatial eigenmode. Compute the vacuum trace from the one-dimensional recurrence in W with transverse symbols 2(1−cos(2πj/N)) for step j. For the uniform control use L−2γb PDP with D=.8 K L₁+.2 K L₄, P=1−L/C and b the saturating background. Predictions are saved before the 3D calculation. N600 free peak 39.734778 and half-height crossing 36.040994. N800 peak 39.960176 and crossing 36.191093. The two volumes have different transverse wavelengths, so their comparison is a change of apparatus, not a pure image test.
+
+* Trigger on the first rising half-vacuum-height crossing anywhere after launch through time 60. Require no no-pulse triggers at any radius when centered and residuals below 10⁻⁶ of threshold. Require triggers at both primary radii for the single positive pulse within .01 of the predicted vacuum crossing. Compare integer arrival ticks and interpolation. Also test the direct one-arm receiver against the same normalized threshold.
+* Score the time displacement by projection on the vacuum temporal derivative after removing amplitude, within ±5 of D/c. Also score the parabolic peak and both fixed- and own-height half crossings. Require fitted shifts of +1 to +8 in units 10⁻⁶ at both primary radii in both volumes, and positive peak shifts. The broad range comes from R150 and the off-axis line-integral predictions. This is a sign and scale forecast, without an exact fitted-time prediction in the inhomogeneous case.
+* Require centered single positive and sign-paired fits to agree within 1% of the active fitted delay. Require uniform fitted and peak shifts within 1% of the predictions, and γ=0 fitted delay below 1% of the active effect. Check vacuum trace maximum error <10⁻⁵ in absolute normalized units. The uniform prediction is a linearization, while the 3D launch retains self-interaction.
+* Quantify source miscentering, using positive Y shifts 10⁻⁵, .001, .2 and 2 at N600 without changing transmitter or receiver positions. Report separately false triggers, timestamp errors, and tolerance for 10% recovery of the centered fitted delay. Estimate the first-order tolerance by scaling the absolute bias at 10⁻⁵ and check the derivative against the .001 perturbation. This extrapolation is conditional on smooth behavior and not a certified tolerance interval.
+* Compare the matched receiver with a time-dependent gain left uncorrected and with a one-tick skew of the negative arm. Test the latter even with a similarly delayed vacuum template. Compute the no-sender residuals and trigger counts under the same clock choices. The planned phase correction assumes the known four-step mode and clock synchrony. Simulation steps and substep fits must be distinguished. All trials use the same initial background phase.

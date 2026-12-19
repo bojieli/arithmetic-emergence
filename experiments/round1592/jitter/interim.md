@@ -1,0 +1,1 @@
+Across five coarse directions only 2.30% of nearby window pairs reject 500 ppm on average. The 24-unit trailing mean at the frozen times rejected zero of five. This fails the smoothing prediction. Section 7 distinguishes displayed averages from the half-unit test. R1593 scans all windows after averaging and checks raw rates on the same end times.

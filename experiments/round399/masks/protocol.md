@@ -1,0 +1,3 @@
+# Static equilibria and separable backgrounds
+
+Prove that every static configuration on the periodic canonical lattice has zero potential energy. For separable fields X=a(t)b fixed across fifth-step translations, test the sign of M b² outside the support. Construct the spatial profiles for each nonempty proper support by solving the Dirichlet equation M_SS b²=1. Check all supports of the five-cycle and a 3D twisted 625-site sample of masks including almost-full support. Test the exponential growth of a transverse perturbation and the exact nonlinear reduction. This excludes only single-amplitude separable motion. The earlier traveling solutions are a separate case.

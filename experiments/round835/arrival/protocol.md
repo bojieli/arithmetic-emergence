@@ -1,0 +1,3 @@
+# Compare the same elapsed time after first contact
+
+R811's gap changes from 26.31 to 23.60 ppm, but the order reverses in later windows. Compare R791 D200 and R811 D240 at common retarded time τ=t−D/c. Use only the stored central records at R36. Evaluate the cumulative M−W differential age after removing its value at τ=0. Compare raw and D-weighted slopes for τ=0–100, 100–200, 200–280 and 140–380. The first three end before the nominal point-source round trip at D200. Finite support and dispersive propagation limit this interpretation. Check whether extrema in the discrepancy follow receiver lab time or elapsed time after signal arrival, with and without the incident amplitude scaling. This is a retrospective diagnostic.

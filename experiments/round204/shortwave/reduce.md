@@ -1,0 +1,3 @@
+# Resolve the k=0 reference for Z
+
+The .2 to .1 change of Z at k=0 was 21.18% of its finer amplitude. Expand the numerical test through spacing .025. Recenter the intermediate cylindrical grid on the detector and use a half-length and radius of 56. During the projection window the past cone is at most 46.6 units wide. The radial background remains on the original radial mesh. Work on Y only, and sum its contribution on retarded spheres. Keep a numerical support margin measured at one grid point per future update, and verify the centered solver against the original at .1 before scoring the new mesh. Test absolute agreement within 1% of the .1 k=0 timing scale. Also double the angular order at k=0,4.

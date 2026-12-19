@@ -1,0 +1,5 @@
+# Removing the initial neutral profile
+
+All nine runs completed. Starting from the weak charged profile with its internal mean removed, at h=.04 in the layered medium the neutral field changes at the two receivers first meet the 10% criterion at 257 for separation 200 and 313 for separation 240. The added delay of 56 agrees with 40/c=56.119 within the integer sampling. Over t=390–440 the signal relative to cQ/D is .979 and .982. The clock shifts are about −.003173 and −.002636. Closure at t=440 is .961 and .478. The projected central norm stays above .962 of initial. The uniform controls and h=.08 layered cases pass the same criteria. Scores (`results.log`).
+
+The input table has mean below 5.1×10⁻¹⁷. The layered cell correction creates a local initial internal mean of up to .0000282 on sampled h=.04 slices. Checks (`initial.log`). The field is compactly supported and the two bodies do not overlap. [R759](../../round759/zero/report.md) removes the correction. The measurement uses the other body's center against an isolated reference. Its response can include deformation and the effects of a transient wave. No static source law is identified by this test alone.

@@ -1,0 +1,5 @@
+# R1185 · Contracted k2 control at v=1/√5
+
+Match the R1174 and R1182 heavy arms on the same cloudml node with R4800, axial half-length 7000, W70, phase π/7, chirality +, h=2/3 dt=.05 T=8000. Use the R1171 solver unmodified with pad 4. This retains the central spatial wave number m₂/2 and rate √1.25 m₂ from R1182. Contract longitudinal width to W/√1.25 and include the corresponding advective derivative with unchanged peak. It is the prescribed rigid moving approximation. It omits the nonlinear rest-history tilt of R1115. Use R1148 rest. Store /dev/shm/r1185/heavy.bin. Only cloudml GPU3 after idle and disk checks.
+
+Use identical nominal receiver, carrier amplitude, chirality, retention, centroid and interval diagnostics as R1174. Expect monotone phase and relative amplitude above .05 on 2000–8000, all 21 late current samples above .1 and late E100 fraction >.5. Forecast an improvement in maximum inverse error compared with phase gradient alone. Do not require that a positive control passes 500 ppm because the same envelope convention already failed at .5. Report every-pair failures with nominal durations ≥1000 and ≥3000 plus full inverse and matched slopes.

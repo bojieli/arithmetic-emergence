@@ -1,0 +1,3 @@
+# Continuous-time check after the localized pilot
+
+The radius-20 and carrier-8 bump had small discrepancies against both alternatives on the sampled time grid. Verify that example at every real time through 32 by independent spectral evaluation. Include carrier 4 and 0 as separation controls. Use period 120 for a Fourier representation. Its other copies cannot enter |W|≤44. Bound the infinite spatial Fourier tail from derivatives of the bump envelope, include aliasing, then bound the retained finite sum continuously in time with Bernstein interpolation. The resulting figures are numerical, with analytic truncation allowances, not interval-certified arithmetic. The example was selected after reviewing the pilot and is not held out.

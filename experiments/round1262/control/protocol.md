@@ -1,0 +1,5 @@
+# R1262 | Matched-duration test
+
+Compare the R1260 four-cycle waveform [0,266,510,776] against two schedules with identical outer edges, pulse weights, scalar area, ramps and signs. Primary contrast [0,100,676,776] clusters onsets near the extremes. Secondary [0,259,517,776] uses nearly equal spacing. Freeze both before observations. No tuning, and no other delays. Expect spacing to matter if the clusters miss the slow cancellation but the nearly equal controls may perform similarly.
+
+Use R1260 full smooth radial model, .8,1,1.2 profiles, ±.005 per cycle, dt=h/4 at h=1,.5, time through 3072 with same-profile matched reference through 3104. Score forward phases, all six individual and 15 pair errors over every predicted duration ≥32, both 0…3072 and 1300…3072. Check .05 age and 500 ppm gates, amplitude ≥.05, monotonicity, radius 24 retention ≥.5 vs launch and instantaneous. Report energy drift and endpoint offsets. Include actual peak incident scalar since overlapped cycles change this even at identical span.

@@ -1,0 +1,7 @@
+# The directional error is present with just one sender
+
+All 15 paired first labels were correct, all 30 single-sender controls silent. Three paired shifts repeated the earlier failed cases exactly. The maximum discrepancy between a paired shift and the sum of the two individual shifts at time 30 was 0.0211% of the pair or less. With the stronger second sender alone the negative direction reduced the lag for all three inputs at both new momentum magnitudes. The joint interaction between the inputs is unnecessary to explain the main discrepancy. The first three pairs repeat the earlier regime, so they do not supply independent replication.
+
+The secondary history shows the effect is still evolving. For b = 4 and |k| = .10, negative motion gave the larger lag at time 28 and the smaller lag at 30. The direction gap grew from .000165 at time 30 to .01927 at 38. By then the smaller retained charge fraction was .414. A late phase comparison no longer measures a majority of the clock in that aperture. The detector, spatial separation and phase dynamics are still confounded. Test two aperture widths and identical physical times before interpreting the lag as a rate.
+
+The rows of results.json give k,a,b, first, second and joint shifts, relative nonadditivity, then the three first labels. The rows of history.json give |k|, b, time, positive and negative shifts and the smaller charge fraction.

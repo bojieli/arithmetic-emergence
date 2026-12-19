@@ -1,0 +1,1 @@
+After freezing the forecast, the two-unit pilots failed because their launch domain ended before the outer detector at D/2+48. Expanded the axial margin from 178 to 250 on all runs. The four new pilots passed, with the forecast and thresholds unchanged. The domain extends past the tapered launch support at D/2+96.

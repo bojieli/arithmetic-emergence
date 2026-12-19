@@ -1,0 +1,15 @@
+# Correction to the spatial reception weight
+
+The R237 primary coarse runs showed a systematic under-response at nonzero detector velocity. At u=.75 the normalized full response approached .919 rather than unity. The blend was consistent with the original scalar prediction. Before inspecting any reserved R237 trajectory and before the R290, R294 and R300 simulations, audit the measured weight. The coefficient below is fixed by the continuum equation in R203 derivation.md. No observed ratio enters it.
+
+The first variation of the receiver equation is
+
+    ∂ₜ²r=α(WΔ−μ)r + β [B g − 2W∇·(C∇g)] .
+
+The normalized current contains an overall ρW. Inside it are the perturbed bare current and the explicit endpoint −2C Im(conj(g) ∂g). For interior times the spatial gradient bilinear of the forcing therefore carries a second W. The recorded CUDA density used the factor 2β dt times the gradient bilinear with no W. The earlier adjoint unit test checked the unweighted bilinear and its magnetic fold. It did not check the coefficient against the equation of motion. The missing factor would produce 1−z²+z²/W for a moving detector in the geometric limit. A stationary central carrier suppresses this term by the envelope derivative, explaining why it was not apparent in the earlier continuum tests.
+
+Every binary record contains all twelve channels for each station and time. The first six have internal reception. The second six contain spatial reception. Time runs from zero through readsteps in the file even though calculation traverses it in reverse. The final spatial row holds the explicit endpoint only. Multiply channels six through eleven, indexed from zero, by W at all rows except the final time before summing. Leave all other weights unchanged. This is equivalent to inserting W in the CUDA density, apart from floating-point reduction order. Retain all pre-correction data, manifests and scores. Publish corrected_results.json separately. There is no change to the underlying trajectories, energy convention, benchmarks or tolerances.
+
+Apply to R203, R207, R220, R237, R290, R294 and R300. R212 must ingest corrected R203, R220 corrected R203, R260 corrected R237, R290 corrected R207, and R294 corrected R237. R198 requires no change. Keep the original R237 reserved cases separate. They were designed independently but were still in the queue at correction time. The original R207 CFL amendment remains in effect.
+
+Check the correction independently using a forced direct periodic solver. Compare the time-integrated adjoint identity for the full coefficient against direct perturbation propagation for stationary and moving carriers, both response channels and the explicit endpoint. Require absolute errors under 10⁻¹⁰ of the larger of one and the direct signal magnitude. Require an observable difference with W omitted for at least one moving case. Verify exact sample shapes and replay all original and corrected scores. Treat the correction as an implementation repair, not a new fitted prediction.

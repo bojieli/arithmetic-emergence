@@ -1,0 +1,12 @@
+# R248. Projected phase clocks in a generated three-dimensional field
+
+R244's first-order retarded response is exact to linear order when the background repeats transversely every five cells. Test that assumption in a fully spatially varying background. Generate the R216 source to physical time 56 and remove the source charge on both slices. Propagate each of ten extended clocks, the two lowest positive-frequency harmonics with all five magnetic translates, through four physical units. The neutral field continues to evolve under its original law and the clocks are infinitesimal. There is no imposed neutral history after projection. This is an observer with access to ten repeat preparations and a 5×5 projection at the receiver.
+
+Use (L,d)=(104,1),(104,2),(120,1),(120,2). Repeat both harmonic launches at translation 2 in vacuum at each resolution for an absolute phase-shift null tolerance 10⁻¹⁰. Use centers (X,Y)=(0,0),(10,0),(11,−7) at W=0,6,12,18,24,30,36. The new joint off-axis set (11,−7) and all W=6,18,30 are held out. Known generated backgrounds include a few samples at (0,0), but direct clock outcomes are new at all points. Use the R242 projection of end and predecessor onto the launch mode. Compare the translation means to no-fit first-order forecasts.
+
+Use the measured transverse 5×5 mean p=⟨γS/√(1+S²)⟩ on the axial line through each receiver over the elapsed interval. Compare the following predictions for the fractional shift.
+1. Negative mean p with eₜ² weights.
+2. Evolve the R244 projected response with only W propagation (K L₁+H L₅).
+3. Add corrections obtained by evolving on X and Y lines through the receiver. These use p sampled at every fifth cell and the effective stencil (H+K/25)L₁ on that decimated line. Subtract two no-propagation responses to avoid counting the local term three times. This tests the first additive approximation to the three-dimensional propagator. It omits mixed spatial derivatives, variation of the transverse eigenstate and phase-dependent microscopic terms.
+
+Require the W-only forecast to predict sign and within 5% relative for 90% of held-out means with magnitude above 10⁻⁷. Test whether the additional two line corrections reduce RMS absolute discrepancy. Report absolute errors, relative errors, spread among translates, variation with resolution and side length. No coefficient is fit from observed phases. The predicted effect is small relative to the carrier, so a successful first criterion alone does not prove the axial approximation.

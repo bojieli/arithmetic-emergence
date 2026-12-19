@@ -1,0 +1,16 @@
+import json,pathlib
+batches=[json.loads(f.read_text())['rows'] for f in sorted(pathlib.Path('results').glob('*/*.out'))]
+print(len(batches),'of 24 batches')
+assert len({(a[0]['seed'],a[0]['h'],a[0]['dt']) for a in batches})==len(batches)
+for h,d in [(1,.125),(1,.0625),(.5,.0625)]:
+ for noise in (1e-6,1e-5):
+  groups=[[r for r in a if r['noise']==noise] for a in batches if (a[0]['h'],a[0]['dt'])==(h,d)]
+  if not groups:continue
+  assert all({r['arm'] for r in a}==set(range(5)) and len(a)==5 for a in groups)
+  print(h,d,noise,len(groups),'all valid, pass',*[sum(all(r[k] for r in a) for a in groups) for k in ('valid','passed')])
+  for i in range(5):
+   b=[r for a in groups for r in a if r['arm']==i and r['valid']]
+   if b:print(i,len(b),sum(r['passed'] for r in b),'max gap, lattice and continuum ppm',max(r['gap'] for r in b),*[max(max(r[k]) for r in b) for k in ('32','120','1200','continuum32','continuum120','continuum1200')])
+  for a in groups:
+   for r in a:
+    if 'interaction' in r:print(r['seed'],'early and interaction',r['early'],r['interaction'])

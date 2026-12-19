@@ -1,0 +1,1 @@
+The R1073 raw center columns were 1, the offline smooth center 2, the past-only center 3 and the fixed offset center 4. Scores use R1058's matched isolated records and the .046 correction. The point-predicted age is evaluated with the measured smoothed path. All direct field reads were produced by the archived grid, not interpolated from the phase-age output.

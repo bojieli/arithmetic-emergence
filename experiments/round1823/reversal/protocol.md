@@ -1,0 +1,5 @@
+# Does the sign prediction in Section 7 survive a longer history and extra modes?
+
+Keep the R1818 short pulse, full duration, both signs, and all 124 axes. Compare α=.9 and 1.1 to the R1818 matched α=1 reference on the two finer spatial grids. Check the clean symmetric solution with half dt separately. Test sensitivity to imperfect preparation using R1812 seeds 4705 through 4707 at all three couplings. The last argument is 100 times the seed plus 10 times α.
+
+Use R1818 physical and timing gates and report the clean and perturbed cases separately. Follow R1821 for the sign comparison, with calibration 100–500, pulse minus rest measured relative to 500, and late comparison from 1350 to 2300. Require the relative Euclidean error across all six signed differences to be below 10% separately at every site and pulse sign. Report whether the stronger numerical value of 0.6% transfers. A perturbed clock can ring on its own, so measure raw agreement separately from sign reversal. Use matched α=1, never the extra half-step run, for the central reference.

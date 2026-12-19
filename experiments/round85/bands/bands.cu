@@ -1,0 +1,191 @@
+#include <cuda_runtime.h>
+#include <cmath>
+#include <cstdio>
+#include <iostream>
+#include <iomanip>
+#include <vector>
+#include <array>
+#include <algorithm>
+using namespace std;
+#define OK(x) do{auto t_status=(x);if(t_status!=cudaSuccess){cerr<<cudaGetErrorString(t_status)<<endl;return 1;}}while(0)
+constexpr double pi=3.14159265358979323846,K=.20890894205034952,A=84.79318771573914,dt=.2;
+struct Config{int m,n,steps,r,ramp,hold,bg,bx,bw;double j; double width,q,eps,v,omega,a,b,cell[5];};
+struct Row{double f[12];};
+__device__ double acc(double u,double lap){
+ return lap+u*(-1+.1*log(fmax(1.e-100,u*u)));
+}
+__device__ double V(double u){return .5*u*u*(1.1-.1*log(fmax(1.e-100,u*u)));}
+__device__ double advance(double u,double p,double a){return 2*u-p+.04*a;}
+__device__ int fold(int x,int n){
+ int a=x<0?-x:x;if(a>=n)a-=n;return a<=n/2?a:n-a;
+}
+__device__ int idx(int x,int y,int w,int n){
+ int m=n/2+1;
+ return (fold(w,n)*m+fold(y,n))*m+fold(x,n);
+}
+__global__ void start(int n,int bg,double strength,double norm,double*u,double*p,double*src){
+ int m=n/2+1,j=blockIdx.x*256+threadIdx.x;
+ if(j>=m*m*m)return;
+ int x=j%m,y=j/m%m,z=j/(m*m);
+ double r2=.04*(x*x+y*y+z*z);
+ double s=r2<=64?exp(-r2/5.12)/norm:0.;
+ src[j]=strength*(s-1./(.008*n*n*n));
+ u[j]=p[j]=((x+y+z)%2?-A:A)*bg;
+}
+__global__ void relax(int n,double*u,double*p,double*src,double level){
+ int m=n/2+1,j=blockIdx.x*256+threadIdx.x;
+ if(j>=m*m*m)return;
+ int x=j%m,y=j/m%m,w=j/(m*m);
+ double q=u[j],lap=0;
+ for(int t=1;t<=5;t+=4){
+  double d=0;
+  for(int a=-t;a<=t;a+=2*t){
+   d+=u[idx(x+a,y,w,n)]-q;
+   d+=u[idx(x,y+a,w,n)]-q;
+   d+=u[idx(x,y,w+a,n)]-q;
+  }
+  lap+=(t==1?K:1.)*d;
+ }
+ p[j]=advance(q,p[j],acc(q,lap)+level*src[j]);
+}
+__global__ void logbg(Config c,const double*u,double2*track,int tick){
+ int i=blockIdx.x*256+threadIdx.x;if(i>=c.n)return;
+ double a=u[idx(-c.bx,0,i-c.bw,c.m)];
+ double b=(u[idx(1-c.bx,0,i-c.bw,c.m)]-u[idx(-1-c.bx,0,i-c.bw,c.m)])/.4;
+ double2& dest=track[i+(tick/8)*c.n];
+ if(tick%8==0)dest=make_double2(a/8,b/8);
+ else{dest.x+=a/8;dest.y+=b/8;}
+}
+__device__ double reduce(double a){
+ __shared__ double s[8];int j=threadIdx.x;
+ for(int k=16;k;k/=2)a+=__shfl_down_sync(0xffffffff,a,k);
+ if(!(j%32))s[j/32]=a;
+ __syncthreads();
+ double b=j<8?s[j]:0.;
+ if(j<32)for(int k=16;k;k/=2)b+=__shfl_down_sync(0xffffffff,b,k);
+ __syncthreads();
+ return b;
+}
+__global__ void collapse(Row*parts,Row*out,int nb){
+ int j=threadIdx.x,w=blockIdx.x;
+ for(int k=0;k<12;k++){
+  double v=0;
+  for(int i=j;i<nb;i+=256)v+=parts[w*nb+i].f[k];
+  double s=reduce(v);if(!j)out[w].f[k]=s;
+ }
+}
+__device__ double2 rot(double2 x,double c,double s){return make_double2(c*x.x-s*x.y,s*x.x+c*x.y);}
+__global__ void pulse(Config c,double2*u,double2*p){
+ int i=blockIdx.x*256+threadIdx.x,m=c.m;
+ if(i>=m*m*m)return;
+ int x=i%m,y=i/m%m,w=i/(m*m),W=w>m/2?w-m:w;
+ double X=.2*min(x,m-x),Y=.2*min(y,m-y),z=.2*W;
+ double g=c.eps*c.cell[x%5],s=2*c.width*c.width;
+ double a=g*exp(-(X*X+Y*Y+z*z)/s),d=z+.2*c.v;
+ double b=g*exp(-(X*X+Y*Y+d*d)/s);
+ double phi=c.q*W;
+ u[i]=make_double2(a*cos(phi),a*sin(phi));p[i]=rot(make_double2(b*cos(phi),b*sin(phi)),c.a,c.b);
+}
+__global__ void tangent(Config c,const double*base,const double2*u,double2*p){
+ int i=blockIdx.x*256+threadIdx.x,m=c.m,d=m*m,l=d*m;
+ if(i>=l)return;
+ int x=i%m,y=i/m%m,w=i/d;
+ int offsets[12]={x==m-1?1-m:1,x?-1:m-1,y==m-1?m-d:m,y?-m:d-m,w==m-1?d-l:d,w?-d:l-d,
+   x>=m-5?5-m:5,x<5?m-5:-5,y>=m-5?5*m-d:5*m,y<5?d-5*m:-5*m,w>=m-5?5*d-l:5*d,w<5?l-5*d:-5*d};
+ double z=base[idx(x-c.bx,y,w-c.bw,m)];
+ double g=-.8+.2*log(fabs(z));
+ double2 q=u[i];double a=g*q.x,b=g*q.y;
+ double phase=2*pi*c.r*(x%5)/5,co=cos(phase),si=sin(phase);
+ #pragma unroll
+ for(int k=0;k<12;k++){
+  auto h=u[i+offsets[k]];
+  if(k==2)h=rot(h,co,si);
+  if(k==3)h=rot(h,co,-si);
+  double weight=k<6?K:1.;
+  a+=weight*(h.x-q.x);b+=weight*(h.y-q.y);
+ }
+ p[i]=make_double2(2*q.x-p[i].x+.04*a,2*q.y-p[i].y+.04*b);
+}
+__global__ void measure(Config c,int t,const double2*u,const double2*p,Row*part){
+ int i=blockIdx.x*256+threadIdx.x,m=c.m;
+ Row q={};
+ if(i<m*m*m){
+  int x=i%m,y=i/m%m,w=i/(m*m);
+  double J=(u[i].x*p[i].y-u[i].y*p[i].x)/dt;
+  double X=2*pi*x/m,Y=2*pi*y/m,W=2*pi*w/m;
+  q.f[0]=J;q.f[1]=J*cos(X);q.f[2]=J*sin(X);q.f[3]=J*cos(Y);q.f[4]=J*sin(Y);
+  q.f[5]=J*cos(W);q.f[6]=J*sin(W);
+  int a=min(x,m-x),b=min(y,m-y);
+  double d=remainder(w-c.v*t,double(m));
+  double g=exp(-.04*(a*a+b*b+d*d)/(2*c.width*c.width))*c.cell[x%5];
+  auto h=rot(u[i],cos(c.q*d),-sin(c.q*d));
+  q.f[7]=g*h.x;q.f[8]=g*h.y;q.f[9]=g*g;
+  if(c.j==0.){
+   double xx=.2*remainder(double(c.bx-x),double(m));
+   double yy=.2*min(y,m-y),ww=.2*remainder(double(c.bw-w),double(m));
+   double R=sqrt(xx*xx+yy*yy+ww*ww),L=.2*m,S=1.6,C2=1+.04*K;
+   if(R>0.){
+    double A=erf(R/(sqrt(2.)*S))/(4*pi*R);
+    double P=(A-.22578495944075763/L+(R*R+3*S*S)/(6*L*L*L))/C2;
+    double G=xx*((A-sqrt(2./pi)*exp(-.5*R*R/(S*S))/(4*pi*S))/(R*R)-1/(3*L*L*L))/C2;
+    q.f[10]=J*2*P*G;q.f[11]=q.f[10]*cos(X);
+   }
+  }
+ }
+ for(int j=0;j<12;j++){
+  double a=reduce(q.f[j]);if(!threadIdx.x)part[blockIdx.x].f[j]=a;
+ }
+}
+__global__ void local(Config c,double2*u,double2*out){
+ int w=blockIdx.x*256+threadIdx.x;if(w>=c.n)return;
+ double a=0,b=0,norm=0;
+ for(int j=-2;j<=2;j++){
+  int x=(j+c.m)%c.m;
+  auto z=u[w*c.n*c.n+x];double h=c.cell[x%5];
+  a+=h*z.x;b+=h*z.y;norm+=h*h;
+ }
+ out[w]=make_double2(a/norm,b/norm);
+}
+int main(){
+ int count;OK(cudaGetDeviceCount(&count));if(count!=1)return 2;
+ cout<<setprecision(17);
+ Config c;int id;
+ while(cin>>id>>c.m>>c.steps>>c.r>>c.width>>c.q>>c.eps>>c.v>>c.omega>>c.a>>c.b>>c.ramp>>c.hold>>c.bg>>c.j>>c.bx>>c.bw){
+  c.n=c.m;
+  for(double &x:c.cell)cin>>x;
+  int n=c.n,m=n/2+1,L=m*m*m,N=n*n*n,nb=(N+255)/256;
+  Row *part,*out;double *bu,*bp,*bs;double2 *u,*p,*track,*sig;
+  for(double2** t:{&u,&p})OK(cudaMalloc(t,16ULL*N));
+  for(double** t:{&bu,&bp,&bs})OK(cudaMalloc(t,8ULL*L));
+  OK(cudaMalloc(&part,sizeof(Row)*nb));OK(cudaMalloc(&out,sizeof(Row)));
+  OK(cudaMalloc(&track,sizeof(double2)*n*(1+c.steps/8)));OK(cudaMalloc(&sig,sizeof(double2)*n));
+  double norm=0.;
+  for(int x=-40;x<=40;x++)for(int y=-40;y<=40;y++)for(int z=-40;z<=40;z++){
+   double q=.04*(x*x+y*y+z*z);if(q<=64)norm+=.008*exp(-q/5.12);
+  }
+  start<<<(L+255)/256,256>>>(n,c.bg,c.j,norm,bu,bp,bs);
+  pulse<<<nb,256>>>(c,u,p);
+  vector<double2> z(n);
+  for(int t=-c.ramp-c.hold;t<=c.steps;t++){
+   double level=t< -c.hold?.5-.5*cos(pi*(t+c.ramp+c.hold)/c.ramp):1.;
+   if(t>=0){
+    if(t%8==0){
+     measure<<<nb,256>>>(c,t,u,p,part);collapse<<<1,256>>>(part,out,nb);
+     local<<<(n+255)/256,256>>>(c,u,sig);
+     Row s;OK(cudaMemcpy(&s,out,sizeof(Row),cudaMemcpyDeviceToHost));OK(cudaMemcpy(z.data(),sig,n*sizeof(double2),cudaMemcpyDeviceToHost));
+     int w0=round(t*c.v);
+     cout<<id<<" "<<t<<" "<<w0<<" "<<s.f[7]/s.f[9]<<" "<<s.f[8]/s.f[9]<<" "<<s.f[10]/s.f[0]<<" "<<s.f[11]/s.f[1]<<" "<<s.f[0]*.008;
+     for(int j=1;j<=5;j+=2)cout<<" "<<.2*n*atan2(s.f[j+1],s.f[j])/(2*pi);
+     for(int j=-12;j<=12;j++){auto h=z[(w0+j+n)%n];cout<<" "<<h.x<<" "<<h.y<<" 0 0";}
+     cout<<"\n";
+    }
+    tangent<<<nb,256>>>(c,bu,u,p);swap(u,p);
+   }
+   relax<<<(L+255)/256,256>>>(n,bu,bp,bs,level);swap(bu,bp);
+  }
+  OK(cudaGetLastError());OK(cudaDeviceSynchronize());cerr<<id<<" completed\n";cout.flush();
+  for(double*t:{bu,bp,bs})OK(cudaFree(t));
+  for(double2*t:{u,p,track,sig})OK(cudaFree(t));
+  OK(cudaFree(part));OK(cudaFree(out));
+ }
+}

@@ -1,0 +1,3 @@
+# Follow-up to the signed source test
+
+The initial run completed the main scan. Its unit negative fifth-power response did not change sign between .04 and .17 in 3D. The root finder therefore stopped. Keep this response, search up to .28 below the next possible branch, and report an explicit no-crossing if still unbracketed. Also reduce the magnitude to .2 to move the cancellation to a range where we can check the second harmonic on the same isolated branch. Compute its outgoing work relative to the pure density fundamental for variance amplitude .2. A cancellation at the fundamental alone need not suppress total radiation.

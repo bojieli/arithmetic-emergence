@@ -1,0 +1,1 @@
+On seed 4201 at h=1, dt=.125 both dense and compact high-noise assessments passed all five arms with no accepted wrong graph. The nonadditive maxima were .00008729 and .00008720. This seed was also readable in R1607. The harder recovery test awaits the fine-grid records.

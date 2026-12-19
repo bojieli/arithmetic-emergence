@@ -1,0 +1,3 @@
+# R600 protocol
+
+Construct homogeneous positive semidefinite circulants on Z5³ and Z5⁴ with the full native spectrum, neutral block and counter charges retained. Check exact symmetry conditions, first-pair mixing and single-site readout. Prove an integer obstruction for all Abelian translation-invariant isospectral assignments using orthogonal characters. Seek a rigorous inequality by algebraic identities for the Harper projector rather than numerical rounding. Test feasibility using a single projector column or one matched site, including visibility of an isolated low band, finite precision and any restrictions on the quartic or observable. CPU only.

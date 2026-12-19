@@ -1,0 +1,7 @@
+# Can local velocity estimation improve a forecast without changing the clean target?
+
+Sections 5 and 7. The pre-pulse control in R1472 removes the amplification of independent calibration errors. The remaining final velocity is a derivative of noisy displacements. R1465's lower-variance stencil reduced readout error on a different experiment. Its approximation bias could still dominate for signals containing multiple frequencies.
+
+Use R1472 control calibration and independent noise after 1208. Replace only the inferred velocity at the final reading by the slope of a degree-ten polynomial fit to the same 17 displacement samples centered at 4796. Keep displacements, the launch basis, phase unwrapping, rate calibration, map, identification and readout requirements unchanged. Preserve the original physical test. Check derivative moment constraints and reproduce R1472 anchored results including clean-target errors. Compare the ±.01 pair, five-point quadratic and quartic before mapping. Use the same noiseless true-projection ages with the original velocity rule as fixed targets.
+
+Predict a smaller median maximum absolute clean-target error for the five-point quadratic under high noise on each grid. Predict the measured strong shifts themselves improve in at least five of eight high-noise directions. Report low noise, classifications and missing measurements separately. No strong endpoints set the filter coefficients.

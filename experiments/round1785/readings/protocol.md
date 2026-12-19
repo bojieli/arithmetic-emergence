@@ -1,0 +1,3 @@
+# Do local corrections preserve clock agreement?
+
+Use the R1781 phase inverse and time windows for R1784. Compare both locally restricted interventions against the original R1771 untreated and globally corrected readings. Enforce the existing energy gate only on the unforced replay because all four interventions do work. For each sign and both sites require the pair rate gap below one tenth the untreated value over the complete history and elapsed spread below .05. Report the two individual errors against incident time and the post-pulse comparison. Require six of eight fine preparations for each intervention.

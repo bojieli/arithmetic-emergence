@@ -1,0 +1,3 @@
+# R689 post hoc regularization
+
+After seeing high noise kill spline curvature, test smoothing in angle, preserving unknown timing. First fit a monotone phase via an increasing subsequence. Resample log amplitude and F/Z on uniform angular knots of π/32 and apply cubic local Savitzky–Golay filters over 13 knots (roughly ±.1 cycle). The acceleration ratio, log amplitude, and phase derivative are all position-based. Repeat high noise, noiseless and larger noise arms including four further holdouts. Fitting and all settings frozen before these measurements. This supplements, and does not replace, the original failure.

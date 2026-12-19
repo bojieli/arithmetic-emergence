@@ -1,0 +1,3 @@
+# Fixed-box nonlinear prediction
+
+Freeze a physical projection for the prospective test. Set both sine slices equal at amplitude 10⁻⁶. With N=3680 at detuning ±100, ±30, ±10 and ±3 ppm expect at least 100-fold amplification in the physical sine projection by the end of eight predicted growth times. Use N=6000 at ±100 and N=3660 at ±3 as low-gain controls, expecting less than tenfold amplification. Include an exactly tuned control at 3680 over the ±3 ppm horizon. Compare the peak against scalar linear evolution at identical initial conditions, using maximum over all ticks, within 5%. This tests transfer between the phase space norm and direct measurement, as well as nonlinear feedback.

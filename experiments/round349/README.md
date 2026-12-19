@@ -1,0 +1,7 @@
+# Reproducing the updated article
+
+This supplement covers new tests, together with their local numerical dependencies. The earlier echo and arithmetic scans are historical results from the existing article series. They are not rerun by this supplement. The numbering identifies research directories, not a claim that the rules are identical. Start with the report or README in each study. Protocol hashes identify text versions, without an external timestamp.
+
+From the extracted root, use Python 3, a POSIX shell and a C++17 compiler. Run bash round349/check.sh in a fresh extraction. It rescores archived GPU observations and CPU trajectories, replays causal schedules, recomputes the radiation test and repeats the new shell reversals. The GPU snapshot includes all 48 Stage 1 records, no coast data. Use collision.cu directly for new GPU acquisition per clock/replay.md. No remote launch required. Original plans can refer to later experiments or files outside the snapshot.
+
+Sections 6–8 use round344/full, round346/dimension, round352/dimension and round349/causal. Sections 9–10 use round346/matter, round349/binding and round352/reversal. For the organization tests see round352/disorder, hierarchy maintenance and lifetime. For moving clocks see round349/clock, round346/kick and round352/kickreverse. For the tensor calculations see round344/radiation. The added studies use their own run scripts, with platform-specific compiler options in some cases. The checks below are a subset, not a GPU reacquisition or replication of upstream work.

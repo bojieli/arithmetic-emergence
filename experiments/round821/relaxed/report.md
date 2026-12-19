@@ -1,0 +1,5 @@
+# Nonlinear motion improves after strain-based editing in three paired trials
+
+All twelve histories completed. Precomputed neutral speeds, calculated separately for each initial and edited path, are in predict.log (`predict.log`). Using them over 40–200, median absolute moving/rest rate discrepancy falls from .000789 to .000295. Median projected power inside R40 relative to launch rises from .9496 to .9894. Median absolute inferred speed difference from the neutral value decreases from .001961 to .000735. Every pair improves on each metric, including on 60–180. [Design](protocol.md) and results (`latest.log`).
+
+These first three seeds establish a small paired comparison under an added edit rule. At .04 the period is five units. All cases use the same W launch family. The field during the clock run sees a static edited table. The tests do not show that a passing object can produce these edits, or that the work of changing offsets is available. [R827](../../round827/transfer/protocol.md) tests six more seeds.

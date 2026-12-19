@@ -1,0 +1,5 @@
+# Readability and agreement with a control leave absolute drift unresolved
+
+Sections 5 and 7 ask what a calibrated clock can measure. All 220 forward readings remained usable. Zero met the 500 ppm pair criterion across all sliding windows after the first 1200 units. Zero passed even the cumulative pair criterion at 4800. The worst pair rates in ppm were 1790.35 for spherical controls, 1953.77 for deformed controls, 1791.17 for disturbed spherical runs and 1954.17 for disturbed deformed runs. The largest difference in inferred elapsed time was 4.314 units or less. Mesh repeats and controls are correlated. All cases use the corresponding spherical control calibration.
+
+A Gaussian need not balance spatial curvature against the restoring force for either mass. Changing the launch toward a two-frequency equilibrium in [R1301](../../round1301/equilibrium/protocol.md) addresses this directly. [R1302](../../round1302/balance/protocol.md) separates curvature and internal force at a common detector radius. Neither short phase agreement nor subtraction of a drifting reference establishes proper time. [Method](protocol.md) · Data (`summary.csv`) · Totals (`snapshot.txt`)

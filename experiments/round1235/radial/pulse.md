@@ -1,0 +1,3 @@
+# Transfer to R1232 pulses
+
+The free search already gives a positive-frequency witness at cutoff .2 for each mass. Keep both spectra in spectra.py frozen. Test both signs with the exact R1228 incoming sector transfer, measured at the nominal x=cδ center using its own unforced calibration. Apply the original 500 ppm gate, ≥32 mapped intervals, and .05 at 240. Assess actual continuum energy in the radius 24 ball centered on the prescribed path, against both incoming energy and current total. Vary spatial, spectral and temporal resolution. The incident field is mapped at t=0 everywhere including long tails overlapping the wave. A finite initial box with independently launched waves is a different test.

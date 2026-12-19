@@ -1,0 +1,5 @@
+# Can smaller steps recover the 101-site signed histories?
+
+Section 3. R1358 predicts median trapezoid discrepancies from continuous time of 19.77%, 4.92% and 1.26% for the leading odd term at dt=.0015625, .00078125 and .000390625 respectively. Both finer steps are new to the nonlinear runs. Test N=101, T=1000, seeds 9–19 plus pilot 1 with the unchanged R1346 kernel. Retain e=6, broad perturbation without K, both signs and j=8,9. No rescaling of the pulse or time horizon.
+
+Check full running peak powers within .1 of seven. Compare signed histories at the two new steps, with right and trapezoid quadrature, for both individual signs and the separated even and odd terms. For j=9 predict the median trapezoid change in the odd component is below .1 relative to the finer sampled peak for the eleven fresh directions. Compare odd histories with R1358 linear theory at each step and with its continuous-time limit. Predict median mismatch to same-step theory below 1% and to the continuous-time theory below 3% at the finest step. Report even discrepancies independently. No spatial convergence test.

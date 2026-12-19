@@ -1,0 +1,5 @@
+# Is the reduction continuous with pulse duration?
+
+R1773 first four coarse runs at scale 1.25 improved from 338 to 40 ppm in late sign-odd differential rate as width rose from 576 to 2304. Section 7 asks when different clocks agree. Slow following predicts a decline over a range of widths, while a spectral zero can suppress a single duration. Test the two additional widths 1152 and 3456 at unchanged peak incident change .02, center 12000, both signs and both sizes, with local overlap through 8000. R1774 uses 1.25 and R1775 uses 1.5. Match the original seed and mesh on each worker.
+
+Use the original rest phase reference, no fitted correction. Evaluate the same four sign-odd readings as R1769 over 16000–19176, after even the longest incident pulse is over. Recompute widths 576 and 2304 on that same window. Predict the maximum 600-unit rate spread across four readings decreases strictly in order of width at both sites, and the longest gives less than one quarter the shortest, on at least six of eight coarse directions. Report failures, each scale separately, signed rates and sign-even spread too. This is a finite-width trend test.

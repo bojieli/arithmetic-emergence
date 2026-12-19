@@ -1,0 +1,3 @@
+# Nonconstant on-shell follow-up
+
+After the periodic test, repeat with a periodic complex envelope. Choose a fixed temporal phase increment equal to the free frequency for spatial index (1,0,0), so both ±x directions are on shell. Add a second tensor harmonic of spatial index −1 with the same temporal index to permit net 2x momentum transfer in two steps. Check the free nullity explicitly. Compute the off-diagonal, on-shell, second-order Schur matrix element and the complete matrix identity when the entire free kernel is projected out in the internal inverse. Compare fixed-contact and transformed-contact cases. Distinguish this fixed-frequency response from an outgoing scattering measurement.

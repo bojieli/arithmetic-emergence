@@ -1,0 +1,5 @@
+# Does resolving each oscillation remove the remaining interpolation error?
+
+Sections 6 and 7. R1423 missed .05 even on the training record at spacing 5. The complex velocity readout can have a counter-rotating component, with angular frequency near twice the carrier in phase residuals. Five time units gives Nyquist frequency .628, below both double carriers. Resample the same seed 3001 R1392 coarse calibration every half unit and use spacings .5, 1, 2 and 5. Test transfer at each clock using its own independent monotone table to the same stored midpoint, as in R1422. Include the last sample once. Verify the 5-unit metrics against R1423. Keep all non-rate gates and the R1392 raw hash checks.
+
+Predict a 1-unit table yields combined .05 gap and 500 ppm rate passes through 29400 and 36750 for at least six of seven new .006 seeds on the training mesh. Predict lower transfer success on the half-spaced mesh at 36750. Report all probes and the training seed separately. The finest table has one entry per measured sample and will trivially fit the training pair, so that pair is excluded from transfer counts.

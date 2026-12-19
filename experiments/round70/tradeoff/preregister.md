@@ -1,0 +1,3 @@
+# Sign and separability
+
+Study exact multiplicative embedding for all real inputs, continuous on-site force, positive square-summable profile, connected infinite graph with bounded number of edges per vertex and finite positive edge-weight alphabet. Check whether commensurate logarithmic profile values are possible. Compare focusing and defocusing signs by direct continuum variational integration and evaluate a common localized lattice profile against both signs. Check floor obstruction. As a scope control, construct an exact finite two-vertex commensurate embedding with a periodically modulated force ratio and scan for a stable long-wavelength continuum oscillation.

@@ -1,0 +1,3 @@
+On h=1 and dt=.125, initial velocity projections alone give median relative RMS .17649 for the reflected-minus-full odd age change through 15000–30000. Seven directions fall below .25. Seed 3204 gives 1.529, with recorded peak absolute prediction error .00499. On the last half, median RMS is .000426 against .001130 for a fitted line and .000131 for R1524 using measurements from the target history. Each prediction uses the other seven directions on the same mesh.
+
+Sections 3 and 7. The odd signed difference removes even powers, so cubic response is the next term after a linear dependence at fixed time. R1526 tests whether halving the disturbance reduces the absolute residual eightfold. A shared waveform in the measured histories alone cannot establish this scaling.

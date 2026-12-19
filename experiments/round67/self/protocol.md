@@ -1,0 +1,3 @@
+# Removing the trajectory reference
+
+At R66 combined refinement F=4, replace the independent predicted detector center by an observation of the actual written field. Define s(w) as the average across x,y,z and let the weight at w be s²+[(s_now−s_previous)/dt]². Track the circular center of this nonnegative quantity using the entire longitudinal domain. Apply the original rate and arithmetic criteria and report center displacement relative to R66, including drift at each speed. The write position and start of the measured displacement are still supplied. Use the same center for a matched no-carrier blank in scoring. Tracking access to all positions is an extra observer resource. No inference of an autonomous local receiver.

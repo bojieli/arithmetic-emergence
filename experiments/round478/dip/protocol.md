@@ -1,0 +1,7 @@
+# R478 · Can the radiation minimum support stable matter?
+
+For orig radial starts N=4 near ω=.388 use R466 profiles. Distinguish coherent flux at 2ω from full energy loss. Measure current integrated each step, independent absorber work and harmonic projections of the radial velocity and derivative. Average over t=4000..12000 with Hann taper, check windows and radii 100 and 200. Use h=1,.5 and dt=.05,.025,.0125. Require a sampled interior minimum robust to refinement and report half-width at twice the minimum with uncertainty from finite sample grid. No extrapolation to stable matter without separate y-mode and nonradial evidence from R470. Directly evaluate transverse growth if parallel agent unavailable. Resolve harmonic-balance channel content on a finer ω grid, changing mesh and truncation. Keep convergence failures. CPU ≤6 cores.
+
+Follow-up after excess total power at .3894. Resolve signed transport per counter sector and angular-frequency bin. Normalize squared window to Hann power weighting using sqrt(Hann), requiring sum to reproduce total flux. Separate neutral and ±2 sidebands from ±1. Do not assume a line at predicted ω carries all the flux.
+
+Follow-up after finding a .76887 sideband near ω=.3894. Extend unforced runs to 40000 at h=1 dt=.025. Compare .3894 and .38798 with a phase-space perturbation of .0001 in x-even k=1 and wider absorber. Record E50, E200, I, Q and flux. Distinguish delayed growth and saturation from true loss. Compare positive and negative temporal-frequency projections.

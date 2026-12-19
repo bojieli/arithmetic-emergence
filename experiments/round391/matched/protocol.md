@@ -1,0 +1,3 @@
+# Speed-matched sixth-power clocks
+
+R389 λ=1, N540, fixed launch reduced both timing errors but also changed speeds. Repeat with the same λ and two species targeting .31 then .22. Use N700, R20, T420, amplitudes 1.2 and 1, dt=.25 then .125. Follow R386 late symmetric energy speed tolerance 2e-5 and position-only secant calibration. Repeat the final k on N540. Score with R389/score. Compare with the same settings of R386. Require both localized pairs at the larger size, history residual magnitude and interspecies difference each below .001, then check sensitivity to step and size. Separately examine the R389 strong-field generator failures. Matching clock rates alone would not resolve them.

@@ -1,0 +1,3 @@
+# Passive sampling of the scalar field from a single zero-mean object
+
+Use exactly the R759 initial data for the left source. Remove the right source, probe the same empty physical locations at D=200 and 240. No action by the observer. Measure mean deviation and internal standard deviation at the empty locations. Test whether the normalized signal after 390 matches cQ/D within 10%, 10% delay within 7 of 40/c. Compare the received signal with the original pair minus isolated control. An outgoing signal here would rule out assigning the entire R759 nonzero reading to the nonlinear measurement process in the second body. It could still be a transient changing later. Compare to the uniform medium.

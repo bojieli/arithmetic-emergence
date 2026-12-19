@@ -1,0 +1,3 @@
+# Frozen transfer on the R1642 amplitude sweep
+
+Follow R1642 with R1640 coefficients and intervals unchanged. Include invalid physical arms in counts as failures. Keep the 600-unit score separate. The zero arm is shared across seeds at fixed mesh and should reproduce the same trajectory. Check the first-order projection cancellation at launch by comparing position and velocity against the zero arm. Measure the maximum change of calibrated elapsed time relative to zero. If the response starts at second order, doubling amplitude should initially quadruple this change. Report that diagnostic separately from the 500 ppm test.

@@ -1,0 +1,1 @@
+Both D300 two-unit pilots failed before producing measurements. The half-domain margin of 178 left too little space for the probe centered at 150 with half-width 48. Set the D300 margin to 220 for both pilot and production. D200 and D240 retain their original domain. Forecast and scoring remain unchanged. The unmodified pre-pilot hashes are in prepilot.sha256.

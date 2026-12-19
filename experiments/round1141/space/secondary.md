@@ -1,0 +1,3 @@
+# R1141 secondary forecast
+
+While both solvers run, also evaluate the R1116 free Gaussian spectral correction including both frequency branches, dispersion, the exact discrete radial operator and the detector interpolation. Add h=.5 minus h=1 free phase shifts to the old h=1 interacting phase traces. This future-independent calculation uses only the earlier R1126 and R1123 observations. See linear.log (`linear.log`). Predicted matched slope +12.832 ppm and maximum inverse 41.361 ppm, within .045 ppm of the carrier method. Compare maximum interval residuals. Gauss–Legendre 420 nodes alias the fastest branch late by up to 7.4×10⁻⁶ radians, so use 900 after comparison to 720. No tuning to h=.5 data.

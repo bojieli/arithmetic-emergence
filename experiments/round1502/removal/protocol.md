@@ -1,0 +1,5 @@
+# Which band changes the cancellation statistic?
+
+In sections 3 and 6 the measured quantity and observation interval matter. R1501 attributes 72% of the squared-norm drop to periods 17.5–18.8 at β=.50. Taking absolute values can change the ranking. Remove that band, periods 110–130, both together or periods 480–720 from each regional four-unit panel series separately. Use the full record periodic Fourier basis to preserve both signed integrals exactly. Compare nine-point and Boole integration. Recompute the R1499 median over origins for widths 300, 600 and 1200. Check against unfiltered R1499 and flag quadrature deviations above .01 or inherited flags.
+
+Predict the 17.5–18.8 removal reduces the absolute 600 minus 300 median gap by at least half at β=.50, and 480–720 removal changes the gap by less than .05. At β=.65 predict the 110–130 removal changes the gap more than the short band. This is a diagnostic of the weighted record with possible edge ringing. It cannot establish the dynamics of a system without those oscillations.

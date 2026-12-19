@@ -1,0 +1,3 @@
+# Secondary held-out test
+
+The original near-threshold 499 ppm difference-constraint table passed zero held-out curves. This particular solver starts at the first reference, then moves only when a constraint is violated. Reusing slack to fit closer to equal accuracy is a separate strategy. Fix tolerances 360 and 400 ppm for each leave-one-out subset, then separately predict using the average of inverse phase curves for the training records, with linear 2.45 age/radian continuation of individual records at the ends and restriction to the union of training supports. Compare with using only the two rest curves. Exclude extrapolated test samples. This is a retrospective extension. Do not claim prospective generalization.

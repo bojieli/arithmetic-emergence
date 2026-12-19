@@ -1,0 +1,5 @@
+# What drives the slow peak in the differential phase?
+
+Sections 6 and 7. A perturbation orthogonal to the launch quadratures has no direct component in the two measured phases at launch. Coupling can still excite a slow response later. On each R1397 trajectory compare the odd half-difference for the parallel and perpendicular probes with the R1383 full probe. Use the complex Fourier coefficient at the largest full differential peak between .004 and .03 in the R1410 early and late windows. Normalize by the complex full coefficient before comparing the contributions. Also record each separate peak frequency and the magnitude of the relative complex residual. Verify both raw hashes, equal zero histories, R1397 peak metrics and R1410 reference frequencies.
+
+Predict that at β=.32 on each mesh the late perpendicular coefficient has magnitude below .25 of full and the sum misses full by less than .1. Do not interpret this as a norm-normalized susceptibility. The two projected perturbations have different sizes.

@@ -1,0 +1,5 @@
+# Can the two observed rhythms explain the main work term?
+
+Sections 1, 3 and 7. R1438 locates most of the positive unforced baseline feedback in a quadratic product of mean-free index zero with index two. Decompose the former into the real ordinary launch plane, the remaining .415627 mass eigenvectors and all other nonuniform components. Decompose the latter into its .415627 band and the remaining four bands. Keep the output projected onto the light index-two band. Integrate the six bilinear products separately under the same R1436 conventions and compare their sum with R1438 within 1e−9. 
+
+Predict the ordinary launch plane supplies over half the signed work at baseline on every unforced mesh. Within that plane predict larger absolute work via higher index-two masses than via the light band. Two nearly equal frequencies multiply to give a slow term and a doubled term, neither resonant with the original. Small higher-band intermediates could therefore supply most of the signed integral. Report .7 in either direction and α=.95 separately. This is a time-domain projection, not a restriction to single temporal frequencies.

@@ -1,0 +1,5 @@
+# Axial versus volume measurement of an equal impulse
+
+Repeat R945 exactly and record the k2 density on a cylinder every .4 axially and 2 radially. Verify axial traces against the simultaneous original R945 measurement and compare trajectories bytewise when both are available. This is a matched measurement check. Fit a k2 centroid in a sphere of radius 36 with a linearly tapered edge of width 2 centered on the current estimate, six iterations from the origin. Include cylindrical radius weighting and the first half-cell at the axis. Use R943 demodulation and the R945 velocity fit. Also check radii 28 and 42 and width 4. The azimuthally complete spherical integration should suppress the third harmonic at linear order.
+
+R946 forecasts 1.28% axial spread over 480–680 despite only .31% dipole-only axial spread. Predict volume spread below 1% and smaller than the axial range at both strengths. The volume estimator weights the dipole differently from the axial estimator. It need not give the same velocity as an energy center. Record sensitivity to aperture and integration weights. This diagnostic stays separate from the original R945 pass criteria.

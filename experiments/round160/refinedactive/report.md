@@ -1,0 +1,11 @@
+# Smaller spacing leaves volume effects unresolved
+
+The receding high-speed prediction survives. On a periodic side of 100 at .60c, the ratio D changes from .7017 to .6955 at d=−30 and from .7681 to .6988 at d=−24, all below the forecast ceiling .85. Yet the signed response of each law at this speed is opposite to rest at all four stations and both resolutions. In R157's larger side-120 runs even the faster .09 phase launch retains a positive normalized response at both receding stations. These differences motivate the same-launch image decomposition in R163.
+
+The stringent stability test fails. Only 7 of 11 matched cases with full signal above the prespecified floor at both spacings have |ΔD| below .05. The largest change is .319 at .40c, d=24. The additional excluded case at .40c, d=−24 has |ΔD|=.232 and full signal −.0478 of static at finer spacing. The sign relative to the static case reverses across resolutions for the .20c source at d=−30 and the .40c source at d=−24. The two laws agree with each other on signs in every case.
+
+A constant D passes 11 of 24 with tolerance .10. The launch bond and 1−v²/c² estimates each pass 18 of 24, including 8 of 12 receding and 10 of 12 approaching cases. Their median errors are .0466 and .0572. Neither approximate velocity law accounts for all geometry and time dependence. The energy check is relative to the quadratic launch quantity divided by the refinement factor. Maximum relative errors in launch energy, bond sum and detector charge are 4.56×10⁻¹², 1.20×10⁻¹² and 1.0×10⁻¹⁵ respectively. The current identity residual stays below 2.89×10⁻¹⁴.
+
+The reference speed uses the long-wave coefficient of the chosen spatial stencil and changes with spacing. Group-speed fractions are matched while the central temporal mode and finite-packet launch speed vary. A fixed side and reduced spacing do not give an infinite-volume extrapolation. The supplementary displacement field in results.json uses lattice length units of .2 per site and would require division by the refinement factor for physical lengths. The velocity ratios use equal spatial and temporal rescaling.
+
+Recompute all scores and verify archived records with `sh replay.sh` using Python 3. The independent forecast source requires C++17. The production CUDA launcher is separate.

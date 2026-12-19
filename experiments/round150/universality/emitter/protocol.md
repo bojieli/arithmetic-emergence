@@ -1,0 +1,9 @@
+# Predicting the source strength history from the launch alone
+
+The R150/motion ε=1 main source had an average scalar strength .97604 times the zero-width-in-momentum estimate. Four-tick block ratios varied appreciably over time. Its γ=.001 counterpart showed nearly identical ratios. The ε=.5 source logs in motion/fine have not yet been acquired. R150/rest used the same finer preparation, but its force logs have not been used to estimate model parameters. This calculation freezes an independent source prediction for that finer time series. The earlier coarse time course is a diagnostic.
+
+A finite Gaussian launch assigns the same previous-slice ratio to different frequencies. For a spectral momentum p use the lower free temporal response Fₙ(p) with the original center's fixed F₋₁ and F₀=1. Replace the source spatial eigenvalue λ by λ₀+c² ε² p² and its blended interaction expectation μ by λ₀+4K(.2 ε)² p². These are isotropic low-frequency approximations. For s=12, z=sp, and launch envelope w(x) with x=r/s, use the radial transform
+
+f(z) = √(2/π) ∫ x² w(x) sin(zx)/(zx) dx.
+
+Replace λ₀ |Fₙ(0)|² in the analytic strength by the integral of z² f(z)² μ(z/s) |Fₙ(z/s)|² normalized by √π/4. This denominator corresponds to the untapered strength used in R131. Predict both the untapered Gaussian and the actual raised-cosine taper. Average four adjacent ticks weighted by the R109 soft mode, then compare the normalized block history. Test the mean bias, RMS difference normalized to the original point-strength value, and correlation across blocks for both spacings. Require a finer mean within 1%, RMS below 1%, and correlation above .95. Compare γ=.001 and γ=.032 using no measured renormalization or phase alignment. Check radial quadrature and cutoff sensitivity. This models total production, not the entire retarded spatial profile.

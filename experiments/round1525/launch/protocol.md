@@ -1,0 +1,7 @@
+# Can the two launch projections predict the full later waveform?
+
+Sections 3 and 7. Two R1524 waveform components explain at least 98.85% of the first-half residual power in each coarse training set. Projection onto them required early data from the target. A linear physical response instead predicts the entire odd age change from just the two reflected velocity coordinates. In R1466 these coordinates are proportional to the real projected velocity increments of the two carriers at the first site. All directions share a radial envelope on the same mesh.
+
+Take the full ± arm velocity half-difference at launch. Verify its two real components reverse under reflection, its two imaginary ones remain unchanged and the recorded initial displacements coincide. Use the complete R1524 late change histories as targets. For each seed learn two response functions from the other seven directions by least squares with no intercept, then predict 15000 through 30000 from its two launch coordinates alone. Compare against each one-coordinate fit. Report RMS error relative to target RMS on the entire interval, and second-half RMS relative to the R1523 line and R1524 two-component forecasts. Require rank two and validate the training fit against normal equations.
+
+Predict relative RMS below .25 for at least six of eight seeds per mesh and a lower median second-half error than the line. R1524 performance is a comparison only. The cubic and higher odd terms can change with the unreflected components.

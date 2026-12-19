@@ -1,0 +1,3 @@
+# Prospective scoring for R1516
+
+Use R1516's frozen predictions. Replay R1515 without changes to the estimator or decisions. Process four nonzero amplitudes in place of the earlier three. Copy first-site and observer ages from hashed raw records. Verify each first-site rate against the recorded physical diagnostics and initial force estimates against the high-noise archive. As in R1515 the high-noise full pass requires identification, valid readout, physical retention, charge, energy and core gates, plus gap ≤.05 and individual and differential rates ≤.0005 at both locations after mapping. The late peak individual error after 6010 is a diagnostic. The independent validation uses a previous R1434 record solely to test scoring code.

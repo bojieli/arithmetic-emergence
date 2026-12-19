@@ -1,0 +1,253 @@
+1
+00:00:00,000 --> 00:00:02,000
+Can arithmetic explain
+matter, time and gravity?
+
+2
+00:00:02,000 --> 00:00:06,000
+Stephen Wolfram’s work inspired my belief
+that the universe is computational.
+
+3
+00:00:06,000 --> 00:00:10,000
+I wanted to test what
+simple rules could explain.
+
+4
+00:00:10,000 --> 00:00:12,000
+What could we test in two days?
+
+5
+00:00:12,000 --> 00:00:16,000
+I spent hours discussing
+the idea with GPT-6.3 Astra.
+
+6
+00:00:16,000 --> 00:00:20,000
+Then we ran two days of
+experiments using up to 32 GPUs.
+
+7
+00:00:20,000 --> 00:00:22,000
+What changes when I reverse two steps?
+
+8
+00:00:22,000 --> 00:00:26,000
+Each point has a counter. A step up
+adds the horizontal coordinate to it.
+
+9
+00:00:26,000 --> 00:00:30,000
+The paths end at one spot
+with different counts.
+
+10
+00:00:30,000 --> 00:00:32,000
+Where does multiplication appear?
+
+11
+00:00:32,000 --> 00:00:36,000
+After three steps right,
+each step up adds three.
+
+12
+00:00:36,000 --> 00:00:40,000
+Two steps up give six. Our counter
+wraps around at five, leaving one.
+
+13
+00:00:40,000 --> 00:00:42,000
+Could an observer tell the rules apart?
+
+14
+00:00:42,000 --> 00:00:46,000
+The steps connect states that carry waves.
+Two systems had identical frequencies,
+
+15
+00:00:46,000 --> 00:00:50,000
+yet a tap gave 18 distinct readings
+in one and 39 in the other.
+
+16
+00:00:50,000 --> 00:00:52,000
+Can a diffuse cloud form a core?
+
+17
+00:00:52,000 --> 00:00:56,000
+We gave a spherical cloud of
+energy an internal rotation.
+
+18
+00:00:56,000 --> 00:01:00,000
+Interacting waves gathered near
+the center. Free waves spread out.
+
+19
+00:01:00,000 --> 00:01:02,000
+How long does the core last?
+
+20
+00:01:02,000 --> 00:01:06,000
+After 100 million simulated time units,
+this core retained 78% of its early energy.
+
+21
+00:01:06,000 --> 00:01:10,000
+It was still losing energy.
+Its lifetime remains unknown.
+
+22
+00:01:10,000 --> 00:01:12,000
+Can order and entropy grow together?
+
+23
+00:01:12,000 --> 00:01:16,000
+Both models formed energy peaks.
+Only the nonlinear rule made the
+
+24
+00:01:16,000 --> 00:01:20,000
+momenta much more typical.
+This measures one part of entropy.
+
+25
+00:01:20,000 --> 00:01:22,000
+Can different local speeds average out?
+
+26
+00:01:22,000 --> 00:01:26,000
+Broad pulses traveled at nearly
+the same speed on two lines
+
+27
+00:01:26,000 --> 00:01:30,000
+with varying bonds.
+They moved apart on uniform lines.
+
+28
+00:01:30,000 --> 00:01:32,000
+Does every direction give the same speed?
+
+29
+00:01:32,000 --> 00:01:36,000
+Each line follows the same
+statistical rule. But when neighboring
+
+30
+00:01:36,000 --> 00:01:40,000
+lines share a pattern, speeds can
+differ by 31% across directions.
+
+31
+00:01:40,000 --> 00:01:42,000
+Can we recover time from snapshots?
+
+32
+00:01:42,000 --> 00:01:46,000
+We hid the timestamps on three
+wave measurements. The equations
+
+33
+00:01:46,000 --> 00:01:50,000
+picked out the middle snapshot.
+Both directions of time still fit.
+
+34
+00:01:50,000 --> 00:01:52,000
+Can a moving field serve as a clock?
+
+35
+00:01:52,000 --> 00:01:56,000
+We used relativity to prepare
+a moving wave. In this uniform
+
+36
+00:01:56,000 --> 00:02:00,000
+model, it ticked at 66% of the
+resting rate, as predicted.
+
+37
+00:02:00,000 --> 00:02:02,000
+How closely did the clocks agree?
+
+38
+00:02:02,000 --> 00:02:06,000
+We tracked three returning clocks
+and corrected their readings.
+
+39
+00:02:06,000 --> 00:02:10,000
+For all three, the RMS error fell
+below 0.3% of the peak predicted shift.
+
+40
+00:02:10,000 --> 00:02:12,000
+Does the rule hold throughout the trip?
+
+41
+00:02:12,000 --> 00:02:16,000
+One clock gained too
+much time on the return.
+
+42
+00:02:16,000 --> 00:02:20,000
+With the incoming wave we assumed,
+no change of path could explain it.
+
+43
+00:02:20,000 --> 00:02:22,000
+Do two cores attract each other?
+
+44
+00:02:22,000 --> 00:02:26,000
+The two cores moved closer.
+We tested seven starting distances.
+
+45
+00:02:26,000 --> 00:02:30,000
+The acceleration fell roughly as
+the inverse square of distance.
+
+46
+00:02:30,000 --> 00:02:32,000
+Does this gravity bend light?
+
+47
+00:02:32,000 --> 00:02:36,000
+The model’s neutral signal travels
+straight through the exterior field.
+
+48
+00:02:36,000 --> 00:02:40,000
+General relativity predicts bending.
+This scalar theory misses that effect.
+
+49
+00:02:40,000 --> 00:02:42,000
+Why three dimensions of space?
+
+50
+00:02:42,000 --> 00:02:46,000
+For one shared geometry, a fourth-power
+interaction fits three spatial dimensions.
+
+51
+00:02:46,000 --> 00:02:50,000
+A sixth-power interaction fits two.
+We still supply the interaction.
+
+52
+00:02:50,000 --> 00:02:52,000
+Can one model do all of this?
+
+53
+00:02:52,000 --> 00:02:56,000
+We found these results in related
+models with different assumptions.
+
+54
+00:02:56,000 --> 00:03:00,000
+I still want to know which physical
+laws the arithmetic alone can explain.
+

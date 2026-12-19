@@ -1,0 +1,3 @@
+# R1248 feedback-only return test
+
+Apply the R1247 feedback reduction to the unchanged R1244 vacuum cycle of duration 96 each ramp, separation 256, b=±.02. Match each original initial profile and wave with h=1,.5 dt=h/4, and h=1 dt=h/8. Use independent undriven references to t=800. Keep the R1244 scorer including forward and raw projections, all intervals ≥32, benchmark 500 ppm, .05 age error at 768, >.5 nonneutral energy retention both denominators, each launch and both signs. Distinguish post-return 480–768 and full history. Verify rest against R1247, initial channels against R1244. Report both incident scalar target and R1244 measured scalar diagnostic.

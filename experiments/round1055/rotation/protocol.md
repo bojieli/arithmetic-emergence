@@ -1,0 +1,1 @@
+Repeat R1021 against R985 fine B with the same counter rotation. Test whether both absolute directional changes on R36 decrease below half of 7.196 and 2.296 ppm respectively. Report volume, aperture dependence and rest drift. Matching the word location leaves different physical spacings.

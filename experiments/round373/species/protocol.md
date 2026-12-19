@@ -1,0 +1,3 @@
+# Second carrier on the same microscopic graph
+
+Use the physical counter harmonic 2 instead of 1. Its square has label 4. Change only the initial profile and measurement, using the lowest internal eigenstate at this label, its own m, and the same dilute scaling for R=20. Keep k, grids, duration 246, controls, clock definition and all thresholds fixed from R372. This compares equal spatial size and laboratory duration, not equal binding time. A failed setting rejects the same accuracy claim across the two preparations. Passing is necessary but insufficient for universal time. Both involve a single type of phase measurement.

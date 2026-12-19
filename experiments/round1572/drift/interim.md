@@ -1,0 +1,5 @@
+For seed 3201 on the coarse grid 98.14% of the squared linear error remained after removing the best straight line. The detrended correction correlated .9951 with that residual. The cubic to linear error ratios were .124 after detrending, .119 on 1200-unit rates and .125 in the second half after extrapolating a first-half line. Section 7 asks how history enters a clock reading. This first result motivates separating the response in the projected motion from phase extraction in R1573. Neither estimator changes original detector decisions.
+
+Six coarse triples now improve after detrending, on rate differences and in held-out extrapolation. Seed 3204 remains the largest relative residual. Cubic to linear RMS ratios are .373 after detrending and .379 in the held-out interval. Section 7 motivates checking grid stability before claiming a general law.
+
+All eight coarse triples improved on all three tests. After detrending, the ratio ranged from .057 to .373. The held-out ratio reached .379 for 3204. The two smaller time and space step sets are outstanding.

@@ -1,0 +1,7 @@
+# R530 — Predict paired readout bias from individual clock histories
+
+R526's primary slope ratio fails by 4–5%. Each sign separately looks closer. Hypothesis: a large background oscillation in the kicked record interferes with the perturbation-dependent phase drift, giving a spurious period in the difference. Predict independent ±.0025 cases for each .39459 orientation from previous ±.005 data. Use the log amplitude of each history. Predict each signed trace by symmetric linear interpolation about zero and optionally a quadratic interpolant through the unperturbed moving record. For rest use the ±.005 mean and slope, since no strongly excited zero case is needed. Predict the period of the difference to within 1% and both individual periods within 2% from this finite-amplitude interpolation. Test whether each sign's rest-to-moving ratio differs from sqrt(1−v²) by less than 2%. Score t=200–2050 and 400–2050. Require at least two cycles and <3% period spread across windows and readouts. Keep phase-rate discrepancy as a separate diagnostic. No post-hoc changes to R526 primary results.
+
+## Additional forecast before any new observations
+
+The linear rest interpolation leaves the common even error of ±.005 in place when shrinking the signed part, exaggerating changes if the common amplitude is small. The R503 rest trace is also available. Keep the original predictions and additionally use the quadratic interpolant for rest just as for kick. Report both and do not replace a failed primary test.

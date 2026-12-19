@@ -1,0 +1,7 @@
+# Larger labels, unequal inputs and absent inputs
+
+After the single-launch pilot we retained its early time 0.125, noise of $10^{-6}$ per normalized quadrature, initial exclusion threshold 0.03, detection threshold $6\times10^{-6}$ and the same antisymmetric rule. Use 192 internal sites, time step 1/128 and output labels 1 through 32. Exclude all pilot pairs from evaluation. The remaining 92 distinct positive pairs have larger label 9 through 16. Eight new phase draws per pair give 736 cases per condition. Reuse random numbers across amplitude ratios.
+
+At equal amplitudes of 0.1 all 736 sums win. Multiplying the higher label’s amplitude by 1.3 preserves this score. Multiplying it by 0.7 gives 617 correct, 114 decisions at twice the lower label and five abstentions. A factor of 0.4 yields 98 correct, 510 doubles of the lower label and 128 abstentions. The short-time expansion predicts that the stronger input's double should exceed the sum when the weaker amplitude falls below half of the stronger. Noise and finite observation time matter near that boundary.
+
+When the higher input is absent, 596 of 736 readouts falsely report a signal and all those detections are doubles. Requiring exactly two initially visible lines rejects all 736 missing-input cases. This guard also rejects two inputs sharing the same label. We therefore restrict this test to distinct inputs. Externally selecting a valid preparation remains part of the protocol.

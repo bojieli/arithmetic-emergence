@@ -1,0 +1,3 @@
+# Extrapolate the W clock into the second half of a longer flight
+
+Use W at rest, β=.30 and .50 at h=.04 in XY and the balanced tour. T480. R795 fits the .5 launch on 40–200 at u=.73251581737 in XY and .71477464589 in the tour. Freeze these numbers. Test whether analytic carrier phase ratios in 280–440 remain within .003 of predictions at measured velocities. Report late to early dominant-block central power, circularity, velocity drift, four-step response, raw and filtered phase and final projected retention. Test both ratios even if projected retention fails. Check shared prefix against R792 and R795. Axisymmetric launch and centroid definition remain supplied.

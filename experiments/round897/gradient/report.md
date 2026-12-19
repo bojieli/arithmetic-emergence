@@ -1,0 +1,3 @@
+# A matched gradient restores acceleration and leaves a late rate discrepancy
+
+The empty field and gradient errors are .00472 ppm and .00935 ppm per length. At R36, replay gives accelerations 8.018 W and 8.044 M in millionths versus the full source 8.396 and 8.198. Both pass within 5%, but their relative ordering reverses. Early M−W RMS age error falls to 86.66 microtime from 171.33 for the scalar-only replay. Over 480–720 the M−W excess relative to the source is +7.712 ppm. The predicted halving fails for every aperture. This rejects a missing incident gradient as a sufficient explanation under this construction. Results (`latest.log`).

@@ -1,0 +1,5 @@
+# Weak moving clocks with rotor-generated offsets
+
+All 64 trajectories completed. The maximum absolute moving/rest ratio error versus the finite-packet prediction fell from .004986 to .000152 between h=.016 and h=.002. Maximum centroid speed error fell from .002682 to .0000391, with a small initial increase at .008. Both [criteria](protocol.md) pass. At finest resolution the minimum projected power relative to peak is .99894. Scores (`results.log`).
+
+With the initial transient retained the maximum finest ratio error is .0000673 for a one-bit rotor and .000152 for a two-bit rotor. Beginning directly on the repeating cycle gives .0000708 and .0000577 respectively. These four deterministic cases use the same input speed list, filtered global centroid and supplied time coordinate. The printed disorder rows are summaries inherited from R731. The medium is generated before propagation and fixed thereafter. The extra memory and writing of offsets remain assumptions as explained in [R734](../../round734/local/report.md).

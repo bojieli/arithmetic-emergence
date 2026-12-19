@@ -1,0 +1,3 @@
+# Reciprocal gradient control
+
+Setting the gradient coefficient to the reciprocal of the kinetic coefficient keeps the leading uniform wave speed fixed. With h=−1, all six moving tests at R20 retained over 91% of the original carrier proxy inside twice the radius, with RMS ratios below 1.44. The largest absolute fractional clock error was .000445 including half-step and larger-box controls. At h=0 and .5 rates still looked accurate, but all four movers failed the compactness test. This motivated a canonical variant that puts the nonlinearity only in the primitive energy. These clocks suppress leading bending by construction. Replay with bash check.sh.

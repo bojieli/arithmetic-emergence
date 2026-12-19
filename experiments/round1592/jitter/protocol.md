@@ -1,0 +1,5 @@
+# Does the ratio obstruction depend on exact window placement?
+
+Section 7. The second R1591 window ends close to the end of the record. A fast phase modulation at either endpoint might account for a narrow rejection. Keep the same 1200-unit duration and move each start independently up to 64 time units earlier in half-unit steps. Compare every one of the 129² pairs. The fraction of pairs that reject 500 ppm measures placement sensitivity and has no statistical independence interpretation. For each carrier also average its phase advances over the 49 trailing samples spanning 24 time units, using the original end times. A common bound for every individual pair implies the same bound for positive sums within the two windows.
+
+Use exact core velocity, finite difference core velocity and the clean detector at 10. Record each frozen bound, minimum, median, maximum, rejection fraction and bound on the trailing average. Reproduce R1591 at the original times. Predict that at .65625 the 24-unit averaged core bound still exceeds 500 ppm in at least six of eight directions on each mesh. Do not replace the original half-unit scores.

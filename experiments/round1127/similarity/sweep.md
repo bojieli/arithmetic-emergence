@@ -1,0 +1,3 @@
+# Does the remaining graph eigenvalue explain the timing gap?
+
+The rescaled light and heavy operators agree on the constant and fundamental modes. On the orthogonal pair their squared frequencies differ. Interpolate the positive operators linearly with weight u on the rescaled second graph. At u=0, .25, .5, .75, 1 compare both wave histories to u=0 at h1 dt.05. Predict monotone absolute quiet phase offset. Test whether the peak odd rate difference is also monotone. This diagnostic changes the microscopic rule. The two original endpoints are already known. Check the limiting null response to graph mixing in the linearized perturbation equation around the same nonuniform prescribed neutral field, where the principal eigenvalue is identical.

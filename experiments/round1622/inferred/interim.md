@@ -1,0 +1,3 @@
+On the R1621 design case both new noise streams recovered the exact graph. Across low and high noise the original fixed sensor comparison gave 603.31 and 602.95 ppm, the 24-unit comparison 541.32 and 541.28, and the 48-unit comparison 521.99 and 521.95. The reconstructed age errors stayed below .00226. The physical seed supplied the clean window choice and therefore does not demonstrate transfer. Section 7 requires checking new directions and meshes. The two-window inequality tests fixed gains, with no claim against nonlinear calibration.
+
+First transfer case 3807 recovered the exact graph at both noise levels. The prespecified 24-unit averages gave 541.36 and 541.37 ppm. Both 48-unit comparisons exceeded 522.08. This is one additional direction on the same mesh.

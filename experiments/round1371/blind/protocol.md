@@ -1,0 +1,5 @@
+# Does the rebalanced clock identify the law that produced it?
+
+Sections 2, 4, 6, 7 and 11. The β=.5 coarse pilot in R1364 passed all ten probe and noise combinations under known λ=1. A smaller central carrier could remove the variation that identifies the interaction. Apply the continuous fit of R1334 to the first 1200 units of each R1364 and R1370 history, with the same label permutation and measurement noise as the original. Pass the fitted λ to graph recovery. Require λ error below .01, common speed error below 1%, and every original clock, graph and physical criterion. The true λ sits at the boundary of the assumed family. Estimation within this family does not identify an arbitrary force.
+
+Recompute both clocks and compare every shared exact-graph reading to the original within 10⁻⁷, verifying raw hashes. Predict the β=.5 zero and .006 low-noise runs retain the known-parameter graph on all meshes. Count full combined successes and abstentions for each probe. Record whether previously successful trials fail on the added conditions. Both durations reuse the same seed.

@@ -1,0 +1,3 @@
+# R684 removing the common sponge from the neutral mode
+
+R683 predicts that damping the outgoing mean can bias scalar potential estimates. Repeat the selected Gaussian (R654), prepared weak seeded (R657), and equal-budget boosted weak (R662) with R683 mode 2. Compare E100 relative to identical early medians and 1% loss thresholds under dt .05. Aim for 40M on the Gaussian and boost and 55M on the weak seed. Verify the first 40k of Gaussian against the independent CPU calculation. Test whether first 10% loss of formed Gaussian and 1% of seeded and enhanced weak each agree within 10% of their original values. These are substantial changes in outer conditions with identical initial data. The frozen R662 projection was computed with the original boundary model.

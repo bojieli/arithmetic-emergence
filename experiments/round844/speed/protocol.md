@@ -1,0 +1,3 @@
+# Velocity sweep with uncontracted kicks
+
+R823 W at .18 and .32 reached v=.212 and .343. Use four previously untested physical phase slopes .10, .25, .40 and .48 at zero imposed gradient. Hold h=.02 and dr=2. Use R806 rest and compare analytic rates on 40–200 against sqrt(1−v²/u²) using measured velocity and a fixed independent axial speed .713625356. Absolute tolerance .003. Repeat on 60–180 with online and displacement-only centers as diagnostics. Compare alternative models specified in R841 before collecting results. Retain all trajectories including those with projected ball ratio below .90. Near .48 the radius needed for the measurement remains well inside the domain. An accurate rate without localization remains insufficient evidence of a stable travelling clock.

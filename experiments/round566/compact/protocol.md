@@ -1,0 +1,7 @@
+# R566 · Fresh blinded nonlinear reconstruction
+
+Repeat R563 with five new independent pairs, fixed D260 j0 and the identical t400–1080 real scalar observables at r20 and 40. The OS random draw is hidden until forecast hashes are recorded. Use the same R563 templates, with the previous five revealed blind cases available as calibration for nonlinear effects. No data from the fresh cases can enter calibration. Estimate amplitudes and j0 R88 timing using one labeled counter or angular variance or k2 intensity. Primary geometry method is recorded separately. Use R563 tolerances .02 maximum error of either complex amplitude and .025 ppm absolute timing.
+
+The experiment agent tests a direct quadratic-in-amplitudes forward fit trained entirely on R563 using reflection symmetry before inversion. Include short windows and a sensitivity test to time misalignment. A separate geometry transfer study should use another separation.
+
+Direct primary fit uses all nine even monomials and all six odd monomials through quadratic order, with S=(L+R)/2 and D=(R−L)/2. Regress each angular coefficient separately from all eleven R563 inputs. Invert by unweighted nonlinear least squares initialized at zero. Primary direct target is raw X0 at t400,401 both radii. Controls use one time, one radius with ≥2 times, longer sequences, different start times, and offsets of 1,4,10,40 frames relative to a 16-frame calibration at t400. None use target timing or ground truth until freeze.

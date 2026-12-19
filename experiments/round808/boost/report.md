@@ -1,0 +1,3 @@
+# Preparing the axial profile with the clock speed
+
+All fourteen histories completed. At .50 in XY the initial change brings the measured speed to .35751 near the prescribed .35638. The acceleration deficit is 5.28% and the analytic phase deficit 4.93% over 40–200. The R40 projected ball retains .628 of its initial power and contains .959 of the final projected total. The latter passes the literal final concentration threshold, while the loss of absolute projected power remains substantial. The acceleration fails the 3% target. In balanced the corresponding acceleration deficit is 1.10%. The modified launch changes both width and phase. [Design](protocol.md) and scores (`latest.log`).

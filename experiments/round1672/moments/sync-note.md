@@ -1,0 +1,1 @@
+The 576 run follows the 288 run on each device. Check for the paired 576 output before requesting a comparison to avoid attempting to read an unfinished history. The estimator and all weights are unchanged.

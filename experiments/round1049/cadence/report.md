@@ -1,0 +1,3 @@
+# The reading depends on how phase is measured
+
+At integer times all three M fields match exactly. Reducing the sampling interval from 1 to .2 changes the sign-odd late overlap minus projection age from −8598.22 to −9542.51 microtime, a 10.98% magnitude increase. Projected age changes by only +.18. The dense result matches the predicted cadence dependence within .26% of the interval-one gap. At interval 4 the gap is +77.18. A small gap at that cadence gives misleading evidence of agreement. Both planned checks pass. Reproduce with python verify.py. See output (`latest.log`) and [protocol](protocol.md).

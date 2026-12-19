@@ -1,0 +1,5 @@
+# Fitting the initial field without fitting any trajectory
+
+This is a retrospective supplement following the large original-to-stationary launch discrepancy. The stationary profile normalized to peak one differs in width from the old transverse Gaussian. A log-law oscillator changes its frequency when its amplitude changes. Test whether projecting the original initial condition onto the stationary profile can recover the lost phase.
+
+With the original Gaussian G and the computed stationary profile S, use the single least-squares multiplier a = ⟨G,S⟩/⟨S,S⟩. For the pilot, weight both profiles by its transverse cell amplitude. Apply the multiplier to both axial launch slices and keep the same velocity, up-front boost, write procedure, modes and dynamics. Use primary order (96,192) only. No time-series data enter these multipliers. Assess all original tangent and nonlinear trajectories and compare directly with the peak-matched forecast. Because the mismatch had already been observed, this cannot independently validate the correction on fresh data.

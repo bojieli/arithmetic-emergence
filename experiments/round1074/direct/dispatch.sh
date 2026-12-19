@@ -1,0 +1,2 @@
+set -eu
+COPYFILE_DISABLE=1 tar cf - paths.npz move.cu walk.npz init.py reduce.py run.sh worker.sh lane.sh|mier-connect ssh cloudml4 -- 'mkdir /dev/shm/arithmetic-r1074 && ln -s /dev/shm/arithmetic-r1074 /public-tools/r1074 && cd /public-tools/r1074 && tar xkf - && ln -s /public-tools/r969/pure.npz . && test -r pure.npz && prior=r1041 sh lane.sh 5 plus p200 .04 6 minus p200 .04 && prior=r1048 sh lane.sh 1 rest p200 .04'

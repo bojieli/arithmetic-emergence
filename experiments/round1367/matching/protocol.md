@@ -1,0 +1,3 @@
+# Do the second central component and the ordinary clock share a frequency?
+
+Use the R1365 spectral estimator for both amplitude transfers R1364 and R1366. The ordinary signal is the displacement projected on the conjugate ordinary launch vector at r=10. Compare absolute index-two power within .02 of its strongest signed frequency against the matching 100% control. Also compute the fraction of squared norm of the Hann-weighted index-two history explained by projecting each spatial component onto that single weighted ordinary history. This measures phase consistency within one window. It cannot establish causality. Include the original joint criteria, fractional and absolute charge drift, and initial energies.

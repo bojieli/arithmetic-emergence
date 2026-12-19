@@ -1,0 +1,1 @@
+Before the nonlinear test, scale every direction by a further factor (1−10⁻¹²) so binary summation near an active ℓ¹ bound stays inside the stated .003. This affects reported ratios at the twelfth decimal place. The matrix and dual weights are unchanged.

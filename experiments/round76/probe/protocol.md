@@ -1,0 +1,3 @@
+# Does a spatially extended probe recover the force in a noisy field?
+
+Repeat disorder using the actual R73 Gaussian probe summed in space. Same four seeds, same amplitudes, same 40 ticks, both parities of the response. Primary probe radius σ=1 as in R73/force. Secondary σ=.5 and 2 with cutoff six standard deviations. Use the matched noiseless source response as a separate control. Report the directly measured positive-drive gradient and the artificial cancellation using ± drive on the same preparation. Use normalized RMS over fixed radii 8,12,16,20,24 and keep no-source residuals. For direct coupling the target is a unit-charge attraction. For squared amplitude report magnitude relative to the direct target. This applies no force to any native field object.

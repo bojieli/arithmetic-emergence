@@ -1,0 +1,1 @@
+R654 selected Gaussian E14 continuation to T100M, compare to prepared weak R657 using same radial scheme. Verify against shared R654 outputs. Examine first 10% drop relative to E100 median t30000…40000 and persistent loss relative to T1M.

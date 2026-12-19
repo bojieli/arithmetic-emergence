@@ -1,0 +1,3 @@
+# Cross-profile speed transfer
+
+R795 gives a W effective speed .7325158173697716 in XY, fitted only at launch β=.5. R793 suggests smaller speeds on M and P at h=.02. Test the W value with no further speed fit on M and P for β=.15,.30,.42 at h=.04 with matched rest histories and β=.5 sensitivity. Require absolute ratio errors below .003 over 40–200 for all six held-out cases, with no cases hidden for failed localization. Compare predicted versus observed rate using measured speed and repeat using the neutral XY speed .739785923. Score all projected retention, raw counter and four-step estimator. Compare to the balanced tour on the same profiles. An inferred speed determined from the same ratio being tested is descriptive only.

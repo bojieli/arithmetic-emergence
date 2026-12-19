@@ -1,0 +1,6 @@
+set -eu
+py=../../round408/clocks/.venv/bin/python
+for f in wide wideemit; do clang++ -O3 -std=c++17 "$f.cpp" -o "$f"; done
+"$py" widebm.py
+"$py" wideproject.py
+"$py" -u wide.py >wide.txt

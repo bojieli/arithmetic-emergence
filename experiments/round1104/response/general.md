@@ -1,0 +1,3 @@
+# Additional trace check
+
+After the product-graph direction test, derive a graph-independent trace inequality. For each normalized eigenmode v of M use u_g = v_g z_g, with z the same harmonic corrector minimizing the separate spatial problems. Sum the quadratic terms over the complete eigenbasis. Completeness cancels M_gg against the diagonal of its spectral decomposition, so the average over every mass sector with multiplicity is at most K(0). No transitive action is necessary. Check numerically using direct cell Hessian solves on random unsigned, signed PSD and product graphs. Use independent spatial bonds as well as common-bond control. Compare actual trace, harmonic floor and neutral response. Include a near-resonance test subject to positivity.

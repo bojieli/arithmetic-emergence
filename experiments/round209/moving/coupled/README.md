@@ -1,0 +1,7 @@
+# Moving localized clocks with active feedback
+
+Run `sh replay.sh scores` and `sh replay.sh noise` here with Python 3. These replays verify the input hashes before computing the scores. The 15 direct aperture recordings include matched stationary clocks, boost preparations and translated controls at speeds 0.20 and 0.35. Each block begins with its own stationary recording. Spacing 0.10 uses period 90 with coupling 0.032. Spacing 0.05 uses period 60 with coupling 0 and 0.032. Mesh and volume vary together in this subset. Only the two fine blocks differ in coupling alone.
+
+The archived data include the sampled projection, time derivative channel and precomputed concentration observations. The replay recomputes the detector, unknown constant phase test, local derivative checks and delayed readouts. Noise trials use only the four active moving fine records. These are measurement replays. Full 3D propagation and aperture construction require the source study.
+
+At spacing 0.05 the two boosted active endpoint delay ratios are 1.01565 and 1.01619. They meet the relative band at 98 and 99 of 99 noninitial readings. The translated controls meet it zero times. At spacing 0.10 both active boosts exceed the five percent band at the endpoint. Late timing by itself can admit translated controls, and fitted paths can bias the result. See causal.md, variation.md and register.md for the estimators and assumptions.

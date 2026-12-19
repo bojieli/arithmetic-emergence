@@ -1,0 +1,5 @@
+# Can a signed shell pair protect gradients under detuning?
+
+Combine R81/antipodal and R84/shellseed without modifying the update law. Keep N400 and N600, detunings −.1%, tuned, +.1%, 2448 ramp, 24576 post-ramp ticks. Use applied density f(p)−f(Rp), where f is the R84 compensated Gaussian plus shell and R the same involution used in R81. This exactly excludes a uniform mode in the odd symmetry reduction. No explicit mean correction or subtraction across trajectories. Use direct measurements on three rays and the two R84 bands.
+
+Forecast for each detuned launch over the final 2048 ticks. Both bands should stay below 4% worst cycle RMS, and outer-band error should fall by ≥50% against R84. The odd symmetry guarantees neither bound. For both tuned controls expect both bands below .7%. Also compare early windows and intermediate results to separate direct field changes from late distortion. The N400 shell tails can overlap near the far corners. The N600 radial supports are disjoint. The pair is an external symmetry constraint, and it cannot suppress all nonzero spatial modes in larger systems.

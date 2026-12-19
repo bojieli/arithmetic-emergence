@@ -1,0 +1,3 @@
+# Do relaxation times transfer to different pulse histories?
+
+Section 7 requires a common readout. Freeze the R1744 elapsed-error minimizers with zero, one (144) or three decays, including the same undisturbed template. Test both sites on late, paired, isolated, quarter-shifted and earlier pulses and on R1730 refinement with the original reference. Report physical, range and forward gates, peak elapsed error from launch center 1204, and worst absolute and differential rates on intervals of length ≥600 and ≥1200. Compare training errors against R1744. Predict lower maximum elapsed error with all three decays than without on the paired coarse records, and ≤500 ppm for six of eight paired directions at both sites. The .05 target already failed on training.

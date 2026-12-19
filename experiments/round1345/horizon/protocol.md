@@ -1,0 +1,5 @@
+# Is late charge loss sensitive to small changes in amplitude?
+
+Section 3. In R1309 the first sampled 99% crossing for 25 sites was at the horizon. For 41 it was at 7700 after a 6591-fold increase over the first 1000. The weak power counts factors at fixed time. If the dominant later effect were just that power with a common coefficient, dividing by (a/A)^(N−2) would remove amplitude dependence. Nonlinear focusing can shift the peak time and break that prediction.
+
+Continue the pure Gaussian experiment to 15000 on N=25 and 41, h=1,.5 and dt=.0125,.00625. Use slots 0–3 for A, .98A, .99A and 1.01A respectively. Compare every A sample through 10000 with R1309 within 10⁻⁸ relative error despite the larger outer domain. Report growth since 10000, onset at 99% of the final running maximum, and ratio to the weak-power prediction at 15000. Predict N=25 exceeds its earlier peak by 10% on both fine-step meshes and at least one offset amplitude differs by over 10% from the power prediction on both. Flag step and mesh changes above 10% in peak or 200 in onset. A 100-unit sample locates only an interval. No extrapolation to infinite time.

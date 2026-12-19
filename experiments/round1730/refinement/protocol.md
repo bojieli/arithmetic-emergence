@@ -1,0 +1,7 @@
+# Does a calibrated history survive numerical refinement?
+
+Section 7. The first six R1676 directions and two R1692 records passed R1724. All used h=.5 and dt=.125. The fastest queues repeatedly received this same mesh. Rotate assignments so the leading ranks now test h=.25 and .5 at dt=.0625, with additional temporal refinement at h=.5 and dt=.03125. Run all eight directions on each mesh.
+
+Combine the single F and opposite pair with gap 1695 in the same batch, using both orders, .02 coefficient, width 576 and center 12000. Check the two branches are identical through 13000 locally, and all agree with the unforced control through 10500. This batch contains its own reference and does not depend on completion of a different rank. Check hashes of the corresponding individual arms against R1676 and R1692 when available.
+
+Test R1724 without any change to the single coarse template or coefficients. Also replace just the unforced template by the control at the actual mesh and direction. The first measures transfer. The second diagnoses changes in reference phase with numerical resolution and cannot establish direct transfer. Compare each against phase inversion alone. Report template range violations, physical and forward gates and both absolute and differential error at 600 and 1200. Predict the matched-template four-coefficient method passes 500 ppm at 600 on six directions per mesh. Report fixed-template results regardless of failure.

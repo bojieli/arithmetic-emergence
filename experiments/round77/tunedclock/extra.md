@@ -1,0 +1,3 @@
+# Width and horizon after the first measurements
+
+The primary width-eight central-mode rates missed the 5% forecast while the packets stayed concentrated in the positive diagnostic. A packet with finite momentum spread can diffract. Keep the same cylinder, amplitudes, wavelengths, launch rule and primary scores. For both moving bands at amplitude 0.2 choose widths 4, 11 and 14. At width 11 include longer runs and increase the box. Compare early scores at time 80 and the full record at 160. The larger box uses 480 transverse sites and 1,400 axial sites. Distinguish evasion of the concentration threshold by spreading from a stable localized particle. The additional cases follow observation of the original trajectories.

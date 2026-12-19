@@ -1,0 +1,3 @@
+# R555 — Strong-kick width refinement
+
+At h1.25 the initial peak slow error is −.647% mixed and −.838% uniform. Across both detectors and starts the maximum absolute discrepancy is .845%. The mixed case worsens from −.619%, while the uniform case improves from −1.096%. The fast discrepancies shrink from −292 to −231 and −334 to −249 ppm of rest. The prediction of one-third reduction in fast error and improvement for both slow profiles fails. Both signed differences meet duration and stability requirements. Scores (`scores.csv`) and results (`results.txt`) come from score.py. A third resolution is [under test](../../round564/third/protocol.md).

@@ -1,0 +1,7 @@
+# A common weak shift and an unstable band
+
+A balancing drive holds a homogeneous mean S=εΦ on the nonlinear logarithmic background. The charged tangent equation tests saturation directly. At ε=1/128 the old signed shift relative to the linear target is .0078125 at Φ=.001. Scaling the saturation width with ε gives .99999956. Across four modes and eight scales the revised two one-sided shifts both lie within 1% in 32, 31 and 3 of 32 cases for |Φ|=.001,.01,.1 respectively. The strongest field distinguishes the probes. This derivative test alone cannot establish free fall.
+
+A second calculation follows the folded pair of frequencies in the eight-step transfer. Selecting the larger root unconditionally was a mistake (wrong_branch.txt). We tracked the branch from zero field through 32 subdivisions in each signed case. The reported comparisons stay separated. The scan instead finds an unstable band near λ=.000306 in the tested charged branch from ε=1/32 onward under refinement. The companion interval calculation in ../equal shows that the intrinsic log force can produce the instability even with γ zero.
+
+At four finite periodic mode choices the directly evolved log growth rates agree with the predicted positive rates to within .04% relative. The four nearby off-band checks give absolute slopes below 1.1×10⁻⁷. The largest period was 194640. This is a mode calculation on a held background, with no evidence for spontaneous formation of that background. Run test.py, checkbranch.py, scan.py and verify.py in order. The last script compiles evolve.cpp.

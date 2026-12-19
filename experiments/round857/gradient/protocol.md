@@ -1,0 +1,1 @@
+Repeat R846 at half signed gradient on the fastest W kick. Keep all windows and axis measurements fixed. Check if the relative acceleration residual remains negative within .5 percentage point of the full gradient.

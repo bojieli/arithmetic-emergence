@@ -1,0 +1,3 @@
+# Local tracking at kick .32
+
+All three 136-column histories reproduce R823 exactly. The local R24 variance tracker stays within .899, .764 and .731 spatial units of the reference on W, M and P. With gaps of 1–5 the largest phase error is .450 rad over the tested masks. The learned cycle count disagrees on 21/100 W masks ending at 200 and none ending at 240. No comparison reaches π phase error. M and P have zero endpoint count mismatches in both sets. The endpoint count is sensitive to which side of a cycle boundary the estimate lands on. The paired rest tests remain pending. Scores (`latest.log`)

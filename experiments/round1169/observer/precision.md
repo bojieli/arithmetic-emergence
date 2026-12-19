@@ -1,0 +1,3 @@
+# How precise must launch measurements be?
+
+At half speed on h=.5, an average error in the inferred speed of −.000322 raised W error from 470 to 492 ppm. Test common speed biases −.002, −.001, −.0005, −.0002, −.0001, 0, +.0001, +.0002, +.0005, +.001, +.002 around the measured value while continuing to use the original rest calibration. Additional probes with the speed bias applied to the rest launch as well. Predict at least one failure of the 500 ppm ceiling within ±.0002 moving bias. This is a deterministic sensitivity test. No random noise law. Compare h=2/3 on same biases. For a real measurement, bound the speed error due to bounded absolute phase errors at four launch events per clock. Keep all later signals exact.

@@ -1,0 +1,3 @@
+# Phase training definition before scoring
+
+Use A,Y from R858 fold, no saved R. Construct W phase labels C. Compute phase derivative wrt incident amplitude from ±.001Y via fixed launch phase. Learn δC from derivative of isolated inverse phase relation and subtract the corresponding displacement along the isolated feature curve. Use normalized least squares with .001 cutoff as R939. Integrate over 10 W turns each, initial labels 32,32.5,…,250 W turns as approximations to R939 training support. Check half and extended window widths, co-read reference irregularity, and training dropout separately. R939 coefficients are a comparison. Test calibration exposure and dropout separately; no matching by frame index in correction.

@@ -1,0 +1,1 @@
+Repeat R844 on mixed and pure profiles, using R841 W .50 anchors for all profiles. Score observed minus predicted at measured velocity. Primary causal 40–200, secondary 60–180 and Hilbert. Columns after retention are uncalibrated square root, anchored square root, quadratic, fourth order, exponential and reciprocal. Keep retention ≥ .90 separate from rate error < .003.

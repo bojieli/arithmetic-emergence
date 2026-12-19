@@ -1,0 +1,3 @@
+# How informative is an agreement trigger?
+
+A reliable mean can force every agreement-conditioned answer to be correct even when the clock contributes no useful information. Test all four nonzero cyclic shifts applied only to the decoded clock after its gates. Such a shift can physically arise from a wrong phase calibration. Keep the mean output and timings unchanged. Also replace the active clock decisions with the matched interaction-off decisions, so interference is retained while the clock has no interaction signal. Report first confirmations and the full retention test. Contrast with a fixed time chosen before rescoring at t=29.4, the latest clean baseline trigger in R143.

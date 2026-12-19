@@ -1,0 +1,7 @@
+# Can radial and angular perturbations be added before calibration?
+
+Sections 6 and 7. R1522's primary test awaits mixed launches. For the available full-strength normalized and radial-only runs use the matched R1377 pole and equator for the unnormalized perturbation. Form the weighted complex signal before extracting phase. Repeat separately with true angular means when the R1486 unnormalized records arrive. Include half amplitude using R1486 and R1522. No imputation of missing true means.
+
+Write the post-calibration phase increment as P and the calibration rate as r. S, R, D and N denote spherical, radial-only, angular-only and normalized records. Define P* = P_R + P_D − P_S and similarly r*. The residual in calibrated age N−R−D+S splits exactly into (P_N−P*)/r*, P_N(1/r_N−1/r*) and P*/r*−R−D+S. The last term is the nonlinearity of division alone. Repeat the decomposition reversing the first two substitutions. Report all signed contributions at the actual worst residual across both carriers and their difference. Compare their full trajectory maxima and save all physical pass flags.
+
+Predict that the quotient term alone accounts for less than 10% of the residual peak at full amplitude in at least six of eight cases for each observable. Predict relative residual below .2 in at least six of eight weighted cases. Verify original amplitude errors, available R1522 contrasts and the exact closures. This uses a single physical direction.

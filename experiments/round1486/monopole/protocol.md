@@ -1,0 +1,9 @@
+# Does averaging directions miss a true change in the spherical component?
+
+Sections 6 and 7. R1485's weighted pole and equator missed the spherical age by .056–.065 for the same deformation of both carriers. The average cancels P₂ but retains higher harmonics. Also P₂² contains a constant term of 1/5. The launch itself increases the angular mean square of each carrier by a factor 1+g² where g=e(r/20)²/√5. These mechanisms require separate tests.
+
+Repeat seed 158 and both β=.50 and .60, L=8, (h,dt)=(1,.0625),(.5,.03125), both signs. Save the actual angular mean of each projected displacement and velocity at radius 10 alongside the original three detectors. Run |e|=.15 and .075 unchanged and |e|=.15 with both carriers' displacements and velocities divided at each radius by √(1+g²) before applying the deformation. Keep the probe and background fixed. This preserves the bare carrier mean squares at launch, not the gradient, interaction or total energy.
+
+Check every original .15 replay column to 1e−7 against hashed R1377 histories and reproduce R1485 combined signal errors. Apply the original physical, readability and 500 ppm rate gates, adding the angular mean at radius 10. Calibrate each signal individually through 1200. Compare the true mean and weighted complex signal (pole+2 equator)/3 to the spherical control at radius 10 through 4800. Score the peak over both individual age errors and their difference. Measure the direct error of the weighted signal against the mean. Preserve the local directional gap.
+
+Predict that the directly measured mean still misses .05 at full unnormalized strength on all eight settings and that the weighted signal differs from the mean by less than .01. Predict the half-strength mean error is between .18 and .32 times full strength, and normalization reduces the mean error on at least six of eight settings. Report both changes and actual launch energy ratios. Spherical references are for scoring only.

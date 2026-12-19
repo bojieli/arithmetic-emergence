@@ -1,0 +1,1 @@
+After .3 narrow and wide and .5 k1 but before receiving .5 k2 records, predict that the absolute maximum direct discrepancy is under 150 ppm narrow and over 300 ppm wide, and both entire intervals have smaller discrepancies than those maxima by a factor of at least two. Use all endpoints per protocol. A mean difference below 500 ppm alone would miss time variation.

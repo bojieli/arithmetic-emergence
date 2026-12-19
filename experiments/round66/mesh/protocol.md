@@ -1,0 +1,3 @@
+# Combined temporal and axial refinement
+
+Use exactly the R66 time protocol with W spacing divided by F=2 or 4 and N multiplied by F. The long W weight becomes D=1.01 F²−.01 so the low-frequency axial coefficient remains 1.01 while transverse dynamics and all edges remain unchanged in lattice units. Apertures in physical units unchanged. The prepared initial boost is the same. Thresholds and controls unchanged. Compare rates at matched time step to isolate the effect of changing axial resolution and matching the long-hop weight. This changes the longitudinal law in lattice units and is not refinement of the transverse graph. Compare error magnitude even when a threshold changes the verdict.

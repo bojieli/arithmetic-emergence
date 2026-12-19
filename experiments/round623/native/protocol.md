@@ -1,0 +1,2 @@
+# Native energy loss on long time scales
+Use the native 125 fields with R494 launches in the R622 spherical domain at h1 dt.1 and .05, R400 sponge from R200. Identical random displacement and velocity components across all 125 coordinates at amplitude 1e−5. Compare E100 to its median t5000…20000, first 1% and 10% reductions and final E50 E100 E150. R609 predicts delayed instability stronger for pure than mixed. Weak is the control. The transverse norm from R621 measures total internal variation and is nonzero even for perfect native launches.

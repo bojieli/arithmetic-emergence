@@ -1,0 +1,3 @@
+# Late-time control with neither mean subtraction nor spatial return
+
+A nonzero torus mean always drifts after the proposed force. At fixed refinement n=2 test the raw squared norm over post-drive windows of complete period indices j through 2j−1, for powers of two j. Use L=1040 in D=2 through j=128 and L=144 in D=3 through j=16. These satisfy the strict no-wrap condition L>10(.8+.4(2j−1)) from the fifth-step stencil. Do not discard the uniform mode. Expect positive late per-doubling increments in 2D and bounded residual in 3D. This is a finite transient check before any spatial return. No attempt to refit factors.

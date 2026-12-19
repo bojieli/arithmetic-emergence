@@ -1,0 +1,3 @@
+# Micromotion coefficients
+
+No fast integration. At the two widths, compute instantaneous coefficients for the peak over the first O(1/Ω) time interval. Use fixed initial random contrast centered per bond (seed 1181, uniform ±.06) and w=0. Compare lightest-band projection, renormalized to maximum .06/label/whole grid, and matched q(0)=Q, w=0. For unprepared select scaled time τ=1. For matched use the convolution of the initial derivative of the equilibrium map with the free oscillations. Check against exact zero projections predicted by the charge rules. This is a short-time asymptotic, not a simulation of exchange.

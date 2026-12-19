@@ -1,0 +1,9 @@
+# A test for any shared monotone calibration of one phase
+
+Section 7. For each rhythm and site, center unwrapped phase at the first trimmed reading at 4. Assume a fixed nondecreasing map of that phase, common to two preparations. If a phase interval on A is contained in a phase interval on B, its calibrated advance cannot exceed B's. For durations a and b both at least 1200, absolute accuracy ε therefore requires (1−ε)a ≤ (1+ε)b. A single reversed pair implies a lower bound (a−b)/(a+b). This does not cover history-dependent maps or functions of both phases.
+
+At each A sample choose the latest B point below its phase for a start and the earliest B point above it for an end. Require a margin of 10⁻⁸ rad on both comparisons. For each end, feasible starts form a contiguous range from the first phase that has a B predecessor through the last satisfying both duration tests. Take a prefix minimum of (1−ε)i−(1+ε)l(i), with l the predecessor index. Maximize the resulting violation at 500 ppm exactly in half-step integer ticks. Save the four phases and indices, and directly recheck the witness. The saved bound need not be optimal. Check both orientations. Verify search against exhaustive short synthetic histories.
+
+Compare all pairs in R1642, R1655 and R1657, with physical flags. The strongest claim is between low and high modes in R1657 which have equal initial energy. Predict no obstruction at .01 versus zero in R1642. Keep the invalid arms and distinguish absence of evidence from an existence proof.
+
+Revision before data. The brute force check found a missing case where the tightest containing B interval is shorter than 1200. It can be padded to exactly 1200. Among these starts take the earliest feasible i for each j, then extend B left or right within its available samples. Compare with the prefix-minimum candidate. Retain the original failed implementation.

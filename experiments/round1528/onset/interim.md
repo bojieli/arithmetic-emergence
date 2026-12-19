@@ -1,0 +1,1 @@
+At h=1, dt=.125 the initial 2500 units of seed 3204 have relative differential RMS error .000479. The block starting at 17500 is the first above .25. Absolute error grew by a factor of 5091 between the first and last blocks. The central carrier had larger late error in all eight directions. Following sections 6 and 7, R1529 tests a common growing response on withheld directions.

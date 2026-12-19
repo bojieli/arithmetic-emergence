@@ -1,0 +1,1 @@
+Before launch, normalize the stated relative strengths by multiplying all by 3/4. Otherwise four nominal unit weights sum to four and the checker eigenvalue would be 20. Marked directions each use weight 0.75 in both systems. Hidden weights are 1.5 for one axis, or 0.75 each for two. All normalized hidden moments and the planned predictions remain unchanged.

@@ -1,0 +1,3 @@
+# Is the discrepancy a first-order response?
+
+Run the R1127 end graphs with peak external changes ±.00025 and ±.0005 at h=1 dt=.05, both transitions. Freeze a prediction from the .001 contrast curve alone. After dividing by amplitude, predict signs and maxima within 5% of the full signal and every eligible interval discrepancy below .30 ppm equivalent at .001. If an odd plateau response persists to weak input, the graph dependence affects the leading rate shift. Assess separately with the exact first variation around the quiet trajectory. All clocks, phase extraction, times and geometry as R1127.

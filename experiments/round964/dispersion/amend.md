@@ -1,0 +1,1 @@
+The inherited radial initializer rounds r/.02 to the nearest tabulated sample. At h=.25 alternating points lie halfway between knots. Before seeing .25 outcomes add an interpolated control, with linear interpolation as in paired production. Treat it as the spatial comparison to h=.5 and h=1 where all radii are on knots. Report the original rounded version separately.

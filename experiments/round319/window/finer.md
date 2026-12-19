@@ -1,0 +1,3 @@
+# Supplementary one-period measurement
+
+The original 200-period sample brackets and interpolated crossing estimates have been obtained. The supplementary run repeats the same initialization and unmodified dynamics. Within each of the six observed 200-period brackets acquire the complex output at every four-tick period. No additional tuning. Compare exact discrete widths with the declared 2% tolerance against the original forecast. Check agreement at each overlapping sample. This is a check of the crossing-time interpolation. It cannot serve as an independent prediction of what brackets contain the crossings. Dense sampling is restricted to these brackets and cannot exclude recrossings elsewhere.

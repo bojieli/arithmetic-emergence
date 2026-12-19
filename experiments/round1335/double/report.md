@@ -1,0 +1,5 @@
+# Only one of the five interactions passed through 15000
+
+All 24 batches completed. The 3436 prefix differences were below 1.82 × 10⁻¹² with no classification changes. At λ=.25 all eight seeds on all three meshes passed at low noise, meeting the prediction. At λ=.5 all 24 low-noise passes at 7500 were lost, as were all 11 high-noise passes. No high-noise trial passed at 15000. At zero coupling the graph was missing. At .75 and the original λ=1, retention and first-site timing failed. Full results (`snapshot.txt`)
+
+Sections 6 and 7 ask whether a concentrated clock keeps its calibration. At .5 the minimum retention was 50.29–50.51% across trials. Charge drift stayed below .011%. At low noise the first-site tests and observer readout passed. Observer pair error was 402–407 ppm, but individual errors reached 526–530 ppm. A common change in rate can evade a pair comparison. Keep both criteria and check R1339's intermediate strengths and the spatial dependence of the readout. This is a prepared clock in the modified interaction family.

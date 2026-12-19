@@ -1,0 +1,7 @@
+# Does delayed mode conversion require a particular periodic box?
+
+Use the unchanged periodic round 103 source and amplitude-70 launch. Keep 14,464 ticks and spacing .2. Compare three untested volumes against the matched 500×500×1000 run. Increase only the axial length to 1600, only each transverse length to 640, then use a jointly enlarged grid 560×560×1320. All dimensions include complete counter and checkerboard periods. The largest flattened scalar index stays within signed 32-bit range.
+
+For each grid compare normalized core action and center amplitude against the baseline through T=180.8. Require maximum errors below .01. Reapply the same delayed conversion tests. The final-quarter loss in the first-harmonic projected action in the moving cylinder must be positive, more than half accounted for by the nonlinear source, final core action below .6 of launch, and final integrated second-harmonic contrast above .10 of launch. Record the fraction of second-harmonic contrast in the measured core. A volume effect is material if the endpoint difference from baseline exceeds .05 in normalized core action, total second-harmonic contrast, or .01 in mean final-quarter velocity. Also report the first observation of second harmonic above .05 of launch and whether it advances or recedes with added extent.
+
+The duration and spacing remain fixed. These comparisons address sensitivity to returns through the finite volume. They cannot demonstrate convergence in the continuum or an infinite domain.

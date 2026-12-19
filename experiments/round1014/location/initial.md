@@ -1,0 +1,3 @@
+# Fine-grid matched location test
+
+At h=.02 and dt=.01, repeat R985 W/M/P at the exact bond segment used by R969 (center 32500) and by R990 (center 65000), with long common-word embeddings. The fine word was generated from the same R962 walk and verified to contain each 61109-bond coarse segment exactly. Use identical body profiles, corrector, impulse, T=720, dr=2 and R36/R28/R42 readings. Compare rest drift, speed, even and odd clock rates to R985 at center 70000. The primary claim is whether P's signed odd and even shifts change by less than 2 ppm between matched locations, while the coarse matched-location test changes by >2 ppm. This is a spatial convergence experiment, with no change in preparation apart from the conserved microscopic word segment.

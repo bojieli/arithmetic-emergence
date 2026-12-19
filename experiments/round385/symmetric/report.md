@@ -1,0 +1,5 @@
+# Position depends on where link energy is counted
+
+Each w link spans five sites. Assigning its entire positive gradient energy to the low endpoint offsets its first moment by −2.5 times the energy on those links relative to an even split away from the wrap boundary. The total derivative of this offset need not vanish as the profile changes. The split removes that convention-dependent component. Other local energy conventions are possible.
+
+The first species was replayed under the restored interaction, amplitude 1.2, N540, dt=.25, t through 420. The stationary speed fitted from t=210 to 420 changed from −0.000575601 to +6.35×10⁻⁸. The moving trial at k=.104904 shifted from 0.281581005 to 0.281973222. This 0.000392 change exceeds the target matching tolerance of 0.00002. Total energy histories agree to 1.02×10⁻⁹ relative to peak, and the first charge trace is identical at output precision. The residual absolute position at rest is about .0425 sites. The test validates the improvement in drift, not a unique definition of position. Recalibrate speeds for the symmetric readout. R384 forward-center calibrations are historical controls.

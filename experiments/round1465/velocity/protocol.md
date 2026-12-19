@@ -1,0 +1,7 @@
+# Can a less noisy velocity estimate recover the remaining readouts?
+
+Sections 2, 5, 7 and 11. A velocity error shifts the phase of q−iv/m. Calibration at two noisy endpoints separated by 1192 transfers this error to elapsed time with a lever arm near 25 at 30000. For a 17 point centered stencil the minimum variance unbiased derivative for polynomials through degree ten follows by least squares. This drops the highest orders of the interpolation polynomial, which can amplify independent noise. It may introduce a frequency dependent bias.
+
+Hold R1464's 4800 graph measurement and all gates fixed. Change only the inferred detector velocity in the measured complex signal. Use a degree ten least squares derivative on the original 17 samples. Keep the original clean target, graph solver, phase basis, endpoint calibration, bands and first-site measurements. Verify moment constraints, report noise gain and sinusoidal derivative response at both carrier frequencies. Check the original 4800 branch against R1464 for all available fields. Count every inference failure. Report high and low noise separately.
+
+Predict at least six of eight high-noise perpendicular pairs pass per grid and median per-arm high-noise peak elapsed time error decreases versus R1464 on jointly readable records. Include zero and both signs. Report any losses. This is a new readout applied after observing seven coarse outcomes. Physical failures cannot be repaired by this procedure.

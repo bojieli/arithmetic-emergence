@@ -1,0 +1,3 @@
+# Two different limits on duration
+
+Section 3 measures a maximum. One excursion suffices. The unforced crossing was at 9440.5 on both unit meshes and 9440 with half spacing. All .006 directions crossed within 1500 of control on each mesh (8507–9566.5 overall), confirming both predictions. Added time error crossed before charge for two directions per mesh and after it for six. No retention crossing occurred. Timing of onset is much more reproducible than late amplitude. The largest sampled normalized history difference reached .00188 on spatial refinement versus .0000473 on temporal refinement. R1404 checks persistence independently of these peak decisions. R1363 separates transport from the internal source.

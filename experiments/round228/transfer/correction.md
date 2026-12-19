@@ -1,0 +1,1 @@
+The first invocation failed before reading predictions or scoring observations because the endian check referenced sys without importing it. The only change to test.py is the import on line one. The original implementation and hash are preserved under frozen/. The receiver, inputs and scoring rules are unchanged.

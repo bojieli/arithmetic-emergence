@@ -1,0 +1,3 @@
+# Remove a launch offset before integrating
+
+R1722 fixed template missed R1676 4405 at sensor 534.97 ppm. A small offset of the power fraction acts as a steady frequency bias once integrated. Estimate a constant offset per feature from the first 2352 centered observations at times 16 to 1191.5, using only the recorded phases to align with R1722. Subtract before computing the features. The last sample of that window is available before the first scored reading. No direction label, pulse information or elapsed reference clock is used during evaluation. Predict improved worst sensor transfer on the six observed R1676 directions. The original 4401 curve and all coefficients remain frozen.

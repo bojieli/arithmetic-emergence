@@ -1,0 +1,3 @@
+# Does the directional discrepancy scale linearly with the impulse?
+
+Repeat P in R969 at half amplitude ±.004 using the identical medium, starting position, initial fields, steps and matched R969 rest orbit. Use the same R36 interval 480–680 and calibrated phase readout. Compare observed directional shift at full impulse with twice that at half and the even residual with four times its counterpart. Test differences below 2 ppm each. Test projected phase too. Compare speed ratio against two with tolerance .02. A large change in odd response can occur if the center samples different lattice structure at the two displacements. W and P R969 scores known. No absolute rate claim from scaling.

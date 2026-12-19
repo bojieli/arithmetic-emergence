@@ -1,0 +1,2 @@
+# Does nonuniform noise delay onset of substantial energy loss?
+In R631 at dt=.05 the run without added noise crossed 10% loss near 3.97 million while the noisy run had only just crossed 1%. Separate the same random field into the uniform x,y mean, its orthogonal complement, x-only (y-averaged minus overall average), and all except x-only. Test whether the mean alone restores the early large loss relative to the full perturbation by T4M and compare time to 1%,10% through T6M. All trials retain the 125-field evolution. No averaging over launches.

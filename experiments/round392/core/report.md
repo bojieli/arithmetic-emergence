@@ -1,0 +1,3 @@
+# The local center and total energy follow different paths
+
+At N540, dt=.25 and amplitude 1.2 all four replays reproduce all 82 columns exactly. Both local windows converge to within 10⁻⁵ sites. For species 1 the global speed .30792 becomes .30961 and .30877 at radii 40 and 30, and the relative timing residual changes from .002788 to .002809 and .002753. For species 2 the global speed .30803 becomes .33332 and .33215 and the residual changes from .005085 to .006130 and .006121. Both local windows retain more than 86% in the 40-site measurement region. The local rate errors are still above the 0.001 criterion. The moving cores have different speeds, so this does not yet quantify disagreement at the same local speed. R395 uses the radius-40 center during calibration.

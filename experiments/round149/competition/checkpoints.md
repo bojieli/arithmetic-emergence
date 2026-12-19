@@ -1,0 +1,1 @@
+Inspect timing before focus at t=5,10,15,20,25,28,29 using the unchanged winning anisotropic launch. Also stress extrapolation k=.25,.30 without any parameter or observer adjustment. Test direct pairwise phase comparisons at equal path age on the original four launches. This follow-up diagnoses why the endpoint passes, with no change in the held verdict.

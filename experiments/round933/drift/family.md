@@ -1,0 +1,3 @@
+# Secondary family-selection check
+
+Primary tests take the drift family as given. For a mixed panel with unknown family, use startup data to select independently per observed stream. Fit first 8 turns then validate through turn 12 on the same observed raw phase scale. Use full 1–12 observations on refit. Compare four candidates, affine and quadratic in either raw phase or common C label. Independent per-stream true family, seeded 935, 100 bounded-dropout masks, compare 0/1e−6/1e−5 rad noise. Use an alternative full-startup Bayesian information criterion with no noise setting. All fits and selection are before the exposures reach nominal source arrival.

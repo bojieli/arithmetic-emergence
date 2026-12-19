@@ -1,0 +1,3 @@
+# R549 — Finer uncontracted launch
+
+Repeat R542 at h=1.25 with unchanged dt=.05, T=2500, aperture, profile, launch and readout. Compare to a new T=2500 uniform rest at identical resolution. Use raw carrier fit over 200–2050 and 400–2050 and moving period from 200–2450 and 400–2450. Keep R542 amplitude reference for a direct sensitivity test, and use an identical-grid paired rest reference when available. Predict reduction in absolute carrier discrepancy by at least one third and less than 1% change in moving period and speed. No claim about the continuum unless convergence holds. No assumed boost contraction.

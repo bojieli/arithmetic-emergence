@@ -1,0 +1,3 @@
+# Composition in a homogeneous medium
+
+All seven histories are complete. At D200, R36, 480–720 the W, M and P clock shifts are −3226.47, −3200.17 and −3194.88 ppm. The corresponding accelerations in millionths are 8.3956, 8.1983 and 8.2218. The 2.39% acceleration spread and 31.60 ppm age spread pass the broad tolerances. Removing layering leaves a +26.31 ppm M−W difference. The isolated left and right W phase discrepancy is below 4×10⁻¹³ after reflection. An earlier note prematurely reported this last check before the right W file arrived. It is now measured in scores (`latest.log`). [Design](protocol.md).

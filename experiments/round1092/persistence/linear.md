@@ -1,0 +1,3 @@
+## Weak packet control
+
+Before viewing C, estimate its late failure by evolving the leading free massive carrier on a reduced 2D radial–axial grid using the inherited launch and the same spatial differences. Predict the C intensity peak amplitude at 900 relative to its initial value and the envelope speed. The initial neutral scalar is scaled by .1, so there should be some self-focusing beyond this leading approximation. Estimate free spreading by comparing the 3D RMS initial scale to the massive free time for a Gaussian. Expect the weak model to retain less than the observed packet center amplitude. Only compare magnitudes qualitatively and distinguish nonlinear retention from a long-lived oscillatory carrier.

@@ -1,0 +1,3 @@
+# Do stationary graph clocks remain synchronized over a longer history?
+
+Sections 7 and 11. R1812 tests both exact and perturbed stationary preparations. A small shift in rest frequency may accumulate over a longer history. Keep the R1812 slopes from 100 to 500, extend evolution fourfold to 9600, and center the same .02 pulse at 4800. Compare all intervals lasting at least 32 from 500 through 9500. Require both signs and rest at all three sites to pass the R1812 gates. Report exact and disturbed preparations separately. This also checks whether the graph clock stays localized after many more cycles.

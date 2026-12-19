@@ -1,0 +1,5 @@
+# Which internal modes supply the nonlinear term?
+
+R1302 and article section 7. At radius 10 the mean-field detuning term is small in the fractional difference between clocks. For X=a+b with a the local label mean and L the signed neighbor difference divided by 16, the full graph acceleration is 2a²Lb + a(2bLb+L(b²)) + bL(b²). Project onto the two measured complex vectors. Split the quadratic and cubic terms into the value produced by b restricted to the four launch quadratures, and the change when all other modes are restored. Distinct phase labels forbid most quadratic returns from the launch subspace. Expect the largest quadratic contribution to require additional modes. A net contribution from those modes motivates changing their initial preparation. Do not infer causality from this algebraic split.
+
+Same measured worst window and calibration as R1302. Verify all four carrier vectors have the required real inner products. Check the sum of the four contributions against R1302 within .001 ppm and the reconstructed pair rate to 10 ppm. Use control plus .01, all seeds and grids.

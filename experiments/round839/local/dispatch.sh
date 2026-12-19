@@ -1,0 +1,2 @@
+set -eu
+tar cf - tour.bin 0_2.bin move.cu init.py reduce.py run.sh lane.sh worker.sh -C ../../round494/moving pure.npz|mier-connect ssh cloudml3 -- 'mkdir /public-tools/r839 && cd /public-tools/r839 && tar xkf - && for arg in weak:1 mixed:6 pure:7;do tag=${arg%:*}; g=${arg#*:};mkdir "$tag"; (cd "$tag";ln -s ../*.bin ../*.sh ../*.py ../move.cu .;if [ "$tag" = pure ];then ln -s ../pure.npz profile.npz;else ln -s ../../r811/$tag.npz profile.npz;fi;test -r profile.npz && sh lane.sh "$g" balanced 0 0);done'

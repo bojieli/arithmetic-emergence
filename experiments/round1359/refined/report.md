@@ -1,0 +1,3 @@
+# Smaller steps recover the odd response
+
+Section 3's pure-wave exponent does not constrain phase errors in a broad launch. All 48 signed peak exponents in 24 batches were within .1 of seven for this mixed preparation. Across eleven fresh seeds the j=9 trapezoid odd history changed by a median 3.73% on the last halving. Its median discrepancy was .175% against the same-step leading theory and 1.258% against the continuous-time prediction. All three predictions passed. Even histories changed by 9.63% and individual signs by 9.49% and 9.67%. These are ten signed samples and a fixed spatial mesh. R1405 extrapolates the traces before measuring deviations.

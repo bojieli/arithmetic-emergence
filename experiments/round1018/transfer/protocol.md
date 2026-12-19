@@ -1,0 +1,3 @@
+# Does a change to the incident mean transfer to the moving body?
+
+Take R1006 and remove only the mean of the wave corrector across internal labels at each position, per R1011. Reuse R998 rest. R998 and R1006 moving outcomes unseen. Freeze predictions for the change R1018 minus R1006 from external matched-path trajectories. Odd component −1127.721 microtime, even −3.882. Require absolute errors below 225.54 on the odd and 100 on the even component for both W and P. This tests transfer of a change. Also report R998 absolute age and motion criteria against uniform kinetics and the individual residuals against the R1011 matched point predictions. Retain R36 880–960, R28/42 and volume as secondary. Opposite signs are separate histories.

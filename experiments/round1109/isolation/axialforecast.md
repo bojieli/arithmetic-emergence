@@ -1,0 +1,3 @@
+# Isolated axial follow-up before isolated results
+
+Apply the same scalar model and no fitting. Replace only the moving source's axial width by W/γ, preserving the central source strength and rest reference. Subtract the predicted motion and rest responses from R1107 ax2 and R1103 symr. The h=8 result is an isolated lab slope residual of +11.78 ppm and a maximum inverse error of 18.15 ppm on intervals of at least 1,000 proper units. Allow ±10 ppm in the slope and ±50 ppm on the maximum as for the other predictions. The model is not expected to transfer a precise window location at this small residual. The timing criterion and original isolated spectral record are unchanged.

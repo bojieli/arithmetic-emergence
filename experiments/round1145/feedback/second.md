@@ -1,0 +1,3 @@
+# Does a dynamic second harmonic improve the remaining error?
+
+At full strength the instantaneous coefficient overestimated the phase lag by 8%. Evolve a complex second harmonic z with the correct causal response to q². The potential terms are organized by degree in q and z, counting z as degree two. Keep the frequency shift through cubic order in the principal force and quartic order in the neutral force. Use a common potential for all three fields. Predict improved absolute error at weight one versus the instantaneous result. Also run an exact all-mode convolution check and a second diagnostic that adds the leading symmetry-breaking terms. Use the same grid h=1 dt=.05 through t=8000. The comparison is retrospective.

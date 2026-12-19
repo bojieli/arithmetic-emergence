@@ -1,0 +1,3 @@
+# Held-out nonlinear sign change
+
+After evaluating the corrected decomposition through ε=1/4 and the original two-term perturbative data through ε=1/16, a sign change is plausible. The matter terms combine to approximately −.18×10⁻⁶, and the direct term at ε=1/16 is +.148×10⁻⁶. Predict a negative fitted shift for the first full nonlinear run at ε=1/16 and a negative perturbative shift at ε=1/32. Retain the same pulse, geometry and 2% trace and 5% component-scaled timing criteria. Require the new nonlinear shift to agree within 20% of the signed total perturbative prediction. Check convergence of the interaction components and report the fraction of the residual trace along a pure timing displacement. A negative fitted shift does not imply acausal signal propagation.

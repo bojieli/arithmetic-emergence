@@ -1,0 +1,3 @@
+# Independent review of R1242 and R1241
+
+Recheck graph, factors, profile velocities, density and stencil by independent finite gradients and launch reconstruction. Instrument copies only to compare vacuum quadratic energy in the two actual linear modes at R1233 and R1239 times, with same data linear controls. Independently implement radial evolution in the original field variables using a shell-weighted flux derivative, trial h=1 and .5. Compare shell cutoff, full and doubled depth, and detector extrapolation to the origin. Test clock synchronization, cadence and power transfer. Keep comparisons separate from the free theorems and readout redesigns.

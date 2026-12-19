@@ -1,0 +1,7 @@
+# Does reversing the interaction mismatch reverse the clock response?
+
+Section 7 asks why clocks disagree after a disturbance has passed. If the residual comes from the mismatch between the radial wave operator and the transformed interaction, the linearized evolution around the transformed trajectory has a source proportional to 1−α when the force multiplier is 1+α(K−1). The same linear propagator acts on every source. This predicts the sign and magnitude of a whole history, even if the clock rings for a long time.
+
+Use R1771 positive pulse and scale 1.25. Take its original and transformed histories as X₀ and X₁. Predict Xα−X₁ = (1−α)(X₀−X₁) for α = −1, .5, 1.5, 2. The predicted coefficients are 2, .5, −.5, −1. No fit. Keep the unforced replay. Use R1771 physical gates, with energy conservation required only in unmodified evolutions.
+
+Over 15000 through 19176 compare two complex modes together at the center and radius ten, then their unwrapped canonical phases separately from the complex signals at both sites. Require signed projection within 20% of prediction and norm of residual ≤20% of predicted norm for each arm and observable. Report failures by mesh and seed. Large phase excursions can bend the complex signal even when the phase response remains linear. This is a diagnostic change to the equations. A successful reversal alone cannot establish universal agreement in the original model.

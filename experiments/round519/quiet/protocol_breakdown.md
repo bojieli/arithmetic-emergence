@@ -1,0 +1,3 @@
+### Mechanism check
+
+Use the R519 linear l=0 operator acting on three independent quadratic sources. First use only −fZ δA (programmed offset). Next use only +f r δB/3 (field response to gradient). Recover the contribution of the quadratic free force by subtracting these from the full forecast. Compare the programmed-offset contribution against the directly measured program minus lab in R508 at S300 and S450. Compare the free and driven contributions in chosen versus new620. Individual terms may be much larger than their sum since rigid translation also has a quadratic expansion. No fitting or new drive choice.

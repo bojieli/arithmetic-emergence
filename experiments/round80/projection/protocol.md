@@ -1,0 +1,5 @@
+# Does removing only the spatial mean suppress late gradient distortion?
+
+Inspired by R80/longdetune N400, test a mechanism through intervention. Subtract the current weighted spatial mean after every update, otherwise keep all launches, source, parameters and measurements identical. The logged means after projection must stay below 10⁻¹⁰ in magnitude. The last log column gives the removed value. Save all axial fields entering the gradient right before subtraction, which leaves centered differences invariant algebraically. The intervention is global and would require an extra nonlocal rule in the model.
+
+Primary prediction for each size and sign ±1000 ppm offset, using the last 8192 ticks after the ramp, is that the maximum cycle RMS gradient error falls below 3% and drops by at least 30% relative to the original trajectory. A failure would indicate residual nonuniform mechanisms or limited gain from the intervention. For the tuned case require absolute change in the same worst error below .1 percentage point. Compare actual peak mean to the threshold independently. No claim that cancellation supplies autonomous gravity.

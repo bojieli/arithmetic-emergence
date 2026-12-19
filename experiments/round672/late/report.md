@@ -1,0 +1,3 @@
+# Gaussian loss survives reversal and step refinement
+
+Using the frozen 21-sample references, the first 100k mean E100 losses of 10% occur at 25.790M forward, 25.505M for reversed launch velocity and 27.560M at half step. Each persists for 500k. The deviations of −1.1% and +6.9% pass the prespecified 20% test. At 25M the respective E100/E150 values are 10.258/10.282, 10.236/10.260 and 10.673/10.695. Energy has also left the larger aperture. At 40M the reversed and half-step runs retain 86.35% and 86.63% of their respective reference energies. The absorber and noise prevent interpreting reversal as a time reversal of the history. See scores (`results.log`).

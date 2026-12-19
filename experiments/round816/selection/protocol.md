@@ -1,0 +1,7 @@
+# R816 field energy and offset selection
+
+The prior studies R718, R721, R734, R768, R777, R780 and R786 determine transport in fixed or rule-generated media. Here keep the actual primitive periodic path constraint and R718/R741 coefficients and ask whether **varying** that path lowers energy. No remote run. No change to a prior experiment.
+
+1. Test whether the arithmetic compliance list selects uniform occupation under a common long-wave imposed gradient at vanishing period spacing. Verify exact linear invertibility by modular arithmetic. Compare field ensembles: frozen vacuum/smooth slope, relaxed slope and quadratic equilibrium fluctuations.
+2. Make elementary path edits with identical endpoints and step counts, taking the shortest yielding distinct deformations of the 125-step balanced tour. Verify loss of balance, exact local constraints and coefficient histogram. Compute the energy of every such edit after field relaxation at h=0,.02,.04,.08 using the full material table and graph mass term. Compare minima to the tour. Use independent variational residual bounds for winners and refine if needed. If no edit lowers energy, extend to additional paths.
+3. Compare fluctuation free energies at fixed whole-cell mean with common period. At minimum derive the zero-spacing formula and compare at finite h by a determinant if feasible. Keep the statistical interpretation separate from driven linear response.

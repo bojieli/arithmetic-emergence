@@ -1,0 +1,5 @@
+# First two reunion records
+
+At high impulse W returns to −.00445 in wave coordinates, with a late slope .0000464. The tracked age gain of 11308 microtime is 3.33% above the point prediction and 6.84 below the frozen R951 result. Reversal displacement at R36 is 5.56% below point, missing the 5% threshold as predicted. The R28 measurement instead misses by 4.50%. At low impulse P returns to .00216 with slope .00000583 and age gain 2782, 1.66% above point and 1.77 below R951. Both gains have positive sign, opposite to the prediction from velocity alone.
+
+The intrinsic correction integrates the phase along the history. Applied at the tracked center it gives 10732 and 2739, but when applied at the fixed origin it gives 8652 and 5711 respectively. The position nearly returns but the history of the fixed site differs. The controls are separate isolated simulations. No joint interacting reunion is claimed. See comparison (`compare.log`) and intrinsic scores (`../../round950/age/reunion.log`). The other four records and pooled tests are pending.

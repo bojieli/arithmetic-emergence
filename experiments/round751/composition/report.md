@@ -1,0 +1,5 @@
+# Clock and acceleration response of compact profiles
+
+All sixteen trajectories finished. The primary h=.02 window spans 60–240. The mixed (`mixed/results.log`) and internally uniform (`pure/results.log`) compact profiles have rest acceleration errors +1.626% and +1.686%, moving acceleration errors +.693% and +.418%, and moving phase curvature errors +.428% and +.173%. Errors are fractions of the predicted coefficients. Each is within 5% and the largest difference between preparations is .276 percentage points, within 2 points. At h=.04 the difference in moving acceleration errors was 1.675 points.
+
+Compared with [R750](../../round750/gradient/report.md), both compact profiles show a larger rest acceleration discrepancy than the weak profile, where the error was −.158%. These finite-duration observations support approximate common response across the three preparations. Resolving that difference requires separating shape effects, axial sampling and gradient-induced background. A general equivalence principle is unproven.

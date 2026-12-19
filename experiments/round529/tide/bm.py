@@ -1,0 +1,26 @@
+from launch import *
+import subprocess
+receiver('b')
+Q=charge('a')
+def mirror(r,D,Qsum,M):
+    def path(*args):
+        q=Q+single.B/4
+        sol=solve_ivp(lambda t,y:(y[1],-q/y[0]**2),(0,1100),[D,0],rtol=1e-12,atol=1e-13,dense_output=True)
+        y=sol.sol(np.arange(1101)).T
+        y[:,0]+=D
+        return CubicSpline(np.arange(1101),y)
+    extended.orbit=path
+    return extended.force(r,2*D,single.B,M)+np.stack([np.broadcast_to(-Q*(np.minimum(r,D)/np.maximum(r,D))**l/np.maximum(r,D)+(Q/D if l==0 else 0),(1101,len(r))) for l in range(M)],axis=-1)
+cmd=subprocess.check_output
+def wrap(argv,input):
+    raw=cmd(['./emit']+argv[1:],input=input)
+    y=np.frombuffer(raw,dtype='f').reshape(1101,141,9,5,5)
+    np.save('emitm.npy',y)
+    return np.array([],dtype=float).tobytes()
+subprocess.check_output=wrap
+forceorig=extended.force
+def double(r,D,q,M):
+    extended.force=forceorig
+    return mirror(r,D,q,M)
+extended.force=double
+extended.sim(220,Q+single.B/2,9,2,.05)

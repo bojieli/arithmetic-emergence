@@ -1,0 +1,5 @@
+# Can width be recovered when graph inference fails?
+
+Sections 5 and 7 and the final observer discussion. The two strong rotating bands should occupy four real channel directions. Estimate these from the centered middle shell at times .5 through 1200, excluding the launch sample. Remove them and the constant vector from the launch shells. This projection preserves the Gaussian ratio for any disturbance direction if the background is in the removed subspace. A small subspace tilt may leak background into the weak residual. Test that limitation before using width in a timing correction.
+
+Use R1479 original permutations and both noise streams. Subtract projected noise power with rank 120. Apply R1496 log ratio and report absolute physical width relative error, then normalized width error using the inferred spatial coefficient. Compare to R1496 on low noise. Count failures and widths within 2% including graph rejections. Predict at least six of eight physical widths within 2% per profile at .01 with high noise and report .003 and .006 separately. No fitting or rounding with profile labels. This tests geometry alone.

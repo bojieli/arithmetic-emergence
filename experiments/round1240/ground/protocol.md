@@ -1,0 +1,3 @@
+# R1240 | Two-frequency Poisson envelope
+
+Take the R1218 ordinary and central eigenfunctions φ_j with label mean square modulus one and orthogonal real/imaginary parts of norm 1/√2. Set q=1−U+Σ A_j Re(φ_j exp(−iω_j t)). Choose real positive nodeless A_j with equal ∫A_j²r²dr, U positive with Coulomb tail. In the smooth weak-binding limit solve −BΔU=Σm_j²A_j²/2 and −BΔA_j−2m_j²U A_j=−(m_j²−ω_j²)A_j, B=.95. Target 85% of leading charged energy within radius 24, then report the full energy decomposition. Export ASCII profiles on a fine grid and exact launch frequencies, check refinement, asymptotics and omitted terms. This is an asymptotic equilibrium candidate, before nonlinear evolution.

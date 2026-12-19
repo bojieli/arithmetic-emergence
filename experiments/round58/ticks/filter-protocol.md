@@ -1,0 +1,7 @@
+# Secondary causal reader
+
+After the first W radius-five trajectories showed that a reader using spatial sums only came close to exact recovery, and before examining any R58 X or diagonal output, lock this optional follow-up. The primary sign readers and gates in protocol.md remain unchanged. Treat the W test as exploratory. Apply identical coefficients without training on other directions.
+
+Test whether a receiver can compensate oscillatory errors by averaging only over the past. At each tick compute the same two spatial-sum projections from the global tag and global carrier phase. Sum the unnormalized complex phase-corrected quantity over just the last 26 ticks, including the present one. This interval spans approximately one oscillation for the preexisting frequency scale 1.2 at dt=.2. Use only available samples immediately after the write. Retain the sign decision on the sum's real part. No future samples, input amplitude, spatial trajectory or pilot trajectory enter the filter.
+
+Compare three offsets, the programmed rotation (requires its value), no offset (fully blind), and π/8 (the known midpoint of the two allowed launch phases 0, π/4, without knowing which was used). Score every tick from zero, the full-window period from tick 25, and late ticks 480 through 600. Report blank results separately. These tests ask whether a receiver using measurement history can improve detection of a constant bit. They cannot establish instantaneous access or recover arbitrary unknown phases.

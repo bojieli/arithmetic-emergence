@@ -1,0 +1,5 @@
+# Combining observations exposes weaker probes
+
+Sections 2 and 7. With noise 10⁻⁶, the weakest nonzero probe .0003 met the combined physical and pooled inference criteria in 22/24 fine-grid runs and all 24 runs on each coarse grid. Only two of those 72 runs met the criteria in every separate window. At .0005 all 72 passed with pooling and 46 passed in all windows. At .001 the counts were 72 and 67. With noise 10⁻⁵ the .001 pooled count dropped to 41. The zero probe produced no pooled acceptance at low noise. The three meshes reuse the same 24 seeds.
+
+Combining windows can supply independent directions to a regression even when any single interval lacks information. The fine mesh also amplifies measurement errors in a spatial second difference via the factor h⁻². This comparison does not isolate the cause of the mesh effect. The physical test here compares added phase disagreement against a matched control. The next test requires early graph identification and calibration to support later readings without refitting, as in [R1308](../../round1308/transfer/protocol.md). [Protocol](protocol.md) · Results (`snapshot.txt`)

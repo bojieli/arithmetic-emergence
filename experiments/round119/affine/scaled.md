@@ -1,0 +1,3 @@
+# Fixed e/ε and one absolute threshold
+
+With e=.1 fixed, the full impulse first produces observable quadratic contact for p=9. At e=.1ε and small ε, expect the ratio of the two charged-bin amplitudes to ε to approach a nonzero limit. Predict a first failure of the fixed threshold at ε=1/1024 or 1/2048 in the dyadic sequence 1/32 through 1/4096. Test a threshold of ε times the original one as a separate detector requiring finer absolute precision. Include all 81 cases at ε=1/4096 with all omissions. Else use 10 pairs plus two omissions. Verify gradient of the revised potential by direct finite differences on one small twisted lattice at two scales. Assess whether any local deviation ever exceeds one.

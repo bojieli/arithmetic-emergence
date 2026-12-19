@@ -1,0 +1,7 @@
+# R344 dimension sensitivity
+
+Fix the supplied graph, n≥1, counter modulus 5, X,Y twist one, D−2 additional commuting axes, identical link strengths per axis. Check linear stability at D=2,3,4 with uniform all-sector bounds and explicit neutral counterexamples. Also check total-weight normalization by 3/D. Leave the four-tick transfer unchanged.
+
+A second requirement to test is whether the frequency strictly orders the positive graph spectrum. The fourth-order polynomial has an interior maximum. Predict an extra square-root accumulation near the upper frequency edge when the critical value of Y is a regular shell. At the site of a counter-uniform initial delta, test the fraction of neutral spectrum within angular width δ of the upper edge. Expect δ^(1/2) for the folded shell in 3D versus δ^(D/2) near isolated ordinary quadratic maxima. Compare n=1,4 and refinements of spatial momentum grids. Distinguish infinite-volume edge exponents at fixed n from a time-domain decay assertion.
+
+Construct a strictly increasing local polynomial by integrating a Bernstein expansion of the derivative on [0,33], keeping all coefficients through Y⁴. Use the lowest degree with positive coefficients, trailing ones fixed at .01, whose bound gives λ(33)<14.4. Check D=2,3,4. Compare the degree cost to the smallest conceivable polynomial change, in particular whether changing the single quartic coefficient suffices at fixed lower Taylor coefficients. The result tests sensitivity to high-order terms and does not establish why a dimension or a coupling is chosen.

@@ -1,0 +1,1 @@
+A post-run review identified the radial shooting code using updated v in the first RK stage of x. Preserve the original outputs and re-run the D=8 primary at the same parameters with conventional simultaneous RK4 updates. Also include a rest launch with ω=.65 (a different mass). Keep this audit separate from the initial selection.

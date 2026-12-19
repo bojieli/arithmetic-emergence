@@ -1,0 +1,7 @@
+# Could any constant frequency ratio and offset eliminate the age gap?
+
+Sections 5 and 7. R1385's first three coarse unforced histories showed gaps of .66 to .90 after endpoint calibration, even with the correct projection. Test the strongest possible constant calibration by allowing the observer to see the future and choose both the offset and frequency ratio. Keep the first clock's unit fixed by its original 4 to 1196 calibration. Measure the best maximum absolute residual over 1204 to 29996 and 15004 to 29996. Include both known and inferred readings with R1385's coverage rule. Verify the original endpoint gap to 10⁻⁷ and the raw hashes.
+
+For points (x,y) representing second and first phase advances, fixing slope b gives optimal error half the range of y−bx. Bisect in slope according to the order of the two extrema. For any three ordered samples, the discrepancy between the middle y and the linear interpolation from the two outer points is at most twice any uniform error. Save three samples giving this lower bound, and a slope and offset giving a matching upper bound to within 10⁻⁷ time units. The lower bound is independent of the fitting algorithm.
+
+Predict a lower bound above .05 over the full span for both detectors on all three β=.35 no-probe grids at low noise. Check whether the second half still excludes .05 and how the .006 probe changes it. Keep original combined outcomes separate. The offline optimum is a bound on fixed calibration, not an implementable forecast.

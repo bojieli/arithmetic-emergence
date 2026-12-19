@@ -1,0 +1,3 @@
+# Long-time fate of the forced zero mode
+
+Continue N=400 and N=600 on the κ=.25 tuned checkerboard to 8192 ticks at unit integrated additive source, signs both ways and no drive. Keep the spatial mean and the axial, face and body diagonal field every tick. Test the spatial mean against linear response to the average source under the same ramp. Report first >1%, >10% relative deviations after tick 256, peak and late deviations. Measure periodic image contamination of the local field independently. The growing zero mode makes perturbation theory questionable at late times. A larger volume can delay this. No assumptions of convergence to the static profile.

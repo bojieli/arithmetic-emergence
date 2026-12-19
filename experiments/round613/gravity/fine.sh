@@ -1,0 +1,2 @@
+set -eu
+tar -cf - fine.py protocol.md | mier-connect ssh cloudml5 'set -eu; cd /public-tools/r613;tar -xf -;test "$(wc -l <run.log)" = 36;test ! -e fine.log; nvidia-smi -i 2 --query-gpu=index,memory.used,utilization.gpu --format=csv;test "$(nvidia-smi -i 2 --query-gpu=memory.used --format=csv,noheader,nounits)" = 0; nohup env CUDA_VISIBLE_DEVICES=2 OPENBLAS_NUM_THREADS=1 python3 fine.py >fine.log 2>&1 </dev/null & echo $!'

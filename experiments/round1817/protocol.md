@@ -1,0 +1,3 @@
+# Check the two limiting laws with a reduced integrator
+
+Sections 7 and 8. At zero inertia coupling the radial momentum equals velocity, so the kinetic substep is just a translation. Integrate it exactly without fixed-point iterations. At unit coupling halve dt to .03125 to test whether the R1814 signal comes from time integration. Use h=.125, clean disjoint frequencies, pulse ±.08, identical R1814 gates. Compare both signs and all three sites to rest. Record errors against mapped time and pair disagreement separately. In the clean case the other graph axes vanish identically so the four-axis reduction is exact.

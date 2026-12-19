@@ -1,0 +1,3 @@
+# Longer propagation after observing a chirped dispersive tail
+
+The N=1 outward chirp had similar t=960 core mass on R=160 and 640, yet very different rms radii. For c=1, h=.2 extend the N=1 baseline, dilation and chirp through t=3840 on R=320, plus the chirp on R=1280. At N=.5 repeat the baseline and dilation on R=320. Inspect the last quarter of each record against the first. Expect the two baselines and dilations to remain above 98% core mass. Report all dips in the chirp below the original 90% cutoff. Compare rms and core for the two chirp boxes. This probes the time limit and the distinction between persistence of a core and stationarity of the full profile.

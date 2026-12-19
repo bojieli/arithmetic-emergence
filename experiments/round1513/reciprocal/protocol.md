@@ -1,0 +1,7 @@
+# Can reciprocity recover a weakly excited graph?
+
+Sections 2 and 5. In R1512, high-noise .003 observations on h=2/3 identify the continuous parameters but fail to recover a usable graph within 4800. The adjacency is symmetric. Independent errors in opposite estimates would fall by √2 on averaging. A joint fit can also downweight ill-conditioned directions.
+
+Replay R1512 through 4800 and retain the directed regression and radial estimate per column. Compare averaging the directed coefficients with constrained symmetric least squares on the same right hand side. For C = UᵀU and D = Uᵀ(Y−Z diag B), symmetric minimization gives CA+AC = D+Dᵀ. Solve in C's eigenbasis with the original squared singular cutoff on the sum of eigenvalues. Keep the four strongest off-diagonal entries per column, reciprocal selection, margin ≥.1, positive speed checks and refit. Compare every directed decision and continuous estimate to R1512. Check the joint normal equation residual and symmetry. Count incorrect selections before thresholding and accepted wrong graphs separately. Use all three strengths and no new training data.
+
+Predict reciprocal averaging lowers median missed directed edges at .003 and the joint fit recovers at least four of eight standard .003 accepted exact graphs with valid speed at h=2/3. Predict no false acceptances and no losses at the two stronger levels. These are graph checks only.

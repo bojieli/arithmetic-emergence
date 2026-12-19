@@ -1,0 +1,3 @@
+# R1146 | R1161 nominal calibration
+
+Replicate the mesh-specific inverse fit and strict nesting analysis for R1161 k=2 W70 h=2/3 dt=.025 with rest and .3 from pair and .5 from wide. Evaluate original frozen h=1 dt=.05 rules with uncorrected phase. Expect the same impossibility at 500 ppm even with fitted tables. Attempt a full ±2π phase origin cover on the integer events and report the restricted search using moving events directly on mesh sites. The h=2/3 dt=.05 and h=.5 dt=.05 peak errors, their exact-site bounds and unrestricted covers are already known. The new fitted minimax is a calibration diagnostic, the transfer of fixed base rules is predictive. This experiment reuses archived nominal signals.

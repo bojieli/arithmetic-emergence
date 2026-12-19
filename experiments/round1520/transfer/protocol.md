@@ -1,0 +1,5 @@
+# Does linear drift removal transfer to new physical histories?
+
+Sections 5 and 7. On R1519's fresh noise draws, projecting out age while estimating the scalar response reduced late individual error at .01 in all eight directions. Those trajectories had been seen before. Add a separate prospective comparison on R1516, preserving all R1517 scores. Use identical high-noise ages, physical gates and fitting interval. Only change the coefficient calculation to R1518's age projection. Check weights, elapsed map errors and full decisions against R1517. Evaluate paired late peak individual errors for jointly readable histories, full passes including all missing cases, lost passes and retained template power. Require at least six paired directions to interpret a median.
+
+Predict at .008 and .012 on each grid that median paired late error falls and at least five directions improve. Predict no reduction in pass count at .0045. Report all .002 outcomes and smaller groups. No timing threshold changes. All measurements still require calibration ages with an external time reference.

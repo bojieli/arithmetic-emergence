@@ -1,0 +1,13 @@
+# Can spatial concentration accompany spectral spreading?
+
+Yes in this wave model. The 96 runs use paired initial draws. Eight seeds per size are shared across preparations and interactions. See protocol.md for the preselected contrasts. The two sizes use different draws. Run bash replay.sh from this directory with the existing R344 graph dependencies. A second compilation and run reproduced the summary exactly here.
+
+The positive-frequency charged branch of R344 is advanced with the extra saturating phase interaction of R352/disorder. The projection is nonlocal. The filtered initial state multiplies complex Gaussian amplitudes in the free basis by exp[−2(1−cos θ)] then normalizes the charge to the number of sites. The uniform control skips the filter. The linear step is unitary. In local polar coordinates a kick changes each phase by a function of its squared amplitude, with unit Jacobian. Both preserve the charge sphere's uniform distribution. This implies invariance of the exact ensemble entropy for densities on that sphere, even if the density is initially nonuniform. It does not imply that every projection stays fixed.
+
+For either site powers or squared coefficients in a fixed orthonormal free basis, normalize by total power to get p. Measure H=−Σ p ln p in nats. The two probability vectors describe the same state. Their entropies cannot be added as independent systems. The spectral result depends on basis choices within degenerate subspaces. The effective count exp(H) is an index of spread.
+
+At side 20 filtered focusing changed mean site H by −.51166 and spectral H by +1.45242 after 160 steps. Geometric mean effective counts thus changed by factors .600 and 4.27. Mean peak/mean density rose from 8.07 to 47.34. All eight passed both change thresholds. At side 10 seven of eight passed. No other case passed both. In particular neither filtered linear nor filtered defocusing evolution reproduced the effect. No estimate of the frequency of this event outside the sampled cases is implied.
+
+Maximum relative total power error at final time was below 7e−14. Free spectral entropy remained fixed within 1e−9. Inverse evolution through 160 steps had normalized amplitude errors up to .00614 under focusing, versus below 3e−13 for the free waves. Numerical sensitivity limits detailed reversal claims. No monotone thermodynamic entropy, bath temperature, equilibrium measure at fixed energy, durable aggregate or universal arrow of time has been established.
+
+Data columns are side, seed, filter, coupling, then site H, peak, charge/site and spectral H at launch and endpoint, then reverse error. The results file gives means of differences, mean peaks, joint count out of eight, and worst endpoint charge and reversal errors.

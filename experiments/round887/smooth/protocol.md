@@ -1,0 +1,3 @@
+# Smooth both edges at fixed pulse area and midpoint
+
+Each quintic edge lasts 300 instead of 60. The edge centers stay at 300 and 420. Overlap reduces peak amplitude but leaves the integrated signal at −.37986, with no initial intersection with the receiver. Use opposed incidence with both signs, three clocks and an empty positive probe. Require stationary centers (<.0001), empty wave error below .1 ppm, R36 odd slopes within 3 ppm of prediction over 600–720 and 630–720, and final differential ages within 350 microtime. Evaluate R28 and R42. Report deviations for both signs. R858 response predicts that smoothing increases the P−W late rate while reducing the absolute final differential age. A single window can misrepresent suppression. Compare with R873 and R882.

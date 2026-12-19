@@ -1,0 +1,7 @@
+# Can a local oscillator fit reduce the noise in both endpoint quantities?
+
+Sections 5 and 7. With q−iv/m the same displacement noise enters directly and through the velocity divided by mass. R1473 reduced derivative noise but left the central displacement untouched. A smooth rotating wave near m can be represented locally by sin(mt) and cos(mt) with envelopes linear in t. A constant and third harmonic permit a background and one nonlinear component. Other frequencies need not be represented accurately.
+
+Keep the 17 samples centered at 4796, the inferred graph masses, R1473 shared control calibration, every noise stream, and the original clean endpoint target. At the final detector sample alone, estimate both displacement and velocity by least squares with columns 1, cos(mt), sin(mt), t cos(mt), t sin(mt), cos(3mt), sin(3mt). Require value and derivative moment errors below 1e−10, report the two coefficient norms and verify R1473 filtered metrics exactly on the same raw hashes. Preserve all other observer and physical gates. This uses the same four-unit latency.
+
+Predict lower median five-point quadratic clean-target peak error and at least five improved measured strong pairs per grid at high noise against R1473. Report both noise levels, the three forecast methods, classification counts and abstentions. Compare low-noise bias before extending the window. The initial grid informed this design.

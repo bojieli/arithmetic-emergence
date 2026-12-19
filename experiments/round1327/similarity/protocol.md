@@ -1,0 +1,5 @@
+# Can leading envelope scaling predict the clock errors?
+
+Article sections 6 and 7. In the leading weak binding equations, a scale factor s maps the envelope to s⁻² times its value at r/s,t/s². To leading order the forward phase is mt plus the slow envelope phase. Thus a first-site phase estimate for a larger packet is mt + [φ₁(t/s²)−mt/s²]. This uses a fixed first site as a proxy for the origin and linearly interpolates the slow phase on the .5 sampling grid. Fast harmonics, higher-order detuning, unmatched radius and propagation feedback can all spoil the prediction.
+
+Compare all 4801 sliding intervals of the three R1322 ratios at s=1.125 to predictions from their s=1 partners, normalizing each prediction by its own initial 1200 interval. Compare with a naive reuse of the unscaled phase errors. Record RMS and maximum discrepancy in ppm per channel and for their difference, plus maximum predicted and measured errors. Use a maximum discrepancy of 100 ppm on each as a practical requirement to select new scales on this approximation alone. Endpoints were already inspected. This is an exploratory check of a proposed shortcut, not a blind validation.

@@ -1,0 +1,3 @@
+# R541 — All clock rates unknown
+
+Use R537 synchronized force residuals with every local rate free, fixing only cell zero's offset at the midpoint to choose the time origin. Use the original nonlinear acceleration as unit and also fit the spatial acceleration coefficient from scratch. Test 4 fresh sets of relative offsets and rate errors of RMS .003 per underlying history. With RMS noise .00001, seek 95th rate error below .0002, offset error below .002 and relative gradient error under 2%. Change true gradient to .64 on a second panel. Check the scale ambiguity by multiplying both forces by 4 and reparametrizing time. Report clean and noisy behavior. Geometry, force shapes, local ordering, common overlap and uniform local tick spacing remain inputs.

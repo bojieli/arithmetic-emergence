@@ -1,0 +1,3 @@
+# Prospective retention challenge
+
+Use the R66 finest slab preparation and independently predicted neutral detector center on four new speeds .23, .27, .33 and .40. Include same blank, no-write and rest conditions. Freeze three intervals before observation. Primary time window 265–350 selected from .25. Test the same physical displacement from launch, 13.25 through 17.25, to assess whether travel alone explains the window. Retain original 240–300 for comparison. At each speed require all 25 pairs to pass rate tolerance .1%, all 600 product readings and every spatial reading in each interval separately. Report nonzero counts and all-pairs results explicitly. A boundary case can fail despite success nearby. No retrospective adjustment.

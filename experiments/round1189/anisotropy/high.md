@@ -1,0 +1,1 @@
+L=2 and 4 differ on the heavy carrier by more than 1000 ppm on some observables, whereas the light estimates are close. Extend to L=6,8 for heavy, before observation of R1182 and R1187, to test whether conclusions are stable. Repeat the light phase-only case as a control. This changes the angular projection and quadrature order only. The original L=2,4 estimates remain frozen.

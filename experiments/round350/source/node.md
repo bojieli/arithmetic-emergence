@@ -1,0 +1,3 @@
+# Cancellation test at lower dilation
+
+Interpolation between N=1.075 and 1.125 predicts fifth/matter ratio one near N=1.083. Choose N=1.084. Test the centered response from +3% and −3% dilations of matter about the same stationary state with the potential initially held at the equilibrium profile. No force after launch. Use half the difference of outgoing fields to suppress stationary discretization effects and even terms. Compare N=1 and 1.125 at h=.25, N=1.084 at h=.25 and .125. At N=1.084 and h=.25 halve detector radius. Score the full time window, the highest-amplitude matter frequency bin and residuals. No assertion of exact cancellation.

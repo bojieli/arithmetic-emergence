@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="600" viewBox="0 0 1250 600"><rect width="100%" height="100%" fill="#fbfbfa"/><g fill="#142739" font-family="Arial, sans-serif">
+<text x="45" y="54" font-size="31" font-weight="bold" text-anchor="start" fill="#142739">A periodic copy can weaken the gradient before its center wave arrives</text>
+<text x="45" y="94" font-size="21" font-weight="normal" text-anchor="start" fill="#142739">Inward scalar gradient at distance 60 divided by the static point-source prediction</text>
+<text x="100" y="163" font-size="23" font-weight="bold" text-anchor="start" fill="#142739">Measured while the probe evolves</text>
+<text x="730" y="163" font-size="23" font-weight="bold" text-anchor="start" fill="#142739">Mean over 40 updates</text>
+<path d="M90 478.0 L626 478.0" stroke="#cbd4dd" stroke-width="1"/>
+<text x="78" y="485.0" font-size="17" font-weight="normal" text-anchor="end" fill="#142739">0.6</text>
+<path d="M90 411.5 L626 411.5" stroke="#cbd4dd" stroke-width="1"/>
+<text x="78" y="418.5" font-size="17" font-weight="normal" text-anchor="end" fill="#142739">0.7</text>
+<path d="M90 344.99999999999994 L626 344.99999999999994" stroke="#cbd4dd" stroke-width="1"/>
+<text x="78" y="351.99999999999994" font-size="17" font-weight="normal" text-anchor="end" fill="#142739">0.8</text>
+<path d="M90 278.5 L626 278.5" stroke="#cbd4dd" stroke-width="1"/>
+<text x="78" y="285.5" font-size="17" font-weight="normal" text-anchor="end" fill="#142739">0.9</text>
+<path d="M90 212.0 L626 212.0" stroke="#cbd4dd" stroke-width="1"/>
+<text x="78" y="219.0" font-size="17" font-weight="normal" text-anchor="end" fill="#142739">1.0</text>
+<text x="105" y="518" font-size="18" font-weight="normal" text-anchor="middle" fill="#142739">112.3</text>
+<text x="270" y="518" font-size="18" font-weight="normal" text-anchor="middle" fill="#142739">114.7</text>
+<text x="435" y="518" font-size="18" font-weight="normal" text-anchor="middle" fill="#142739">117.1</text>
+<text x="600" y="518" font-size="18" font-weight="normal" text-anchor="middle" fill="#142739">119.5</text>
+<text x="350" y="566" font-size="19" font-weight="normal" text-anchor="middle" fill="#142739">Time in simulation units</text>
+<path d="M105 333.62884494195646 L160 344.1188352896469" stroke="#ae4718" stroke-width="3"/>
+<path d="M160 344.1188352896469 L215 354.95100578400314" stroke="#ae4718" stroke-width="3"/>
+<path d="M215 354.95100578400314 L270 366.15718035191435" stroke="#ae4718" stroke-width="3"/>
+<path d="M270 366.15718035191435 L325 377.75486899917325" stroke="#ae4718" stroke-width="3"/>
+<path d="M325 377.75486899917325 L380 389.72455325230163" stroke="#ae4718" stroke-width="3"/>
+<path d="M380 389.72455325230163 L435 402.0040648274718" stroke="#ae4718" stroke-width="3"/>
+<path d="M435 402.0040648274718 L490 414.4982426108469" stroke="#ae4718" stroke-width="3"/>
+<path d="M490 414.4982426108469 L545 427.09467097938386" stroke="#ae4718" stroke-width="3"/>
+<path d="M545 427.09467097938386 L600 439.68113797131326" stroke="#ae4718" stroke-width="3"/>
+<circle cx="105" cy="333.62884494195646" r="5" fill="#ae4718"/>
+<circle cx="160" cy="344.1188352896469" r="5" fill="#ae4718"/>
+<circle cx="215" cy="354.95100578400314" r="5" fill="#ae4718"/>
+<circle cx="270" cy="366.15718035191435" r="5" fill="#ae4718"/>
+<circle cx="325" cy="377.75486899917325" r="5" fill="#ae4718"/>
+<circle cx="380" cy="389.72455325230163" r="5" fill="#ae4718"/>
+<circle cx="435" cy="402.0040648274718" r="5" fill="#ae4718"/>
+<circle cx="490" cy="414.4982426108469" r="5" fill="#ae4718"/>
+<circle cx="545" cy="427.09467097938386" r="5" fill="#ae4718"/>
+<circle cx="600" cy="439.68113797131326" r="5" fill="#ae4718"/>
+<path d="M105 208.50729727236717 L160 209.71121999001986" stroke="#00695d" stroke-width="3"/>
+<path d="M160 209.71121999001986 L215 210.85817072270908" stroke="#00695d" stroke-width="3"/>
+<path d="M215 210.85817072270908 L270 211.98207892103028" stroke="#00695d" stroke-width="3"/>
+<path d="M270 211.98207892103028 L325 213.11971003140167" stroke="#00695d" stroke-width="3"/>
+<path d="M325 213.11971003140167 L380 214.28936114416268" stroke="#00695d" stroke-width="3"/>
+<path d="M380 214.28936114416268 L435 215.4734302055732" stroke="#00695d" stroke-width="3"/>
+<path d="M435 215.4734302055732 L490 216.61578965802408" stroke="#00695d" stroke-width="3"/>
+<path d="M490 216.61578965802408 L545 217.63660074169076" stroke="#00695d" stroke-width="3"/>
+<path d="M545 217.63660074169076 L600 218.45938849513715" stroke="#00695d" stroke-width="3"/>
+<circle cx="105" cy="208.50729727236717" r="5" fill="#00695d"/>
+<circle cx="160" cy="209.71121999001986" r="5" fill="#00695d"/>
+<circle cx="215" cy="210.85817072270908" r="5" fill="#00695d"/>
+<circle cx="270" cy="211.98207892103028" r="5" fill="#00695d"/>
+<circle cx="325" cy="213.11971003140167" r="5" fill="#00695d"/>
+<circle cx="380" cy="214.28936114416268" r="5" fill="#00695d"/>
+<circle cx="435" cy="215.4734302055732" r="5" fill="#00695d"/>
+<circle cx="490" cy="216.61578965802408" r="5" fill="#00695d"/>
+<circle cx="545" cy="217.63660074169076" r="5" fill="#00695d"/>
+<circle cx="600" cy="218.45938849513715" r="5" fill="#00695d"/>
+<path d="M105 208.43351325452795 L160 209.61188737924311" stroke="#224f9c" stroke-width="3"/>
+<path d="M160 209.61188737924311 L215 210.72591388259275" stroke="#224f9c" stroke-width="3"/>
+<path d="M215 210.72591388259275 L270 211.80755591723738" stroke="#224f9c" stroke-width="3"/>
+<path d="M270 211.80755591723738 L325 212.8915262537223" stroke="#224f9c" stroke-width="3"/>
+<path d="M325 212.8915262537223 L380 213.99433285074713" stroke="#224f9c" stroke-width="3"/>
+<path d="M380 213.99433285074713 L435 215.09681642490193" stroke="#224f9c" stroke-width="3"/>
+<path d="M435 215.09681642490193 L490 216.14105384038822" stroke="#224f9c" stroke-width="3"/>
+<path d="M490 216.14105384038822 L545 217.04466590989927" stroke="#224f9c" stroke-width="3"/>
+<path d="M545 217.04466590989927 L600 217.72783469286372" stroke="#224f9c" stroke-width="3"/>
+<circle cx="105" cy="208.43351325452795" r="3" fill="#224f9c"/>
+<circle cx="215" cy="210.72591388259275" r="3" fill="#224f9c"/>
+<circle cx="325" cy="212.8915262537223" r="3" fill="#224f9c"/>
+<circle cx="435" cy="215.09681642490193" r="3" fill="#224f9c"/>
+<circle cx="545" cy="217.04466590989927" r="3" fill="#224f9c"/>
+<text x="150" y="269" font-size="19" font-weight="normal" text-anchor="start" fill="#00695d">N1200 and N1280 nearly coincide</text>
+<text x="165" y="437" font-size="20" font-weight="normal" text-anchor="start" fill="#ae4718">N1000</text>
+<text x="748" y="231" font-size="19" font-weight="bold" text-anchor="middle" fill="#142739">Side N</text>
+<text x="953" y="231" font-size="19" font-weight="bold" text-anchor="middle" fill="#142739">Measured</text>
+<text x="1130" y="231" font-size="19" font-weight="bold" text-anchor="middle" fill="#142739">Predicted</text>
+<text x="748" y="294" font-size="23" font-weight="normal" text-anchor="middle" fill="#ae4718">1000</text>
+<text x="953" y="294" font-size="23" font-weight="normal" text-anchor="middle" fill="#ae4718">0.7399</text>
+<text x="1130" y="294" font-size="23" font-weight="normal" text-anchor="middle" fill="#ae4718">0.7469</text>
+<path d="M711 317 L1210 317" stroke="#cbd4dd" stroke-width="1"/>
+<text x="748" y="367" font-size="23" font-weight="normal" text-anchor="middle" fill="#00695d">1200</text>
+<text x="953" y="367" font-size="23" font-weight="normal" text-anchor="middle" fill="#00695d">0.9975</text>
+<text x="1130" y="367" font-size="23" font-weight="normal" text-anchor="middle" fill="#00695d">0.9946</text>
+<path d="M711 390 L1210 390" stroke="#cbd4dd" stroke-width="1"/>
+<text x="748" y="440" font-size="23" font-weight="normal" text-anchor="middle" fill="#224f9c">1280</text>
+<text x="953" y="440" font-size="23" font-weight="normal" text-anchor="middle" fill="#224f9c">0.9980</text>
+<text x="1130" y="440" font-size="23" font-weight="normal" text-anchor="middle" fill="#224f9c">0.9951</text>
+<path d="M711 463 L1210 463" stroke="#cbd4dd" stroke-width="1"/>
+<text x="716" y="515" font-size="18" font-weight="normal" text-anchor="start" fill="#142739">Prediction includes retarded fields from periodic</text>
+<text x="716" y="543" font-size="18" font-weight="normal" text-anchor="start" fill="#142739">copies of a dispersing Gaussian source.</text>
+</g></svg>

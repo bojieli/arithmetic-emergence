@@ -1,0 +1,5 @@
+# How much can any low-degree calibration improve the clock?
+
+Section 7. The R1634 slope between extreme ratios overcorrected. Fit the best independent polynomial age maps jointly for absolute errors against simulation time and differential error, minimizing the worst across every eligible 1200-unit window of each R1596 native record. Degrees one through four. Fit on the record itself as a capacity test. Do not interpret fitting success as a prediction. Predict even the best quadratic misses 500 ppm at the core in at least six coarse records.
+
+Use a linear program on signed errors in ppm. Retain the nonzero dual weights, corresponding data rows and targets. For any fit with residual ≤E each row bounds its prediction by target magnitude plus E. Correct the dual stationarity residual using a full rank basis of observed rows, then use the absolute weighted target divided by the sum of absolute weights as a numerical lower bound. Compare against direct maximum residual. Check forward movement separately. A failure even without that constraint also rules out forward maps.

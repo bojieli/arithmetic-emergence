@@ -1,0 +1,5 @@
+# Which windows rule out a fixed calibration?
+
+Section 7. A constant calibration multiplies the two measured frequencies f and g by positive constants x and y. The signed errors ±(fx−1), ±(gy−1) and ±(fx−gy) are affine functions of x and y. A convex combination whose x and y coefficients vanish is a constant lower bound on the largest absolute error. An optimum in two dimensions should require at most three signed rows. Use the active dual rows of R1587 to locate these windows. Reconstruct the weights independently with rational arithmetic on the binary frequency values. Check nonnegativity, exact cancellation and agreement with the archived optimum to 10⁻⁸. Preserve frequency pairs and raw digests.
+
+At .65625 predict that the full core lower bound exceeds 500 ppm in at least six of eight directions per mesh, and that the witness includes both a rhythm difference and an individual rate. Report start times, locations, signs and bounds separately for core, remote, pooled and late intervals. A certificate applies to the sampled numerical frequencies. It makes no continuum claim.

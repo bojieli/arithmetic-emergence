@@ -1,0 +1,5 @@
+# Second harmonic, same law
+
+The R16 second harmonic outward profile was initialized at rest with no neutral field. The three primary 3R centroid coefficients at D=128,160,192 were 1.6553, 1.7364 and 1.6681 versus the 1.677 prediction and the isolated measured energy divided by 4π of 1.7252. The primary exponent was 1.974 and signed-density exponent 1.961. The smaller 2R aperture gave 1.502 and 1.476. All three primary runs retained at least 78.6% in 3R. The peak relative energy deviation was below .000554. The aperture sensitivity is much larger than the deviation from two in the main analysis. This supports inward motion across two species and a rough energy scaling. It does not show universal acceleration in the same external field. Different source strengths and probe types changed together.
+
+The shared protocol describes the full first-species campaign. Only the three separations and half step are run in this directory, as specified in the second-species amendment. See the scoring definitions in ../pair and ../pairbudget.

@@ -1,0 +1,3 @@
+# Rate sensitivity
+
+The .25 result at fixed spatial mesh and quarter step lies only .0024 percentage points beyond the threshold. Assess all existing R66 joint and time records and the mesh runs in progress with an alternative interpolation (cubic through four surrounding samples), negative-going crossings, combined half-period crossings, and shifting the start from index 60 to 120 or 180. Compare full-period and endpoint-based estimates. Keep the original estimate primary. These are sensitivity bounds across methods, not statistical error bars. Summarize the number of pulse inputs accepted by every choice and at least one choice. Do not count repeated samples as independent experiments.

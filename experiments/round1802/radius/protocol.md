@@ -1,0 +1,5 @@
+# Can a fixed probe account for the remaining pulse error?
+
+Section 8 relates the same scale to space and time. At fixed coordinate radius ten, even if the dynamics follow the predicted map exactly, the sensor samples a different part of the undisturbed clock. Predict the observed local phase under the R1771 map by applying that map to the unforced histories. Test two predictions. The first includes the transformed time and amplitude at radius ten but keeps the original radial index. The second also interpolates at the mapped radius. Use the R1799 local phase and the same inverse rest table for predictions and observations. No fit.
+
+For both signs and all six pairs compare the Euclidean norm of pair discrepancies over 11424–12576. Predict including radial displacement reduces the error against the intervened run by half or more. Compare residuals in the original theory separately. The time interpolant uses six samples and the radial interpolant three. An additional control at the native times and radii must reconstruct the position and mean. The known map only enters the predictions.

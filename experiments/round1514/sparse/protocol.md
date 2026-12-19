@@ -1,0 +1,5 @@
+# Does the four-neighbor assumption support a smaller fit?
+
+Sections 2 and 5. R1513 joint regression recovered six exact standard graphs at .003, of which five passed. The model has only four neighbors. Regressing every column against 125 nearly dependent signals can inflate noise. Rank the off-diagonal coefficients of the symmetric fit. Refit each column of Y on its eight strongest U candidates plus the radial regressor Z for that column. This admits twice as many candidates as required and uses no labels. Set coefficients outside the eight to zero and average opposite coefficients. Keep the original top four, gap ≥.1, symmetry, positivity and channel speed checks. Assert each restricted design is full rank. Report the worst rank of a true neighbor as a diagnostic only.
+
+Recheck R1513 joint selections, margins and missed edges. Predict at least seven of eight valid standard .003 graphs at h=2/3, no accepted wrong graphs, and no stronger-level losses. Report matched radial variations separately. Graph recovery alone is insufficient for passing timing tests.

@@ -1,0 +1,5 @@
+# Can a longer force fit remove the remaining identification failures?
+
+Sections 2, 5 and 7. After R1511 all eight standard .006 and .01 profiles recovered their high-noise clocks on the intermediate mesh. Three force identifications still failed. Four times the data may lower independent fluctuations, though systematic errors in the measured radial Laplacian can persist.
+
+Extend only R1511's initial continuous fit for λ and B from 1200 to 4800. Use the same 4800 samples in time units for graph regression with the new λ. Retain the 1200 band selection and calibration, all rate, graph and physical gates, and both time targets. Check the original estimates, compare shared exact age arrays to R1511, count wrong graph acceptances and list any lost decisions. Predict at .006 and .01 separately that at least seven of eight standard directions pass and the median absolute error in inferred wave speed falls on the intermediate mesh. Include weaker and other profiles. Longer regression may bias B or shift λ away from the true upper endpoint.

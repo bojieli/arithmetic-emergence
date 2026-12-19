@@ -1,0 +1,5 @@
+# Recentring the P preparation leaves the anomaly
+
+The body-weighted initial offset at site 65000 changes the calibrated directional residual by only +.236 ppm on tracked overlap and +.309 ppm on projected phase. Neither exceeds the 2 ppm sensitivity threshold. R36 overlap and projection retain directional residuals of +11.583 and +10.086 ppm respectively, with even residuals −3.057 and +5.087. Neither readout passes. These are comparisons to the laboratory speed ratio in 480–680. Scores (`latest.log`) and [protocol](protocol.md).
+
+The axial rest speed changes from −.0009260 to −.0009313, odd response from .00774833 to .00774786. The rest history (`../../round1009/history/body.log`) shows continued acceleration. Using volume motion in the ratio gives +10.201 ppm projected residual. This test excludes a large effect from this particular change of launch convention. It leaves open the common preparation, detector and dependence on the arithmetic segment. Both checksum lists passed. The pilot repair enlarged the short initialization domain before production.

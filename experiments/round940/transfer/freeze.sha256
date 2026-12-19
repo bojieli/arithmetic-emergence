@@ -1,0 +1,6 @@
+b7863addc7e0b400df65f0c59da37e4238f3b9b7988195521ec25fc034fa31f0  protocol.md
+30ed1711e995bbb70b7dda477434d7b0f9a4ccffc7d3041eb164ca7e259dfd98  score.py
+49d541d97c20ba3b49d32bbc2d46ee9306373542c96c6bef8134ee606c357249  ../../round939/scale/learn.py
+7258088df63e66776b8d431d5d1fd6ccf70b7afd444e6e84ff13cf509072bd03  ../../round939/scale/rate.py
+ae1a59ac53ded19fc44cc03c0f07d939e25e2f8c4569aec6d30ebd9bab8f2e2e  ../../round939/scale/read.py
+62bf030343b2078dbea31eb06132c7272805de1d158d221fe40f5383c72adb02  ../../round939/scale/validate.py

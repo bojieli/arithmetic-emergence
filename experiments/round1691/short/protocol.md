@@ -1,0 +1,3 @@
+# Does the delayed sensor work with unknown channel labels?
+
+Sections 2 and 7. The observer must infer the graph and both axes from sensor data even if the calibrated clean clock passes. Keep R1680 shuffles, noise, launch inference and physical gates and R1685 four-harmonic map with the 12-unit window and total delay ten. Require all three errors ≤500 ppm for every duration ≥600 between centers 1204 and 19184 against unsmoothed incident lapse. Use identical noise to isolate the change of readout. Predict all arms pass on six coarse directions at low noise. Also check higher noise, longer intervals and starts from 12600. Compare clean maxima to R1685.

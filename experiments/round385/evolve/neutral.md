@@ -1,0 +1,3 @@
+# Does the initially imposed neutral sector cause the deterioration?
+
+At R=32 repeat seed 0 after subtracting the initial counter mean of both q,p at every site. Repeat with seed 1 for original and neutral-subtracted input. Compare quarter and full amplitudes through t=64. Measure peak counter mean magnitude, minimum q, fraction of sites below −1 and maximum sampled defects. Control by linearizing F while retaining M,G. This tests necessity of initial neutral content and nonlinear interactions separately. A dynamically generated neutral mode and other nonlinear processes may still be confounded.

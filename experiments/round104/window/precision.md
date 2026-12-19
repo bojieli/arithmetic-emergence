@@ -1,0 +1,3 @@
+# Secondary precision analysis
+
+After seeing all primary N400 results for two and four hops, but before analyzing any eight-hop extension, replay 34, 36 and 40 fixed-range bits. Keep the original width 256, nearest-even rounding, 10⁻⁸ threshold and full 112-frame records. For efficiency omit samples after the first declaration in that record, identically to the live decision rule. Predict all 200 products and all 88 controls pass at four hops with 40 bits. Predict the low eight-hop recovery rate persists if weak mixing is the dominant limitation. This is a diagnostic on the same trajectories, with no claim to independent replication.

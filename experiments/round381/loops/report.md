@@ -1,0 +1,11 @@
+# What second order means here
+
+At counter size n, one traversal of the a by b rectangle adds ab modulo n. With both lengths in 1,...,n−1, fixing a yields gcd(a,n)−1 returns to the initial label. Indeed the additive order of a is n/gcd(a,n). The total number of returning pairs is C(n)=Σ_{a=1}^{n−1}(gcd(a,n)−1). It vanishes exactly for primes. This is a reformulation of an elementary divisibility test. The interval count Σ 1[C(n)=0] uses a family of counter sizes. It supplies no new estimate of prime gaps. A fixed five-counter output alone cannot distinguish arbitrary integers in the same residue class.
+
+The test enumerates additive iterations through n=1000, verifies counts against the formula and independent trial division, and checks every individual rectangular walk through n=50. The exact checks gave 4, 25, 168 primes up to 10, 100, 1000.
+
+In the continuous matrix comparison, Eij has one entry at row i, column j. The arithmetic generators E12,E23 produce a central E13. Galilean boosts E21,E31 commute. In an initial implementation one Galilean generator accidentally included a time component. We corrected it and included an assertion of vanishing boost commutator. The Lorentz generators E12+E21, E13+E31 in time,x,y coordinates produce a spatial rotation generator E23−E32. That generator has a nonzero bracket with a boost. At small rapidity t, the group commutator C and the nested commutator C with the first boost depart from identity at orders t² and t³ respectively. The finite Lorentz loop need not be a pure rotation. See [Rhodes and Semon](https://arxiv.org/abs/gr-qc/0501070) for relativistic velocity space and Wigner rotation.
+
+These are supplied algebraic benchmarks. The arithmetic loop has not generated the Lorentz group. To test our microscopic model we would need to give an oriented packet two different small nonparallel changes in velocity in both orders through local interactions, compare orientation at matched final motion, and test how the resulting transformation acts on a third velocity change. Separate ordinary deformation and torque controls are needed.
+
+Reproduce with ssh cloudml 'OPENBLAS_NUM_THREADS=1 python3 -' <test.py. The numerical comparison uses the Frobenius norm.

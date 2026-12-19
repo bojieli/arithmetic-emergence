@@ -1,0 +1,1 @@
+Replay arithmetic coarse B P including rest and both signs. Sample R1073 center definitions and offset in identical dynamics. Does direct sampling reduce full fluctuations and the projected odd residual below 2 ppm at R36 over 480–680? Compare laboratory ratio as R1025 using matched detector rest. Motion processing changes sampling only.

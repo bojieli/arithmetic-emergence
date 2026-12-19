@@ -1,0 +1,3 @@
+# Separate clock response and path effects
+
+Repeat R750 signed gradient boost at .04 with .0003 and .00015 and record phase both along the centroid and along the prescribed undeflected ray. On the unperturbed ray the point action gives ω sqrt(1−β²) v g t²/2 in phase. The path perturbation δz=−c²g(1−β²)t²/2 adds an equal amount via the boosted carrier wavevector. If the original result is solely a measurement of moving the sampling point we would miss the first half. Compare the two quadratic coefficients to their independent predictions, require each within 5%, and check halving g. Also report change to later fitting window. Conditions are an imposed linear field and supplied boosted weak initial data.

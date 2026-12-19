@@ -1,0 +1,3 @@
+# Follow-up
+
+After seeing large active-background errors, repeat the infinitesimal pulse on synchronized homogeneous launches at initial amplitudes ±A/2^j for j=0..6. Average signed pairs and use Lagrange interpolation in squared amplitude to estimate zero-background response without ever launching a zero-amplitude trial. Compare recovered first projector histogram to vacuum row as a function of number of nodes, duration 160, dt=.01. This requires many reset backgrounds, exact ratios and aligned gains. Check weight norms. This is a model-specific experiment, no finite-error theorem about alternatives.

@@ -1,0 +1,3 @@
+# Follow-up
+
+The matched D5 launches became nonfinite at h=.5, Δt=.125. Rerun with Δt=.03125 on the same grid, halve h at the same time step, and repeat with larger R. Vary time step again if discrepancies remain. The matched D4 and default D2 runs also concentrate strongly and warrant longer tests. Include a normalization sweep for D4 and D5, selected after observing that L=78 was far more attractive. The longer panel uses common chirp at R=4800 with comparisons of late radius-50 and radius-25 fractions. Include default D2 and matched D2 free comparison and D3 reference. Energies and action are monitored. Report failures rather than averaging across unstable launches.

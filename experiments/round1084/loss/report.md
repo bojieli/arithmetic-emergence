@@ -1,0 +1,15 @@
+# Missing detector traces under finite measurement error
+
+The six-reset [R638](../../round638/audit/report.md) group guarantee survives **one arbitrary missing nonsource detector** at both sizes with 23-bit error budgets. At 125 sites the same proof allows three losses at 26 bits. At 625 sites we certify three losses at 36 bits if positive frequencies sit exactly at the native centers. The original frequency uncertainty prevents that stronger certificate at the precisions checked.
+
+## Proof
+
+Keep R638's real, regular, scalar, fixed-gain, reset, time-grid and spectral-window conditions, including its exact uniform zero mode. Assume the native model and a candidate both fit the records. Each retained channel uses its own time history. Rank recovery by the estimated maximum still works because the source remains. Use the doubled entry bounds E from R638. A matching exists between the retained true normalized projector entries of the two models with discrepancy at most E, separately for each band. Match the known sources exactly and remove them. All remaining full multiplicities are even by [inverse pairing](../../round1083/robust/report.md).
+
+For each native value form the closed interval of radius E around it. The exact native spacings exceed .006 for the first band and .0019 for the second at 625, both larger than twice the corresponding E. Thus a retained candidate value lies in one such bin. If a bin contains an odd number of retained nonsource observations, both full lists must supply at least one missing value there. For the candidate, take an unpaired value's missing inverse, which is identical. Add one such pair of matched entries per odd bin. This reasoning uses no numerical equality test on noisy readings.
+
+With one loss, this completes both rows. With two or three losses, at most one duplicate pair per list remains. Call its values x and y. Since each complete band row sums to zero and the source values agree, 2|x−y| ≤ (N−3)E. When this bound divided by two and E both fit the [R627 radii](../../round627/robust/report.md), that theorem establishes the native abstract group. At 125 sites and 26 bits the hidden discrepancy bound is .001125 or less. At 625 and 36 bits with exact frequency centers it is below .000732 and .000592 for the two bands. The respective allowed radii are .002 and .000625.
+
+For four or five losses there can be two hidden pairs. The mean of their values differs across models by at most m=(N−5)E/4. The second moments of complete normalized rows equal N/r. Hence squared half-differences differ by at most E(2N/3+(N−5)E)/4+2m by Cauchy–Schwarz and r≥10. Add the square root of that expression to m for a conservative sorted discrepancy bound. This last bound did not certify five losses at the tested settings. Exact five-loss recovery still applies at zero error.
+
+Run sh replay.sh here. Results (`results.log`) give N, band, frequency uncertainty, bit equivalent, E, hidden-pair bound and sufficient loss count. This is an analytical guarantee under bounded total measurement error. No hardware accuracy or optimality is implied.

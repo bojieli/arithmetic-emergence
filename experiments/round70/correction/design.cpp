@@ -1,0 +1,88 @@
+#define main unused_modes_main
+#include "modes.cpp"
+#undef main
+#include <string>
+#include <cstdio>
+struct Profile{double S=1,D=0,V=0,ls=1,pilot=1;};
+Profile transverse_shape(double width){
+ Profile P;
+ for(int n:{M,H}){
+  double*logs=n==M?lx:ly;
+  vector<double> g(n);
+  for(int j=0;j<n;j++){
+   double x=.2*min(j,n-j);
+   g[j]=width?exp(-.05*x*x/(1.01*width*width)):exp(logs[j]);
+  }
+  double S=0,T=0,R=0,U=0,L=0,U2=0,L2=0;
+  for(int i=0;i<n;i++){
+   double h=g[i],f=.2*log(h);
+   for(int k:{-5,-1,1,5})f+=(abs(k)==1?.25:1.)*(g[wrap(i+k,n)]/h-1);
+   double t=exp(logs[i]),c=n==M?cell(i)*cell(i):1;
+   S+=h*h;T+=h*h*f;R+=h*h*f*f;
+   U+=t*h;L+=t*t;U2+=c*t*h;L2+=c*t*t;
+  }
+  P.S*=S;P.D+=T/S;P.V+=max(0.,R/S-(T/S)*(T/S));P.ls*=U/L;P.pilot*=U2/L2;
+ }
+ return P;
+}
+struct Observation{double E,v;};
+Observation observe(double A,double speed,Profile B){
+ double gamma=1/sqrt(1-speed*speed/1.01);
+ double u[2][M]={};
+ for(int j=0;j<2;j++)for(int w=-165;w<=165;w++){
+  double t=-.2*j,x=.2*w,Q=gamma*(x-speed*t);
+  u[j][wrap(w)]=A*exp(-.05*Q*Q/1.01)*osc(gamma*(t-speed*x/1.01));
+ }
+ double E[2]={},center[2];
+ for(int j=0;j<2;j++){
+  double cs=0,sn=0;
+  for(int w=0;w<M;w++){
+   double y=u[j][w],z=B.D+.1*log(max(1.e-100,y*y));
+   double f=(z-1)*y,e=(1.1-z)*y*y;
+   for(int k:{-5,-1,1,5}){
+    double d=u[j][wrap(w+k)]-y,b=abs(k)==1?.25:1.;
+    f+=d*b;e+=.5*b*d*d;
+   }
+   double vel=(u[0][w]-u[1][w])/.2+(j?-.1:.1)*f;
+   e+=vel*vel+.01*y*y*B.V;
+   E[j]+=e;
+   cs+=cos(2*pi*w/M)*e;sn+=sin(2*pi*w/M)*e;
+  }
+  center[j]=M*atan2(sn,cs)/(2*pi);
+ }
+ return {.02*B.S*E[0],center[0]-center[1]};
+}
+struct Pair{double a,s;};
+Pair inverse(Observation target,Profile p){
+ double a=1,s=target.v;
+ for(int it=0;it<20;it++){
+  auto r=observe(a,s,p);
+  if(abs(r.E/target.E-1)<2e-12&&abs(r.v-target.v)<2e-12)return {a,s};
+  double h=1.e-5;
+  auto u=observe(a+h,s,p),v=observe(a,s+h,p);
+  double det=(u.E-r.E)*(v.v-r.v)-(v.E-r.E)*(u.v-r.v);
+  a+=h*((target.E-r.E)*(v.v-r.v)-(target.v-r.v)*(v.E-r.E))/det;
+  s+=h*((target.v-r.v)*(u.E-r.E)-(target.E-r.E)*(u.v-r.v))/det;
+  assert(a>.4&&a<2&&s>0&&s<.7);
+ }
+ abort();
+}
+double rounded(double x){char t[80];snprintf(t,80,"%.8g",x);return atof(t);}
+int main(){
+ ifstream in("profiles.txt");in>>cx;for(auto&x:lx)in>>x;in>>cy;for(auto&y:ly)in>>y;assert(in);
+ auto reference=transverse_shape(0);
+ int id=0;
+ cout<<setprecision(17);
+ for(double speed:{.27,.4}){
+  auto target=observe(.96,speed,transverse_shape(.96));
+  for(int j=0;j<5;j++){
+   double width=j>=2?1.04:.96;
+   auto b=transverse_shape(width);
+   Pair p=j==4?inverse(target,b):Pair{j%2?1.04:.96,speed};
+   auto o=observe(p.a,p.s,b);
+   Observation measure{rounded(o.E),rounded(o.v)};
+   auto reduced=inverse(measure,reference);
+   cout<<id++<<" "<<width<<" "<<p.a<<" "<<p.s<<" "<<o.E<<" "<<o.v<<" "<<measure.E<<" "<<measure.v<<" "<<p.a*b.ls<<" "<<b.pilot<<" "<<reduced.a<<" "<<reduced.s<<endl;
+  }
+ }
+}

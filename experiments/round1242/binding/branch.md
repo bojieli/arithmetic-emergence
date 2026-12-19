@@ -1,0 +1,3 @@
+# Does the ordinary rhythm disappear or reverse?
+
+The longer coarse Gaussian run loses monotonicity despite high energy retention. Decompose each raw projection at the first radial site into forward and reverse rotations using its time derivative from field velocity. For q near exp(−imt), q₊=(q+i q̇/m)/2 selects that sign, q₋=(q−i q̇/m)/2 the other. Use the fixed vacuum masses, not measured frequencies. The detector requires local field velocity. Test the original phase and amplitude gates on q₊ and on a second readout at radius 12. Compare 3072 with h=1,.5 and 1 with half time step, both launches. Keep all outputs, failures and readouts. No change to the nonlinear equations.

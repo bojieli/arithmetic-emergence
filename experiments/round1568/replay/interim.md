@@ -1,0 +1,5 @@
+Seed 3708, h=2/3, disturbance .002 passed with the staged graph. Maximum relative speed error was .141%, the two readout errors were .00369 and .00195, peak clock gap .01008 and maximum mapped rate error .00001404. This is a diagnostic replay of an original abstention.
+
+Section 7 asks about agreement under arbitrary disturbance. The launch-power correction is calibrated for a Gaussian profile and the rate convention uses an external time interval. Recovering the graph solves one measurement failure. It does not address history dependence. The next discriminating clock test should hold measured launch power fixed while changing the radial profile. Compare gap and common time error with the current mapping frozen. First check transfer across the remaining meshes and directions.
+
+Seeds 3704 and 3705 also passed after graph recovery. Their maximum clock gaps were .00978 and .01100. R1564 originally accepted 3/6 at .002 and 6/6 at each of the stronger launches on this grid. The three additional weak passes are diagnostic. Each is a replay of the same physical history.

@@ -1,0 +1,3 @@
+# How long does the stationary clock pass?
+
+The R1250 first variation suggests late oscillations, and R1252 at common time 896 has three age failures. Extend R1251 reduced 96-unit ramps and matching rest to 3072 and 3104. Use ±.02 on h=1,.5 with h/4 and half time step at h=1. Continue the analytical scalar tail as C/r beyond 1024. The incoming cycle has constant asymptotic r times the perturbation. Compute earliest violation of the .05 age and 500 ppm rate gates, plus worst over every interval of at least 32 predicted units, with terminal age and energy. Report positive and raw channels. This test follows inspection of shorter records.

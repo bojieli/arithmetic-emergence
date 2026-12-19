@@ -1,0 +1,5 @@
+# Three profiles retain a measurable oscillation
+
+All six h=.02 W, M, P XY histories finished. In the primary analysis (`latest.log`) over 40–200 the full mass-block moving/rest frequency ratios are .868924, .867166 and .859486. The separate four-sample delay estimates are .868535, .866817 and .860860. At their respective measured velocities, residuals against the XY long-wave speed prediction are −.002708, −.003396 and −.003512. The spread in residuals is under .001 but M and P miss the .003 absolute tolerance. Against the original balanced speed all three residuals are positive by more than .007.
+
+The speed inferred by inverting the single-velocity ratio ranges from .7307 to .7324. [R795](../../round795/speeds/report.md) tests transfer to other velocities. The filter uses future samples and the packet center is supplied by the k=2 projection. All three [R787](../../round787/motion/report.md) moving cases miss the original projected retention criterion. These results concern internal oscillation in a deforming wave packet.

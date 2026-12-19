@@ -1,0 +1,1 @@
+Independent time step refinement of R647 with unchanged launches. Compare to frozen dt=.05 forecasts to measure transfer errors, not as a test of new dt=.025 theory. Expect the smallest seeds to be especially sensitive to the time integrator. Report observed first 1% shifts and compare against 5%.

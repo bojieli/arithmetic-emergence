@@ -1,0 +1,3 @@
+# Can one clock correction make the measured paths stationary?
+
+Use R1058 primary motion and R945/R947 time means on the raw paths. For a common coefficient c on the R1029 amplitude integral, solve for affine functions q(c), k(c) from both measured ages. Intersect |k−1|≤.01, |q/k−p|≤.01 with the exact R1058 unit-scalar continuum ceiling on each return mean. Also check the stronger demand that both means match the unit theory on their measured trajectories to within 1%. Include .046 explicitly. This is a retrospective feasibility check. Apply it separately to high and low and to all 3 apertures. A failure only excludes the chosen clock family on the given finite-body paths.

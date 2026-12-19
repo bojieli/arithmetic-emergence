@@ -1,0 +1,3 @@
+# Validation
+
+Freeze the normal 16,18,20 tap cascades for clock intensity and neutral channels, R=19.5. Use the 20 withheld ordinary pairs, all other omissions, and all 20 other zero-coupling controls. Repeat the primary moving inputs and three omissions with both sender phases shifted independently by .37 and −.82 radians. Verify 5 reverse velocities, 5 reversed twists, and five longer periods (180). Retain the primary trial at rest for timing. Count every wrong single reading separately from first triple successes. Use the exact same time and concentration criteria. Do not count coincident products or related cancellations as statistically independent observations.

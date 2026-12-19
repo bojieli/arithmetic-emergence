@@ -1,0 +1,5 @@
+# Do boosted clocks in the unbalanced XY medium read the neutral speed?
+
+Use R748 rest and .5c boosts with c=.71276819 for W, M, P. Only replace the axial table and its initial corrector by the XY sequence and the separate harmonic stiffness for each label. Transverse speed stays fixed. The initial data include the scalar dressing of R748. This is a preparation test in a medium with no a priori common boost. It is distinct from R771's mean-free launches.
+
+Measure velocity and clock rates as in R748. Compare sqrt(1−v²/u²) at u=c and u=XY acoustic cell speed from R780. At h=.02 use interpolated exact cell results in the log. Primary window 60–240. Require inferred velocity within .02c of .5c, both RMS and central norm within 10% of launch and retained projected ball above .95. Report rate residuals against .003 where localization passes. Check 120–240 and h=.04,.08. Poor localization or large mismatch of requested velocity limits any interpretation as a speed measurement. Compare with existing balanced runs. File prefix tour denotes the layered code path.

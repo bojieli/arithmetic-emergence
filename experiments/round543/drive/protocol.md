@@ -1,0 +1,13 @@
+# R543 • Can a smoother trip give better timing?
+
+Use radial quadratics only for design. Keep h1 dt.05 T1350 L905, four native clocks, nominal .016, external potential taper, rest calibration and double-integrated potential zero from R519 fixed. The baseline acceleration is a triplet of sin² pulses of widths 180 and starts 0,525,1050 with strengths 1,−2,1. Use superpositions of smooth pulses within the same 1230 time interval, with zero net impulse and zero programmed return displacement. Calculate the complete second-order radial response in a finite pulse basis by polarization. Cross check the winner with direct radial evolution and a finer h=.5 dt=.025 radial mesh. This optimization can at most establish a feasible improvement. It cannot exclude better controls.
+
+Minimize the worst fractional moving error across all times and clocks, also including endpoint and final-60 mean at fixed origin. Require nominal speed within 2% of .016, nominal acceleration no larger than baseline, path separation and predicted lag within 5% of baseline, and enforce actual return on E150 with at most .003 RMS radial forecast offset on the last 60. Report measured centroid peak acceleration and velocity alongside prescribed. Keep the same R508 timing and reunion criteria for validation and compare to E100 and I paths. Count a reduction in worst moving error by at least 20% as material. Use only radial data during search. Before observing axial outcomes record the selected pulse train and forecasts. Test .016 and half speed, using R519 unforced twins and the same numerical parameters as the original validation. Compare limiting fractional errors by extrapolating in squared nominal speed as in R519. Include any physical cost or tradeoff.
+
+## All-profile guard after the initial radial search
+
+Absolute minimax gives 6.28% but sacrifices D, whose baseline forecast is 5.43%. To ensure an improvement for each state, run an additional weighted search. Use the same epigraph bound for A, B and C and require D below 74% of that bound (about 4.65% if the first search's value were unchanged). Also test weighting all four by their baseline peak errors and pick the smallest worst absolute discrepancy among solutions improving every state's peak by at least 5%. To allow for grid effects at the 5% lag boundary, require lag and separation within 4.7% in these additional searches. No axial outcomes are used.
+
+## Spatial reach
+
+After observing the .016 timing improvement, check if the larger-speed return failure of C and D in R519 persists at .032. Forecast the displacement using an odd cubic from the .008 and .016 trajectories before testing. This check uses moving histories. Keep the waveform unchanged. Test C and D only.

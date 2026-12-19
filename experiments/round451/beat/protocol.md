@@ -1,0 +1,16 @@
+# R451 blind test of R441
+
+Before fetching the new w-run charge histories, lock the published predictions 438 (0.391) and 1998 (0.3882). Audit arithmetic separately. Use Q=N1+N2 on checked orig pinned J38/J44 controls and w runs at dt=.4 dx=2. Start with R441 multiper.py, names and path only changed. Use the dominant Hann-windowed amplitude of linearly detrended Q over periods 20–4000 with >=3 cycles observed. Compare with ±6% predicted bands and report amplitudes at the published periods. Require the dominant line within band and >=10 cycles to support a prediction. An early window is provisional. Repeat over successive 5000-unit windows and second half to test drift. Autocorrelation multiples alone cannot count as separate frequencies. Audit dt and output alias on synthetic signals and compute the free leapfrog gap shifts and linear masses of the physical counter blocks. No inference of lifetimes. Data from cloudml3 /public-tools/r410, CPU only.
+
+## High cadence radial check after the first data read
+Replay the four profiles independently with spherical R406 evolution. Apply no pin, use exterior Y-1 proportional to 1/r beyond 300, run T=1200 with boundary at 1600 to avoid incoming core echoes. Record total charge at every integration step, compare time series spectra after stride 10, halve dt, and refine dx. Measure phases of Q = X-1 at r=4 projected on each lowest counter mode. Check whether energy mismatch is tied to current carrier frequencies instead of supplied omega. These are controls on aliasing and consistency of R441's interpretation, not new fits.
+
+## Mechanism test after the initial radial check
+The x-even third accessible k=1 gap (index 3 ordered from 0) is .81765, close to 2ω in all runs. Hypothesis: resonant second-harmonic conversion to a bound mode derived from that gap causes the large Q oscillation. Compare the full Q with its individual modal contributions, tracking the sign and phase. Remove only this real conjugate pair from the force, compare with removing the other two even k=1 pairs separately. Require >80% suppression of the Q peak by removing index 3 and retention of >50% by removing index 0 for selective evidence. Investigate alternate modes if this fails. Record spectra of k=1 modes at radius 4. CPU radial T=1200 dx=1 dt=.2, four initial frequencies. This projection changes the theory and is only a causal diagnostic.
+
+## Charge test
+After finding a 1:4 signed contribution to Q in radial runs, test the prediction from the vertex X₀X₁X₂². Its conserved weights require q1=−2q2. Because diagnostic weights are (1/2,1), the candidate invariant is I=N2−4N1. Compare to total Q on untouched periodic traces in 5000-unit windows. Compare local peak amplitude ratios and total range. I cannot be exact under orig since other vertices are present.
+
+## Original radial transverse controls
+
+Test whether loss of I requires an x-odd seed or a return from the box. Adapt R444 radial absorber R=400 and include near-conserved I100, Q100 and x-odd norm. Four profiles with and without localized x-odd perturbation 1e−5. Need >100× RMS amplification relative to t=0 for evidence of growth and >1% mean E100 effect in final quarter for a dynamically significant effect. Use h=1 dt=.2 T=20k, dt=.1 check if significant. No claim of all transverse stability.

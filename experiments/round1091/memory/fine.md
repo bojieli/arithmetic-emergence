@@ -1,0 +1,1 @@
+The final d4 h=.5 dt=.05 W70 case failed despite the h1 and h2 code passing. Follow up with same W70, W50, rms conditions for d2,3,4,5 at h=.5 dt=.05 R3200, same criteria. Use final/ output for d4 peak. d1 excluded because of unresolved boundary issues, except W70 R44000 no-sponge already reported.

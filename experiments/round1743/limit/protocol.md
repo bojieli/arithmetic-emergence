@@ -1,0 +1,3 @@
+# Can the existing local observables meet the age target?
+
+The Section 7 question concerns agreement. R1742 reduced several worst rates while increasing accumulated disagreement. Before fitting another rate model, find the smallest maximum elapsed error achievable with the four R1724 features. Use the same six undisturbed records and two signed F histories. Include each rhythm against the analytic lapse and the difference between rhythms at every recorded center relative to 1204. Relax all rate, forward and coefficient constraints. If the optimum exceeds .05 even in this relaxation, the simultaneous target is impossible in this linear family. Check the supporting inequalities and report a numerical dual witness. This is a limitation on that readout and template only.

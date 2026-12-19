@@ -1,0 +1,1 @@
+Recompute R728 and R730 with R739 corrected axis convention. Use original solver, seeds, controls, tolerances and launch profiles. Each sample retains the same RNG stream across meshes. Require decreasing errors and <.04 at the finest mesh for both profiles.

@@ -1,0 +1,5 @@
+# Is the M-source late error tied to internal phase?
+
+R920 D240 M−W full one-way excess in 900–1072 is 16.297 ppm versus R937 26.043. In 2D/c +40 to +160 it is 14.872 versus 12.426. Cycle only the M source counter by one to four steps, holding the isolated scalar history unchanged. The four linear forecasts use the R920 code and cyclic permutations. At late times they vary by 15 ppm among new shifts and 24.5 including zero. Average predicted one-way rate across the five phases is −41.033 versus −41.034 scalar. R36 primary.
+
+If a phase-sensitive return interaction explains much of the late discrepancy, the range of one-way excesses should exceed 5 ppm and their mean should be within 5 ppm of 26.043 in 900–1072. Predict pre-return RMS changes in excess from zero shift below 1 ppm. Report the same comparisons over the post window without a threshold. Phase averaging suppresses first-order charged effects but can retain nonlinear phase-independent ones. Also report all individual shifts. All unshifted results known at protocol time.

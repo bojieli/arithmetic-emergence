@@ -1,0 +1,3 @@
+# Removing external diagnostics and perturbing the initial location
+
+For the active (2,2) case, compile an alternate receiver with no global readout, projecting only the current aperture. Compare every position, phase, amplitude and three-window reading against the diagnostic version at the nominal emitter location. Also test offsets of ±0.5 and ±1. Apply the same offsets to stationary references, also examine the original stationary calibration. No movement rule changes. This follow-up tests initialization and the receiver's actual information access. The simulated field itself must continue evolving in the full domain.

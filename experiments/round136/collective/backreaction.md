@@ -1,0 +1,3 @@
+# Follow-up after the weak-drive check
+
+The response calculation freezes two coherent scalar waves. Quantify the first omitted neutral contribution using R119's spatial mean Wronskian identity on the prescribed pumps at ε=1. Evaluate the leading term of order amplitude squared, with b′(0)=1 and no inserted compensating source. Report its time average and the extrapolated time to a mean 0.01 for amplitude ratios 1, .1, .01. This is a secular consistency estimate, not a full nonlinear solution. For the R124 sextic extension estimate the mean required for the averaged restoring contribution to match the positive pump source if all other effects are frozen.

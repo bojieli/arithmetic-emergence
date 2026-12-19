@@ -1,0 +1,21 @@
+# R1092 • Interim finding
+
+**A timing pass and retention of localized energy separate in both directions.** The diluted W packet retained 7.0% in its least favorable measurement and passed at +337 ppm. The strengthened P trajectory retained 96.1% but exceeded the slope tolerance at +734 ppm. Judging the latter by accumulating age and comparing endpoint advances instead gives +89 ppm. The long-lived matter criterion and the choice of clock statistic both matter here.
+
+![W packets with independent energy and phase tests](comparison.svg)
+
+The figure uses the weak mixed profile, W. Only the red trajectory loses most of the energy within the moving radius-36 region. It still passes the ±500 ppm threshold in all seven timing windows. A separate [free massive wave calculation](free.md) reproduces the W timing pass with no binding mechanism. The model supplies the same propagation speed to all fields and the same localized data before launch modifications. The actual launch of the red trajectory scales the displacement from vacuum and momentum by one tenth. Its initial energy is smaller than that of the native profile.
+
+## Detector dependence
+
+The slope residual is one million times ωmoving/ωrest − √(1−v²), with v fitted on the moving peak. Phase, position and rest rate are each fit in lab time from 200 through 900. A supplementary estimate compares the actual phase to rest phase interpolated at accumulated proper time τ instead. The sensitivity calculation (`dynamics.txt`) separates two changes. First, the rest clock can have a time-dependent internal frequency, so replacing √(1−v²) φrest(t) by φrest(t√(1−v²)) changes the slope residual. Second, comparing only endpoint differences gives different weight to interior phase errors. P with enhanced harmonics shifts from +734 to +435 ppm under the first change and to +438 ppm after including variable speed. Taking the endpoint metric instead of the slope then gives +89 ppm. The method-dependent failure does not imply a violation of relativistic kinematics.
+
+For enhanced M the aggregate slope passes at +455 ppm but the early and late windows both fail, at −664 and −682 ppm. Enhanced W passes at −47 ppm despite early +673 and late −644 ppm. The least-squares slope of a long, nonstationary run need not lie between the fitted slopes of its two end windows.
+
+## Setup
+
+See the [frozen protocol](protocol.md) and [scoring rules](scoring.md). P is the uniform-in-y carrier, M the mixed carrier at the same frequency .39459, and W the weak mixed carrier at .407. Each of the five case labels means one matched stationary and moving pair. All runs use the original 125-field modulo-five force on a homogeneous axisymmetric 3D domain. The positive B control includes a prescribed analytic transformation and therefore cannot independently establish a transformation law. All other moving cases use an initially uncontracted, constant-radius carrier phase gradient, producing speeds near .44.
+
+Measure energy from all 125 fields in a sphere whose center maximizes the enclosed energy at each sample. This tracks localization without using the complex phase. Measure the clock by parabolic interpolation of the axial carrier maximum, interpolating its complex 25-vector and summing successive overlap phases. The [energy implementation](validate.py) agrees with an independent CPU calculation to below 8×10⁻¹⁹ on random data. The R503 evolution kernel is unchanged. A separate [clock tracking check](secondary.md) repeats phase tracking at positions fitted independently from the energy center. Correlated samples and alternative diagnostics do not increase the number of independent preparations.
+
+E36 denotes energy in the radius-36 region relative to launch, using the lesser of the rest and moving minima over 200–900. Redistribution from outside can raise this ratio above one. Fixed-aperture loss does not necessarily measure emission to infinity. A pass requires E36≥.8. Clock usability requires that the measured amplitude stay above .05 of its starting value on both trajectories and that successive normalized overlaps exceed .9. A timing pass requires usable and |residual|≤500 ppm. [Replay](reproduce.md) · All completed pairs (`pairs.csv`) · Detector sensitivities (`secondary.csv`).

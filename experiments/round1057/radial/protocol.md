@@ -1,0 +1,1 @@
+Repeat R1051 with radial spacing halved and fixed dt=.04. Test change below 10 microtime in corrected active RMS for each profile and pairwise RMS. Compare full curves and late biases. The horizon and incident waveform are held fixed in physical coordinates.

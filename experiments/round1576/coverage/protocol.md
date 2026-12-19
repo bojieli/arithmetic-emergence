@@ -1,0 +1,3 @@
+# Why did the broad warning miss its coverage target?
+
+Sections 3 and 7. The maximum possible fraction of retained thresholds without retaining a noncrossing is the fraction crossed by the end of the record. Partition the original R1533 threshold intervals by true crossing, finite upper time bound and the unchanged five-unit width. Attribute exclusions in order to actual noncrossings, observed crossings without a finite late bound, and observed crossings with wide time bounds. Record retained noncrossings and large errors separately. Check coverage and censoring against R1575. Compute the distribution of time widths among observed crossings with finite bounds using exact interval lengths. Do not retune the warning or replace the original unconditional coverage test.

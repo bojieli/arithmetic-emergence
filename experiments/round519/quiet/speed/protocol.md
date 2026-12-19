@@ -1,0 +1,9 @@
+# R519 speed transfer
+
+Freeze S525 D180, T1350 h1 dt.05 L905, λ calibration and potential zero as in the four-profile test. Test half and twice the original nominal speed .016 on the same rest controls. Predict from the original h1 radial calculation in ../fourth_forecast.txt by multiplying lag by .25 or 4, position by .5 or 2. Leading endpoint, final mean, maximum moving fractional errors are unchanged, hence all four predicted to clear the three 10% timing bounds. All four E150 tracks are predicted to pass the R508 spatial bounds including .2 RMS minimum separation. The .02 design threshold applied when ranking drive shapes at .016 only. The smaller speed is explicitly a small-signal test. Check E100 and action paths separately. Higher speed could incur a cubic return offset, testing the range of the prediction.
+
+Measure residuals in radians and relative to measured kinematic lag. Fit no clock parameters. Estimate leading v² coefficient of the discrepancy by extrapolating normalized error linearly in v² from the lowest pair and compare its full history with the radial prediction. Compare to v² collapse of the two higher runs. Spatial and temporal discretization are fixed and can affect the low-speed limit. A nonzero limiting coefficient in this test does not establish a continuum lower bound.
+
+## Intermediate validation
+
+After seeing the .032 spatial failure of C and D, predict a joint pass including spatial criteria at .024 without changing pulse timing or force convention. Use the odd series x=a v + b v³ interpolated from .016 and .032 for the full trajectory and linearly interpolate in v² for normalized timing errors. The inputs to this additional forecast include moving histories. This check is independent of the .008 tests. See prediction024.txt for predictions registered before dispatch.

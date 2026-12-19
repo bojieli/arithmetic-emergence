@@ -1,0 +1,3 @@
+# Background sensitivity follow-up
+
+Compare first-band recovery around a spatially constant rotating x wave and at homogeneous vacuum. Use exact linear response to a single-label velocity impulse on top of the unknown wave, subtracting the unperturbed evolution. Apply the unchanged vacuum R628 estimator. Sample at t=0,2,…,160 with A from A0=.009208151015845567 down by factors 4 through A0/4096. Use RK4 at steps .02 and .01, homogeneous background only. Report sorted deviations and nominal identification margin .001. A small deviation does not itself prove the vacuum assumptions for alternatives.

@@ -1,0 +1,3 @@
+# Held-out predictions of mixed instability
+Use four fresh seeds with R629 amplitude and geometry. Additional inversion-even and inversion-odd components from seed 646 test the source of growth. Inversion simultaneously negates x,y modulo 5, leaving z unchanged. Measure first 1% E100 loss relative to the median at 5k–20k. Score absolute fractional prediction errors ≤5% on each full seed and odd case. For even symmetry, report time to first crossing or censor at T1.8M. Compare to predicting the R629 seed 620 time 934000 for every case. Predictions in R641 must be frozen before retrieving trajectories.
+

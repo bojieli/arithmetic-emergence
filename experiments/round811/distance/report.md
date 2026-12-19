@@ -1,0 +1,3 @@
+# Receiver gap at a second distance
+
+At D240 the W and M age shifts are −2666.59 and −2642.99 ppm over 480–720, yielding +23.60 ppm compared with +26.31 at D200. This is closer to the simple inverse-distance expectation +21.9 than to +15.2. The corresponding accelerations are 5.7604 and 5.4465 in millionths. The later 540–720 gap at D240 is +27.06 ppm against +24.08 at D200. The ordering reverses with window, precluding a distance exponent. The D240 change in the age gap is small relative to the change in overall shift. Scores (`latest.log`), [design](protocol.md) and [phase control](../../round831/phase/protocol.md).

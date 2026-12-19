@@ -1,0 +1,3 @@
+R1509's first scorer requested a coefficient from the R1508 table, which stores timing errors only. The corrected scorer reads that coefficient from R1507. Initial code and hashes are retained. No measurements or thresholds changed.
+
+At h=2/3 and .01, five of eight standard profiles were readable and passed the elapsed target. The six-pass prediction failed. Median peak late individual error among those five was .02599. All weaker standard probes and the first narrow profile failed readout. Sections 2 and 5 suggest testing whether more graph data recovers missing cases. R1510 holds the original noise and initial force estimate fixed.

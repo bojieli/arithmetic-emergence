@@ -1,0 +1,5 @@
+# Later failure shared by several receivers
+
+After viewing the base data, decompose intervals 2393–3548 and 6562–7740 against the nominal path. Include a time-only trajectory penalty, a change in phase due to observed location and their net effect. Compare the straight line connecting each pair of actual endpoint locations to polygonal age. On a moving path ending farther ahead than it started relative to z=vt, the first-order proper age change is −v Δoffset/s. Interpolation of the *same* receiving event in phase and space should partly cancel the endpoint term for a boosted carrier.
+
+At the later pair inspect the phase residual versus position through the matched-offset streams and compare rest and moving local frequencies. Evaluate each detector's worst interval when events before 4000 are excluded. Search if any nondecreasing phase calibration is ruled out at 500 ppm by strict endpoint nesting, without assuming a new fit. Use the same scans at both time spacings. Expect large additional velocity variance penalties for the direct centroid, and expect the causal late failure to persist on a nearly inertial path.

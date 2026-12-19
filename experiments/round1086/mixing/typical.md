@@ -1,0 +1,3 @@
+# Follow-up frozen after primary trials
+
+For each row at age t=qK+r with 0≤r<K, the input entries can be grouped by residue mod K. At most two parity bits per residue feed the local r-step update. Their three possible nonzero characters have weights 2^pop(q), 2^pop(q), 2^pop(q+1). Typical q yields large minimum. Test a non-aligned age with q uniform in [0,2^20), r uniform in [0,K), four fresh trials at n=64. Use [1086,2,n,i] seeds and report all ages, bounds and gaps without discarding poor q. Draw the two parity bits per residue directly from the joint law via shared and unique parts of their supports. Compare against explicit update on a small instance and check n-asymptotic bound in text.

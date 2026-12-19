@@ -1,0 +1,1 @@
+The demodulator writes zeros through frame 449. The original exploratory 400–712 velocity was invalid and replaced with 450–712. The primary 480–680 and two half-windows are unchanged. The prior script can be verified by reinstating the 400 lower limit.

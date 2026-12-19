@@ -1,0 +1,3 @@
+# Rotating the central phase did not rescue the clock
+
+Sections 3, 6, 7 and 11. All 24 batches completed and 1620 zero-angle comparisons matched exactly. All eight unforced phases on every mesh exceeded .001 by 15000. First crossings ranged from 8435.5 to 9440.5, with peak fractional changes .006715–.009225. No .006 low-noise launch passed the combined criteria at 15000. A rotation can reverse the fifth harmonic but leaves the angular mean intact. That mean reached .005138–.005331, exceeding the largest sampled departure by more than .001 on each grid. R1426 checks the signed histories at omitted phases. Prioritize changing the carrier allocation and the signed torque source over finer searches for an initial angle.

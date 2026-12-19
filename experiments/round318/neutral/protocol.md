@@ -1,0 +1,11 @@
+# R318. A second return channel independent of the rule
+
+Keep the R316 common-envelope, zero-velocity linear model and unknown overall gain. In addition to the value R on the original label, observe S, the sum across labels at exactly the same spatial site. The sum removes the counter shift. Write Tₐ for the temporal operator mapping the free wave at one fixed site to the corresponding Klein–Gordon solution with added squared mass a. The cell average of these operators with spectral weights at the origin is T_f. The neutral operator T₀ uses only the zero counter frequency. The two observations obey R=T_f G and S=T₀ G, where G is the unknown freely propagating spatial waveform.
+
+First prove that normalized S identifies G on a complete time interval by Volterra inversion. Also prove a direct cross-check using commutation of these operators. Test whether the residual
+
+    T₀ R − T_affine S
+
+separates the affine rule from alternatives at the eight output times 4,8,…,32 when supplied a temporal trace. These are two channels sampled many times. Do not compare this to a single reading. Normalize each channel by its launch value to remove constant gains. Evaluate all representatives on the width-18 Gaussian with R316 outer taper, plus the R316 monotone matched profile at width parameter .0625. The latter agreed with the unmodified affine record at the eight output times. Predict strict separation with at least .001 absolute gap between target and negative maximum residuals for Gaussian data. Freeze a threshold half the smallest Gaussian negative error using exact operator composition, before evaluating the finite-sample cross-check.
+
+Use composite trapezoid quadrature at dt=.125,.03125,.0078125 on [0,32]. Report observed separations, the reconstruction error of the direct inverse and row-sum noise amplification with explicit post-normalization noise units. Test an unknown multiplicative gain per channel. Test common label gains, a +10% error on each nonzero label, a gain antisymmetric across ±label pairs, and a strongly suppressed nonzero-label sensitivity of .01. Note whether the observed sum can still be interpreted as neutral. Keep all observed failures. Restrict the claim to these trials and the ideal full-time theorem.

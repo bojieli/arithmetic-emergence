@@ -1,0 +1,7 @@
+# Is the time dependence of drift shared across preparations?
+
+R1739's early slope reduced sensor disagreement by only about four percent in the late single-pulse test. Section 7 motivates a stronger question. Can early deviations predict a time-dependent rate change? If the unforced motion varies by a small number of amplitudes, projecting early residuals onto those of other preparations should help.
+
+Use all eight coarse R1676 controls as a library. Exclude the target direction when predicting its residual, even on other grids. For each site and rhythm independently regress its elapsed error through 5500 against the seven control elapsed errors over the same prefix, with ridge penalty .01 times the trace of the Gram matrix. Use the observed original reading since 5500 to index the resulting combination of subsequent control increments. Hold the correction constant beyond the library. Apply continuously after 5500 only. This requires a cadence standard until 5500. R1724 includes some of the same directions in its original training. Only the new correction is cross-validated.
+
+Predict more than a factor of two reduction in peak sensor spread across undisturbed preparations and lower forced spread on R1676 and R1692 coarse grids. Require ≤500 ppm absolute and differential over all intervals ≥600 in each direction at both sites. Retain other families, grids and all failures. Compare against uncorrected R1724.

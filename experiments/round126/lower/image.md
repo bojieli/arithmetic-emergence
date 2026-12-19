@@ -1,0 +1,5 @@
+# Periodic image diagnostic
+
+The N1000 mirrored and isolated runs both showed about 25% less inward acceleration than N1200. Their agreement argues against a reflected-probe artifact. This diagnosis is retrospective for those boxes. Before viewing N1280, estimate whether waves from periodic copies account for the discrepancy. Use the R111 spherical retarded Gaussian formula with s=24, β the lower harmonic-1 axial curvature and the original nominal wave speed. Sum the central source and all 26 nearest periodic copies. For each time t from 112 through 119.8, take the centered W difference at d=60 and average it over the same 40 updates as the charge-weighted gradient. No response coefficient is fitted. Evaluate a second image shell, then double the temporal quadrature to check convergence.
+
+Expect a strong suppression in the smaller box but a change below 1% between N1200 and N1280. The central-gradient model ignores spatial averaging over the finite probe and the temporal kernel of the velocity. Require agreement within 5 percentage points for the measured small-to-primary gradient ratio. Compare the N1280 gradient ratio to 1% relative.

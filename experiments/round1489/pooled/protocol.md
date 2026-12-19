@@ -1,0 +1,7 @@
+# Can the calibration pulses identify one law without sharing clock readings?
+
+Sections 2, 5 and 7. R1488's four harmonic fits improved every available low-noise quadratic forecast, but only two of eight high-noise directions passed all measurement gates. Calibrating the clocks more accurately cannot fix an unidentified interaction or graph. Before the incoming pulse, the five calibration histories have the same noiseless field, channel order and preparation. Averaging five independent measurements reduces the standard deviation of each linear noise term by √5.
+
+Average only times 0–1200 at all three shells from zero and ±.002 and ±.01, counting the zero control once. Use this mean only for the continuous fit and graph solver. Every phase measurement, band selection, orientation, frequency calibration, and endpoint thereafter uses that arm's own noisy data as in R1488 four. No strong data enter the average. Preserve all readout, identification and physical tests. Reproduce R1488 four exactly and verify repeated prefix draws and raw hashes. This assumes repeated preparations and fixed channel alignment.
+
+Predict at least six of eight high-noise directions are covered for the five-point quadratic on each mesh and every previously covered case retains the same predicted shifts within 1e−7 when both graph estimates are exact. Compare the clean and measured endpoint errors and classifications, all abstentions and low noise. Keep the ±.01 pair and quartic as diagnostics using the same graph calibration budget.

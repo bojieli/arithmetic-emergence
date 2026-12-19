@@ -1,0 +1,5 @@
+# Separate the initial direction of motion from the polarization constraint
+
+Section 7. R1681 coarse 4401 reversed at 45, 67.5 and 90 degrees. At 45 the scalar readout failed even with .922 retention. At fixed tilt z=−.30 and handedness, reversing β keeps X and Z=z cos(2β), hence H, unchanged. It flips Y=z sin(2β). Since dX/dt=−dY with d positive and Y a coordinate, negative angles should initially decrease X while their positive partners increase it. The two signs are on opposite sides of a turning point of the same approximate orbit.
+
+Use identical R1681 inputs except β=0, −22.5, −45, −67.5, −90 degrees. Compare zero directly to R1681. Require physical qualification on both mirrored and original records. Predict neither sign reverses at 22.5, both signs reverse at 45 and 67.5 with negative angles earlier at both sites, and both signs reverse at 90. Require six of eight coarse directions. Separately test the numerical event time predictions from the 28-centered window and the scalar gates. The full nonlinear launch energy may change, so measure it.

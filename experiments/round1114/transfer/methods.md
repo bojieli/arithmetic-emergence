@@ -1,0 +1,15 @@
+# Speed-.3 comparison details
+
+The v=.3 controls use R1103's isolated five-component subspace and R1107's three moving preparations. The initial field and velocity are
+
+    G = B exp[−ρ²/(2·70²)−z²/(2W_z²)]
+    u = G cos(θ+γmvz)
+    u_t = G [γm sin(θ+γmvz)+vz cos(θ+γmvz)/W_z²].
+
+Here θ=2πy/5, v=.3 or zero for the reference, and A=.009208151015845567. Original uses B=A and W_z=70, amplitude uses B=A/√γ and W_z=70, axial uses B=A and W_z=70/γ. Every one of 125 fields equals the corresponding member of the y-only sector, assuming the homogeneous spatial operator. There is no scalar preload. Cylindrical symmetry retains translation along z and transverse concentration.
+
+[transfer.cu](transfer.cu) uses fourth-order spatial differences at h=1 and leapfrog time step .1. Axial coordinate spans ±6000 and radial extent is 4800. No absorbing layer. Fixed values at the last two cells cannot influence measured locations via a unit-speed wave emitted from within initial radius 600 in the first 8,000 units. See [the travel margin](protocol.md) and [bulk dispersion check](../../round1109/isolation/causality.md). Numerical tails and nonlinear propagation limit the interpretation of that estimate. The auxiliary scalar proxy in R1109 uses ±5600, still giving a continuum round-trip length to the single nominal probe of 8198 units from initial radius 600. Its approximation does not sample the wider energy window.
+
+The compact records store detector Fourier components in the [R1109 order](../../round1109/isolation/methods.md). Late E100 fractions divide the median over t=6000 through 8000 every 100 by the corresponding total launch energy. Chirality follows the original R1101 normalized current. The regression statistic is 10⁶(γ Ω_moving/Ω_rest−1) from least squares on unwrapped phase at ρ=10 and z=vt over t=2000 through 8000. Inverse calibration interpolates rest time versus its unwrapped phase by monotone cubic Hermite, evaluates at each moving phase, and compares elapsed time with Δt/γ. Every pair separated by at least 1,000 nominal proper time units is included. At .3 the integer gap is at least 1049, so there are 12,263,628 overlapping candidate intervals. The kinematic calibration uses the nominal speed supplied to the evaluator. [sensitivity.py](sensitivity.py) repeats the path checks using the measured velocity and intensity centroid.
+
+Run bash replay.sh with Python, NumPy and SciPy in this directory. The compact reference files and independent scalar records under R1103, R1107 and R1109 are required for comparisons. A fresh simulation requires compiling transfer.cu with nvcc -arch=sm_90 -std=c++17 -O3, passing each plan (`plan`) row's columns three onward to the executable, saving stdout to the tag from column two followed by .bin, then running reduce.py plan and centroid.py plan in a fresh directory. The original GPU jobs used 5.38 GB of explicit CUDA buffers on cloudml2. The original deployment scripts have session-specific scheduling dependencies and are retained for provenance.

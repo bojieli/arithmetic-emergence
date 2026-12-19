@@ -1,0 +1,1 @@
+R858 froze independent P−W predicted slopes −20.77845 and −29.80058 ppm at 720–900 and 900–1080. Use P receiver and matching isolated history with R860 W. P response may be resolution sensitive. Compare to zero and constant extrapolation without adjusting phase or amplitude.

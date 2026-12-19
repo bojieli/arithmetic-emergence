@@ -1,0 +1,3 @@
+# R587 protocol
+
+Read R443, R453 and R464. Seek a comparator preserving the arithmetic spectrum and scalar linear response at one fixed label, nonnegative quartic energy with all sign vacua, and graph translations. Test a homogeneous PSD control by replacing the W Laplacian with a different W stride conditional on the central counter, using a projection onto zero counter frequency. Test exact conjugacy, signs, graph symmetries and the nonlinear single-site displacement response. Include an aggregate spectral-band mixing test with the response independent of basis orientation. Look for a positive-edge version or obstruction. CPU only, rational identities and direct trajectory cross-check.

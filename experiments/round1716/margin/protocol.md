@@ -1,0 +1,3 @@
+# Find a common ordering witness with larger margins
+
+The exact endpoints from 4401 did not transfer to 4407. This exploratory search uses both coarse directions to choose endpoints, and freezes them for subsequent directions. Use independent R1715 phase computation, start shifts of 2 units and end shifts of 3, first sensor phase, arms 2 and 1. Search start indices 4800–5300 and end indices 6000–6700 from time 14900, enforcing length ≥1200 samples. Maximize the smallest of the four endpoint margins across both directions. Break ties by shortest duration and earliest start. Check positive margins and R1693 validity separately. A one-unit difference implies an error floor of 1/(2D+1) at duration D when nested.

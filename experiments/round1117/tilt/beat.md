@@ -1,0 +1,7 @@
+# Prospective fast spectral check
+
+Registered while tilt2 and tilt3 were near lab time 4500 and 4200 respectively. R1109 axial and fullrest, plus R1112 comparison pairs, are known. No tilted run sensor values inspected.
+
+The rigid axial prescription assumes a single sign of the carrier frequency. In the true rest history, finite spatial width seeds a weak branch of opposite rotation. A genuine boost transforms the positive and negative branches in opposite spatial directions in Fourier space so that both envelopes travel with v in the laboratory. In contrast, applying one positive phase gradient to the full initial displacement causes the negative branch to move away from the detector. This explains the suppression seen in R1112.
+
+Test fast phase-rate RMS using the R1112 zero-phase fourth-order bandpass between 1.5m and 2.5m in proper angular frequency on the isolated .2 and .3 data, samples 2100 through 7899. Predict both tilted histories exceed 100 ppm and exceed the axial RMS by more than a factor of 100. Do not demand a specified match to the resting RMS. The tilt is prepared in the continuum, while the measured rest is a time-discrete solution. A 0.1 time step changes the launched backward coefficient at small momentum by approximately −m²dt²/16 according to the R1112 free calculation. The discrepancy may change the fast dynamics without a large correction in long-window scores.

@@ -1,0 +1,7 @@
+# Are exact crossing forecasts robust to the chosen threshold?
+
+Sections 3 and 7. The first eight R1530 order-three predictions matched the half-unit samples at all six thresholds. However, a small error near a local maximum can delay a crossing by many cycles. Use all thresholds in [.0005,.005] with uniform weight, plus [.0009,.0011] around the original test. The threshold measure is a sensitivity diagnostic, not a distribution of experimental errors.
+
+For each sealed trajectory and each order, compute the running maximum of absolute charge drift. Partition the threshold interval at all unique record values of both curves. On each open-left, closed-right interval the first crossing sample is constant. Report the fraction with matching samples, the fraction within five units, the largest error, the fraction exceeding 100 units and the worst interval. Include noncrossing status mismatches separately. Check the integral of absolute crossing index error, assigning index n to noncrossings, against the sum of absolute differences between the clipped running maxima. This identity counts the same area by rows and columns. Verify the fixed .001 crossings against R1530.
+
+Predict order three gives over 95% matching samples on both ranges per angle in the first group and has smaller mean capped timing error than order one. Predict some threshold still gives a timing error above 100 in the broad range. Do not infer sub-sample agreement.

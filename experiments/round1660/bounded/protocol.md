@@ -1,0 +1,3 @@
+# Extrapolate with a bounded phase correction
+
+Section 7. Before checking the extended R1649 histories, remove the growing quadratic and cubic terms from R1640. Use a constant gain and the same single sinusoid per rhythm at the same fixed periods. Fit only on the original 3801 coarse trace using all durations ≥1200. Freeze. Predict a smaller second-half maximum than R1640 at .01 at both sites on six coarse directions, with no assumption either passes 500 ppm. Check the complete interval family, physical gates and all five amplitudes, including late starts. Training and physical tests are separate.

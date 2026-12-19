@@ -1,0 +1,17 @@
+from pathlib import Path
+import subprocess as sp,tempfile,json,gzip
+from concurrent.futures import ThreadPoolExecutor
+J=[(a,a,v,-1)for v in range(1,5)for a in (1,3)]+[(a,4-a,v,h)for h in (4,1,8)for v in range(1,5)for a in (1,3)]+[(1,1,1,4),(3,3,1,4)]
+def trial(j):
+ a,k,v,h=j
+ job=(8,1,a,2,1,1,.032,120,.15,1,19.5,1e-11,276239,.467,-1.263,11,8.8,0,1560,a,v,1,h,tmp+f'/{k}-{v}.bin')
+ rows=[list(map(float,r.split()))for r in sp.check_output([exe,*map(str,job)],text=True).splitlines()]
+ assert len(rows)==132 and rows[34][0]==rows[35][0]
+ return j,rows
+with tempfile.TemporaryDirectory()as tmp,gzip.GzipFile('data.gz','wb',mtime=0)as f:
+ exe=tmp+'/send'
+ sp.run(['c++','-O3','-std=c++17','send.cpp','-o',exe],check=True)
+ with ThreadPoolExecutor(2)as pool:
+  for group in (J[:8],J[8:]):
+   for res in pool.map(trial,group):
+    print(res[0],flush=True);f.write((json.dumps(res)+'\n').encode())

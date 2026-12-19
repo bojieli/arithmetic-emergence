@@ -1,0 +1,5 @@
+# Does intervention reverse the disagreement itself?
+
+Section 7 concerns a difference of readings. Two fields can be close in a joint norm while the small difference between their phase ages behaves differently. Take R1780 and R1771 at size 1.25. With only the undisturbed phase calibration, subtract rhythm two from rhythm one. Subtract the gap under the full prescribed multiplier from each gap. The linearized equation then predicts coefficients 2, .5, −.5, −1 relative to the untreated positive launch.
+
+For the primary test compare all samples after 15000 and every fixed 600-unit difference in this interval. For each of the two sites require the signed projection within 20 percent and residual norm at most 20 percent of predicted norm for every arm and both observables. Report the central pulse interval separately. Its 600-unit rates use simulation duration. The test concerns a linear combination of elapsed readings, not accuracy against the incident time. Preserve the R1780 physical and replay checks. The size contrast that dominated R1791 remains a separate test.

@@ -1,0 +1,11 @@
+# Two carrier species falling toward each other
+
+The right packet uses harmonic 1 and the left packet harmonic 2. Their initial scalar means and velocities vanish. Isolated energies 29.283989 and 21.679108 reproduce the corresponding equal-species launches. The primary experiment used positive signs. Reversing the second sign is a separate sensitivity check. No gravitational trajectory or inter-center force is specified. The mechanism relies on the canonical scalar interaction chosen earlier.
+
+At separation 160 the inward accelerations were 0.00006705 and 0.00009079. Compared to replacing each probe with the source's own kind, using the mean over partner signs from the original tests, the ratios were .98858 and 1.00221. At 128 the corresponding ratios were 1.00953 and .98999. The two products of isolated energy and acceleration differed by .24% at 160 and .45% at 128, relative to their mean. In both cases the main aperture met the 10% criteria. Retention exceeded 78% for both probes. The comparison fixes the initial source, not its full trajectory. These finite, radiating packets can perturb one another.
+
+The smaller aperture gave energy-weighted discrepancies of 19.1% and 11.2%. This matters even when the main test passes. The measured motion of a selected part of a deformable packet need not follow the motion of its entire energy distribution.
+
+Run bash check.sh to compute trajectories and ratios against the primary reference, then bash compare.sh for equal-aperture comparisons against archived R373 runs. In scores.txt the two ratio columns always use the primary 3R benchmark, including on smaller-aperture rows. In comparison.txt the benchmark uses the same aperture and observable as each probe. Channel 5 is primary, 7 uses angular density, 1 and 3 use their smaller-aperture counterparts.
+
+In the equal-aperture replay the largest discrepancy at 3R was 1.15% for the positive mixed pairs and 2.10% including sign reversal. At 2R, changing probe at D=160 gave .824 and 1.229 times the original accelerations, beyond tolerance in both cases. At D=128 the ratios were 1.088 and .891. Thus approximate common fall is supported only for a specified tracking region. Neither the interaction nor the empirical definition of a center has been derived from arithmetic alone.

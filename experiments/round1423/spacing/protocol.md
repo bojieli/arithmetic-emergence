@@ -1,0 +1,5 @@
+# Is the template limited by sampling?
+
+Sections 6 and 7. The R1422 120-unit table missed the gap target even in its training record. The first held-out .006 run gave a similar error. Piecewise linear interpolation of a smooth function has error proportional to knot spacing squared until other effects dominate. A phase ripple that is faster than the sampling interval can invalidate that estimate. Repeat the original R1422 design at 5, 15, 30, 60 and 120 units, using subsets of one 5-unit table for each horizon and location. Include the endpoint once. No changes to calibration, readout, thresholds, or training seed. Verify all completed R1422 120-unit metrics to 10⁻⁷. Report all spacings and probes. Require strictly increasing tables and readings.
+
+Predict the 5-unit spacing gives both gaps below .05 and both rate errors below .0005 with all other gates at .006 through 29400 on at least six of the seven other seeds per grid. Report transfer to 36750 and to .003 and .01 separately. A failure on a finer grid would limit transfer even if the training grid succeeds. This method consults a stored history of a matched preparation. It does not imply a universal clock.

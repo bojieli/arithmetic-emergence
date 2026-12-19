@@ -1,0 +1,3 @@
+# Adaptive upper bound for carrier eight
+
+The coarse triangle inequality cannot resolve the 2×10⁻⁶ threshold for 01214 at carrier eight. The 01414 sampled maximum is just above threshold, while the sampled moving detector is just below. Test the full continuous spatiotemporal domain by preserving interference between spatial modes. Transform the Bernstein time coefficients into space by inverse FFT on a 2048-point grid, then use a second spatial derivative bound to control the grid gaps. Also include continuous-time moving and fixed detectors using the product cosine series. Use wavenumber cutoff 40 and time intervals 1/64. Retain the original prediction and search.

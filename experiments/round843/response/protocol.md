@@ -1,0 +1,7 @@
+# R843 radial response, forecast before viewing R836 data
+
+Use R791 parameters and R494 profile tables, 125 components, homogeneous continuum radius in units r=physical radius/c, c=.712768189823743. Initial radial packets remove all neutral displacement and velocity and taper in physical radius 80…96. Compute isolated radial W and M histories. At distances D=200,240,300, average the W displacement over each receiver-centered sphere via radial quadrature. Use neutral-only incident signal, then full charged plus neutral as a control. For receiver F evolve the radial scattered derivative Y from zero according to
+
+  Y_tt=ΔY−DF(F)Y−[DF(F)−DF(1)] B_D.
+
+Here B_D is the spherical mean of incoming W displacement (projected to the mean for the main test). This prescription removes independent self-evolution of the source. It defines a weak one-way signal expansion. The response seen at the center is B_D+Y. The clock estimator follows R791 neighboring counter-projection phases. Compare to first-order age via the isolated phase derivative. Use the R835 arrival slopes 0–100, 100–200, 200–280 and differential age since D/c. Freeze the primary D300 prediction on spacings dr=2, dt=.25 before checking its pair record. Check dr=1, dt=.125 afterward and compare to the measured R791 and R811 waveforms. Also compare a rigid spherical intensity average as a finite-size control. No fitted coupling. R835 summaries and R836 protocol are known, no new D300 outcomes inspected. CPU only.

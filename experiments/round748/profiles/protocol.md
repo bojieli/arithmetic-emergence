@@ -1,0 +1,3 @@
+# Profile and medium tests of the R744 localized-clock experiment
+
+Use R744 fixed h, dt, T and observables. Rest and β=.5 boost with correction for the 125-step tour at the compact mixed and internally uniform .394591845 profiles. Add uniform controls and an uncontracted kick where possible. Test one-bit 250-step rotor with .407 and .39459 mixed profiles. Require absolute phase ratio discrepancy below .003, measured β within .02 of .5, 3D RMS and central norm within 10% and ball retention >.95 for each boosted case at h=.02. Report each failure and the duration dependence. The kick is exploratory. The medium is static and layered. Radial speed supplied, all three orientations of propagation not tested.

@@ -1,0 +1,5 @@
+# Cross-checking R203 against R198
+
+Use the prior criteria from R203 reproduced in protocol.md. The matching identifier j=0 is stationary, 1–3 match .2,.4,.6 times the reference coefficient speed at each spacing and 4–6 match fixed physical velocities taken from the ε=1 values. The two conventions have the same ε=1 launches. For each spacing, side and convention report RMS across all 32 signed impulses, including eight stationary cases. Divide each error by the corresponding continuum stationary magnitude. Report every individual result. The stationary and reference cases overlap across groups. They are not independent samples.
+
+Rescale the lattice signals by (.05/A)² where A is the actual source launch amplitude at the matched speed and spacing. This is exact at leading paired order. The detector amplitude cancels from the observable. Compare D at matched velocities and carry forward the same .05 full-denominator floor for both lattice and continuum, recording counts with and without that filter. No additional tuning of spatial or temporal units is allowed. No data from the comparison enter the continuum calculation.

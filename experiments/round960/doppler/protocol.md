@@ -1,0 +1,7 @@
+# Motion and charged propagation
+
+Retrospective on R920/R928. Compute the R911 neutral-driven source dipole from the isolated radial histories, project the outgoing field onto the orthogonal complement of the constant vector, translate to the receiver monopole and propagate through the R843 receiver tangent. Compare the additive age shift with R955 full minus measured after the R937 point correction. Also estimate receiver sampling by changing the direct charged incident separation by the R937 detector displacement. Test localization of the first source drive to physical radii 80 and 48 with the full Hessian retained. Compare to unrestricted. Contrast M−W and P−W against M and P at D240 and 300, post and 900–1072. No coefficients fitted. No inference about neutral returns from these additions.
+
+Extension after D240 and D300 primary. Replace the dipole drive by the scalar angular mean and propagate the source monopole increment, projecting its charged part back into the receiver calculation. Record the source phase shift itself for scale. Test identical radii. This includes both phase lag and deformation. It excludes the neutral return.
+
+After the localized monopole and dipole tests, subtract free first Born propagation of the shared quadratic term following R906. Return only the excess above free Born, then apply the receiver tangent. Check both 80 and unrestricted at D240. This diagnostic retains scattering in the source Hessian.

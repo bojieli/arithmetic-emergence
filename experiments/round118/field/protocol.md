@@ -1,0 +1,9 @@
+# Does a physical, signed field survive the continuum limit?
+
+Earlier tests took the field derivative before shrinking the spatial scale. The original positive bond rule has a response linear in S but also an ordinary parity-mediated correction even in S. Since the soft squared frequency is O(ε²), a fixed S can dominate it. Test a physical mean S = εΦ and a revised potential
+
+    ΔV = −.001 Σ bε(Sᵢ) Mᵢ(w+S),     bε(S) = S/√(ε²+S²).
+
+Here S = (I−L/C)Pu, w = u−Pu and M is the positive edge density of R114. The old rule used b₁(S) and only w. The new rule explicitly changes saturation scale. It is proposed because the classical field amplitude is also scaled by ε in the limit. The derivative of the mean in the new energy supplies an extra neutral contribution. It disappears on a homogeneous profile. On this profile the charged tangent calculation tests only the change of b. It cannot distinguish w from w+S.
+
+Derive the four-state temporal transfer at the true forced periodic homogeneous mean, solving the two checker values and two mean offsets by the nonlinear recurrence. Use both resting charged harmonics and a second axial carrier, ε=1,…,1/128. For Φ=±.001, .01, .1 compare γ=.001 with γ=0 and original saturation. Forecast that the old signed normalized shift declines as ε, while the new one approaches a nonzero coefficient. Predict residual asymmetry in the two one-sided responses at fixed Φ even as ε→0, from the intrinsic log force. Test the positive Φ rate for frequency changes in each direction, compare with γR₀Φ, and determine the conditions for a 1% common fractional shift. Measure the source required to maintain the field. No claim of a self-sustained homogeneous mean. Test the stored decimal offset separately. Use known phase dispersion only to identify the lower positive frequency branch.

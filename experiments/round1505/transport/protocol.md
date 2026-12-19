@@ -1,0 +1,7 @@
+# Does regional charge show the same increase as regional torque?
+
+Sections 3 and 6. The internal source alone gave a larger absolute compensation at every tested doubled width at β=.50. Actual local charge also includes flux F. Adding F inside and subtracting it outside leaves the net unchanged. Opposite short transfers can cancel in a longer block, reducing apparent regional compensation.
+
+Compute regional charge increments directly from R1403 using integration by parts on each four-unit panel. For normalized paired charge change q and the R1430 final averaging weight w, use Δ(wq) plus the integral of q/1200 during the final 1200 units. Compare to integrated internal torques plus flux. Use closed nine-point integration and compare with composite Boole. For all R1504 widths compute mean absolute compensation over origins by summing every clipped sliding window and dividing by the number of origins. Validate torque means against R1504. Flag relative differences in charge compensation above 1% of the sum of the two direct means for each width pair, and retain R1504 flags.
+
+At β=.50 predict larger mean compensation in the measured charges than in internal torque at width 300, and a decrease on doubling in more than half of the 56 regularly spaced pairs. Report the 300 and 304 changes separately. Compare direct and reconstructed total weighted changes with R1430. This diagnostic includes flux through a specified boundary and cannot identify destruction of global charge from regional data alone.

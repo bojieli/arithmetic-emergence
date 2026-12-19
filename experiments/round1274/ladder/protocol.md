@@ -1,0 +1,5 @@
+# Does each step down from the highest harmonic add two powers?
+
+At N=101,151,201,301 pair one pure fundamental with one weak harmonic K−r where K=(N−1)/2 and r=0 through 5. Match added internal energy as in R1268 with relative weighted amplitude 10⁻⁶. Use seeds 1 through 8, time 100, steps .0125 and .00625. Retain the phase for each mode across A/64, A/128, A/512 and A/1024. The underlying radial code and normalization follow R1268. Check overlaps at 101 sites.
+
+Two copies of K−r leave 2r+1 fundamental factors to reach N. Dividing by the quadratic launch charge gives candidate slope 2r+1. For these sizes a single high factor would need at least 51 fundamentals. Higher multiples require checking for shorter routes. Enumerate signed high factors and nonzero windings up to the candidate degree. Test whether the median paired slope differs by less than .1 from the candidate at A/512 on both time steps for every size and gap. Report exceptions, seed ranges, and A/64 slopes. A matching degree permits a contribution but cannot guarantee its coefficient survives cancellation.

@@ -1,0 +1,1 @@
+At 15/24 histories, h=1 only, β=.50 passes the three median predictions on both time steps. The 600 neighborhood prediction fails with medians down to .263. Around 1200 all medians exceed .544. Section 3 suggests checking whether averaging suppresses an oscillation. R1500 uses squared averages so the filter response can be separated by frequency.

@@ -1,0 +1,3 @@
+# R894 | What can be established independently of the ringing zeros?
+
+Use the exact R885 pullback in full radial continuum dynamics. Bound both coefficient deviation and its time derivative by inverse pulse duration times spatial weights. Use the energy identity to control work, and distinguish the state, measured phase, frequency and arbitrary long observation. Evaluate constants for the actual pulse, then test space-weight assumptions in isolated profiles. Construct and numerically verify an exact-coefficient soft-mode counterexample where a logarithmic derivative or frequency gap alone cannot prove the desired limit. Keep the auxiliary mode distinct from an observed mode.

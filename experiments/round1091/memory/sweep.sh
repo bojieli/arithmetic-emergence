@@ -1,0 +1,1 @@
+COPYFILE_DISABLE=1 tar cf - vary? | mier-connect ssh cloudml -- 'cd /dev/shm/arithmetic-r1091 && tar xkf - && mkdir sweep && cd sweep && ln -s ../evolve ../inputs.bin ../worker.sh . && for k in 0 1 2 3;do ln -s ../vary$k plan$k; done; sh worker.sh'

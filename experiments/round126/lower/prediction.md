@@ -1,0 +1,5 @@
+# Forecast for the blend
+
+Use R124/discrete.md with the vacuum dispersion λ unchanged. Replace the eigenvalue in the gradient coupling by μ(p) = μ₀ + Bp²/2. For a lower period-five harmonic μ₀ = λ₁, the original unit-edge eigenvalue. For its checkerboard partner the unit and fourth edges have eigenvalues 12K−λ₁ and λ₁. Thus μ₀ = 9.6K−.6λ₁ for the blend's upper probe. In the W direction the coupling curvatures B are 2 × .04K × 4 and 2 × .04K × 2.4 respectively, from the first and fourth edge lengths. Use these curvatures in the isotropic long-wave approximation. This neglects the transverse dependence of the cell eigenvector. The source amplitude J₀ is R111's analytic initial strength since the lower source also has period five.
+
+Write A for the vacuum curvature and U for the Gaussian envelope derivative factor from R124. The perturbation force in H's recurrence becomes .04 eₙ(B Fₙ + 2μUₙ). The current numerator becomes Im[Fₙ* (B eₙ Uₙ−A Hₙ)]. This distinguishes the current contribution from the derivative of the interaction and the vacuum flux induced by the perturbed packet. In the full law μ=λ and B=A exactly recover the R124 calculation.

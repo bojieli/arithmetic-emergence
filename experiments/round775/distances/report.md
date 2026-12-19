@@ -1,0 +1,5 @@
+# Independent time-step refinement
+
+All eight repeats completed at fixed h=.04 and dr=2. Halving dt from .02 to .01 shifts the fitted acceleration exponent from 2.015826 to 2.015790, and the clock exponent from 1.031982 to 1.031988. Across seven distances, 560–760 R36, the largest relative change in acceleration is .00472% with the primary estimator and .00292% with a phase-modulated estimator. The maximum relative change in fractional phase slowdown is .00236%. The inferred-age slowdown changes by at most .00238% relative. All primary and sensitivity comparisons (`results.log`) pass.
+
+The original discrepancy from the fixed nominal acceleration reaches 6.25%. The time-step change at this spatial grid is far smaller. This test leaves the layer period, axial resolution, radial resolution, finite bodies and detector unchanged. See [analysis](delta.py) and pointwise shifts (`delta.log`). The shift percentages refer to changes in measured quantities, not fractions of the full oscillation frequency.

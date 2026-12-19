@@ -1,0 +1,3 @@
+# Can a constant phase offset repair the clock?
+
+Given rest and moving measured samples, allow the moving clock an arbitrary constant phase shift δ before applying the same monotone conversion function. The conversion may be nonlinear. A pair of intervals with inconsistent durations excludes all δ which make the inner interval in phase cover the longer true duration. Take the union of all open forbidden intervals checked. Target exclusion of every δ over ±one full turn in the nonlinear nominal case. Restrict all durations ≥1000 and times 2000…8000. Any positive proof should be repeated after half time step and in the larger box. This follows the phase zero test. No claim on unbounded δ.

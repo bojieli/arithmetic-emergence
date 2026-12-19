@@ -1,0 +1,11 @@
+# R521 | Independent limiting speeds from two internal clocks?
+
+CPU on existing R503 records only, as reduced in R518/r503_3,4,5. No access to the other R518 trials. Prior information from R513 report includes strong moving periods and the short weak record. Treat as retrospective robustness analysis. Use long independent R513 radial tangent periods mixed 707.2311, pure 731.7946, weak 1731.77.
+
+Measure speed v by linear regression of geometric coordinate. Fast clock rate ratio r_f is moving phase slope over same-age rest phase slope. Slow clock ratio r_r is independent rest period over moving amplitude period. Infer c=v/√(1−r²), reporting nonphysical cases without clipping. Do not fit amplitude period with v or phase data. Primary norm readout log moving amp / rest amp at same age. Fit one sinusoid plus affine trend over 200–2050. Search amplitude period in [300,3000], independent of speeds. Require ≥2 periods and partial R²>.5 to treat as resolved (insufficient to establish precise frequency). Apply the same score to boost controls, explicitly check if they excite a detectable radial signal. Compare predicted period under c=1 and c=∞.
+
+Window envelope over 100–2100, 200–2050, 300–2050, 400–2100, 200–1850, 200–1500. Compare trends constant, linear and quadratic in amplitude fit, direct log moving norm, centroid vs peak, and strides 2,5,10 including all offsets. Estimate analytic propagation from R513 independent rest variations. Compare common-c and independent fits by testing fast-inferred c on the radial signal with profile amplitudes and phases refitted. Quantify dependence on fast-rate regression by including a modulation nuisance at the measured radial frequency. No stochastic error claims. Archive tables.
+
+## Follow-up after boost discrepancy
+
+Test moving-only versus rest-only norm fits and compare slope sensitivity when fitting the rest tangent on short records at ages corresponding to 200–2050 in the observer frame. Compare a rest-trace template shifted by the independently measured fast phase rate to the boosted log norm. Fit one multiplier and a trend, measure R² vs no dilation and against moving-only fitted sinusoid. This is diagnostic, not used for c inference.

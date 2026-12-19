@@ -1,0 +1,7 @@
+# R509 · Dependence on separation
+
+After R504, keep AB and both orientations, all five shifts and aperture controls. Repeat D=220,260,300 at h=2 dt=.05 and dt=.1, compare late 900–1100. Hold T fixed and keep walls beyond the intended signal radius. Additional CB at dt=.1 with both rotations. No gradient correction or boost. Use R504's matched receiver sign, R496 retarded prediction and R504 interpolated proper-time reference as sensitivity test. Separate phase mean drift and SD, along with first and second discrete harmonics of residual in shift. Compare amplitude ratios across D to the isolated B counter tail measured directly from the native initial profile over the same separations. Also compare the k=1 channel amplitude and inverse powers of D as diagnostic alternatives. Use actual final separation as a sensitivity check. No assertion that tails act as linear superposition. Report floor from dt pair and avoid fitting a law from three points.
+
+## Diagnostic after seeing late separation trend
+
+R506 suggests the k=1 phase dependence builds very early. Since the compact records retain the full t=0…1100 signal, calculate the Fourier amplitude in shift of the A phase, m=1 and m=2, as a function of time for all three separations, same and opposite rotation. Retain the t=0 differences, preserve individual tracks, and report first crossing of prespecified 1 and 10 microradians. Compare to the initial cutoff distance and to D. No inference of propagation speed from threshold crossings.

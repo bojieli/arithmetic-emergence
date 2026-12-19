@@ -1,0 +1,7 @@
+# A rotating readout can fail while the carrier remains
+
+Four trajectories reproduce the earlier centroid and transported phase to roundoff. With XY coefficients the moving W oscillator loses circular polarization. Positive temporal rotation accounts for 94.0% of filtered k=2 power at 30–80, 79.7% at 90–140 and 58.4% at 155–210. The rest run and balanced moving control remain above 99.9% in that last interval. As counter-rotating components mix, the raw projected phase rate falls from .331 to .078. The analytic phase rate of the entire 14-dimensional dominant mass eigenspace stays between .352 and .358. The late central power in this band is 90.7% of its early value.
+
+Over 40–200 the moving/rest analytic frequency ratio is .86889, compared with .86093 at the original common speed and .87165 at the XY acoustic speed, using the measured center velocity. Changing the filter and padding gives .86848–.86913. [R793's separate four-sample delay check](../../round793/phase/score.py) gives .86850 on the same data. Balanced controls give .86622 with the primary band.
+
+The Hilbert transform enforces positive temporal frequencies. It is a retrospective diagnostic of oscillation, not an autonomous counting mechanism. The moving centroid still uses the original counter projection. Spatial localization of the full body and the behavior of other modes need separate checks. See [protocol](protocol.md) and analysis (`results.log`).

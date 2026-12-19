@@ -1,0 +1,3 @@
+# Forecasting individual signs
+
+Fresh waveforms. Same measurement and full 25-label integration as R1265. Before running either strong sign save the odd coefficient from half the difference of ±.05 residuals divided by .05 and the even coefficient from half the sum divided by .05². Predict the sign-specific age residual by adding the even coefficient to the signed odd coefficient. For each history and each sign require relative L2 error ≤.20 over both readings on 1200–3072 at h=.5. Report h=1 as check, pooled errors and the odd-only baseline. No adjustment. The input amplitude unit is .02. This is a test of amplitude extrapolation conditional on seeing the same waveform at low strength.

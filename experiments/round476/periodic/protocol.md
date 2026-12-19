@@ -1,0 +1,5 @@
+# R476 • Are the residual 3D swings caused by the exterior?
+
+Compare R468 tapered four-harmonic and single-pair starts at ω=.394591845 to the same starts with a periodic static massless response. Replace only the common field average (local across physical space, uniform across the 25 labels) by solving the fourth-order periodic Poisson equation with the instantaneous source, mean acceleration removed as in pinning. Match central amplitude each iteration to preserve the local mass scale. No time-varying forcing. This proxy neglects oscillatory neutral harmonics. Negative control shifts the mean back to the tapered value. Compare steps .2 and .1, grids dx=2 and 1, and L=256 vs 512.
+
+Prediction at fixed L=256 and dx=2: Ω=.39459 native E50 range over t=0..1200 falls by a factor of at least 3 if radiation from the artificial tail cutoff dominates. Record Q amplitude, I, total energy, E25/E50, and dependence on center matching. Compare fixed time windows and full sampled ranges, no rate claims. A separate longer run will check whether a small early response survives.

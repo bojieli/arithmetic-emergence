@@ -1,0 +1,3 @@
+# Remove the relativistic launch from the joint motion test
+
+At h=.02 in the balanced material use phase gradients .18 and .32 (fixed physical wavenumber, not scaled by carrier frequency). Keep the uncontracted rest profile and all original local rest velocity quadratures. No advective derivative, time dilation or neutral kick. R813 isolated rest and neutral cell speed are frozen. Repeat the three joint criteria of R813 on W M P in both windows. The same weak signed spatial gradient is applied to otherwise identical launches. Check projected R40 power retention above .90 separately. R748 already saw loss of localization under one kick. A timing pass while acceleration fails is a joint failure. The rest profile, repeat cell and gradient remain external inputs.

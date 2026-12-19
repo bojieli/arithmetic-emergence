@@ -1,0 +1,5 @@
+# A readable signal persists across all four windows
+
+Sections 7 and 11. At .006 and .01 with low noise all 72 combinations of 24 seeds and three grids passed the graph, speed, retention, charge, forward readability and extra disagreement criteria in all four windows. At high noise the corresponding joint counts were 0 and 5. No .003 trial achieved all-window inference even at low noise. No raw displacement clock stayed readable through all four windows. The largest endpoint energy discrepancy was below 8.94 × 10⁻⁸.
+
+For a fixed frequency the velocity term removes the negative rotation. A varying envelope contributes a derivative correction. The matched baseline also shares some drift with the perturbed clock, which explains why these results leave the [absolute timing problem](../../round1300/calibration/report.md) open. [R1298](../../round1298/weak/protocol.md) tests what can be inferred with less excitation and [R1301](../../round1301/equilibrium/protocol.md) tests the launch. [Design](protocol.md) · Results (`snapshot.txt`)

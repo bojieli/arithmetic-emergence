@@ -1,0 +1,3 @@
+# R691 delayed separation
+
+R676 showed the opposite E100 ordering at 200k from the R665 ranking. Radial same-age records show a comparable early reversal. Continue by replaying the four octant starts with the same solver through 1M. Require the shared observations to agree with R676. Compare mean E100 of top and high vs low and bottom, within each consecutive 100k block. Predict an advantage above 1% over 900k–1M with the E50 advantage also positive. Tabulate the radial comparator and differences at every block. These four were chosen retrospectively from radial extremes. Report all four and distinguish an average advantage from consistent pairwise ordering. No extrapolation to unconfined generic 3D.

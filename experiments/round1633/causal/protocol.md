@@ -1,0 +1,5 @@
+# Can the two rhythms share one additive time using only the past?
+
+Section 7. Fix x=.867418 from the first two R1632 records at both sites. Set d=0 through the first block. For each later sample choose the closest shift to zero allowed by the preceding 1200-unit advance, with the R1632 increment bounds at c=.999501. No future endpoint is needed. The radius-ten velocity stencil still requires four time units of latency. Compare x(p₁+d) and p₂−d against their arithmetic mean, an additive timestamp. The ratio gate implies differential error ≤2(1−c)/(1+c), below 500 ppm. Check forward increments smaller than π and report the largest required correction. Also retain a zero-shift baseline at that same gain.
+
+Expect shifts below .075 radians at the core and .025 at the sensor in six of eight coarse records. The design seeds are 3801 and 3807. Both rhythms feed the same controller. This agreement can be imposed by construction and cannot validate independent clocks or absolute accuracy. Check drift of mean rate against the first tested window to measure common error under constant simulation time.

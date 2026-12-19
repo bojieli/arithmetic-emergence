@@ -1,0 +1,3 @@
+# Independent nonlinear check at a nonzero transverse frequency
+
+After inspecting the k=0.15 tangent gains, freeze this direct finite-modulation test at the periodic partner k=2π/42. Use an explicit y ring of 210 sites at spacing 0.2, the original nonlinear update and upper amplitudes 80 and 100. Superpose the real modulation ε cos(2πy/210) on the amplitude of both initial slices with ε=0.0001,0.001,0.1,1. Compare the actual first transverse harmonic of the counter-dependent field at 2048 and 4096 ticks, normalized by its initial norm, with the independent tangent at the exact k. Require relative agreement within 1% at ε≤0.001. Test whether α80 gives at least ten times the gain at α100 at 4096 ticks. The finite plane modulation is still not a localized packet.

@@ -1,0 +1,5 @@
+# The instantaneous model misses both frequencies
+
+Sections 6 and 7 require collective binding and two readable phases. At β=.35 the refined linearized stationary model gives .008569 and .010058. Both miss the R1383 retrospective targets by more than .001. Both have same-sign shifts, contrary to the second prediction. The second mode nevertheless gives a differential ratio .86496 at radius 10, within .009 of the observed .85641. Maximum frequency variation was 4.77×10⁻⁷, residual below 5×10⁻¹⁶ and imaginary parts below 10⁻¹⁶ in this basis. Numerical refinement does not explain the misses.
+
+For the second mode the central clock moves about 37 times more than the ordinary clock. This gives a normalized differential magnitude near .95 despite equal signs. R1410's large number alone cannot establish opposition. R1414 checks both complex coefficients directly, including R1387 trajectories initialized with the model's own profiles. The R1383 compensation and the stationary model describe different preparations.

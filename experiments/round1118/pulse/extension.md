@@ -1,0 +1,1 @@
+Before scoring, extend unperturbed rest to 8010 so a positive age shift remains within interpolation support. Verify unchanged prefix. For peak response report maximum absolute time-averaged rate over eligible intervals. Evaluate linearity using a tenfold smaller signal at W70 σ600.

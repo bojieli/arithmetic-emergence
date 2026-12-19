@@ -1,0 +1,14 @@
+# Absolute impulse from an independent weak-coupling calculation
+
+The R157 moving-source ratios suggest significant approach and recession asymmetry. At q=.04 one near-encounter denominator nearly vanishes. The order-γ² field prediction below is derived from the equations without normalization to any measured response. R157 is a validation data set already partially observed. A second protocol will freeze new held-out source shapes and velocities before any new nonlinear acquisition.
+
+Use qₙ for a complex free first-harmonic source, pₙ for the free second-harmonic probe, mₙ for the order-γ neutral mean emitted by the first source and rₙ for the order-γ² change in the probe. A complex amplitude Z means Re[Z exp(2πijk/5)] on counter k and harmonic j. The coefficient used in the full R157 detector is half this value. All common factors cancel in its ratios. Evolve independent complex magnetic hopping for the two charges. Let L be the full positive spatial operator, E the interaction bonds (full or one/four blend), D=1−L₀/C the filter on neutral fields. Write R(X)=2Xₙ−Xₙ₋₁+.04[f′ₙXₙ−L Xₙ]. Before injection evolve the source alone.
+
+    qₙ₊₁=R(q),   pₙ₊₁=R(p)
+    bᵢ=¼ Σⱼ Eᵢⱼ |qᵢ−Tᵢⱼqⱼ|²
+    mₙ₊₁=R(m)+.04 D b,         s=Dm
+    rᵢ,ₙ₊₁=R(r)ᵢ+.04 Σⱼ Eᵢⱼ(sᵢ+sⱼ)(pᵢ−Tᵢⱼpⱼ).
+
+Here T is the counter phase for the specified harmonic, not a time shift. The expansion starts from zero m and r on two slices. For the paired response the probe's own emitted neutral source cancels at this order. Source and detector are distinct harmonics, so counter averaging removes cross terms at first order. The perturbation of the bond current includes both the change in p and the explicit −γ² E(sᵢ+sⱼ) term. Predict the signed velocity change and mean-of-slices displacement from the derivative of the corresponding quotients, including initial and final current shifts. The signed density is Im(conj(pₙ) pₙ₋₁)/.2. The paired full-data target subtracts the detector-only result. Γ² is not a fitting parameter: the declared interaction γ=.032 is squared. No R150 normalization is used.
+
+Compare all 72 measurements from R157 (two laws, six axial source phases including a reversal, six signed detector positions). Require agreement within .5% for every measured displacement and velocity change with magnitude at least .01 times the respective static response and report every relative error. Also require absolute error below .5% of the matched static response across all cases. The derivative of the probe charge should vanish to within 1e−8 of its unperturbed magnitude, and the source-only leading gradient weighted by the free probe should agree with its full counterpart to .5% of the static gradient. Record any sign mismatch. These test a perturbative reduction of a specified model. They are not a gravitational fit.

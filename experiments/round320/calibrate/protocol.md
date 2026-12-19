@@ -1,0 +1,11 @@
+# R320. Can the receiver learn unknown relative gains?
+
+A malformed label sum defeated the R318 cross-check. Assume access to three distinct time series. Normalize all by the first value of label zero. Use the value on label zero and the two averages over the label pairs ±1 and ±2. The latter have unknown nonzero constant gains, which may include a permutation of the pairs. Inversion across labels makes each pair identical for a grating launch and observation at the spatial origin in the smooth model. Treat arbitrary fixed gains on each label via their pair averages, requiring both average gains nonzero. This changes what is observed relative to R318.
+
+Check for algebraic obstructions before empirical trials. Write H_j for the signed spectral measure of the cell Laplacian from launch label zero to receiver j at the same spatial site. T(H_j) is the corresponding weighted temporal operator. Let N be the measure of the true label sum and A the affine label-zero measure. The sought relation is
+
+    N * H₀ = A * (H₀ + β₁ H₁ + β₂ H₂),
+
+with * denoting addition of squared masses under convolution. The β here multiply ideal unit pair responses. On observations they absorb gain. Test the first 32 integer moments of the cell Laplacian by exact rational rank, checking each negative for consistency even with unrestricted real β. Record first inconsistent order or retain ambiguity. For an affine target require β₁=β₂=2 uniquely.
+ 
+Use the same R318 Gaussian and radial mimic tests and keep threshold .001717667 from R318. Estimate the two observed coefficients on times 4,8,12,16 by ordinary least squares. Test residual on 20,24,28,32. Include unit gain and independently scaled gains (.17,3.1) and a suppressed pair (.001,1). Compare trapezoid, Simpson and composite Boole quadratures at dt=1/8,1/32 and 1/128, plus dt=1/16 for the higher-order estimates. Test a worst-case suppression to exactly zero as a rank failure. Report conditioning, including any singular systems. Where feasible bound additive noise without fitting on the test times. Predict exact full-time identifiability for the specified rule family. Retain finite-sample false positives, missed targets and timing failures.

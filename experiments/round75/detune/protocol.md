@@ -1,0 +1,3 @@
+# Sensitivity to the initial state
+
+Hold the R73 additive law fixed. Compare the tuned alternating orbit with initial amplitudes scaled by .99, .999, 1.001 and 1.01, keeping both initial slices identical. Run both parameter choices on N=800 up to 480 ticks. No retuning. Compare radial gradient and ordinary field at ticks 281–320 and 441–480 to the fixed inverse-distance prediction, measuring spatial averages separately. Analyze the undriven homogeneous solution from the same starting slices to distinguish carrier drift from the source susceptibility. Report loss of precision or nonlinear departure. This is a perturbation of initial conditions within one fixed law.

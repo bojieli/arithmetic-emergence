@@ -1,0 +1,3 @@
+# R773 independent passive prediction
+
+Replace receiver trajectories by predictions integrating the passive empty-detector gradient over time using the leading free acceleration c²∇H. Also compare against analytic spherical form ∇H=H/D+Hdot/c. Include the same retarded emitter motion. This version is free of any measured pair input until scoring and uses only the two isolated histories. Evaluate phase-derived age by pointwise inversion, which suppresses the drift of the isolated traces. Compare early and late, and include equal WW checks with empty record R762. For WW only, use H/D+Hdot/c as the gradient. Predictions account for neither motion-induced self radiation nor evolving charge changes.

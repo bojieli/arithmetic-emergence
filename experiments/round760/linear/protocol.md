@@ -1,0 +1,3 @@
+# Separate linear leakage and self-sourcing
+
+Repeat R759 zero-scalar launches with the linearized vacuum potential. The initial data, box, detector and layered medium are unchanged. Use h=.08 and .04 in the layered medium, h=.04 uniform. Uniform linear theory predicts zero scalar at all times for exactly zero initial internal mean. Layered propagation will mix scalar and charged modes. Require the absolute late center signal over 390–440 to average below .1 cQ/D for the layered cases and below 1e−8 cQ/D in uniform cases. Record the largest absolute signal, centroid drift and norm loss. Failure to retain a clock makes any clock interpretation of this control unreliable. The same altered force also changes binding.

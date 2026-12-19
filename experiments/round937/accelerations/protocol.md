@@ -1,0 +1,3 @@
+# R937 | Two mutually accelerated point endpoints
+
+R931 explored retarded scalar timing with trajectories from a single acceleration integration. Solve the two retarded point worldline equations self-consistently in the same coordinates. Use outgoing isolated profiles as charge versus emission time for each body and no fit. Compare one-way minus M−W point age to R902 residuals at 900–1072, 720–900 and +40 to +160. Separate scalar return from velocity and sampling effects, reproduce the R931 fixed-trajectory reference, check time-step, extraction radius and the effect of deleting acceleration radiation. These are conditional point diagnostics. Finite bodies and their internal age response are independent sources of error.

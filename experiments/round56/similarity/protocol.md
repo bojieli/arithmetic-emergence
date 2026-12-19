@@ -1,0 +1,5 @@
+# Can a different local restoring force produce both Newtonian exponents?
+
+Follow-up to observing the 28-cycle energy scaling. Analyze a restricted class where a radiating field has the separable far envelope A(E,r)=sqrt(E)/r in fixed units, the source energy proxy E is proportional to luminosity, and the time-averaged probe response is the radial derivative of a scalar function of A alone. No adjustable function of r, source knowledge, phase gradient, independent static mode or nonlocal averaging. Test candidate responses log(A), A, A², soft saturation and multiple powers. The target magnitude is E/r² per unit probe normalization. Predict no simultaneous match to the source law and radial law, including for arbitrary smooth scalar response.
+
+Test on radii 8,16,32,64 and E=1,4,16,64. For each repeated amplitude solve exactly for the best arbitrary response at that amplitude under worst relative error, with no regularization. Add a source-independent static control A=E/r, and a control allowing an extra gradient input that encodes length. These tests concern a mathematical class. They cannot exclude dynamical gravity in general.
