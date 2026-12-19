@@ -40,9 +40,10 @@ render_table(tables[1],'What could we learn from inside the simulation?',out)
 media={'00-main-findings.png':intro,'28-findings.png':out}
 guide=['# Article media in reading order','Use cover.png for the article cover. Use the first line of 04-x-article.txt as the title. The text includes links inline. The closing table is also available as 28-findings.png. The numbered list gives the preceding text and a caption for each illustration. Each GIF has a still image in posters/. The optional video is a separate introduction.','']
 guide.extend(['## 00-main-findings.png','Optional opening table under Main findings. Replace the text from HOW CAN SIMPLE ARITHMETIC through CAN WE INFER before Part I.',''])
+numbers=Path('visuals/wide/numbers.txt').read_text().split()
 for i,(cap,path) in enumerate(figures,1):
  pre=source[:source.index('!['+cap+']')].strip()
- number='12b' if i==13 else f'{i-(i>13):02d}'
+ number=numbers[i-1]
  name=number+'-'+Path(path).name
  media[name]=Path(path)
  if name.endswith('gif'):media['posters/'+name[:-3]+'png']=Path(path).with_suffix('.png')

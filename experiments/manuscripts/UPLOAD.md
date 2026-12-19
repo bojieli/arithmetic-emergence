@@ -28,6 +28,18 @@ After “At each detector we isolated the lowest nonzero frequency. We set the t
 
 Each step represents detectors with equal readings. The comparison here is with a third system, where X takes 25 steps to return home.
 
+## 04b-recover.gif
+What if some detectors break?  
+After “With five broken detectors, that leaves at most two missing pairs. The equations give us the sum of all readings and the sum of their squares. Subtract the known contributions and divide both totals by two. Now we have the sum and the sum of squares of the two missing values.”
+
+A worked example with small numbers. Two numbers add up to 10 and their squares add up to 52. Only 4 and 6 fit both clues.
+
+## 04c-rotation.gif
+3. Do emerging physical laws follow scaling laws?  
+After “This time each box holds five dials in a ring. As the wave travels down the track, the peak reading moves around the ring inside each box.”
+
+Rotate the five positions by 72 degrees and they line up with the original sites. Rotate them by 20 degrees and they fall in between.
+
 ## 05-resolution.png
 Does a finer grid improve conservation?  
 After “We returned to the ring track with 125 oscillators per site and links of varying stiffness. We fixed the track length and initial wave and used the linearized equations for weak waves.”
@@ -57,6 +69,18 @@ The five gold samples all have the same height. At those positions a five-cycle 
 After “We shuffled equal numbers of each kind into a table. A walk through the table using X and Y assigned different sequences of links to different signals. We started one pulse on the fastest link and another on the slowest.”
 
 The top pair shows what happens on uniform tracks. Watch the bottom pair race through two different sequences of links.
+
+## 09b-springs.gif
+4. Why is there a speed limit for signals?  
+After “Pull on a chain of springs. Each carries the same force, so the softer springs stretch farther. Add up the extensions to get the total.”
+
+Rearrange the springs and pull just as hard. Each spring stretches by the same amount as before, so the effective stiffness stays the same.
+
+## 09c-wavefront.gif
+Could a shorter wave outrun them?  
+After “Energy must pass from neighbor to neighbor. For this arrangement of links we bounded the speed of energy transport by comparing the energy carried at each frequency with the amount that can pass a point per unit time.”
+
+The dashed line starts at the front of the pulse and travels slightly faster than a long wave. The orange tail beyond it is exaggerated to illustrate the trend.
 
 ## 10-fronts.gif
 Does speed depend on direction?  
@@ -93,6 +117,12 @@ The same initial cloud evolves two ways. The circles mark a radius of 50. The br
 After “By the time the first cloud had lost nearly half its early core energy, the third looked almost unchanged. We extended the run from ten million to a hundred million time units.”
 
 The horizontal axis expands tenfold after the first pause. Energy is measured against the core after it formed.
+
+## 14b-threshold.png
+Could a conservation law keep the wave from dispersing completely?  
+After “Suppose the entire core dispersed into weak, freely traveling waves. Together those waves would have to carry away all its charge. The equations put a lower bound on the energy that free waves need to carry a given charge.”
+
+Both rotating cores lie below the minimum energy that free waves need to carry the same charge.
 
 ## 15-entropy.png
 What happens to entropy as the core forms?  
@@ -154,6 +184,12 @@ After “In the smooth scalar model the field magnitude sets the scale of both r
 
 The scalar model gives a straight exterior path. The curved path illustrates the deflection predicted by general relativity, enlarged for visibility.
 
+## 24b-horizon.gif
+9. Why do we live in three spatial dimensions?  
+After “How far away would the boundary have to be before we could rule out its influence? We moved it to 44,000 units from the center and removed the absorbing layer.”
+
+Time runs upward. The distance scales differ. At the continuum wave speed, a signal from the boundary on the right cannot reach the detector before the experiment ends.
+
 ## 25-memory.png
 9. Why do we live in three spatial dimensions?  
 After “Four dimensions gave us a different surprise. A wave that passed on a coarse grid failed on a finer one. Then we adjusted the starting width so the energy distribution had the same characteristic radius across dimensions. Four dimensions passed again.”
@@ -171,6 +207,12 @@ Do these experiments require a common wave speed?
 After “We restored frequent observations and added a second task. Could a detector tell whether two pulses had opposite signs? At our starting noise level none of the 32 reached the accuracy target. Then we halved the noise.”
 
 Each point is a track. The farther right it sits, the more its wave speeds differ. Compare which tracks pass as the noise falls.
+
+## 27b-shared.png
+11. Can we infer the rules of a universe from its physical laws?  
+After “What if all we could measure was the speed limit?”
+
+Three multiplication rules arrange the links differently but give the same effective stiffness. The orders are schematic. The speed is calculated from the equations.
 
 ## 28-findings.png
 Optional image for the closing table in Section 11. Replace the text from ARITHMETIC through OBSERVERS before “The universe might be a computation.”

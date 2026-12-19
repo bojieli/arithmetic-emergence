@@ -101,11 +101,11 @@ The spectrum told us which notes the instrument could play. To learn how it was 
 
 #### What if some detectors break?
 
-A move and its inverse give the same reading. Apart from the source, readings come in pairs. Seven copies of a number tell us at least one is missing.
+A move and its inverse give the same reading. Set the source aside and the readings come in pairs. Whenever a number appears an odd number of times, put one more copy back.
 
-What if a whole pair goes missing? The equations give us the sum of the readings and the sum of their squares. Subtract the known contributions to get both sums for the missing readings.
+With five broken detectors, that leaves at most two missing pairs. The equations give us the sum of all readings and the sum of their squares. Subtract the known contributions and divide both totals by two. Now we have the sum and the sum of squares of the two missing values.
 
-With five broken detectors, once we’ve filled in the odd counts we can be missing at most two pairs. Imagine I tell you two numbers add to ten. They could be four and six, or three and seven. Now I tell you their squares add to fifty-two. Only the first pair works.
+![A worked example with small numbers. Two numbers add up to 10 and their squares add up to 52. Only 4 and 6 fit both clues.](visuals/wide/recover.gif)
 
 That’s how we could recover **any five missing entries** with exact readings and a known source.
 
@@ -121,11 +121,13 @@ In AI, [scaling laws](https://arxiv.org/abs/2001.08361) describe how prediction 
 
 A meter reads 1.000000 throughout a run. Is the quantity conserved, or is the change too small to see?
 
-Start with five dials per box, arranged in a ring. Their readings rise and fall in turn. The peak moves around the ring as the wave travels from box to box.
+This time each box holds five dials in a ring. As the wave travels down the track, the peak reading moves around the ring inside each box.
 
-Now shift the pattern around the dials by one place (72 degrees). Each dial takes its neighbor’s part and the rules work exactly as before. A 20-degree shift lands between dials. The equations change. Physicists call the first kind of agreement a discrete symmetry.
+![Rotate the five positions by 72 degrees and they line up with the original sites. Rotate them by 20 degrees and they fall in between.](visuals/wide/rotation.gif)
 
-If the equations were unchanged under rotations by any angle, Noether’s theorem would give us a conserved quantity associated with that rotation. We call it the charge. Here it measures internal rotation and has no known connection to electric charge.
+Shifting the pattern by one dial leaves the equations unchanged. Only certain angles work. Physicists call this discrete rotational symmetry.
+
+What if the action stayed the same under rotation by any angle? Noether’s theorem associates a conserved quantity with that continuous symmetry. We call it the charge. Here it measures internal rotation and has no known connection to electric charge.
 
 With only discrete symmetry, how much would the charge change? We divided its largest departure from the starting value by that value.
 
@@ -189,13 +191,19 @@ We shuffled equal numbers of each kind into a table. A walk through the table us
 
 The pulses nearly tied. Why did they travel at the same speed? And could another signal travel faster?
 
+Pull on a chain of springs. Each carries the same force, so the softer springs stretch farther. Add up the extensions to get the total.
+
+![Rearrange the springs and pull just as hard. Each spring stretches by the same amount as before, so the effective stiffness stays the same.](visuals/wide/springs.gif)
+
 Over a long distance, each pulse encounters the five kinds of links in nearly equal proportions. The links come in different orders, yet both tracks have the same effective stiffness and hence the same long-wave speed.
 
 #### Could a shorter wave outrun them?
 
 Energy must pass from neighbor to neighbor. For this arrangement of links we bounded the speed of energy transport by comparing the energy carried at each frequency with the amount that can pass a point per unit time.
 
-Imagine a line moving just ahead of the pulse, slightly faster than a long wave. On a finite grid a little energy can slip past. For the launches we studied, that energy tends to zero as the grid gets finer. Broad pulses can approach the long-wave speed arbitrarily closely.
+![The dashed line starts at the front of the pulse and travels slightly faster than a long wave. The orange tail beyond it is exaggerated to illustrate the trend.](visuals/wide/wavefront.gif)
+
+For the launches we studied, the energy beyond that line tends to zero as the grid gets finer. Broad pulses can approach the long-wave speed arbitrarily closely.
 
 **The bound on energy transport and the speed we could approach with a real pulse gave us the same number.**
 
@@ -295,7 +303,9 @@ We changed the interactions to give internal rotations continuous symmetry. The 
 
 Suppose the entire core dispersed into weak, freely traveling waves. Together those waves would have to carry away all its charge. The equations put a lower bound on the energy that free waves need to carry a given charge.
 
-We calculated that bound for two rotating cores. Both had less energy than the minimum. **Even if we spent their entire energy budget on free waves, the waves couldn’t carry away all the charge.** The cores could still split or radiate some energy.
+![Both rotating cores lie below the minimum energy that free waves need to carry the same charge.](visuals/wide/threshold.png)
+
+**Even if we spent their entire energy budget on free waves, the waves couldn’t carry away all the charge.** The cores could still split or radiate some energy.
 
 #### What happens to entropy as the core forms?
 
@@ -425,7 +435,11 @@ For each direction we required at least 96 correct readings out of 101 late obse
 
 In one dimension we could read the bit with a boundary 800 or 1,600 units away. At 3,200 we couldn’t.
 
-We moved the boundary far enough away that no signal from it could reach the detector during the experiment and removed the absorbing layer. Every late reading came back blank. The closer boundary had helped preserve the signal.
+How far away would the boundary have to be before we could rule out its influence? We moved it to 44,000 units from the center and removed the absorbing layer.
+
+![Time runs upward. The distance scales differ. At the continuum wave speed, a signal from the boundary on the right cannot reach the detector before the experiment ends.](visuals/wide/horizon.gif)
+
+Every late reading came back blank. The nearby boundary had helped keep the bit readable.
 
 Four dimensions gave us a different surprise. A wave that passed on a coarse grid failed on a finer one. Then we adjusted the starting width so the energy distribution had the same characteristic radius across dimensions. Four dimensions passed again.
 
@@ -479,7 +493,11 @@ In our wave experiments, what mattered most was the choice of measurement.
 
 Two networks had identical spectra. We picked one frequency and looked at which oscillators moved together, which moved in opposition and by how much. We could recover the multiplication rule even after scrambling the detector labels.
 
-Later we measured the limiting wave speed. Three multiplication rules arranged the links differently, but all three gave the same effective stiffness and exactly the same limit. **Even the hundredth decimal place couldn’t tell them apart.**
+What if all we could measure was the speed limit?
+
+![Three multiplication rules arrange the links differently but give the same effective stiffness. The orders are schematic. The speed is calculated from the equations.](visuals/wide/shared.png)
+
+**Even the hundredth decimal place couldn’t tell the three rules apart.**
 
 In the simulation, I knew the wiring was different because I could look it up. The observer on the track would have to think of another experiment.
 

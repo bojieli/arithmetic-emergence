@@ -1,10 +1,11 @@
 # Article figures
 
-The paths in `04-x-article.md` set the reading order. Each animated GIF has a PNG of the final frame for print and reduced motion. The 28 figures (including companion 12b) measure 1440 × 810. The cover and the optional summary table measure 1920 × 1080.
+The paths in `04-x-article.md` set the reading order. Each animated GIF has a PNG of the final frame for print and reduced motion. The 35 figures (27 numbered figures and eight companion illustrations) measure 1440 × 810. The cover and the optional summary table measure 1920 × 1080.
 
 Run these commands from `manuscripts` in the research workspace. The renderers use Python, NumPy, Pillow, the local fonts and helpers in `visuals/story`. The document build also uses Pandoc, Chrome and Poppler. The raw experiment folders are outside the publication archive.
 
 ```sh
+python3 visuals/wide/companions.py
 python3 visuals/wide/duration.py
 python3 visuals/wide/plots.py
 python3 visuals/wide/tests.py
@@ -17,8 +18,7 @@ python3 package.py
 python3 visuals/wide/verify.py
 ```
 
-For a single chart, pass its function name, for example `python3 visuals/wide/duration.py
-python3 visuals/wide/plots.py scaling`. The scaling and resolution plots use rounds 1160 and 1177. The long survival record combines rounds 654 and 661. The clock comparisons use separate records for the long run and the reversal test. The memory and observer charts use rounds 1091 and 1095. See the renderers for file paths and selection criteria. The animations include explanatory drawings and numerical replays. The captions describe what is measured in each case.
+For a single chart, pass its function name, for example `python3 visuals/wide/plots.py scaling`. The scaling and resolution plots use rounds 1160 and 1177. The long survival record combines rounds 654 and 661. The clock comparisons use separate records for the long run and the reversal test. The memory and observer charts use rounds 1091 and 1095. See the renderers for file paths and selection criteria. The animations include explanatory drawings and numerical replays. The captions describe what is measured in each case.
 
 The gallery separates seven earlier clock illustrations from the article. The upload package includes the article figures, their stills, the cover and the summary table.
 
