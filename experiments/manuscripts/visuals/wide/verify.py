@@ -8,15 +8,16 @@ import base64
 root = Path(__file__).resolve().parents[2]
 source = (root / '04-x-article.md').read_text()
 paths = [Path(s) for s in re.findall(r'^!\[.*?\]\((visuals/wide/.*?)\)', source, re.M)]
-assert len(paths) == len(set(paths)) == 27
-assert sum(p.suffix == '.gif' for p in paths) == 12
+assert len(paths) == len(set(paths)) == 28
+assert sum(p.suffix == '.gif' for p in paths) == 13
 article = (root / '04-x-article.html').read_bytes()
 gallery = (root / 'gallery.html').read_bytes()
 media = {'00-main-findings.png': Path('visuals/wide/main-findings.png'), 'cover.png': Path('cover.png'), '28-findings.png': Path('visuals/wide/findings.png')}
 for i, p in enumerate(paths, 1):
-    media[f'{i:02}-{p.name}'] = p
+    i = '12b' if i == 13 else f'{i-(i>13):02}'
+    media[f'{i}-{p.name}'] = p
     if p.suffix == '.gif':
-        media[f'posters/{i:02}-{p.stem}.png'] = p.with_suffix('.png')
+        media[f'posters/{i}-{p.stem}.png'] = p.with_suffix('.png')
 
 frames = 0
 with ZipFile(root / 'x-ready.zip') as z:

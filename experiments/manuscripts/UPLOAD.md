@@ -76,6 +76,12 @@ After “When we measured wave speeds, we used the simulation’s clock. Here ar
 
 The dots show a single component of the wave. The highlighted dot marks its crest.
 
+## 12b-duration.gif
+Can we tell how much time has passed without a clock?  
+After “We gave the program the form of the two terms in the force law and let it estimate their relative strength. It tried each frame in the middle, looking for a pair of time intervals that could account for the motion at all the neighboring sites at once. The two intervals could differ.”
+
+A traveling wave illustrates how readings at three sites constrain the gaps between frames. Times are in relative units.
+
 ## 13-formation.gif
 6. What keeps a particle stable?  
 After “We started with a smooth cloud of waves and set the internal values rotating. We left the final shape for the equations to work out. Then we repeated the launch with the interactions that could hold the cloud together switched off.”

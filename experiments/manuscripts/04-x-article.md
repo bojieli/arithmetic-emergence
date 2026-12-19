@@ -231,21 +231,23 @@ When we measured wave speeds, we used the simulation’s clock. Here are three e
 
 My eye follows the crest. **The crest in A lies between the crests in B and C.** But the wave could be traveling either way. Both B → A → C and C → A → B put A in the middle.
 
-#### How do you test an equation of motion without a clock?
+#### Can we tell how much time has passed without a clock?
 
 Watch a single point move and it’s hard to tell whether a large force acted on it or a long time passed. But a snapshot gives us many points. The forces vary from place to place. The time between photographs is the same for all of them.
 
 We gave the program the form of the two terms in the force law and let it estimate their relative strength. It tried each frame in the middle, looking for a pair of time intervals that could account for the motion at all the neighboring sites at once. The two intervals could differ.
 
+![A traveling wave illustrates how readings at three sites constrain the gaps between frames. Times are in relative units.](visuals/wide/duration.gif)
+
 With closely spaced, noise-free observations, the program found the middle frame in all 480 trials. We then spaced the shots ten times farther apart. In the field with many oscillations superimposed, only 54 of 240 trials gave a unique correct answer.
 
-Could the wave itself serve as a clock?
+Once we knew which frame came second, could we tell how far apart the shots were?
 
 In a separate experiment we supplied the full force law and the order of the frames. Two observers at different sites estimated the intervals independently from their local readings. For a coherent wave, their estimates agreed to within one part per million.
 
 I gave them the same pictures and quadrupled the force in the equation. **Both observers now said that half as much time had passed.**
 
-To complete the same motion in half the time, the wave has to move twice as fast. Its velocity changes by twice as much in half the time, so the acceleration quadruples.
+At twice the speed, the velocity changes by twice as much in half the time. That gives us four times the acceleration.
 
 The ratio of the two intervals stayed exactly the same. The pictures could tell us how many times longer one interval was than the other. To express either one in seconds, we needed a time standard.
 
@@ -257,11 +259,11 @@ In this simulated universe the field at any instant determines the forces at tha
 
 So why did I pick the ripples spreading outward?
 
-A single pebble will set them off. To make waves converge on one spot, I’d have to arrange for waves from all around the pond to arrive there at just the right moment. In judging which way the film ran, I’d drawn on something outside the picture. **I knew how people usually make ripples in a pond.**
+A single pebble will set off an expanding ring of ripples. For waves to converge on one spot, they’d have to start out in just the right places, moving in just the right directions.
 
-What if the film took in the whole universe, including the person who threw the pebble? How would we recognize the past then?
+**I could spot the film running backward because I knew how ripples usually start.** I’d brought an assumption about the initial conditions to my reading of the film.
 
-I remember throwing the pebble. **If a memory is itself a physical record, why do we have memories of the past but none of the future?**
+Could the direction of time we experience also have something to do with the way our universe began?
 
 ### 6. What keeps a particle stable?
 
@@ -490,7 +492,7 @@ I used to wonder how we could write down such precise laws of physics while know
 | Arithmetic | A vibration pattern revealed how operations combine. | Why should the assumed symmetry hold? |
 | Conservation | Discrete symmetry set the scaling exponent for a single weak mode. | Does drift accumulate over long times? |
 | Speed | Long waves approached the bound on energy transport. | Why would all matter share one limit in every direction? |
-| Time | The wave measured duration but gave no direction. | Why do we remember only the past? |
+| Time | The wave measured duration but gave no direction. | How did the early state of the universe shape the arrow of time? |
 | Matter | In the modified model, some cores could not disperse into free waves. | Can they resist distortion and splitting? |
 | Clocks | A shared symmetry let different clocks measure the same time. | Could simpler interactions generate that symmetry? |
 | Gravity | A field gradient explained attraction. The neutral ray went straight. | What interaction could explain both attraction and bending? |

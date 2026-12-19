@@ -42,7 +42,8 @@ guide=['# Article media in reading order','Use cover.png for the article cover. 
 guide.extend(['## 00-main-findings.png','Optional opening table under Main findings. Replace the text from HOW CAN SIMPLE ARITHMETIC through CAN WE INFER before Part I.',''])
 for i,(cap,path) in enumerate(figures,1):
  pre=source[:source.index('!['+cap+']')].strip()
- name=f'{i:02d}-'+Path(path).name
+ number='12b' if i==13 else f'{i-(i>13):02d}'
+ name=number+'-'+Path(path).name
  media[name]=Path(path)
  if name.endswith('gif'):media['posters/'+name[:-3]+'png']=Path(path).with_suffix('.png')
  guide.extend(['## '+name,re.findall('^##+ (.*)',pre,re.M)[-1]+'  ','After “'+pre.splitlines()[-1].replace('*','')+'”','',cap,''])
