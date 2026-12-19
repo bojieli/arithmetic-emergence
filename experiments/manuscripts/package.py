@@ -31,6 +31,8 @@ def render_table(table, title, out):
   out.write_bytes(snap.read_bytes())
 
 tables=[[[cell.strip() for cell in line.strip('|').split('|')] for line in block.splitlines()] for block in re.findall(r'^(?:[|].*\n)+',source,re.M)]
+supplement=Path('open-questions.md').read_text()
+tables.append([[cell.strip() for cell in line.strip('|').split('|')] for line in re.findall(r'^(?:[|].*\n)+',supplement,re.M)[0].splitlines()])
 assert [len(t) for t in tables]==[13,11]
 assert [len(t[0]) for t in tables]==[2,3]
 intro=Path('visuals/wide/main-findings.png')
@@ -38,7 +40,7 @@ out=Path('visuals/wide/findings.png')
 render_table(tables[0],'Main findings',intro)
 render_table(tables[1],'What could we learn from inside the simulation?',out)
 media={'00-main-findings.png':intro,'28-findings.png':out}
-guide=['# Article media in reading order','Use cover.png for the article cover. Use the first line of 04-x-article.txt as the title. The text includes links inline. Use 28-findings.png in place of the text summary in Section 11 from ARITHMETIC through OBSERVERS if you prefer a single table. The numbered list gives the preceding text and a caption for each illustration. Each GIF has a still image in posters/. The optional video is a separate introduction.','']
+guide=['# Article media in reading order','Use cover.png for the article cover. Use the first line of 04-x-article.txt as the title. The text includes links inline. The optional companion table is in 28-findings.png. The numbered list gives the preceding text and a caption for each illustration. Each GIF has a still image in posters/. The optional video is a separate introduction.','']
 guide.extend(['## 00-main-findings.png','Optional opening table under Main findings. Replace the text from HOW CAN SIMPLE ARITHMETIC through CAN WE INFER before Part I.',''])
 for i,(cap,path) in enumerate(figures,1):
  pre=source[:source.index('!['+cap+']')].strip()
@@ -46,7 +48,7 @@ for i,(cap,path) in enumerate(figures,1):
  media[name]=Path(path)
  if name.endswith('gif'):media['posters/'+name[:-3]+'png']=Path(path).with_suffix('.png')
  guide.extend(['## '+name,re.findall('^##+ (.*)',pre,re.M)[-1]+'  ','After “'+pre.splitlines()[-1].replace('*','')+'”','',cap,''])
-guide.extend(['## 28-findings.png','Optional illustrated table for Section 11, after the paragraph on large-scale laws.',''])
+guide.extend(['## 28-findings.png','Optional supplement on findings and open questions.',''])
 Path('UPLOAD.md').write_text('\n'.join(guide))
 def pack(name,files):
  with zipfile.ZipFile(name,'w',zipfile.ZIP_DEFLATED,compresslevel=3) as z:
@@ -55,5 +57,5 @@ def pack(name,files):
  print(name,len(files),Path(name).stat().st_size)
 small={v:Path(v) for v in ['04-x-article.txt','UPLOAD.md','cover.png']}
 pack('x-ready.zip',{**small,**media})
-allfiles=[*Path('.').glob('0*.*'),*Path('figures').glob('*'),*Path('visuals').rglob('*'),*Path('video').rglob('*'),*[f for f in Path('film').glob('*') if f.suffix in ('.py','.md','.mp4','.srt','.sh','.txt') or f.name=='cover.png'],*[Path(v) for v in ['clock-gallery.md','gallery.html','visual-index.jpg','cover.png','layout.css','build.py','package.py','README.md','UPLOAD.md']]]
+allfiles=[*Path('.').glob('0*.*'),*Path('figures').glob('*'),*Path('visuals').rglob('*'),*Path('video').rglob('*'),*[f for f in Path('film').glob('*') if f.suffix in ('.py','.md','.mp4','.srt','.sh','.txt') or f.name=='cover.png'],*[Path(v) for v in ['open-questions.md','clock-gallery.md','gallery.html','visual-index.jpg','cover.png','layout.css','build.py','package.py','README.md','UPLOAD.md']]]
 pack('arithmetic-and-physics.zip',{str(f):f for f in allfiles if f.is_file() and not f.stem.endswith('-review') and '__pycache__' not in f.parts and not f.name.startswith('.')})

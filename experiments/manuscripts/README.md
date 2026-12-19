@@ -4,6 +4,8 @@
 
 ## Reading order
 
+[Research records and open questions · 实验记录与待解的问题](open-questions.md)
+
 [Is the Universe a Computation? I Simulated Several Universes with GPT-6.3 Astra and 32 GPUs](04-x-article.md) · [中文](zh/article.md) · [PDF](04-x-article.pdf) · [Plain text for X](04-x-article.txt)
 
 The article presents classical models and simulations. The five working manuscripts include derivations and links to the repository evidence. Those evidence links require the original repository layout. The HTML article embeds its own figures and the PDFs can be read separately.

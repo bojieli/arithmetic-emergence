@@ -1,18 +1,18 @@
 # Article media in reading order
-Use cover.png for the article cover. Use the first line of 04-x-article.txt as the title. The text includes links inline. Use 28-findings.png in place of the text summary in Section 11 from ARITHMETIC through OBSERVERS if you prefer a single table. The numbered list gives the preceding text and a caption for each illustration. Each GIF has a still image in posters/. The optional video is a separate introduction.
+Use cover.png for the article cover. Use the first line of 04-x-article.txt as the title. The text includes links inline. The optional companion table is in 28-findings.png. The numbered list gives the preceding text and a caption for each illustration. Each GIF has a still image in posters/. The optional video is a separate introduction.
 
 ## 00-main-findings.png
 Optional opening table under Main findings. Replace the text from HOW CAN SIMPLE ARITHMETIC through CAN WE INFER before Part I.
 
 ## 01-order.gif
 1. How can simple arithmetic give us a physical world?  
-After “Start at the origin with the counter at zero. Go right, then up. Now start over and go up, then right.”
+After “Start at the origin with the counter at zero. Does it matter whether you go right or up first?”
 
 Both routes end at (1, 1). The counter reads one on the first route and zero on the second.
 
 ## 02-product.gif
 1. How can simple arithmetic give us a physical world?  
-After “Now take three steps right and two steps up. Each upward step adds three. The counter goes from zero to three to six, which wraps around to one.”
+After “Now go right three steps and up two. The counter adds three twice. Six wraps around to one.”
 
 Three steps right followed by two steps up compute 3 × 2 modulo five.
 
@@ -24,13 +24,13 @@ The white value has four internal neighbors in turquoise. The amber link goes to
 
 ## 04-detector.png
 2. Can physical measurements reveal the rules of arithmetic?  
-After “Tap one dial. Each dial vibrates at several frequencies at once. Pick out the lowest nonzero frequency on all 125 dials. We called that set of readings a frequency band. For each dial, divide its response by the response at the dial you tapped. Keep the minus sign if the two move in opposite directions. Sort the 125 numbers from smallest to largest.”
+After “At each detector we isolated the lowest nonzero frequency. We set the tapped oscillator’s amplitude to one, expressed all the others relative to it and gave opposite phases a minus sign. Then we sorted the 125 numbers.”
 
 Each step represents detectors with equal readings. The comparison here is with a third system, where X takes 25 steps to return home.
 
 ## 05-resolution.png
 Does a finer grid improve conservation?  
-After “As we added cells, the same wave crest spanned more repetitions of the pattern of stiff and soft links.”
+After “We returned to the ring track with 125 oscillators per site and links of varying stiffness. We fixed the track length and initial wave and used the linearized equations for weak waves.”
 
 Each step right doubles the number of cells along the same length of track. Both axes use logarithmic scales.
 
@@ -42,7 +42,7 @@ The programmer can add grid points. A physicist on the track can turn down the t
 
 ## 07-scaling.gif
 What scaling law could someone inside this world discover?  
-After “Each time we halved the amplitude, the fractional drift fell by a factor of eight. What did that factor have to do with the number of oscillators? Astra calculated the factors for larger rings. We recorded the predictions and ran the simulations.”
+After “Astra worked out how the factor should depend on the number of oscillators. For rings of seven, nine and eleven, we recorded the predictions before running the simulations.”
 
 The factors show how much smaller the drift got when we halved the amplitude. Each dot is a simulation. Both axes use logarithmic scales.
 
@@ -66,7 +66,7 @@ Both fronts expand for the same length of time. Only the arrangement of the link
 
 ## 11-exchange.png
 Can different modes converge on a common speed?  
-After “We left the track unstretched and allowed the 125 links between adjacent sites to exchange energy reversibly. Their stiffnesses could change while the average stayed fixed. We compared how the frequencies of the 125 internal modes responded to long waves.”
+After “On an unstretched track, we let the 125 links between adjacent sites exchange energy reversibly. Their stiffnesses varied around a fixed mean. We compared how long waves shifted the frequencies of all 125 modes.”
 
 The dots show the largest disagreement among the 125 responses as we speed up the exchange. Both axes use logarithmic scales.
 
@@ -90,7 +90,7 @@ The horizontal axis expands tenfold after the first pause. Energy is measured ag
 
 ## 15-entropy.png
 What happens to entropy as the core forms?  
-After “In a separate experiment we tracked both the location of the energy and the way the kinetic energy was divided among internal patterns of motion.”
+After “We tracked where the energy went and how the kinetic energy was shared among modes.”
 
 Read downward through time. The left panel tracks energy by location. The right tracks how motion is shared among internal patterns.
 
@@ -114,13 +114,13 @@ We measured how much energy stayed near the center of a bound clock and a freely
 
 ## 19-drift.png
 Does it matter how the clock accelerates?  
-After “Astra tried predicting the error. For each new pulse shape it ran two weak tests, one with the pulse upside down. It separated the response that flipped with the pulse from the part that stayed the same. We saved the resulting forecasts before running pulses 20 times stronger.”
+After “What if we averaged the two errors? That gave us precisely the part we’d canceled by subtracting. For three new waveforms we used both contributions, saved the forecasts, then ran the simulations with pulses 20 times stronger.”
 
 The turquoise curves predict the first rhythm’s timing error after two different disturbances. The gold dots show measurements. The full comparison used readings every half unit.
 
 ## 20-symmetry.gif
 Does a common speed limit guarantee that clocks agree?  
-After “Was the grid too coarse? We halved the distance between grid points and kept the time step fixed.”
+After “We compared the shifts in all four rates, taking the worst disagreement over intervals of at least 32 time units. Both models missed the target. We halved the grid spacing and kept the time step fixed.”
 
 Each world gets the same finer grid. The numbers show the largest difference in rate changes between any two rhythms.
 
@@ -156,7 +156,7 @@ In these refined tests, two and three dimensions supported both preparations. Fo
 
 ## 26-window.gif
 How often does an observer need to look?  
-After “On every track the observer still picked the middle frame correctly.”
+After “With consecutive frames the program passed on all 32 tracks with varying stiffness. With the frames four steps apart, it still found the middle one every time.”
 
 The shaded window stays fixed. The lines show which sites could influence its center between observations. Passing requires all three tasks.
 
@@ -167,4 +167,4 @@ After “We restored frequent observations and added a second task. Could a dete
 Each point is a track. The farther right it sits, the more its wave speeds differ. Compare which tracks pass as the noise falls.
 
 ## 28-findings.png
-Optional illustrated table for Section 11, after the paragraph on large-scale laws.
+Optional supplement on findings and open questions.
