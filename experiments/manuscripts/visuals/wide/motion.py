@@ -111,18 +111,4 @@ def gravity():
   circle(X(j),Y(v[j,3]),10,W)
   for x,z in [(165,'0'),(725,'Simulation time'),(1285,'760')]:label(x,670,z,M,31,'mm')
  animate('gravity',draw,49)
-def light():
- def draw(t):
-  start(23,'Gravity','Would a passing signal bend?','The curved path illustrates weak gravitational bending, exaggerated for visibility.')
-  glow(620,498,220,A,.3);orb(620,498,84,A)
-  for r in [110,140,178]:circle(620,498,r,None,shade(A,BG,.8),2)
-  x=np.linspace(90,1340,320);u=x-620
-  y=270+.14*(np.hypot(u,228)+u)
-  for a,c in [(np.full_like(x,y[0]),C),(y,V)]:
-   k=1+int(t*(len(x)-1))
-   if k>1:path(list(zip(x[:k],a[:k])),c,6)
-   orb(x[k-1],a[k-1],13,c)
-  label(1340,223,'Scalar model',C,37,'rm');label(1340,544,'General relativity',V,37,'rm')
-  label(620,640,'Mass',W,32,'mm')
- animate('light',draw,42)
-if __name__=='__main__':run([order,product,race,fronts,formation,dilation,gravity,light])
+if __name__=='__main__':run([order,product,race,fronts,formation,dilation,gravity])

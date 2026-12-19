@@ -172,7 +172,7 @@ After “What if we averaged the two errors? That gave us precisely the part we�
 
 The turquoise curves predict the first rhythm’s timing error after two different disturbances. The gold dots show measurements. The full comparison used readings every half unit.
 
-## 20-symmetry.gif
+## 20-symmetry.png
 Does a common speed limit guarantee that clocks agree?  
 After “We compared the shifts in all four rates, taking the worst disagreement over intervals of at least 32 time units. Both models missed the target. We halved the grid spacing and kept the time step fixed.”
 
@@ -196,13 +196,7 @@ After “Far away, the departure from the background value falls approximately a
 
 The dots show the runs. The dashed line uses an independently calculated strength for inverse-square attraction.
 
-## 24-light.gif
-Would the field that attracts matter also bend light?  
-After “In the smooth scalar model the field magnitude sets the scale of both rulers and clocks. [Girelli, Liberati and Sindoni](https://arxiv.org/abs/0806.4239) derived a related geometry.”
-
-The scalar model gives a straight exterior path. The curved path illustrates the deflection predicted by general relativity, enlarged for visibility.
-
-## 24b-horizon.gif
+## 24-horizon.gif
 9. Why do we live in three spatial dimensions?  
 After “How far away would the boundary have to be before we could rule out its influence? We moved it to 44,000 units from the center and removed the absorbing layer.”
 

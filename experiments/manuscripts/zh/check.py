@@ -5,7 +5,7 @@ os.chdir(Path(__file__).resolve().parent)
 doc=Path('../04-x-article-zh.html').read_bytes()
 frames=0
 files=sorted(Path('figures').glob('*.*'))
-assert len(files)==58
+assert len(files)==55
 for p in files:
  assert base64.b64encode(p.read_bytes()) in doc,p
  with Image.open(p) as im:

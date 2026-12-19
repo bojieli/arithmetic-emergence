@@ -47,26 +47,23 @@ def symmetry():
  for l in (ROOT/'round1818/duration/late.txt').read_text().splitlines():
   tag,end=l.split()[:2]
   if end=='2300':vals[tag]=max(map(float,l.split('[')[1].strip(']').split()))
- def draw(t):
-  start(19,'Clock agreement','Can both sets of clocks pass on a finer grid?','Worst rate disagreement after the pulse, in parts per million. We kept the time step fixed.')
-  for k,(x,c) in enumerate([(375,C),(1065,R)]):
-   label(x,224,['Shared symmetry','Changed inertia'][k],c,41,'mm')
-   for j,h in enumerate([.125,.0625]):
-    y=346+192*j
-    v=vals[f'{h}_0.03125_72{1-k}']
-    label(x-282,y-37,['First grid','Finer grid'][j],M,33)
-    n=10 if not j else 20
-    line(x-280,y+26,x-10,y+26,D,3)
-    for i in range(n+1):
-     if j and i%2 and t<.28+.32*i/n:continue
-     circle(x-280+i*270/n,y+26,5 if j else 7,c)
-    show=not j or t>.63+.16*k
-    label(x+159,y-29,f'{v:,.0f}' if show else '?',W,52,'mm')
-    if show:label(x+159,y+29,'Pass' if v<=500 else 'Fail',C if v<=500 else R,33,'mm')
-   line(x-290,438,x+290,438,D,2)
-  line(720,205,720,600,D,2)
-  label(720,665,'To pass, all four rhythms must agree within 500 parts per million.',W,33,'mm')
- animate('symmetry',draw,44,155)
+ start(19,'Clock agreement','Can both sets of clocks pass on a finer grid?','Worst rate disagreement after the pulse, in parts per million. We kept the time step fixed.')
+ for k,(x,c) in enumerate([(375,C),(1065,R)]):
+  label(x,224,['Shared symmetry','Changed inertia'][k],c,41,'mm')
+  for j,h in enumerate([.125,.0625]):
+   y=346+192*j
+   v=vals[f'{h}_0.03125_72{1-k}']
+   label(x-282,y-37,['First grid','Finer grid'][j],M,33)
+   n=10 if not j else 20
+   line(x-280,y+26,x-10,y+26,D,3)
+   for i in range(n+1):
+    circle(x-280+i*270/n,y+26,5 if j else 7,c)
+   label(x+159,y-29,f'{v:,.0f}',W,52,'mm')
+   label(x+159,y+29,'Pass' if v<=500 else 'Fail',C if v<=500 else R,33,'mm')
+  line(x-290,438,x+290,438,D,2)
+ line(720,205,720,600,D,2)
+ label(720,665,'To pass, all four rhythms must agree within 500 parts per million.',W,33,'mm')
+ save('symmetry')
 
 def window():
  rows=read(ROOT/'round1094/observer/controls.csv')

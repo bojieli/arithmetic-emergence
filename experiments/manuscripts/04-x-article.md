@@ -379,7 +379,7 @@ Scaling stiffness and inertia together preserves the local wave speed. In this s
 
 We compared the shifts in all four rates, taking the worst disagreement over intervals of at least 32 time units. Both models missed the target. We halved the grid spacing and kept the time step fixed.
 
-![Each world gets the same finer grid. The numbers show the largest difference in rate changes between any two rhythms.](visuals/wide/symmetry.gif)
+![Each world gets the same finer grid. The numbers show the largest difference in rate changes between any two rhythms.](visuals/wide/symmetry.png)
 
 The clocks met our tolerance in the symmetric model. In the other model the disagreement barely changed. The longer GPU runs confirmed the shorter calculation.
 
@@ -418,8 +418,6 @@ For a periodic body with a static exterior field, its average strength as a sour
 #### Would the field that attracts matter also bend light?
 
 In the smooth scalar model the field magnitude sets the scale of both rulers and clocks. [Girelli, Liberati and Sindoni](https://arxiv.org/abs/0806.4239) derived a related geometry.
-
-![The scalar model gives a straight exterior path. The curved path illustrates the deflection predicted by general relativity, enlarged for visibility.](visuals/wide/light.gif)
 
 In the aligned exterior field the length and time factors cancel. The neutral signal obeys the free wave equation. **Zero deflection follows from the equations.** No finer simulation could bend that ray.
 
