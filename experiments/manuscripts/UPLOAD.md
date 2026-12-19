@@ -71,10 +71,10 @@ After “On an unstretched track, we let the 125 links between adjacent sites ex
 The dots show the largest disagreement among the 125 responses as we speed up the exchange. Both axes use logarithmic scales.
 
 ## 12-snapshots.png
-5. Why does time have a direction?  
-After “Until now we had used the simulation’s clock. Here are three equally spaced snapshots of a wave, shuffled and stripped of timestamps. Which one came in the middle? Can you tell which came first?”
+5. Do the laws of physics give time a direction?  
+After “When we measured wave speeds, we used the simulation’s clock. Here are three equally spaced snapshots of a wave, shuffled and stripped of timestamps. Which came second? Which came first?”
 
-Three equally spaced observations from a shuffled sequence. The dots show a single component of the wave. The highlighted dot marks its crest.
+The dots show a single component of the wave. The highlighted dot marks its crest.
 
 ## 13-formation.gif
 6. What keeps a particle stable?  

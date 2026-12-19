@@ -18,7 +18,7 @@ Sometimes I went back to the code. Would a finer grid bring a measurement closer
 | Can physical measurements reveal the rules of arithmetic? | Given certain symmetries, comparing vibrations at one frequency revealed the multiplication rule. |
 | Do emerging physical laws follow scaling laws? | For weak waves, charge drift followed a power law. Its exponent depended on the ring size and the modes we excited. |
 | Why is there a speed limit for signals? | Energy had to pass between neighbors. Long waves approached the upper bound on energy transport. |
-| Why does time have a direction? | Oscillations measured elapsed time. The same equations allowed the motion to run backward. |
+| Do the laws of physics give time a direction? | The wave equation let us measure elapsed time. It allowed the same motion in reverse. |
 | What keeps a particle stable? | Some cores had too little energy to disperse into free waves while conserving charge. That rules out one decay route. |
 | Why should different clocks agree? | A symmetry built into the model made the same disturbance shift different clock rates by the same fraction. |
 | Why does matter attract matter? | Each core changed the surrounding field in a way that drew the other toward it. The attraction was nearly inverse square. |
@@ -219,27 +219,49 @@ Each doubling of the exchange rate roughly quartered the disagreement.
 
 Local energy transport limits the speed of a signal. In our original race, the two tracks also had the same effective stiffness. That’s why they shared **the same limit**.
 
-### 5. Why does time have a direction?
+### 5. Do the laws of physics give time a direction?
 
-You can tell at a glance when someone plays a video of a glass shattering backward. Would it be as obvious if you were watching ripples on a pond?
+Drop a pebble into a pond and ripples spread outward. Play the film backward and waves come in from all sides, meeting at precisely the same spot.
 
-Until now we had used the simulation’s clock. Here are three equally spaced snapshots of a wave, shuffled and stripped of timestamps. Which one came in the middle? Can you tell which came first?
+Even if I couldn’t see the pebble, I’d guess the film was running forward when the ripples spread out. What gave it away? Do converging waves violate a law of physics, or do I happen to know how the ripples got there?
 
-![Three equally spaced observations from a shuffled sequence. The dots show a single component of the wave. The highlighted dot marks its crest.](visuals/wide/snapshots.png)
+When we measured wave speeds, we used the simulation’s clock. Here are three equally spaced snapshots of a wave, shuffled and stripped of timestamps. Which came second? Which came first?
 
-My eye follows the crest. The computer tries each picture in the middle. It estimates the acceleration from the changes between pictures and checks it against the forces that could act in the middle picture.
+![The dots show a single component of the wave. The highlighted dot marks its crest.](visuals/wide/snapshots.png)
 
-The calculation uses all the nearby readings and a list of possible force laws. It picked **A between B and C**.
+My eye follows the crest. **The crest in A lies between the crests in B and C.** But the wave could be traveling either way. Both B → A → C and C → A → B put A in the middle.
 
-For closely spaced observations we recovered the middle in all 480 clean trials. With longer gaps in a rapidly changing field, only 54 of 240 trials had a unique correct answer. A lot can happen between photographs.
+#### How do you test an equation of motion without a clock?
 
-Both B → A → C and C → A → B put A in the middle. We still couldn’t say which way the film was running.
+Watch a single point move and it’s hard to tell whether a large force acted on it or a long time passed. But a snapshot gives us many points. The forces vary from place to place. The time between photographs is the same for all of them.
 
-Swapping the first and last frames reverses the estimated velocity but leaves the acceleration unchanged. In this model the force depends only on the field in the middle frame. Running the film backward satisfies the same equation of motion.
+We gave the program the form of the two terms in the force law and let it estimate their relative strength. It tried each frame in the middle, looking for a pair of time intervals that could account for the motion at all the neighboring sites at once. The two intervals could differ.
 
-A repeating oscillation also let us estimate uneven gaps between frames. We checked our answers against a much denser recording. On one schedule the error was only a few millionths of a time unit. On a more irregular schedule the method broke down.
+With closely spaced, noise-free observations, the program found the middle frame in all 480 trials. We then spaced the shots ten times farther apart. In the field with many oscillations superimposed, only 54 of 240 trials gave a unique correct answer.
 
-**A wave can tell us how much time elapsed. Play the film backward and the wave completes just as many cycles.**
+Could the wave itself serve as a clock?
+
+In a separate experiment we supplied the full force law and the order of the frames. Two observers at different sites estimated the intervals independently from their local readings. For a coherent wave, their estimates agreed to within one part per million.
+
+I gave them the same pictures and quadrupled the force in the equation. **Both observers now said that half as much time had passed.**
+
+To complete the same motion in half the time, the wave has to move twice as fast. Its velocity changes by twice as much in half the time, so the acceleration quadruples.
+
+The ratio of the two intervals stayed exactly the same. The pictures could tell us how many times longer one interval was than the other. To express either one in seconds, we needed a time standard.
+
+#### What if we kept every frame?
+
+Play a film backward and velocities reverse, but accelerations stay the same. Think of a ball thrown straight up. In one direction it rises and slows down. In the other it falls and speeds up. Either way, the acceleration points down.
+
+In this simulated universe the field at any instant determines the forces at that instant. Reverse the film and each frame still has the same field, the same forces and the same accelerations. **Even with every frame in hand, we could play the film either way and satisfy the equation of motion throughout.**
+
+So why did I pick the ripples spreading outward?
+
+A single pebble will set them off. To make waves converge on one spot, I’d have to arrange for waves from all around the pond to arrive there at just the right moment. In judging which way the film ran, I’d drawn on something outside the picture. **I knew how people usually make ripples in a pond.**
+
+What if the film took in the whole universe, including the person who threw the pebble? How would we recognize the past then?
+
+I remember throwing the pebble. **If a memory is itself a physical record, why do we have memories of the past but none of the future?**
 
 ### 6. What keeps a particle stable?
 
@@ -468,7 +490,7 @@ I used to wonder how we could write down such precise laws of physics while know
 | Arithmetic | A vibration pattern revealed how operations combine. | Why should the assumed symmetry hold? |
 | Conservation | Discrete symmetry set the scaling exponent for a single weak mode. | Does drift accumulate over long times? |
 | Speed | Long waves approached the bound on energy transport. | Why would all matter share one limit in every direction? |
-| Time | The wave obeyed the same equation in reverse. | Where does the arrow of time come from? |
+| Time | The wave measured duration but gave no direction. | Why do we remember only the past? |
 | Matter | In the modified model, some cores could not disperse into free waves. | Can they resist distortion and splitting? |
 | Clocks | A shared symmetry let different clocks measure the same time. | Could simpler interactions generate that symmetry? |
 | Gravity | A field gradient explained attraction. The neutral ray went straight. | What interaction could explain both attraction and bending? |

@@ -32,7 +32,7 @@ The script builds the solver, runs 128 simulations and checks 48 exponents. For 
 | Can physical measurements reveal the rules of arithmetic? | [Recovering the group](experiments/round616/audit/report.md) |
 | Do emerging physical laws follow scaling laws? | [Spatial refinement](experiments/round1177/full/report.md) · [Exponent derivation](experiments/round1162/winding/report.md) |
 | Why is there a speed limit for signals? | [Wave propagation](experiments/round962/rotor/report.md) |
-| Why does time have a direction? | [Causal ordering](experiments/round515/causal/report.md) |
+| Do the laws of physics give time a direction? | [Shuffled snapshots](experiments/round535/order/report.md) · [Elapsed time](experiments/round534/duration/report.md) · [Reversible dynamics](experiments/round515/causal/report.md) |
 | What keeps a particle stable? | [Long runs](experiments/round660/assembled/report.md) · [Exact symmetry](experiments/round406/lift/report.md) |
 | Why should different clocks agree? | [Grid refinement](experiments/round1820/finding.md) · [Reversal test](experiments/round1821/finding.md) · [Independent analysis](experiments/round1822/audit/finding.md) |
 | Why does matter attract matter? | [Two-body experiment](experiments/round769/distances/report.md) · [Scalar geometry](experiments/round404/geometry/report.md) |
