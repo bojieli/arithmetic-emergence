@@ -4,9 +4,9 @@
 
 [Read the English article](experiments/manuscripts/04-x-article.md) · [阅读中文版](experiments/manuscripts/zh/article.md) · [English PDF](experiments/manuscripts/04-x-article.pdf) · [Technical papers](experiments/manuscripts/README.md) · [Experiment index](index/README.md)
 
-Imagine two worlds that use different rules for multiplication. Observers in both measure the same limiting wave speed. What else could they measure to tell which world they live in?
+If the universe evolves by computation, could an observer inside it discover the operations behind that computation?
 
-In one model, the relative amplitudes of 125 oscillators at a single frequency identify the multiplication rule under specified symmetry assumptions. In another, three different rules predict exactly the same limiting speed. The difference lies in what each measurement preserves about the microscopic dynamics.
+Start with addition and a counter. Use them to decide which oscillators interact. Now hide the wiring diagram and scramble the labels on the detectors. What can a measurement of the waves tell you about the arithmetic? The articles follow that question from the first network to clocks, gravity and the physical limits of observation.
 
 ![Two networks distinguished by the distribution of detector readings](experiments/manuscripts/visuals/wide/detector.png)
 
@@ -28,15 +28,17 @@ The script builds the solver, runs 128 simulations and checks 48 exponents. For 
 
 | Question | Where to start |
 |---|---|
-| Can physical observations reveal arithmetic? | [Recovering the group](experiments/round616/audit/report.md) |
-| What sets the accuracy of a conservation law? | [Spatial refinement](experiments/round1177/full/report.md) · [Exponent derivation](experiments/round1162/winding/report.md) |
-| Why is there a speed limit? | [Wave propagation](experiments/round962/rotor/report.md) |
-| Can an observer reconstruct time? | [Causal ordering](experiments/round515/causal/report.md) |
-| What holds a wave together? | [Long runs](experiments/round660/assembled/report.md) · [Exact symmetry](experiments/round406/lift/report.md) |
-| Why do different clocks agree? | [Grid refinement](experiments/round1820/finding.md) · [Reversal test](experiments/round1821/finding.md) · [Independent analysis](experiments/round1822/audit/finding.md) |
-| Does the model bend light? | [Scalar geometry](experiments/round404/geometry/report.md) |
-| Does memory require three dimensions? | [Memory tests](experiments/round1091/memory/report.md) |
-| What selects worlds with observers? | [Observer selection](experiments/round1095/selection/report.md) |
+| How can simple arithmetic give us a physical world? | [Two moves and a counter](experiments/manuscripts/04-x-article.md#1-how-can-simple-arithmetic-give-us-a-physical-world) |
+| Can physical measurements reveal the rules of arithmetic? | [Recovering the group](experiments/round616/audit/report.md) |
+| Do emerging physical laws follow scaling laws? | [Spatial refinement](experiments/round1177/full/report.md) · [Exponent derivation](experiments/round1162/winding/report.md) |
+| Why is there a speed limit for signals? | [Wave propagation](experiments/round962/rotor/report.md) |
+| Why does time have a direction? | [Causal ordering](experiments/round515/causal/report.md) |
+| What keeps a particle stable? | [Long runs](experiments/round660/assembled/report.md) · [Exact symmetry](experiments/round406/lift/report.md) |
+| Why should different clocks agree? | [Grid refinement](experiments/round1820/finding.md) · [Reversal test](experiments/round1821/finding.md) · [Independent analysis](experiments/round1822/audit/finding.md) |
+| Why does matter attract matter? | [Two-body experiment](experiments/round769/distances/report.md) · [Scalar geometry](experiments/round404/geometry/report.md) |
+| Why do we live in three spatial dimensions? | [Memory tests](experiments/round1091/memory/report.md) |
+| What kind of world lets an observer do experiments? | [Observer selection](experiments/round1095/selection/report.md) |
+| Can we infer the rules of a universe from its physical laws? | [Research synthesis](experiments/RESEARCH-SYNTHESIS.md) |
 
 The [index](index/README.md) covers 1,795 numbered directories. The original identifiers and relative locations are preserved because scripts and papers refer to earlier rounds. Start with the protocol, then read the report or finding. Some directories contain exploratory work or incomplete runs. The articles draw on several distinct models.
 

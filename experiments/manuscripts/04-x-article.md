@@ -2,7 +2,7 @@
 
 If the universe evolves by computation, could we work out the rules of that computation by doing physics?
 
-I started with a simpler question. Imagine two simulated universes that use different rules for multiplication. Observers in both measure exactly the same wave speed. What else could they measure to tell which universe they live in?
+I wanted to try this in a world where I could check the answer. I could write down the rules for how objects interact, set the code aside, then work only with measurements an observer inside that world could make.
 
 GPT-6.3 Astra and I spent two days on these experiments, using up to 32 GPUs at once. I chose the questions and analyzed the results. Astra worked through the math, wrote the code and ran the simulations.
 
@@ -12,21 +12,23 @@ We tried several related models. We specified space, continuous time, real-value
 
 | Research question | Main finding |
 |---|---|
-| Can physics reveal the rules of arithmetic? | Given certain symmetries, comparing vibrations at one frequency revealed the multiplication rule behind the wiring. |
-| Do emerging physical laws follow scaling laws? | For a single weak wave, fractional charge drift followed a power law. The number of oscillators set the exponent. |
-| Why is there a speed limit? | Local interactions limited energy transport. Different microscopic arrangements gave the same limiting speed. |
-| Can physics tell past from future? | The equations picked out the middle frame, yet the sequence worked equally well in reverse. |
-| Can waves form stable particles? | A long-lived core could suddenly lose energy. In a different model, conservation laws ruled out complete dispersal into free waves. |
-| Why do different clocks agree? | A shared symmetry made different clocks change rate in the same proportion. A common speed limit alone was insufficient. |
-| Does an inverse-square force explain gravity? | We measured nearly inverse-square attraction in a model where a light-like signal could pass a body without bending. |
-| Does memory require three dimensions? | Two dimensions also sufficed for a bit. Which worlds passed depended on the sensitivity of the detector. |
-| What do worlds with observers have in common? | Whether selecting for information processing favored similar wave speeds depended on the worlds we sampled. |
+| How can simple arithmetic give us a physical world? | Repeated addition gives a product modulo five. We used that arithmetic to decide which oscillators interact. |
+| Can physical measurements reveal the rules of arithmetic? | Given certain symmetries, comparing vibrations at one frequency revealed the multiplication rule. |
+| Do emerging physical laws follow scaling laws? | For weak waves, charge drift followed a power law. Its exponent depended on the ring size and the modes we excited. |
+| Why is there a speed limit for signals? | Energy had to pass between neighbors. Long waves approached the upper bound on energy transport. |
+| Why does time have a direction? | Oscillations measured elapsed time. The same equations allowed the motion to run backward. |
+| What keeps a particle stable? | Some cores had too little energy to disperse into free waves while conserving charge. That rules out one decay route. |
+| Why should different clocks agree? | A symmetry built into the model made the same disturbance shift different clock rates by the same fraction. |
+| Why does matter attract matter? | Each core changed the surrounding field in a way that drew the other toward it. The attraction was nearly inverse square. |
+| Why do we live in three spatial dimensions? | A bit could survive in two dimensions as well as three. This simple memory requirement did not single out three. |
+| What kind of world lets an observer do experiments? | Observers could distinguish signals and infer forces even in worlds where wave speeds differed by more than 10%. |
+| Can we infer the rules of a universe from its physical laws? | Three multiplication rules gave exactly the same limiting speed. Averaging erased the differences between them. |
 
 ## Part I — Discovering mathematics through physics
 
-In our first experiment we used a multiplication rule to decide which pairs of oscillators to connect. Then we scrambled the labels and tried to recover the rule from the way the oscillators moved.
+I wanted a world simple enough that I could work through each step by hand. It also had to give someone inside it something to measure.
 
-### 1. How can you build multiplication out of addition?
+### 1. How can simple arithmetic give us a physical world?
 
 Inspired by [Stephen Wolfram’s work](https://wolframphysics.org/technical-introduction/potential-relation-to-physics/basic-concepts/index.html), I wanted to see how far we could get starting with a couple of elementary operations. Here’s a version you can run in your head.
 
@@ -53,7 +55,9 @@ There are 5 × 5 × 5 possible triples. Mathematicians call the structure genera
 
 To see where the last term comes from, join two walks. The second walk now starts x steps farther to the right. Each upward step adds an extra x to the counter, for a total of xb.
 
-#### How the moves connect neighboring dials
+#### How could we turn those moves into a physics experiment?
+
+I chose vibrations. Nudge one oscillator and its neighbors start to move. That gives the wiring a way to show up in a wave we can measure.
 
 Imagine a row of identical boxes. Each box marks one location in space and contains 125 dials, one for each triple. A dial can show any real number. We choose its starting reading and how fast that reading is changing.
 
@@ -65,7 +69,7 @@ In one version of the model, u is the dial reading, v the readings of its spatia
 
 **d²u/dt² = Σₛ b(v − u)/h² + (u/16) Σᵢ (w² − u²)**
 
-Set every number to one and everything stays quiet. Disturb one number and the disturbance can travel through space and through the arithmetic connections.
+Set every reading to one and every initial velocity to zero, and the system stays at rest. Disturb one number and the disturbance can travel through space and through the arithmetic connections.
 
 The first sum compares the readings directly. The second compares their squares. Doubling a disturbance doubles the first term, but the second can respond differently. This distinction matters when we vary the strength of a wave.
 
@@ -75,11 +79,11 @@ Where did the multiplication rule go? It’s in the second sum. **Multiplication
 
 ### 2. Can physical measurements reveal the rules of arithmetic?
 
-We disturbed one of the 125 dials and recorded the response of all 125 detectors, without using their original labels.
+Now put away the wiring diagram. Give each of the 125 oscillators a detector and scramble the labels. Tap one oscillator and record the response at every detector. What would give away the multiplication rule?
 
-I expected the frequencies to be a useful starting point.
+I thought of striking a bell. Change its shape and you usually change its pitch. Would changing the wiring change the frequencies of our network?
 
-Astra and I built a second network where the order of the moves made no difference. It sounded exactly like the first. Different networks can have [identical frequency spectra](https://doi.org/10.1016/S0024-3795%2803%2900483-X).
+Astra and I built a second network where the order of the moves made no difference. It had exactly the same set of frequencies as the first. Different networks can have [identical frequency spectra](https://doi.org/10.1016/S0024-3795%2803%2900483-X).
 
 We then measured how two waves interacted. That ruled out every candidate on our list in which the order of the moves didn’t matter.
 
@@ -151,7 +155,7 @@ Each time we halved the amplitude, the fractional drift fell by a factor of eigh
 
 Look at the last graph. On logarithmic axes, each set of measurements falls almost exactly on a straight line. That’s the signature of a power law. **Adding two oscillators to the ring increased the slope by about two.**
 
-#### Why is the exponent N − 2?
+#### Why should the number of oscillators affect the drift?
 
 Interactions generate new patterns of oscillation. Imagine a wave that makes five complete turns as you go around our five-position circle. By the time you reach the next detector, the wave has come all the way back to the same part of its cycle.
 
@@ -173,9 +177,11 @@ Refining the grid showed us a trend. Varying the amplitude on a fixed grid gave 
 
 ## Part II — How much familiar physics can emerge?
 
-We next looked for properties shared by models with different arithmetic rules. The first was a common limiting speed for waves.
+Changing the number of oscillators changed the law we measured. If we went further and replaced the arithmetic itself, which laws would survive?
 
-### 4. Why is there a limit to how fast a signal can travel?
+### 4. Why is there a speed limit for signals?
+
+I send a signal from one end of a track. How soon can someone at the other end receive it? I could sharpen the pulse, shorten it or excite a different mode. Is there a speed I can’t beat, whatever signal I send?
 
 Give every link the same stiffness and I’ve already supplied a common speed scale. Instead we used five kinds of links. The fastest could carry a wave more than three times as fast as the slowest.
 
@@ -213,11 +219,13 @@ We left the track unstretched and allowed the 125 links between adjacent sites t
 
 Each doubling of the exchange rate roughly quartered the disagreement.
 
-Think back to the two pulses. One started on the stiffest link and the other on the softest. What mattered over a long distance was the stiffness of the track as a whole. **Two different arrangements of links gave long waves the same speed limit.**
+Energy has to pass from link to link. That limits how fast a signal can travel. The two tracks have the same effective stiffness despite their different wiring. That explains why the pulses could approach **the same limit**.
 
-### 5. Can the laws of physics tell past from future?
+### 5. Why does time have a direction?
 
-Until now we had used the simulation’s clock. Here are three equally spaced snapshots of a wave, shuffled and stripped of timestamps. Which one came in the middle?
+Play a recording of a glass shattering backward and it’s obvious something is wrong. Would I notice if I watched a wave running backward?
+
+Until now we had used the simulation’s clock. Here are three equally spaced snapshots of a wave, shuffled and stripped of timestamps. Which one came in the middle? Can you tell which came first?
 
 ![Three equally spaced observations from a shuffled sequence. The dots show a single component of the wave. The highlighted dot marks its crest.](visuals/wide/snapshots.png)
 
@@ -233,11 +241,11 @@ Swapping the first and last frames reverses the estimated velocity but leaves th
 
 A repeating oscillation also let us estimate uneven gaps between frames. We checked our answers against a much denser recording. On one schedule the error was only a few millionths of a time unit. On a more irregular schedule the method broke down.
 
-Film a clock and play the recording backward. The hands make just as many turns. **An oscillation can tell us how much time elapsed without telling us which end was the past.**
+Go back to the three frames. We could identify the middle one and even use oscillations to estimate elapsed time. Reversing the sequence preserved both pieces of information. **To explain the arrow of time, we still need a physical reason to prefer one direction.**
 
-### 6. Can waves form stable particles?
+### 6. What keeps a particle stable?
 
-To build a clock out of a wave, I needed it to keep oscillating in one place. That raised a question about particles, too. Waves usually spread out. What could hold a lump of energy together?
+Suppose a particle is a localized wave. What keeps its energy in one place when waves usually spread out? Even after a long wait, how could I tell a stable particle from one that decays very slowly?
 
 Physicists have studied long-lived concentrations of oscillating fields called oscillons. [Fodor and colleagues](https://arxiv.org/abs/0906.4160), for example, calculated how slowly they can radiate energy. I wanted to see what our arithmetic connections would allow.
 
@@ -267,7 +275,9 @@ Suppose the entire core dispersed into weak, freely traveling waves. Together th
 
 We calculated that bound for two rotating cores. Both had less energy than the minimum. **Even if we spent their entire energy budget on free waves, the waves couldn’t carry away all the charge.** The cores could still split or radiate some energy.
 
-#### How energy can concentrate while entropy rises
+#### What happens to entropy as the core forms?
+
+The wave in our three snapshots could run backward and still obey the equations. Now we were watching energy gather into a core. If we looked for an arrow of time in the entropy, what should we count?
 
 In a separate experiment we tracked both the location of the energy and the way the kinetic energy was divided among internal patterns of motion.
 
@@ -277,15 +287,17 @@ The energy concentrated in space while the motion spread from one internal patte
 
 It took a tenfold extension of the first simulation to see a seemingly stable core suddenly lose energy. In the model with exact charge conservation, we could rule out complete dispersal for certain cores before running the simulation at all.
 
-### 7. Why should different clocks agree?
+**Watching a core survive gives us a lower bound on its lifetime. Asking what must escape with the waves can tell us why a particular decay is impossible.**
 
-The core had several internal oscillations. Each could serve as a clock. Would they keep the same time?
+### 7. Why should different clocks agree?
 
 A mechanical watch counts swings of a balance wheel. An atomic clock uses an atomic transition. Why should taking them on the same trip affect such different mechanisms in exactly the same proportion?
 
+We could try this with two different oscillations inside one core. Calibrate both at rest, then take them on the same trip.
+
 Relativity tells me how much time an ideal clock should record along a path. The [clock hypothesis](https://iopscience.iop.org/article/10.1088/1742-6596/2482/1/012009) says the path suffices even during acceleration. How could the moving parts inside a clock know about that path?
 
-#### What do we learn if we use relativity to start the clock?
+#### How much should a moving clock slow down?
 
 I started with a wave at rest. We used relativity to set the positions and timing of a moving copy.
 
@@ -339,27 +351,35 @@ We had built a symmetry into the equations. It let a single pulse change four di
 
 With one clock, all I can count is how many times it oscillates. **When clocks built on different principles follow the same path and record the same elapsed time, I have a reason to think of that time as a property of the path itself.**
 
-### 8. Does an inverse-square law explain gravity?
+### 8. Why does matter attract matter?
 
-We had a field that could change the rate of a clock. I wanted to know whether it could also pull two objects together.
+Put two bodies at rest some distance apart in empty space. What makes each one start accelerating toward the other?
+
+If I put Newton’s law of gravity into the code, I’d have supplied the answer. Could the same field that changed the rate of a clock also draw two wave cores together?
 
 We placed two wave concentrations side by side and let go.
 
 ![The drawing magnifies the motion. The graph tracks the distance between the two centers.](visuals/wide/gravity.gif)
 
-They moved toward each other. We tried seven starting distances and measured how quickly the attraction weakened.
+They moved toward each other. Why attraction rather than repulsion?
+
+Start with one core. At each point, square the oscillator readings, add them and take the square root. That gives the field magnitude. Far from the core, this magnitude falls as you move closer to it.
+
+Now add a small, slowly moving probe. In a static field its equation of motion makes it accelerate toward lower field magnitude. That explains why the probe moves toward the core.
+
+Far away, the departure from the background value falls approximately as the inverse of the distance. Acceleration depends on how rapidly that field changes with position. Doubling the distance should therefore cut the acceleration to about a quarter. We tested that prediction at seven initial separations.
 
 ![The dots show the runs. The dashed line uses an independently calculated strength for inverse-square attraction.](visuals/wide/inverse.png)
 
 Newton’s inverse-square law gives an exponent of two. We measured **2.016**. The fit covered a short range and assumed rotational symmetry around the line joining the bodies. The estimate also shifted with the measurement interval.
 
+What sets the strength of the attraction? For an object with periodic internal motion and a static exterior field, its average strength as a source over one cycle equals its total rest energy in our units. This includes the binding energy and the energy in the exterior field.
+
 #### Would the field that attracts matter also bend light?
 
-At each point in space, square the dial readings, add them and take the square root. This gives the magnitude of the field at that point.
+Why might light and matter follow different paths through the same field? Consider what the field does to rulers and clocks.
 
-In the smooth scalar model this magnitude sets the scale of both rulers and clocks. [Girelli, Liberati and Sindoni](https://arxiv.org/abs/0806.4239) derived a related geometry.
-
-For a periodic object with a static exterior field, its average strength as a source over one cycle equals its total rest energy in our units. This includes the binding energy and the energy in the exterior field.
+In the smooth scalar model the field magnitude sets the scale of both rulers and clocks. [Girelli, Liberati and Sindoni](https://arxiv.org/abs/0806.4239) derived a related geometry.
 
 ![The scalar model gives a straight exterior path. The curved path illustrates the deflection predicted by general relativity, enlarged for visibility.](visuals/wide/light.gif)
 
@@ -369,9 +389,11 @@ If I could only follow the two bodies, I might have been quite pleased with 2.01
 
 ## Part III — What can observers learn from inside a simulated universe?
 
-We had been saving measurements to files on our computers. An observer inside the simulation would need a physical way to store the results.
+I had supplied the detectors, the clocks and the computer that stored the readings. Observers living inside a simulated universe would have to make their instruments out of whatever their world provided.
 
-### 9. Does memory require three dimensions?
+### 9. Why do we live in three spatial dimensions?
+
+When I write a simulation, I choose the number of spatial dimensions. I can enter two or four and still run the equations. Why do we find ourselves in three?
 
 When we rescaled the gravity model, two terms scaled together in three spatial dimensions. That depended on choosing a fourth-power interaction. A sixth-power interaction picked out two dimensions instead.
 
@@ -393,15 +415,17 @@ The memory test gave us no reason to prefer three dimensions over two.
 
 Then we took away the minimum signal strength. The detector could now read the direction of rotation however faint the signal became. Even a freely spreading wave passed in all five dimensions.
 
-One detector could still read a zero or a one long after another had lost the signal. **How long a memory lasts depends both on what stores it and on what reads it.**
+Two dimensions were enough for a bit. To ask what dimensions an observer needs, I’d have to say how long a record must last and how faint a signal the observer can read. **The lifetime of a memory depends on both the storage medium and the reader.**
 
-### 10. What do worlds with observers have in common?
+### 10. What kind of world lets an observer do experiments?
+
+What else does it take to do an experiment besides remembering a bit? An observer needs to tell signals apart, order events and decide which of several possible laws fits the observations.
 
 While we were discussing the article, I asked Astra whether these experiments had anything to do with the [anthropic principle](https://plato.stanford.edu/archives/sum2024/entries/fine-tuning/). Could the very existence of observers help explain why we see particular laws?
 
 Astra pointed out a trap. Require an observer to own a relativistic clock and of course we’d select worlds with relativistic clocks. It suggested testing whether information processing favored a common wave speed, without using speed to decide who qualified.
 
-#### If you can identify the middle frame, can you infer the force law?
+#### How often does an observer need to look?
 
 We gave our observer a window three sites wide and three scrambled snapshots at a time. Could it pick the middle frame, work out which dials were connected and identify the force law?
 
@@ -417,7 +441,7 @@ None of the 32 passed the wiring test or picked the right force law. Yet all 16 
 
 Our method assumed the local readings were enough to explain changes at the center. Over four steps, disturbances from outside the window could reach it. The result tells us where this method fails. An observer with a wider window might do better.
 
-#### Do worlds that support information processing favor similar wave speeds?
+#### Do these experiments require a common wave speed?
 
 We restored frequent observations and added a second task. Could a detector tell whether two pulses had opposite signs? At our starting noise level none of the 32 reached the accuracy target. Then we halved the noise.
 
@@ -425,9 +449,13 @@ We restored frequent observations and added a second task. Could a detector tell
 
 Thirteen passed both tests. Some had nearly equal speeds. Others had gaps above 10%. Whether selecting these tracks raised or lowered the average speed gap depended on which families of tracks we included.
 
+These tasks could be done without a common wave speed. Why, then, did the speeds sometimes look more alike after we selected the successful worlds?
+
 We had made two selections. First we decided which worlds to simulate. Then we picked the ones where an observer could complete the tasks. When I first asked what a typical observer would see, I had thought only about the second choice.
 
-### 11. Can different underlying rules produce the same physical law?
+### 11. Can we infer the rules of a universe from its physical laws?
+
+If we could keep improving our instruments indefinitely, would we eventually uncover the rules underlying our universe?
 
 In our first experiment we scrambled the labels on 125 detectors. The responses at a single frequency still gave away the multiplication rule. Later we calculated the limiting wave speed to several decimal places and couldn’t even tell whether multiplication was commutative.
 
@@ -440,10 +468,10 @@ That also helps explain how we can write down precise laws of physics while know
 | Arithmetic | A vibration pattern revealed how operations combine. | Why should the assumed symmetry hold? |
 | Conservation | Discrete symmetry set the scaling exponent for a single weak mode. | Does drift accumulate over long times? |
 | Speed | Long waves approached the bound on energy transport. | Why would all matter share one limit in every direction? |
-| Time | The equations constrained the order of events. | Where does the arrow of time come from? |
+| Time | The wave obeyed the same equation in reverse. | Where does the arrow of time come from? |
 | Matter | In the modified model, some cores could not disperse into free waves. | Can they resist distortion and splitting? |
 | Clocks | A shared symmetry let different clocks measure the same time. | Could simpler interactions generate that symmetry? |
-| Gravity | Nearly inverse-square attraction coexisted with zero light bending. | What interaction could explain both attraction and bending? |
+| Gravity | A field gradient explained attraction. The neutral ray went straight. | What interaction could explain both attraction and bending? |
 | Dimensions | A readable bit did not require exactly three dimensions. | What else might constrain the number of dimensions? |
 | Observers | The sampling interval and field of view shaped what we could infer. | Which limits could better instruments or methods overcome? |
 

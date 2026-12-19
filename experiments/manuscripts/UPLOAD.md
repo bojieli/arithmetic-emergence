@@ -2,22 +2,22 @@
 Use cover.png for the article cover. Use the first line of 04-x-article.txt as the title. The text includes links inline. Use 28-findings.png in place of the text summary in Section 11 from ARITHMETIC through OBSERVERS if you prefer a single table. The numbered list gives the preceding text and a caption for each illustration. Each GIF has a still image in posters/. The optional video is a separate introduction.
 
 ## 00-main-findings.png
-Optional opening table under Main findings. Replace the text from CAN PHYSICS through WHAT DO WORLDS before Part I.
+Optional opening table under Main findings. Replace the text from HOW CAN SIMPLE ARITHMETIC through CAN WE INFER before Part I.
 
 ## 01-order.gif
-1. How can you build multiplication out of addition?  
+1. How can simple arithmetic give us a physical world?  
 After “Start at the origin with the counter at zero. Go right, then up. Now start over and go up, then right.”
 
 Both routes end at (1, 1). The counter reads one on the first route and zero on the second.
 
 ## 02-product.gif
-1. How can you build multiplication out of addition?  
+1. How can simple arithmetic give us a physical world?  
 After “Now take three steps right and two steps up. Each upward step adds three. The counter goes from zero to three to six, which wraps around to one.”
 
 Three steps right followed by two steps up compute 3 × 2 modulo five.
 
 ## 03-network.png
-How the moves connect neighboring dials  
+How could we turn those moves into a physics experiment?  
 After “Each dial interacts with the dial bearing the same label in each adjacent box. Within its own box it also interacts with the four dials reached by taking X, Y or their inverses.”
 
 The white value has four internal neighbors in turquoise. The amber link goes to the same label at the next point in space.
@@ -47,13 +47,13 @@ After “Each time we halved the amplitude, the fractional drift fell by a facto
 The factors show how much smaller the drift got when we halved the amplitude. Each dot is a simulation. Both axes use logarithmic scales.
 
 ## 08-sampling.png
-Why is the exponent N − 2?  
+Why should the number of oscillators affect the drift?  
 After “Interactions generate new patterns of oscillation. Imagine a wave that makes five complete turns as you go around our five-position circle. By the time you reach the next detector, the wave has come all the way back to the same part of its cycle.”
 
 The five gold samples all have the same height. At those positions a five-cycle wave looks exactly like a constant. The hollow dot repeats the first detector.
 
 ## 09-race.gif
-4. Why is there a limit to how fast a signal can travel?  
+4. Why is there a speed limit for signals?  
 After “We shuffled equal numbers of each kind into a table. A walk through the table using X and Y assigned different sequences of links to different signals. We started one pulse on the fastest link and another on the slowest.”
 
 The top pair shows what happens on uniform tracks. Watch the bottom pair race through two different sequences of links.
@@ -71,31 +71,31 @@ After “We left the track unstretched and allowed the 125 links between adjacen
 The dots show the largest disagreement among the 125 responses as we speed up the exchange. Both axes use logarithmic scales.
 
 ## 12-snapshots.png
-5. Can the laws of physics tell past from future?  
-After “Until now we had used the simulation’s clock. Here are three equally spaced snapshots of a wave, shuffled and stripped of timestamps. Which one came in the middle?”
+5. Why does time have a direction?  
+After “Until now we had used the simulation’s clock. Here are three equally spaced snapshots of a wave, shuffled and stripped of timestamps. Which one came in the middle? Can you tell which came first?”
 
 Three equally spaced observations from a shuffled sequence. The dots show a single component of the wave. The highlighted dot marks its crest.
 
 ## 13-formation.gif
-6. Can waves form stable particles?  
+6. What keeps a particle stable?  
 After “We started with a smooth cloud of waves and set the internal values rotating. We left the final shape for the equations to work out. Then we repeated the launch with the interactions that could hold the cloud together switched off.”
 
 The same initial cloud evolves two ways. The circles mark a radius of 50. The bright specks visualize energy density in a slice through each cloud.
 
 ## 14-survival.gif
-6. Can waves form stable particles?  
+6. What keeps a particle stable?  
 After “By the time the first cloud had lost nearly half its early core energy, the third looked almost unchanged. We extended the run from ten million to a hundred million time units.”
 
 The horizontal axis expands tenfold after the first pause. Energy is measured against the core after it formed.
 
 ## 15-entropy.png
-How energy can concentrate while entropy rises  
+What happens to entropy as the core forms?  
 After “In a separate experiment we tracked both the location of the energy and the way the kinetic energy was divided among internal patterns of motion.”
 
 Read downward through time. The left panel tracks energy by location. The right tracks how motion is shared among internal patterns.
 
 ## 16-dilation.gif
-What do we learn if we use relativity to start the clock?  
+How much should a moving clock slow down?  
 After “I started with a wave at rest. We used relativity to set the positions and timing of a moving copy.”
 
 In the same laboratory interval the resting wave completes three cycles and the moving wave about two. We supplied the transformation at launch.
@@ -131,37 +131,37 @@ After “In a separate, shorter test we turned the inertia coupling down by a te
 One clock pair from the shorter experiment. The line is the prediction from the opposite change in coupling. The dots are the new measurements at the outer sensor.
 
 ## 22-gravity.gif
-8. Does an inverse-square law explain gravity?  
+8. Why does matter attract matter?  
 After “We placed two wave concentrations side by side and let go.”
 
 The drawing magnifies the motion. The graph tracks the distance between the two centers.
 
 ## 23-inverse.png
-8. Does an inverse-square law explain gravity?  
-After “They moved toward each other. We tried seven starting distances and measured how quickly the attraction weakened.”
+8. Why does matter attract matter?  
+After “Far away, the departure from the background value falls approximately as the inverse of the distance. Acceleration depends on how rapidly that field changes with position. Doubling the distance should therefore cut the acceleration to about a quarter. We tested that prediction at seven initial separations.”
 
 The dots show the runs. The dashed line uses an independently calculated strength for inverse-square attraction.
 
 ## 24-light.gif
 Would the field that attracts matter also bend light?  
-After “For a periodic object with a static exterior field, its average strength as a source over one cycle equals its total rest energy in our units. This includes the binding energy and the energy in the exterior field.”
+After “In the smooth scalar model the field magnitude sets the scale of both rulers and clocks. [Girelli, Liberati and Sindoni](https://arxiv.org/abs/0806.4239) derived a related geometry.”
 
 The scalar model gives a straight exterior path. The curved path illustrates the deflection predicted by general relativity, enlarged for visibility.
 
 ## 25-memory.png
-9. Does memory require three dimensions?  
+9. Why do we live in three spatial dimensions?  
 After “Four dimensions gave us a different surprise. A wave that passed on a coarse grid failed on a finer one. Then we adjusted the starting width so the energy distribution had the same characteristic radius across dimensions. Four dimensions passed again.”
 
 In these refined tests, two and three dimensions supported both preparations. Four supported one. Five supported neither. A pass requires both rotation directions to remain readable.
 
 ## 26-window.gif
-If you can identify the middle frame, can you infer the force law?  
+How often does an observer need to look?  
 After “On every track the observer still picked the middle frame correctly.”
 
 The shaded window stays fixed. The lines show which sites could influence its center between observations. Passing requires all three tasks.
 
 ## 27-observer.png
-Do worlds that support information processing favor similar wave speeds?  
+Do these experiments require a common wave speed?  
 After “We restored frequent observations and added a second task. Could a detector tell whether two pulses had opposite signs? At our starting noise level none of the 32 reached the accuracy target. Then we halved the noise.”
 
 Each point is a track. The farther right it sits, the more its wave speeds differ. Compare which tracks pass as the noise falls.
