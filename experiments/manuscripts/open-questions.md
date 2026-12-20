@@ -31,3 +31,13 @@
 | 引力 | 让两个波团通过标量场相互作用。 | 吸引力近似服从平方反比律，外部的中性类光信号却不偏折。 | 什么样的场还能让光线偏折？ |
 | 空间维数 | 用旋转方向存一个比特，固定探测器的灵敏度。 | 二维和三维都能保存这个比特。 | 还有哪些物理条件会限制空间维数？ |
 | 观测者 | 只能观测三个相邻格点。 | 采样间隔一长，仍能认出中间帧，却推不出连线。 | 扩大观测范围能找回哪些信息？ |
+
+## What can a counter remember? · 计数器能记住多少步？
+
+In the [pulse experiment](../addition/report.md) we tracked complete turns. If we keep only the positions of three hands on dials with two, three and four positions, the readings repeat every twelve steps.
+
+![Each hand completes a whole number of turns between steps 7 and 19.](visuals/wide/dials.png)
+
+[脉冲实验](../addition/report.md)里的计数器会记下转过的圈数。如果只看表盘，能知道走了多少步吗？下面三个表盘分别有 2 格、3 格和 4 格。每走 12 步，三根指针就会同时回到原来的位置。
+
+![从第 7 步到第 19 步，三根指针分别转了 6 圈、4 圈和 3 圈。](zh/dials.png)

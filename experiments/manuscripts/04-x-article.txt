@@ -2,9 +2,9 @@ Is the Universe a Computation? I Simulated Several Universes with GPT-6.3 Astra 
 
 If the universe is a computation, could we discover its rules by doing physics?
 
-Last Sunday, GPT-6.3 Astra and I were talking about Levent Alpöge’s proof of the Riemann hypothesis with Claude (https://alpo.ge/remark.pdf). The conversation turned to the relationship between addition and multiplication.
+Last Sunday, GPT-6.3 Astra and I were discussing a short note by the mathematician Levent Alpöge (https://alpo.ge/remark.pdf). In it, he says he believes he and Claude found a proof of the Riemann hypothesis. We got to talking about addition and multiplication.
 
-Astra brought up eight and nine. Eight is two cubed. Multiply it by four, or two squared, and all you have to do is add the exponents. You get two to the fifth power.
+Astra picked two numbers, eight and nine. Eight is two cubed and four is two squared. To multiply eight by four, just add the exponents. You get two to the fifth power.
 
 But what happens when we add one to eight? Nine is three squared. Even the prime has changed.
 
@@ -85,30 +85,28 @@ Part I — Discovering mathematics through physics
 
 1. How can simple arithmetic give us a physical world?
 
-Suppose every step takes us to a state we’ve never visited. To add two to three, start at the third state after zero and take two more steps. To multiply three by two, take three steps twice from zero.
+Astra and I started with the simplest operation we could think of. How could we get a physical system to add one?
 
-What if a state repeats?
+We had two choices to make. Which state of the system would represent each number? What transformation would take it from one number to the next?
 
-In one of our earliest experiments, we simulated three dials with two, three and four positions. All three hands started at zero. Each step moved every hand forward one position, wrapping around to zero after a full turn.
+Imagine a row of numbered grooves with a ball resting in one of them. The number of the groove tells you the reading on the counter. In an early simulation, we wanted each pulse to nudge the ball one groove to the right.
 
-After seven steps the dials read 1, 1, 3. After nineteen steps they read 1, 1, 3 again. Every twelve steps all three hands returned to their previous positions.
+If the pulse was too short, the ball rolled back. We adjusted the pulse width and gave the ball time to settle between pulses. Starting at zero, we could send three pulses, then two more, and read off five.
 
-I could check the program’s step counter. How would someone who saw only the dials tell step seven from step nineteen?
-
-An exact count would require a record of full turns. For now, could a dial with five positions show the remainder of a product after division by five?
+Sending one sequence of pulses after another gave us addition. What about multiplication? Could the system remember the first number and add that much each time?
 
 Inspired by Stephen Wolfram’s work (https://wolframphysics.org/technical-introduction/potential-relation-to-physics/basic-concepts/index.html), we picked two simple rules.
 
-Imagine a piece of graph paper and a counter. Your horizontal position is x, your vertical position is y and the number on the counter is z. All three count from zero to four, then wrap around to zero.
+Mark a point on a sheet of graph paper. Call its coordinates x and y and the reading on a counter z. Together, these three numbers describe the state of the system. To keep the number of states finite, we let each number run from zero to four, then wrap around to zero.
 
-You can make two moves.
+We allowed just two transformations.
 
 - X moves you one step to the right. It increases x by one.
 - Y moves you one step up. It increases y by one and adds your current x to the counter.
 
 Start at the origin with the counter at zero. Does it matter whether you go right or up first?
 
-Now go right three steps and up two. The counter adds three twice. Six wraps around to one.
+Now try multiplying three by two. Go three steps right from the origin. The horizontal position stores the three. Take two steps up and the counter adds three twice. Six wraps around to one.
 
 Take a steps right and b steps up and the counter computes a × b modulo five.
 
@@ -144,9 +142,7 @@ Scramble the labels on the 125 detectors and hide the wiring diagram. Tap one os
 
 Change the shape of a bell and its pitch usually changes. Could I deduce the wiring from all the frequencies the network could produce?
 
-Astra and I tried to fool an ideal spectrometer.
-
-In our second network, X followed by Y gave the same result as Y followed by X. We chose the couplings to give both networks identical frequency spectra (https://doi.org/10.1016/S0024-3795%2803%2900483-X).
+We built a second network in which X followed by Y gave the same result as Y followed by X. Then we deliberately tuned the couplings until the two networks had identical frequency spectra (https://doi.org/10.1016/S0024-3795%2803%2900483-X). Even a perfect spectrometer couldn’t tell them apart.
 
 What else could we measure?
 
@@ -156,7 +152,7 @@ Then we found a third network. Its multiplication rule included a carry, so it t
 
 A higher frequency distinguished the two. Then we found a way to do it without changing the frequency at all.
 
-We picked the lowest nonzero frequency and watched each of the 125 oscillators. We set the tapped oscillator’s amplitude to one, scaled the others accordingly and gave opposite phases a minus sign. Then we sorted the readings.
+At the lowest nonzero frequency, we measured all 125 amplitudes relative to the oscillator we’d tapped. We gave that oscillator a value of one and used negative numbers for oscillators moving in the opposite direction. Then we sorted the readings.
 
 Counting the steps distinguishes the two networks in the figure. We proved something stronger. Given the number of modes at each frequency, the sorted list uniquely determines the group under three assumptions.
 
@@ -230,7 +226,7 @@ On a 15-site ring, adding a five-cycle wave meant that halving both amplitudes m
 
 If my meter read 1.000000 throughout the experiment, I might conclude the charge was exactly conserved. Then one day I’d turn up the transmitter and see the last digit move.
 
-That tiny drift could tell me how many oscillators were hidden in the ring. For these odd rings, excite just the simplest weak mode, measure the exponent and add two.
+The tiny drift I’d missed could tell me how many oscillators were in the ring. For the odd rings we studied, I could excite the simplest mode at low amplitude, measure the exponent and add two.
 
 Part II — How much familiar physics can emerge?
 
@@ -370,13 +366,15 @@ Relativity predicted 77.924 time units. The rhythms recorded 77.920 and 77.919.
 
 We changed which internal connections felt the push. The final speed barely changed, but the worst disagreement between the rhythms grew nearly a hundredfold. The readings depended on how the clock had accelerated.
 
-A pulse passed through a three-dimensional clock. The core held together but ran fast. A second pulse should have canceled the shift in our simplified model. One reading stayed ahead.
+In our three-dimensional simulation, a pulse passed through the clock. The core held together, but the clock ran fast. Our simplified model predicted that a second pulse would cancel the error. One of the readings was still ahead.
 
 Could we predict the drift before sending the pulse?
 
 Astra’s first three forecasts all missed by over 80%. We’d set a 20% error limit.
 
-In the full model Astra sent a weak pulse, then repeated the run with the waveform upside down. Part of the drift reversed sign. Half the difference between timing errors gave us that part. Their average gave us the part that stayed the same.
+Astra switched to the full model and sent a weak pulse. We then flipped the waveform upside down and repeated the experiment. Would a clock that had gained time now lose it?
+
+Only part of the timing error changed sign. Half the difference between the two readings gave us the part that reversed. Their average gave us the part that stayed the same.
 
 For three new waveforms Astra used both contributions to predict the effect of pulses 20 times stronger. We saved the predictions before sending the stronger pulses.
 
@@ -388,7 +386,7 @@ Suppose a clock ticking twice a second gains two ticks. Another ticking ten time
 
 What kind of interaction would change four different rates by the same fraction? We built a separate spherically symmetric model with two clocks, each with two rhythms.
 
-Both models had the same stiffness law for the background field. In one, inertia varied in proportion to stiffness. In the other, inertia stayed fixed. The clocks behaved identically at rest.
+We ran the experiment twice, using the same rule for how the stiffness of the background field changed. In the first run, inertia varied in proportion to stiffness. In the second, inertia stayed fixed. At rest, the clocks behaved identically.
 
 Keeping the ratio of stiffness to inertia fixed preserves the local wave speed. In the first model a symmetry also lets us describe the pulse’s effect on all four rhythms with a single change of time coordinate.
 
@@ -396,13 +394,13 @@ After the pulse, both sets of clocks disagreed by more than our tolerance. We ha
 
 With the symmetry intact, the disagreement fell to a quarter of its previous value and passed our test. With fixed inertia it barely changed. Longer GPU runs confirmed the result.
 
-In a shorter test we turned the inertia coupling down by 10%. Could we predict what a 10% increase would do by reversing the extra timing error?
+In a shorter test, we reduced the inertia coupling by 10% and measured the extra timing error. Suppose a clock gained one extra tick. Would it lose one tick if we set the coupling 10% above its original value?
 
-Across all six pairs, the prediction missed by less than 0.6% on both grids.
+We used that sign change to predict the timing differences for all six pairs of rhythms. The combined relative error was below 0.6% on each grid.
 
 I thought back to the conservation experiment. There a symmetry protected a quantity against change. Here a symmetry let four different rhythms share a single time coordinate.
 
-When a different clock measures the same elapsed time along the same path, I have a reason to associate that time with the path itself.
+If two clocks built on different principles agree on how much time has passed along the same path, I can begin to think of elapsed time as a property of the path itself.
 
 8. Why does matter attract matter?
 
@@ -494,15 +492,17 @@ I’d spent a lot of time thinking about how to select observers. I’d hardly n
 
 When two theories fit the same observations, my first thought is to measure more precisely.
 
-I’d now ask what to measure first. For two networks with identical spectra, watching each oscillator at a single frequency revealed the multiplication rule. Yet even the hundredth decimal place of the speed limit couldn’t distinguish three rules.
+In the experiment with the two networks, no improvement in precision could have helped. Their frequency spectra were identical. What finally gave away the multiplication rule was watching how the individual oscillators moved at a single frequency.
 
-On those tracks I could calculate the speed limit from the stiffnesses and their proportions. I never needed to know which individual links were stiff or soft. No wonder I couldn’t work out their order from the speed limit.
+The speed limit is another example. To calculate it for our tracks, I only needed to know how stiff the links were and what fraction of the links had each stiffness. Their order never entered the calculation.
 
-At school I thought the hard part of physics was remembering so many laws. Now I wonder how so few laws can explain so much when the microscopic details are so complicated.
+Even if I could measure the speed limit to a hundred decimal places, I couldn’t tell which of the three multiplication rules we’d used.
+
+At school I used to wish there were fewer laws of physics to memorize. Now I wonder how so few laws can explain so much.
 
 Perhaps part of discovering a physical law is learning which details we can ignore and which ones change the answer.
 
-Looking back, I tried to separate what we’d put into each model from what we’d learned by running it.
+That brings me back to the question I kept asking as I read the code. Which laws had we put in ourselves, and which had we discovered?
 
 ARITHMETIC
   What we specified

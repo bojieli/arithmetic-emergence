@@ -58,5 +58,5 @@ def pack(name,files):
  print(name,len(files),Path(name).stat().st_size)
 small={v:Path(v) for v in ['04-x-article.txt','UPLOAD.md','cover.png']}
 pack('x-ready.zip',{**small,**media})
-allfiles=[*Path('.').glob('0*.*'),*Path('figures').glob('*'),*Path('visuals').rglob('*'),*Path('video').rglob('*'),*[f for f in Path('film').glob('*') if f.suffix in ('.py','.md','.mp4','.srt','.sh','.txt') or f.name=='cover.png'],*[Path(v) for v in ['open-questions.md','clock-gallery.md','gallery.html','visual-index.jpg','cover.png','layout.css','build.py','package.py','README.md','UPLOAD.md']]]
+allfiles=[*Path('.').glob('0*.*'),*Path('figures').glob('*'),*Path('visuals').rglob('*'),*Path('video').rglob('*'),*[f for f in Path('film').glob('*') if f.suffix in ('.py','.md','.mp4','.srt','.sh','.txt') or f.name=='cover.png'],*[Path(v) for v in ['open-questions.md','zh/dials.png','clock-gallery.md','gallery.html','visual-index.jpg','cover.png','layout.css','build.py','package.py','README.md','UPLOAD.md']]]
 pack('arithmetic-and-physics.zip',{str(f):f for f in allfiles if f.is_file() and not f.stem.endswith('-review') and '__pycache__' not in f.parts and not f.name.startswith('.')})

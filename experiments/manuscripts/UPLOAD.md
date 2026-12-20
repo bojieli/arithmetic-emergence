@@ -12,7 +12,7 @@ Both routes end at (1, 1). The counter reads one on the first route and zero on 
 
 ## 02-product.gif
 1. How can simple arithmetic give us a physical world?  
-After “Now go right three steps and up two. The counter adds three twice. Six wraps around to one.”
+After “Now try multiplying three by two. Go three steps right from the origin. The horizontal position stores the three. Take two steps up and the counter adds three twice. Six wraps around to one.”
 
 Three steps right followed by two steps up compute 3 × 2 modulo five.
 
@@ -24,7 +24,7 @@ The white value has four internal neighbors in turquoise. The amber link goes to
 
 ## 04-detector.png
 2. Can physical measurements reveal the rules of arithmetic?  
-After “We picked the lowest nonzero frequency and watched each of the 125 oscillators. We set the tapped oscillator’s amplitude to one, scaled the others accordingly and gave opposite phases a minus sign. Then we sorted the readings.”
+After “At the lowest nonzero frequency, we measured all 125 amplitudes relative to the oscillator we’d tapped. We gave that oscillator a value of one and used negative numbers for oscillators moving in the opposite direction. Then we sorted the readings.”
 
 Each step represents detectors with equal readings. The comparison here is with a third system, where X takes 25 steps to return home.
 
@@ -180,7 +180,7 @@ Each world gets the same finer grid. The numbers show the largest difference in 
 
 ## 21-reversal.png
 What would keep different clocks in step?  
-After “In a shorter test we turned the inertia coupling down by 10%. Could we predict what a 10% increase would do by reversing the extra timing error?”
+After “In a shorter test, we reduced the inertia coupling by 10% and measured the extra timing error. Suppose a clock gained one extra tick. Would it lose one tick if we set the coupling 10% above its original value?”
 
 One clock pair from the shorter experiment. The line is the prediction from the opposite change in coupling. The dots are the new measurements at the outer sensor.
 
