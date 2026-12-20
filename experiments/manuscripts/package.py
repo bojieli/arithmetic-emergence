@@ -49,7 +49,7 @@ for i,(cap,path) in enumerate(figures,1):
  media[name]=Path(path)
  if name.endswith('gif'):media['posters/'+name[:-3]+'png']=Path(path).with_suffix('.png')
  guide.extend(['## '+name,re.findall('^##+ (.*)',pre,re.M)[-1]+'  ','After “'+pre.splitlines()[-1].replace('*','')+'”','',cap,''])
-guide.extend(['## 28-findings.png','Optional image for the closing table in Section 12. Replace the text from ARITHMETIC through OBSERVERS before “I keep coming back to those 125 detectors.”',''])
+guide.extend(['## 28-findings.png','Optional image for the closing table in Section 12. Replace the text from ARITHMETIC through OBSERVERS before “At school I studied mechanics, heat and optics”',''])
 Path('UPLOAD.md').write_text('\n'.join(guide))
 def pack(name,files):
  with zipfile.ZipFile(name,'w',zipfile.ZIP_DEFLATED,compresslevel=3) as z:

@@ -90,7 +90,7 @@ Rearrange the springs and pull just as hard. Each spring stretches by the same a
 
 ## 09c-wavefront.gif
 Could a shorter wave outrun them?  
-After “Energy must pass from neighbor to neighbor. For this arrangement of links we bounded the speed of energy transport by comparing the energy carried at each frequency with the amount that can pass a point per unit time.”
+After “On a grid with finite spacing it could. We drew a line starting at the leading edge of the pulse and moving just a little faster than a long wave. As we refined the grid, how much energy got past the line?”
 
 The dashed line starts at the front of the pulse and travels slightly faster than a long wave. The orange tail beyond it is exaggerated to illustrate the trend.
 
@@ -124,29 +124,35 @@ After “I gave them the same pictures and quadrupled the force in the equation.
 
 The lower wave reaches the third position in half the time.
 
+## 12d-timearrow.gif
+Can entropy tell us which way time runs?  
+After “We put almost all the kinetic energy into one group and called that instant zero. From this one state we calculated what would happen next and what would have happened before.”
+
+We calculated the two sides independently. The curves show changes from the starting value over the first 60 time units in each direction.
+
+## 12e-entropy.png
+Can entropy tell us which way time runs?  
+After “We also tried starting with the kinetic energy spread evenly along the track. Energy gathered in a few places even as the motion spread across more kinds of vibration.”
+
+Read downward through time. The left panel tracks energy by location. The right tracks how motion is shared among internal patterns.
+
 ## 13-formation.gif
-6. What keeps a particle stable?  
+How long could a wave packet last?  
 After “We started with a smooth cloud of waves and set the internal values rotating. We left the final shape for the equations to work out. Then we repeated the launch with the interactions that could hold the cloud together switched off.”
 
 The same initial cloud evolves two ways. The circles mark a radius of 50. The bright specks visualize energy density in a slice through each cloud.
 
 ## 14-survival.gif
-6. What keeps a particle stable?  
-After “By the time the first cloud had lost nearly half its early core energy, the third looked almost unchanged. We extended the run from ten million to a hundred million time units.”
+How long could a wave packet last?  
+After “We let the simulation run ten times as long.”
 
 The orange dots mark 10 million and 100 million time units. Energy is measured against the core after it formed.
 
 ## 14b-threshold.png
-Could a conservation law keep the wave from dispersing completely?  
+Could the equations rule out complete dispersal?  
 After “Suppose the entire core dispersed into weak, freely traveling waves. Together those waves would have to carry away all its charge. The equations put a lower bound on the energy that free waves need to carry a given charge.”
 
 Both rotating cores lie below the minimum energy that free waves need to carry the same charge.
-
-## 15-entropy.png
-What happens to entropy as the core forms?  
-After “We tracked where the energy went and how the kinetic energy was shared among modes.”
-
-Read downward through time. The left panel tracks energy by location. The right tracks how motion is shared among internal patterns.
 
 ## 16-dilation.gif
 How much should a moving clock slow down?  
@@ -161,14 +167,14 @@ After “We calibrated two rhythms at rest and varied the interaction across spa
 The two curves show the small errors relative to the elapsed time predicted from the path. The vertical unit is one thousandth of a time unit.
 
 ## 18-retention.png
-Does it matter how the clock accelerates?  
-After “We changed which internal connections felt the push. The final speed barely changed, but the worst disagreement between the rhythms grew nearly a hundredfold. The readings depended on how the clock had accelerated.”
+The clock still ticks. Does it keep good time?  
+After “We built a wave clock in three dimensions and asked the question from Section 6 first. Could it hold its energy near the center?”
 
 We measured how much energy stayed near the center of a bound clock and a freely spreading wave.
 
 ## 19-drift.png
-Does it matter how the clock accelerates?  
-After “For three new waveforms Astra used both contributions to predict the effect of pulses 20 times stronger. We saved the predictions before sending the stronger pulses.”
+The clock still ticks. Does it keep good time?  
+After “For three new waveforms, Astra measured both contributions with weak pulses and predicted the timing errors for pulses 20 times stronger. We saved the predictions before sending the strong pulses.”
 
 The turquoise curves predict the first rhythm’s timing error after two different disturbances. The gold dots show measurements. The full comparison used readings every half unit.
 
@@ -191,7 +197,7 @@ After “We used a different set of equations here. We placed two cores at rest 
 The drawing magnifies the motion. The graph tracks the distance between the two centers.
 
 ## 23-inverse.png
-8. Why does matter attract matter?  
+What happens when we double the distance?  
 After “Far away, the departure from the background value falls approximately as the inverse of the distance. Acceleration depends on how rapidly that field changes with position. Doubling the distance should therefore cut the acceleration to about a quarter. We tested that prediction at seven initial separations.”
 
 The dots show the runs. The dashed line uses an independently calculated strength for inverse-square attraction.
@@ -233,4 +239,4 @@ After “We restored frequent observations and added a second task. Could a dete
 Each point is a track. The farther right it sits, the more its wave speeds differ. Compare which tracks pass as the noise falls.
 
 ## 28-findings.png
-Optional image for the closing table in Section 12. Replace the text from ARITHMETIC through OBSERVERS before “I keep coming back to those 125 detectors.”
+Optional image for the closing table in Section 12. Replace the text from ARITHMETIC through OBSERVERS before “At school I studied mechanics, heat and optics”

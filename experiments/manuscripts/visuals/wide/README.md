@@ -1,6 +1,6 @@
 # Article figures
 
-The paths in `04-x-article.md` set the reading order. Each animated GIF has a PNG of the final frame for print and reduced motion. The 38 figures measure 1440 × 810. The cover and the optional summary table measure 1920 × 1080.
+The paths in `04-x-article.md` set the reading order. Each animated GIF has a PNG of the final frame for print and reduced motion. The 39 figures measure 1440 × 810. The cover and the optional summary table measure 1920 × 1080.
 
 Run these commands from `manuscripts` in the research workspace. The renderers use Python, NumPy, Pillow, the local fonts and helpers in `visuals/story`. The document build also uses Pandoc, Chrome and Poppler. The raw experiment folders are outside the publication archive.
 
@@ -8,6 +8,7 @@ Run these commands from `manuscripts` in the research workspace. The renderers u
 python3 visuals/wide/companions.py
 python3 visuals/wide/duration.py
 python3 visuals/wide/dimensions.py
+python3 visuals/wide/timearrow.py
 python3 visuals/wide/plots.py
 python3 visuals/wide/tests.py
 python3 visuals/wide/discovery.py controls window
@@ -25,4 +26,4 @@ The gallery separates seven earlier clock illustrations from the article. The up
 
 The three-site window shows potential influences between observations, not particle trajectories. The pass counts use the native-law rows in round1094/observer/controls.csv and the thresholds in round1095/selection/selection.py. The primary tracks are IDs 8 through 39. The remaining 16 tracks are controls. The interactive question uses the three archived R535 snapshots. The HTML hides the answer only while the quiz is active, and the PDF shows the explanation.
 
-The conversation about the anthropic principle in Section 10 paraphrases the author’s question, the assistant’s circularity example and the follow-up request for experiments on 16 December 2026. The article draws no conclusion about the frequency of intelligent observers.
+The conversation about the anthropic principle in the introduction to Part III paraphrases the author’s question, the assistant’s circularity example and the follow-up request for experiments on 16 December 2026. The article draws no conclusion about the frequency of intelligent observers.

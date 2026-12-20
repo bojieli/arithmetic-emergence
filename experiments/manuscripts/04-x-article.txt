@@ -20,8 +20,8 @@ Main findings
 
 HOW DO ADDITION AND MULTIPLICATION ARISE FROM STATES AND TRANSFORMATIONS?
   Main finding
-    Repeated addition gives a product modulo five. We used that arithmetic
-    to decide which oscillators interact.
+    Joining two sequences of pulses gave us addition. Storing the number
+    to add at each step gave us multiplication.
 
 CAN PHYSICAL MEASUREMENTS REVEAL THE RULES OF ARITHMETIC?
   Main finding
@@ -35,13 +35,13 @@ DOES THE EMERGENCE OF PHYSICAL LAWS FOLLOW A SCALING LAW?
 
 WHY IS THERE A SPEED LIMIT FOR SIGNALS?
   Main finding
-    Energy had to pass between neighbors. Long waves approached the upper
-    bound on energy transport.
+    As the grid got finer, the energy beyond the limiting front tended to
+    zero. Long waves could approach that limit.
 
 DO THE LAWS OF PHYSICS GIVE TIME A DIRECTION?
   Main finding
-    The wave equation let us measure elapsed time. It allowed the same
-    motion in reverse.
+    The equations were reversible. From a specially prepared state, the
+    entropy of the kinetic energy split rose in both time directions.
 
 WHAT KEEPS A PARTICLE STABLE?
   Main finding
@@ -55,8 +55,8 @@ WHY DO DIFFERENT CLOCKS MEASURE THE SAME ELAPSED TIME?
 
 WHY DOES MATTER ATTRACT MATTER?
   Main finding
-    Each core changed the surrounding field in a way that drew the other
-    toward it. The attraction was nearly inverse square.
+    Each core changed the field and drew the other closer. The attraction
+    was nearly inverse square, yet a neutral light ray went straight.
 
 WHY DO WE LIVE IN THREE SPATIAL DIMENSIONS?
   Main finding
@@ -85,7 +85,7 @@ In school, I learned many of the laws of physics by heart. I rarely stopped to w
 
 This time I could change the rules of a universe myself. I was surprised by how much familiar physics I could derive from a few simple rules, even on a small grid.
 
-Every time I recognized a law, I went back to the code. Had we put it into the equations ourselves? If we changed one rule, would the law survive?
+Whenever a familiar law turned up, I went back to the code. Had we written it into the equations ourselves? If we changed one rule, which laws would survive?
 
 Part I — Where does mathematics come from?
 
@@ -176,7 +176,9 @@ That’s how we could recover any five missing entries with exact readings and a
 
 In a related system with 625 sites we needed two frequency bands. We could scramble the labels separately for each band. With noisy readings, some of the candidate systems became hard to distinguish.
 
-I was used to doing multiplication to predict how a wave would move. Here I could watch a wave move and recover the rule for multiplication.
+I usually use multiplication to calculate how a wave moves. This time I used the motion of a wave to recover the multiplication rule.
+
+Scrambling the labels left the relationships between oscillators intact. What would happen to the physics if we changed those relationships?
 
 3. Does the emergence of physical laws follow a scaling law?
 
@@ -236,11 +238,13 @@ The tiny drift I’d missed could tell me how many oscillators were in the ring.
 
 Part II — Where do the laws of physics come from?
 
-Changing the number of oscillators changed the law we measured. If we went further and replaced the arithmetic itself, which laws would survive?
+Just two extra oscillators changed how closely the charge was conserved. Could any law survive a change as drastic as replacing the entire arithmetic?
 
 4. Why is there a speed limit for signals?
 
-If I send a signal down a track, how soon can someone at the far end receive it? Could I get it there sooner with a shorter pulse or a different mode of vibration?
+On our track each site could push only its neighbors. To send a message to someone far away, I had to pass a disturbance along the line. How fast could I do that? Would a shorter pulse get there sooner?
+
+We started with a race.
 
 Identical links would give every wave the same speed scale from the start. We chose five stiffnesses. A track made of the stiffest links was over three times as fast as one made of the softest.
 
@@ -254,25 +258,33 @@ Over a long distance, each pulse encounters the five kinds of links in nearly eq
 
 Could a shorter wave outrun them?
 
-Energy must pass from neighbor to neighbor. For this arrangement of links we bounded the speed of energy transport by comparing the energy carried at each frequency with the amount that can pass a point per unit time.
+Could a sufficiently sensitive detector pick up a faint disturbance ahead of the long wave?
 
-For the launches we studied, the energy beyond that line tends to zero as the grid gets finer. Broad pulses can approach the long-wave speed arbitrarily closely.
+On a grid with finite spacing it could. We drew a line starting at the leading edge of the pulse and moving just a little faster than a long wave. As we refined the grid, how much energy got past the line?
 
-The bound on energy transport and the speed we could approach with a real pulse gave us the same number.
+This was the same question we’d asked about conservation. Would the discrepancy vanish on a finer grid?
+
+We compared the energy in each frequency with the rate at which it could cross a point. For these tracks and initial conditions, if the line moves even slightly faster than a long wave, the energy beyond it tends to zero as the grid spacing tends to zero.
+
+Slow the line down just below the long-wave speed and a sufficiently broad pulse can overtake it. The two calculations pin down the same limit.
 
 We replaced our arithmetic with two other systems where the order of moves made no difference. Both gave the same limit. Measuring that speed alone would never reveal the hidden multiplication rule.
 
 Does speed depend on direction?
 
+Imagine sitting in a windowless room with a ring of detectors. If I sent a pulse from the center, could the arrival times tell me which way the room was oriented relative to the grid?
+
 On a two-dimensional grid with independently arranged rows, long waves traveled equally fast in the directions we tested. Then we repeated the pattern along diagonals.
 
-The wavefront became an ellipse. Travel time alone now gave away the direction.
+The nearly circular wavefront stretched into an ellipse. The first two detectors to register the pulse picked out the fastest axis.
 
 Can different modes converge on a common speed?
 
 On an unstretched track, we let the 125 links between neighbors exchange energy reversibly at fixed mean stiffness. We compared the frequency shifts of all 125 modes in response to long waves.
 
-Doubling the exchange rate roughly quartered the largest discrepancy. A speed limit tells us how fast energy can travel. Whether different waves approach the same speed is a separate question.
+Doubling the exchange rate roughly quartered the largest discrepancy.
+
+I’d set out to measure one speed. I ended up with three questions. How fast can energy travel? Does the answer depend on direction? Does it depend on the kind of wave?
 
 5. Do the laws of physics give time a direction?
 
@@ -308,15 +320,41 @@ Play a film backward and velocities reverse, but accelerations stay the same. Th
 
 In this simulated universe the field at any instant determines the forces at that instant. Reverse the film and each frame still has the same field, the same forces and the same accelerations. Even with every frame in hand, we could play the film either way and satisfy the equation of motion throughout.
 
-So why did I pick the ripples spreading outward?
+Could we make the waves retrace their steps?
 
-A single pebble will set off an expanding ring of ripples. For waves to converge on one spot, they’d have to start out in just the right places, moving in just the right directions.
+At the pond I can’t reverse every current at once. In the simulation I could multiply every oscillator’s momentum by −1.
 
-I guessed the film was running backward because I knew how ripples usually start.
+We let the system evolve for 400 time units, reversed all the momenta and waited another 400. The oscillators returned almost exactly to their starting positions, moving in the opposite directions.
+
+Then we made one extra change at the turnaround. We flipped an internal component of the motion in a way that left the kinetic energy at every site unchanged. This time the system missed its starting point by a wide margin.
+
+Knowing how much energy there is at every point on a pond wouldn’t tell me how to send a ripple back to the pebble. I’d also need to know how all the currents fit together.
+
+Can entropy tell us which way time runs?
+
+In school I learned to associate the direction of time with increasing entropy. If the equations work equally well backward, how does entropy know which way to increase?
+
+On a track of 128 sites, we divided the internal vibrations into three groups. Suppose I tell you only how much kinetic energy each group has. How many different microscopic motions would fit that description?
+
+Put almost all the energy in one group and the other two have to be nearly still. Share it among the three and there are usually far more ways to arrange the motion.
+
+We used this count to define an entropy for the division of kinetic energy among the three groups. It leaves out much of what we’d need to know about the thermodynamic entropy of the whole system.
+
+We put almost all the kinetic energy into one group and called that instant zero. From this one state we calculated what would happen next and what would have happened before.
+
+Moving away from zero in either direction, the entropy rose sharply. When we chose the initial momenta in random directions instead, we saw almost no such change.
+
+We also tried starting with the kinetic energy spread evenly along the track. Energy gathered in a few places even as the motion spread across more kinds of vibration.
+
+Back at the pond, a single pebble can start an expanding ripple. To get the waves to meet at one point I’d have to arrange the initial water level and currents with extraordinary care.
+
+I could guess which way the film was running because I knew how ripples usually start. Look again at the two curves. In both directions entropy rose as we moved away from the state we’d carefully prepared. The equations alone couldn’t tell us which way was the future.
 
 6. What keeps a particle stable?
 
-Waves tend to spread out. If a particle is made of waves, what keeps it together? And how could we tell whether it was stable or just very slow to decay?
+After a clap of thunder, the sound spreads in all directions. Yet we’d just seen waves concentrate energy in a few places. If that energy stayed together, could we get something like a particle?
+
+How long could a wave packet last?
 
 Physicists have studied long-lived concentrations of oscillating fields called oscillons. Fodor and colleagues (https://arxiv.org/abs/0906.4160), for example, calculated how slowly they can radiate energy. I wanted to see what our arithmetic connections would allow.
 
@@ -326,13 +364,17 @@ Some energy escaped. The rest gathered into a small oscillating core.
 
 We launched three wave packets with the same energy. One began at rest, one rotated in a random internal direction, and one used the pattern we expected to last longest.
 
-By the time the first cloud had lost nearly half its early core energy, the third looked almost unchanged. We extended the run from ten million to a hundred million time units.
+By the time the first core had lost nearly half its energy, the third looked almost unchanged.
 
-In this spherically symmetric run, the core still held over 99% of its early energy at ten million time units, about four fifths of the launch energy. Then came a sharp drop. Its timing shifted with the time step.
+At ten million time units, that third core still held over 99% of the energy it had just after it formed. Had we stopped there, I might have called it stable.
 
-Could a conservation law keep the wave from dispersing completely?
+We let the simulation run ten times as long.
 
-If we never saw a drop, could the equations tell us whether the core could disperse?
+The energy dropped sharply. At a hundred million time units the core held about 78% of its early energy. The drop shifted when we changed the time step, so this spherically symmetric simulation gave us no precise lifetime.
+
+Could the equations rule out complete dispersal?
+
+Even if the core survived another tenfold increase, we’d still have only a lower bound on its lifetime. I thought back to the nearly conserved charge in Section 3. If we made it exactly conserved and the packet dispersed, where would the charge go?
 
 We changed the interactions to give internal rotations continuous symmetry. The charge that drifted in Section 3 was now exactly conserved.
 
@@ -340,21 +382,15 @@ Suppose the entire core dispersed into weak, freely traveling waves. Together th
 
 Even if we spent their entire energy budget on free waves, the waves couldn’t carry away all the charge. The cores could still split or radiate some energy.
 
-What happens to entropy as the core forms?
-
-Our wave movie made sense in either direction. If we look for an arrow of time in rising entropy, what happens as energy gathers into a core?
-
-We tracked where the energy went and how the kinetic energy was shared among modes.
-
-Energy concentrated in space while kinetic energy spread from one mode to three. More microscopic arrangements of momenta could produce those totals. By this count, entropy rose as the core contracted.
-
-Watching a core survive tells me how long it has lasted. To explain its stability I have to work out how it could come apart, and which of those possibilities the conservation laws forbid.
+In Section 3 I’d used symmetry to predict how far a meter reading could drift. Now, without running the simulation a single step further, a conservation law could rule out one way for matter to come apart.
 
 7. Why do different clocks measure the same elapsed time?
 
-A mechanical watch counts swings of a balance wheel. An atomic clock uses an atomic transition. Why should taking them on the same trip affect such different mechanisms in exactly the same proportion?
+Suppose I set a mechanical watch and an atomic clock to the same time and take them on a spaceship. We accelerate, slow down and eventually come home. Will the clocks still agree?
 
-We used two oscillations in a single core as our clocks. That way, both clocks took exactly the same path.
+One counts the swings of a balance wheel. The other uses the frequency of an atomic transition. Why should such different processes give me the same duration for the trip?
+
+In the simulation we used two vibrations of the same wave packet as clocks. That way we knew they followed the same path.
 
 Relativity tells me how much time an ideal clock should record along a path. The clock hypothesis (https://iopscience.iop.org/article/10.1088/1742-6596/2482/1/012009) says the path suffices even during acceleration. How could the moving parts inside a clock know about that path?
 
@@ -370,21 +406,23 @@ We calibrated two rhythms at rest and varied the interaction across space to pus
 
 Relativity predicted 77.924 time units. The rhythms recorded 77.920 and 77.919.
 
-We changed which internal connections felt the push. The final speed barely changed, but the worst disagreement between the rhythms grew nearly a hundredfold. The readings depended on how the clock had accelerated.
+We applied the push to a different set of internal connections. The final speed barely changed, but the largest disagreement between the clocks grew nearly a hundredfold.
 
-In our three-dimensional simulation, a pulse passed through the clock. The core held together, but the clock ran fast. Our simplified model predicted that a second pulse would cancel the error. One of the readings was still ahead.
+The same force that moved the clock could also disturb the vibration we used to tell time. Could we separate those effects?
 
-Could we predict the drift before sending the pulse?
+The clock still ticks. Does it keep good time?
 
-Astra’s first three forecasts all missed by over 80%. We’d set a 20% error limit.
+We built a wave clock in three dimensions and asked the question from Section 6 first. Could it hold its energy near the center?
 
-Astra switched to the full model and sent a weak pulse. We then flipped the waveform upside down and repeated the experiment. Would a clock that had gained time now lose it?
+A pulse passed through the clock. The core held together but the clock ran fast. A second pulse should have canceled the error according to our simplified model. One reading stayed ahead.
 
-Only part of the timing error changed sign. Half the difference between the two readings gave us the part that reversed. Their average gave us the part that stayed the same.
+All three predictions Astra made with that model missed by over 80%. We’d set a limit of 20%.
 
-For three new waveforms Astra used both contributions to predict the effect of pulses 20 times stronger. We saved the predictions before sending the stronger pulses.
+Astra went back to the full equations and sent a weak pulse twice, flipping the waveform upside down the second time. Part of the timing error changed sign and part stayed the same. Adding and subtracting the two readings let us isolate the two contributions.
 
-All six forecasts passed, with errors of about 1% to 17% on the finer grid. All three waveforms failed the original test of the clock itself. We could predict how far the clocks would drift. They still drifted.
+For three new waveforms, Astra measured both contributions with weak pulses and predicted the timing errors for pulses 20 times stronger. We saved the predictions before sending the strong pulses.
+
+All six forecasts passed, with errors of about 1% to 17% on the finer grid. All three waveforms failed the original test of the clock itself. We’d learned to predict the error in a clock that still kept poor time.
 
 What would keep different clocks in step?
 
@@ -404,9 +442,9 @@ In a shorter test, we reduced the inertia coupling by 10% and measured the extra
 
 We used that sign change to predict the timing differences for all six pairs of rhythms. The combined relative error was below 0.6% on each grid.
 
-I thought back to the conservation experiment. There a symmetry protected a quantity against change. Here a symmetry let four different rhythms share a single time coordinate.
+Back on the spaceship, if my watch fell a minute behind the atomic clock, I’d know at least one clock had drifted. If every process I could use to tell time slowed by exactly the same fraction, what could I compare it with?
 
-If two clocks built on different principles agree on how much time has passed along the same path, I can begin to think of elapsed time as a property of the path itself.
+In Section 3 a symmetry gave us a conserved quantity. Here a symmetry let four rhythms share a time coordinate. When the duration of a trip no longer depends on which clock I take along, I can start to think of it as a property of the journey itself.
 
 8. Why does matter attract matter?
 
@@ -420,11 +458,23 @@ Square the readings at each site, add them and take the square root. That gives 
 
 In a static field, the equation of motion tells us that a slow-moving probe accelerates toward smaller field magnitudes. Here that means toward the core.
 
+What happens when we double the distance?
+
 Far away, the departure from the background value falls approximately as the inverse of the distance. Acceleration depends on how rapidly that field changes with position. Doubling the distance should therefore cut the acceleration to about a quarter. We tested that prediction at seven initial separations.
 
 Newton’s inverse-square law gives an exponent of two. We fitted 2.016 on the finer grid. The seven initial separations ranged from 200 to 320. We imposed axial symmetry, and the estimate varied with the measurement interval.
 
-For a periodic body with a static exterior field, its average strength as a source equals its total rest energy in our units, including binding energy and the exterior field’s energy.
+How much gravity does a body produce?
+
+An inverse-square law tells me how much weaker the attraction gets when I move two bodies apart. To predict the force at a given distance, I still need to know how strong a field each body produces.
+
+Does energy in the internal vibrations count? If two bodies bind together and radiate energy, does the object left behind produce a weaker field?
+
+For a body with periodic internal motion and a static exterior, we could work this out two ways. We derived the source strength from the field far away. Independently, we added up the energy in the fields that made up the body.
+
+In our units, the strength of the gravitational source averaged over one cycle equals the body’s total rest energy. That includes internal motion, binding energy and even the energy in the field outside the body.
+
+I could learn how much energy a body held at rest just by measuring the field it produced at a distance.
 
 Would the field that attracts matter also bend light?
 
@@ -452,7 +502,9 @@ There’s a catch. On our graph paper, the counter could show different numbers 
 
 Could a wave packet hold together in another dimension?
 
-This time we chose the dimension ourselves. We used a simplified model with the same kind of charge conservation we introduced in Section 6. We assumed the packet looked the same in every direction and varied only the number of spatial dimensions.
+In Section 6, charge conservation ruled out complete dispersal for two packets. In Section 8, a packet produced a field around it. What would happen to the packet and its field if we changed the dimension?
+
+We chose a simplified model with an exactly conserved charge. We assumed the packet looked the same in every direction and varied only the number of spatial dimensions.
 
 Does conservation of charge keep a packet together? Think of a drop of ink in water. The amount of ink stays the same as it spreads. We wanted to know how much charge would stay close to the center.
 
@@ -496,7 +548,7 @@ Four dimensions gave us a different surprise. A wave that passed on a coarse gri
 
 Then we took away the minimum signal strength. The detector could now read the direction of rotation however faint the signal became. Even a freely spreading wave passed in all five dimensions.
 
-I’d been asking how long the wave retained the information. The wave could still be rotating, yet the moment the signal grew too faint for the instrument, the observer had lost the memory.
+How long a memory lasts depends on both the medium and the reader.
 
 11. How do an observer’s abilities affect the laws they discover?
 
@@ -524,7 +576,7 @@ Astra suggested leaving speed out of the selection process. First pick the world
 
 We restored frequent observations and added a second task. Could a detector tell whether two pulses had opposite signs? At our starting noise level none of the 32 reached the accuracy target. Then we halved the noise.
 
-Thirteen passed both tests. Some had nearly equal speeds. Others had gaps above 10%. Whether selecting these tracks raised or lowered the average speed gap depended on which families of tracks we included.
+Thirteen passed both tests. Some had nearly equal speeds. Others had gaps above 10%. We compared the average speed gap before and after selection. Leaving out one family of tracks could reverse the result.
 
 An observer could do both tasks without a common wave speed. Whether the successful worlds tended to have more similar speeds was a different question.
 
@@ -540,7 +592,7 @@ The speed limit is another example. To calculate it for our tracks, I only neede
 
 Even if I could measure the speed limit to a hundred decimal places, I couldn’t tell which of the three multiplication rules we’d used.
 
-At school I used to wish there were fewer laws of physics to memorize. Now I wonder how so few laws can explain so much.
+The same thing that made the law useful across so many different tracks made it useless for recovering the wiring. The order of the links had dropped out.
 
 Perhaps part of discovering a physical law is learning which details we can ignore and which ones change the answer.
 
@@ -572,11 +624,11 @@ SPEED
 
 TIME
   What we specified
-    A force law and snapshots without timestamps.
+    Most kinetic energy in one group of modes.
   What we learned
-    We recovered intervals. Either direction fit the law.
+    The entropy of the energy split rose in both time directions.
   What remains open
-    What could tell us which frame came first?
+    What could produce that initial state?
 
 MATTER
   What we specified
@@ -626,11 +678,20 @@ OBSERVERS
   What remains open
     What could a wider view recover?
 
-I keep coming back to those 125 detectors. We used a multiplication rule to decide how the oscillators would interact. Then we recovered that rule from the detector readings.
+At school I studied mechanics, heat and optics in separate chapters. I memorized the formulas that way too. Looking back at the experiments, I was struck by how closely those laws fit together.
 
-But we supplied the detectors. We chose which oscillations would keep time. We even wrote the observer into the program, right down to the procedure for inferring the multiplication rule.
+- We started with states and transformations and built addition and multiplication.
+- We used multiplication to decide which oscillators interacted.
+- The symmetries of those interactions told us which quantities were conserved.
+- Conservation laws ruled out some ways a particle could come apart.
+- Whether a particle could hold together also depended on the dimension of space.
+- When we built clocks out of matter, the equations governing that matter determined whether the clocks agreed.
+- With matter that could store a record and oscillations that could keep time, an observer could compare two experiments.
+- And from the readings of 125 detectors, an observer could recover the multiplication rule we’d started with.
 
-We’d seen how an observer could discover multiplication. Where would the observer come from?
+We used several different models along the way. We supplied the detectors, chose the vibrations that would keep time and wrote the observer’s procedure for inferring the multiplication rule.
+
+Where would the observer itself come from?
 
 In our own universe, the materials we use to build detectors, the atoms in atomic clocks, the brains of physicists and the 32 GPUs Astra used to run these simulations all obey the very laws we’re trying to discover.
 
