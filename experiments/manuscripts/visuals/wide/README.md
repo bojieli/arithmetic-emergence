@@ -1,12 +1,13 @@
 # Article figures
 
-The paths in `04-x-article.md` set the reading order. Each animated GIF has a PNG of the final frame for print and reduced motion. The 36 figures measure 1440 × 810. The cover and the optional summary table measure 1920 × 1080.
+The paths in `04-x-article.md` set the reading order. Each animated GIF has a PNG of the final frame for print and reduced motion. The 38 figures measure 1440 × 810. The cover and the optional summary table measure 1920 × 1080.
 
 Run these commands from `manuscripts` in the research workspace. The renderers use Python, NumPy, Pillow, the local fonts and helpers in `visuals/story`. The document build also uses Pandoc, Chrome and Poppler. The raw experiment folders are outside the publication archive.
 
 ```sh
 python3 visuals/wide/companions.py
 python3 visuals/wide/duration.py
+python3 visuals/wide/dimensions.py
 python3 visuals/wide/plots.py
 python3 visuals/wide/tests.py
 python3 visuals/wide/discovery.py controls window

@@ -18,7 +18,7 @@ Over the next few days, Astra and I ran more than 10,000 simulations across seve
 
 Main findings
 
-HOW CAN SIMPLE ARITHMETIC GIVE US A PHYSICAL WORLD?
+HOW DO ADDITION AND MULTIPLICATION ARISE FROM STATES AND TRANSFORMATIONS?
   Main finding
     Repeated addition gives a product modulo five. We used that arithmetic
     to decide which oscillators interact.
@@ -28,7 +28,7 @@ CAN PHYSICAL MEASUREMENTS REVEAL THE RULES OF ARITHMETIC?
     Given certain symmetries, comparing vibrations at one frequency
     revealed the multiplication rule.
 
-DO EMERGING PHYSICAL LAWS FOLLOW SCALING LAWS?
+DOES THE EMERGENCE OF PHYSICAL LAWS FOLLOW A SCALING LAW?
   Main finding
     For weak waves, the fractional change in charge followed a power law.
     Its exponent depended on the ring size and the modes we excited.
@@ -48,7 +48,7 @@ WHAT KEEPS A PARTICLE STABLE?
     In the modified model, some cores had too little energy to disperse
     into free waves carrying all their charge.
 
-WHY SHOULD DIFFERENT CLOCKS AGREE?
+WHY DO DIFFERENT CLOCKS MEASURE THE SAME ELAPSED TIME?
   Main finding
     With a particular symmetry in the equations, a pulse changed four
     clock rates by nearly the same fraction.
@@ -60,13 +60,19 @@ WHY DOES MATTER ATTRACT MATTER?
 
 WHY DO WE LIVE IN THREE SPATIAL DIMENSIONS?
   Main finding
-    A bit could survive in two dimensions as well as three. This simple
-    memory requirement did not single out three.
+    In our model, only three dimensions allowed a static exterior of
+    finite energy and binding at arbitrarily small charge.
 
-WHAT KIND OF WORLD LETS AN OBSERVER DO EXPERIMENTS?
+WHAT KIND OF UNIVERSE COULD PRODUCE AN OBSERVER?
   Main finding
-    Observers could distinguish signals and infer forces even in worlds
-    where wave speeds differed by more than 10%.
+    We tested one requirement for comparing measurements. A bit stayed
+    readable in two and three dimensions. Its lifetime depended on the
+    detector.
+
+HOW DO AN OBSERVER’S ABILITIES AFFECT THE LAWS THEY DISCOVER?
+  Main finding
+    Sampling less often, the program still found the middle frame but
+    chose the wrong force law.
 
 CAN WE INFER THE RULES OF A UNIVERSE FROM ITS PHYSICAL LAWS?
   Main finding
@@ -81,9 +87,9 @@ This time I could change the rules of a universe myself. I was surprised by how 
 
 Every time I recognized a law, I went back to the code. Had we put it into the equations ourselves? If we changed one rule, would the law survive?
 
-Part I — Discovering mathematics through physics
+Part I — Where does mathematics come from?
 
-1. How can simple arithmetic give us a physical world?
+1. How do addition and multiplication arise from states and transformations?
 
 Astra and I started with the simplest operation we could think of. How could we get a physical system to add one?
 
@@ -172,7 +178,7 @@ In a related system with 625 sites we needed two frequency bands. We could scram
 
 I was used to doing multiplication to predict how a wave would move. Here I could watch a wave move and recover the rule for multiplication.
 
-3. Do emerging physical laws follow scaling laws?
+3. Does the emergence of physical laws follow a scaling law?
 
 If I replaced a continuous track with a row of discrete sites, would the same quantities still be conserved?
 
@@ -228,7 +234,7 @@ If my meter read 1.000000 throughout the experiment, I might conclude the charge
 
 The tiny drift I’d missed could tell me how many oscillators were in the ring. For the odd rings we studied, I could excite the simplest mode at low amplitude, measure the exponent and add two.
 
-Part II — How much familiar physics can emerge?
+Part II — Where do the laws of physics come from?
 
 Changing the number of oscillators changed the law we measured. If we went further and replaced the arithmetic itself, which laws would survive?
 
@@ -344,7 +350,7 @@ Energy concentrated in space while kinetic energy spread from one mode to three.
 
 Watching a core survive tells me how long it has lasted. To explain its stability I have to work out how it could come apart, and which of those possibilities the conservation laws forbid.
 
-7. Why should different clocks agree?
+7. Why do different clocks measure the same elapsed time?
 
 A mechanical watch counts swings of a balance wheel. An atomic clock uses an atomic transition. Why should taking them on the same trip affect such different mechanisms in exactly the same proportion?
 
@@ -428,21 +434,53 @@ In the aligned exterior field the length and time factors cancel. The neutral si
 
 If I could only follow the two bodies, I might have been quite pleased with 2.016. To distinguish this theory from general relativity, I’d learn more by watching a single beam of light pass one of them.
 
-Part III — What can observers learn from inside a simulated universe?
-
-I had supplied the detectors, the clocks and the computer that stored the readings. Observers living inside a simulated universe would have to make their instruments out of whatever their world provided.
-
 9. Why do we live in three spatial dimensions?
 
-In my simulations, switching from three spatial dimensions to two or four took a change of one parameter. What sets the number of dimensions in our universe?
+When I simulated two wave packets attracting each other, I set the number of spatial dimensions to three. If I changed that parameter to two or four, would the packets themselves hold together?
 
-In the gravity model, two terms scale together in three dimensions if the interaction is quartic. A sixth-power interaction picks out two dimensions. Why choose the fourth power?
+How do you count dimensions without coordinates?
 
-I thought back to those three dials. Steps seven and nineteen looked identical. It had been easy to say I’d keep a separate record of the full turns. If I lived inside this universe, what could I make that record out of?
+Go back to our first experiment. Suppose I know my current state and which moves I can make. How could I tell how many dimensions I live in?
 
-Could three dimensions be the only setting in which matter can hold on to information?
+Pick a starting point and count the places you can reach in at most ten steps. Then allow twenty steps. If two routes take you to the same place, count it once.
 
-We stored a bit by setting a wave rotating one way or the other. A nearby detector had to read both directions reliably, even long after launch.
+On a long line, doubling the step limit roughly doubles the count. On a square grid it multiplies the count by four, and on a cubic grid by eight. The approximation improves as we take more steps, provided we stay clear of the boundaries.
+
+This gives us a way to measure dimension by volume growth. If the number of places within r steps grows like r to the power d, we call d the volume growth dimension.
+
+There’s a catch. On our graph paper, the counter could show different numbers at the same point. Include the counter and we’d be counting states. To measure space, we first have to decide which states describe the same place.
+
+Could a wave packet hold together in another dimension?
+
+This time we chose the dimension ourselves. We used a simplified model with the same kind of charge conservation we introduced in Section 6. We assumed the packet looked the same in every direction and varied only the number of spatial dimensions.
+
+Does conservation of charge keep a packet together? Think of a drop of ink in water. The amount of ink stays the same as it spreads. We wanted to know how much charge would stay close to the center.
+
+In four dimensions our first packets dispersed. Then we increased the starting charge and saw a packet hold together. In one run, an average of about 96% of the charge stayed within 30 units of the center over the second half of the simulation.
+
+In two dimensions the charge stayed put, but the surrounding field kept drifting.
+
+Only when we looked at the packet and its surroundings together did three dimensions stand out. Of the integer dimensions we studied, three alone allowed both a static exterior field of finite energy and bound states carrying arbitrarily little charge. That result depends on the interaction we chose.
+
+I’d also tried approaching the question through symmetry. Suppose the equations keep their form under a particular family of spacetime transformations called conformal transformations. For the equations we studied, a fourth-degree potential then requires three spatial dimensions. A sixth-degree potential requires two.
+
+I’d started by asking why space has three dimensions. Now I had a more concrete question. Which properties of familiar matter would we lose if we changed the dimension?
+
+Part III — Why do we observe these laws of physics?
+
+As Astra and I talked this over, I wondered about those packets in four dimensions. Could you build an instrument out of them to measure the dimension of space? Could they eventually give rise to someone who could build that instrument?
+
+This is where the anthropic principle (https://plato.stanford.edu/archives/sum2024/entries/fine-tuning/) comes in. In a universe that could never produce observers, nobody would be around to measure the dimension of space.
+
+To use that argument to explain a particular law, we’d have to ask whether observers could exist without it.
+
+10. What kind of universe could produce an observer?
+
+I don’t know how to turn a collection of particles into someone who can do experiments. So I started with an ordinary part of doing science. To compare two measurements, you have to keep the first result until you make the second.
+
+I’d been saving the readings on my computer. Inside the simulation I’d have to store them in whatever matter that universe could supply.
+
+We went back to the original model with 125 oscillators at each site. We stored a bit by setting a wave rotating one way or the other. A nearby detector had to read both directions reliably, even long after launch.
 
 For each direction we required at least 96 correct readings out of 101 late observations and no reversals. Faint signals counted as blanks.
 
@@ -452,23 +490,21 @@ How far away would the boundary have to be before we could rule out its influenc
 
 Every late reading came back blank. The nearby boundary had helped keep the bit readable.
 
+Two and three dimensions gave the most consistent results. For both ways of preparing the wave, we could still read the bit late in the experiment.
+
 Four dimensions gave us a different surprise. A wave that passed on a coarse grid failed on a finer one. Then we adjusted the starting width so the energy distribution had the same characteristic radius across dimensions. Four dimensions passed again.
 
 Then we took away the minimum signal strength. The detector could now read the direction of rotation however faint the signal became. Even a freely spreading wave passed in all five dimensions.
 
-How long a memory lasts depends on both the medium and the reader.
+I’d been asking how long the wave retained the information. The wave could still be rotating, yet the moment the signal grew too faint for the instrument, the observer had lost the memory.
 
-10. What kind of world lets an observer do experiments?
+11. How do an observer’s abilities affect the laws they discover?
 
-Suppose you can keep a record of each experiment. How do you get from those records to a law of physics? In our wave experiments, that meant telling signals apart, working out the order of events and testing competing explanations for the motion.
+Imagine two civilizations in the same universe watching the same wave. One can take ten thousand pictures a second. The other can take one. Would they infer the same equation of motion?
 
-I asked Astra about the anthropic principle (https://plato.stanford.edu/archives/sum2024/entries/fine-tuning/). Could some laws look universal because only worlds with those laws can support observers?
+We gave the same program two views of the simulated motion, one sampled less often than the other.
 
-Astra pointed out a trap. Require observers to build a relativistic clock and of course every world we select will have one.
-
-It suggested leaving wave speed out of the test. Select worlds where observers can distinguish signals and infer forces. Only then compare the wave speeds.
-
-How often does an observer need to look?
+What do you miss between frames?
 
 Our program saw three shuffled snapshots of three adjacent sites. It knew the sampling interval. It had to find the middle frame, recover the wiring and choose between two force laws.
 
@@ -476,9 +512,15 @@ With consecutive frames it passed on all 32 tracks with varying stiffness. With 
 
 On all 32 tracks it missed the wiring and picked the wrong force law. All 16 controls with constant stiffness along each channel still passed.
 
-The program could see only three sites. In four steps a disturbance from outside that window could reach the center.
+At every step the program could use the two neighbors to account for what happened at the center. In four steps a disturbance from outside the picture could reach the center too.
 
-Do these experiments require a common wave speed?
+The same three frames still told the program which one came in the middle. They no longer told it which force law to choose.
+
+Could we still do these experiments if waves traveled at different speeds?
+
+Back in Section 4, we’d struggled to get all the waves to travel at the same speed. Could observers distinguish signals and infer forces only in worlds where wave speeds were nearly equal?
+
+Astra suggested leaving speed out of the selection process. First pick the worlds in which an observer could do both tasks. Then compare the wave speeds.
 
 We restored frequent observations and added a second task. Could a detector tell whether two pulses had opposite signs? At our starting noise level none of the 32 reached the accuracy target. Then we halved the noise.
 
@@ -488,7 +530,7 @@ An observer could do both tasks without a common wave speed. Whether the success
 
 I’d spent a lot of time thinking about how to select observers. I’d hardly noticed that I’d already made a selection when I chose which universes to simulate.
 
-11. Can we infer the rules of a universe from its physical laws?
+12. Can we infer the rules of a universe from its physical laws?
 
 When two theories fit the same observations, my first thought is to measure more precisely.
 
@@ -562,11 +604,19 @@ GRAVITY
 
 DIMENSIONS
   What we specified
+    Same interactions and conserved charge across dimensions.
+  What we learned
+    Packets with enough charge held together even in four dimensions.
+  What remains open
+    What sets the number of spatial dimensions?
+
+MEMORY
+  What we specified
     A bit stored in rotation and a fixed read threshold.
   What we learned
-    Both two and three dimensions kept the bit.
+    The bit stayed readable in two and three dimensions.
   What remains open
-    What else might constrain the number of dimensions?
+    Could this matter make a device that reads and writes?
 
 OBSERVERS
   What we specified

@@ -2,16 +2,16 @@
 Use cover.png for the article cover. Use the first line of 04-x-article.txt as the title. The text includes links inline. The closing table is also available as 28-findings.png. The numbered list gives the preceding text and a caption for each illustration. Each GIF has a still image in posters/. The optional video is a separate introduction.
 
 ## 00-main-findings.png
-Optional opening table under Main findings. Replace the text from HOW CAN SIMPLE ARITHMETIC through CAN WE INFER before Part I.
+Optional opening table under Main findings. Replace the text from HOW DO ADDITION AND MULTIPLICATION through CAN WE INFER before Part I.
 
 ## 01-order.gif
-1. How can simple arithmetic give us a physical world?  
+1. How do addition and multiplication arise from states and transformations?  
 After “Start at the origin with the counter at zero. Does it matter whether you go right or up first?”
 
 Both routes end at (1, 1). The counter reads one on the first route and zero on the second.
 
 ## 02-product.gif
-1. How can simple arithmetic give us a physical world?  
+1. How do addition and multiplication arise from states and transformations?  
 After “Now try multiplying three by two. Go three steps right from the origin. The horizontal position stores the three. Take two steps up and the counter adds three twice. Six wraps around to one.”
 
 Three steps right followed by two steps up compute 3 × 2 modulo five.
@@ -35,19 +35,19 @@ After “With five broken detectors, that leaves at most two missing pairs. The 
 A worked example with small numbers. Two numbers add up to 10 and their squares add up to 52. Only 4 and 6 fit both clues.
 
 ## 04c-propagation.gif
-3. Do emerging physical laws follow scaling laws?  
+3. Does the emergence of physical laws follow a scaling law?  
 After “This time each box holds five dials in a ring.”
 
 The pulse travels down the track. Watch a single box and the peak reading moves around its ring.
 
 ## 04d-rotation.gif
-3. Do emerging physical laws follow scaling laws?  
+3. Does the emergence of physical laws follow a scaling law?  
 After “If we rotate the pattern in every box by the same angle, will the wave still obey the same law?”
 
 The outlines mark the original sites. A 72-degree turn lines up all five positions. A 20-degree turn misses them.
 
 ## 04e-spacing.gif
-3. Do emerging physical laws follow scaling laws?  
+3. Does the emergence of physical laws follow a scaling law?  
 After “The more dials we put on a ring, the smaller the angle to the next position.”
 
 The orange dot moves from the top to the next site. A uniform continuous ring looks the same at every angle.
@@ -196,29 +196,41 @@ After “Far away, the departure from the background value falls approximately a
 
 The dots show the runs. The dashed line uses an independently calculated strength for inverse-square attraction.
 
+## 23b-growth.gif
+How do you count dimensions without coordinates?  
+After “Pick a starting point and count the places you can reach in at most ten steps. Then allow twenty steps. If two routes take you to the same place, count it once.”
+
+Each step moves one site along a single axis in either direction. The count includes the starting point.
+
+## 23c-binding.png
+Could a wave packet hold together in another dimension?  
+After “In two dimensions the charge stayed put, but the surrounding field kept drifting.”
+
+We also solved for packets that hold their shape. A bound state keeps the wave localized. A static exterior means the field outside the packet stays constant in time.
+
 ## 24-horizon.gif
-9. Why do we live in three spatial dimensions?  
+10. What kind of universe could produce an observer?  
 After “How far away would the boundary have to be before we could rule out its influence? We moved it to 44,000 units from the center and removed the absorbing layer.”
 
 Time runs upward. The distance scales differ. At the continuum wave speed, a signal from the boundary on the right cannot reach the detector before the experiment ends.
 
 ## 25-memory.png
-9. Why do we live in three spatial dimensions?  
+10. What kind of universe could produce an observer?  
 After “Four dimensions gave us a different surprise. A wave that passed on a coarse grid failed on a finer one. Then we adjusted the starting width so the energy distribution had the same characteristic radius across dimensions. Four dimensions passed again.”
 
 In these refined tests, two and three dimensions supported both preparations. Four supported one. Five supported neither. A pass requires both rotation directions to remain readable.
 
 ## 26-window.gif
-How often does an observer need to look?  
+What do you miss between frames?  
 After “With consecutive frames it passed on all 32 tracks with varying stiffness. With frames four steps apart, it still found the middle one every time.”
 
 The shaded window stays fixed. The lines show which sites could influence its center between observations. Passing requires all three tasks.
 
 ## 27-observer.png
-Do these experiments require a common wave speed?  
+Could we still do these experiments if waves traveled at different speeds?  
 After “We restored frequent observations and added a second task. Could a detector tell whether two pulses had opposite signs? At our starting noise level none of the 32 reached the accuracy target. Then we halved the noise.”
 
 Each point is a track. The farther right it sits, the more its wave speeds differ. Compare which tracks pass as the noise falls.
 
 ## 28-findings.png
-Optional image for the closing table in Section 11. Replace the text from ARITHMETIC through OBSERVERS before “I keep coming back to those 125 detectors.”
+Optional image for the closing table in Section 12. Replace the text from ARITHMETIC through OBSERVERS before “I keep coming back to those 125 detectors.”

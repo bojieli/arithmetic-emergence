@@ -8,8 +8,8 @@ import base64
 root = Path(__file__).resolve().parents[2]
 source = (root / '04-x-article.md').read_text()
 paths = [Path(s) for s in re.findall(r'^!\[.*?\]\((visuals/wide/.*?)\)', source, re.M)]
-assert len(paths) == len(set(paths)) == 36
-assert sum(p.suffix == '.gif' for p in paths) == 19
+assert len(paths) == len(set(paths)) == 38
+assert sum(p.suffix == '.gif' for p in paths) == 20
 article = (root / '04-x-article.html').read_bytes()
 gallery = (root / 'gallery.html').read_bytes()
 media = {'00-main-findings.png': Path('visuals/wide/main-findings.png'), 'cover.png': Path('cover.png'), '28-findings.png': Path('visuals/wide/findings.png')}
@@ -38,5 +38,5 @@ with ZipFile(root / 'x-ready.zip') as z:
                 im.load()
                 assert im.width * 9 == im.height * 16, name
 with Image.open(root / 'visual-index.jpg') as sheet:
-    assert sheet.size == (2560,1440)
+    assert sheet.size == (2560,1680)
 print(f'Checked {len(paths)} figures, {frames} animation frames, stills, cover, summary and upload copies.')

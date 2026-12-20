@@ -9,11 +9,13 @@
 | Matter | An interaction with continuous rotation symmetry. | Two cores lacked the energy to radiate all their charge as free waves. | Can the cores resist distortion and splitting? |
 | Clocks | Stiffness and inertia varying in proportion. | Four rhythms agreed within tolerance on the finer grid. | Could simpler interactions generate this symmetry? |
 | Gravity | Two cores coupled through a scalar field. | Attraction was nearly inverse square. A neutral ray went straight. | What field could also bend light? |
-| Dimensions | A bit stored in rotation and a fixed read threshold. | Both two and three dimensions kept the bit. | What else might constrain the number of dimensions? |
+| Dimensions | Same interactions and conserved charge across dimensions. | Packets with enough charge held together even in four dimensions. | What sets the number of spatial dimensions? |
+| Memory | A bit stored in rotation and a fixed read threshold. | The bit stayed readable in two and three dimensions. | Could this matter make a device that reads and writes? |
 | Observers | A window of three adjacent sites. | Wider time gaps hid the wiring but left the middle frame identifiable. | What could a wider view recover? |
 
 ## Research records
 
+- [Growth of reachable states](../round2/dimension/report.md), [binding across dimensions](../round412/dimension/report.md), [conformal symmetry](../round514/dimension/report.md) and [local memory](../round1091/memory/report.md)
 - [Charge scaling predictions](../round1160/cycles/protocol.md) and [results](../round1160/cycles/report.md)
 - [Clock forecast that missed the target](../round1263/blind/report.md), [weak-pulse test](../round1265/prospective/report.md) and [two-term forecast](../round1266/quadratic/report.md)
 - [Observer selection](../round1095/selection/report.md)
@@ -29,7 +31,8 @@
 | 粒子 | 修改相互作用，让内部旋转具有连续对称性。 | 两个波团的能量都不足以让自由波带走全部的荷。 | 波团还会变形或分裂吗？ |
 | 时钟 | 让刚度和惯性按相同比例变化。 | 网格变细后，四种振动的计时速率偏差降到容许范围内。 | 这种对称性能从更简单的相互作用中产生吗？ |
 | 引力 | 让两个波团通过标量场相互作用。 | 吸引力近似服从平方反比律，外部的中性类光信号却不偏折。 | 什么样的场还能让光线偏折？ |
-| 空间维数 | 用旋转方向存一个比特，固定探测器的灵敏度。 | 二维和三维都能保存这个比特。 | 还有哪些物理条件会限制空间维数？ |
+| 空间维数 | 固定相互作用和守恒律，改变空间维数。 | 四维里，荷足够大的波团也能保持集中。 | 哪些条件能决定空间有几维？ |
+| 记忆 | 用旋转方向存一个比特，固定探测器的灵敏度。 | 二维和三维都能保存这个比特。 | 这些物质能组成读写装置吗？ |
 | 观测者 | 只能观测三个相邻格点。 | 采样间隔一长，仍能认出中间帧，却推不出连线。 | 扩大观测范围能找回哪些信息？ |
 
 ## What can a counter remember? · 计数器能记住多少步？

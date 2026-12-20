@@ -1,6 +1,6 @@
 # Arithmetic and physical laws
 
-[Browse 36 widescreen figures and seven earlier clock illustrations](gallery.html) · [View the article contact sheet](visual-index.jpg) · [Watch the narrated film](film/film.mp4)
+[Browse 38 widescreen figures and seven earlier clock illustrations](gallery.html) · [View the article contact sheet](visual-index.jpg) · [Watch the narrated film](film/film.mp4)
 
 ## Reading order
 
@@ -26,9 +26,11 @@ The [figure guide](visuals/wide/README.md) maps the charts to their source data.
 
 ## Experiments added to the article
 
+Section 9 compares [volume growth](../round2/dimension/report.md), [binding across dimensions](../round412/dimension/report.md) and [conformal symmetry](../round514/dimension/report.md).
+
 The article also draws on experiments in the research archive. See [memory](../round1091/memory/report.md), [timing and localization](../round1092/persistence/report.md), [signal discrimination](../round1093/compute/report.md), [local inference](../round1094/observer/report.md), [the joint analysis](../round1095/selection/report.md) and [the alternating follow-up](../round1095/selection/alternate.md). The [commuting controls](../round1099/commute/report.md) extend the limiting speed result in the second paper. Read the primary and exploratory results separately. These working drafts have yet to undergo external peer review or independent replication. The citations give scientific context. No priority claim is intended.
 
-The [seven extra clock figures](clock-gallery.md) follow the 36 article illustrations in the gallery. The evidence behind Section 7 includes the [prepared clock comparison](../round1169/observer/report.md), the [phase-gradient launch](../round1174/prediction/report.md) and the [matched comparison](../round1185/prediction/report.md). The [width and motion study](../round1194/prediction/report.md) and [interval comparison](../round1196/advection/report.md) separate the two changes to the initial envelope. The [figure script](../round1174/prediction/plot.py) reads the measured phases.
+The [seven extra clock figures](clock-gallery.md) follow the 38 article illustrations in the gallery. The evidence behind Section 7 includes the [prepared clock comparison](../round1169/observer/report.md), the [phase-gradient launch](../round1174/prediction/report.md) and the [matched comparison](../round1185/prediction/report.md). The [width and motion study](../round1194/prediction/report.md) and [interval comparison](../round1196/advection/report.md) separate the two changes to the initial envelope. The [figure script](../round1174/prediction/plot.py) reads the measured phases.
 
 Section 3 draws on the [exponent derivation](../round1162/winding/report.md), the [radial scaling study](../round1160/cycles/report.md), [independent site equations](../round1157/odd/report.md) and [mixed wave tests](../round1163/launch/report.md). The [reversible correction](../round1154/dressed/report.md) illustrates the dependence on the measured charge.
 
