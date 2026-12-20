@@ -36,15 +36,21 @@ def core(x):
         circle(x,525,r,shade('#0b162b',A,exp(-(r/16)**2)))
     circle(x,525,7,W)
 
-def frames(x):
-    for k in range(3):
-        cx=x+(k-1)*153
-        g.rect(cx-65,430,cx+65,620,'#0e263f','#46719b',2,10)
-        line(cx-54,552,cx+54,552,D,2)
-        path([(cx+i,552-78*exp(-((i-24*(k-1))/16)**2)) for i in range(-55,56)],C,4)
-        circle(cx+24*(k-1),474,6,W)
-        for j in range(6):
-            line(cx-48+j*19,599,cx-42+j*19,599,'#5484a2',4)
+def attraction(x):
+    # Shared outer contours and two local field minima.
+    for j in range(9):
+        a,b=164+j*9,58+j*8
+        path([(x+a*cos(t/180*tau),525+b*sin(t/180*tau)*(1-.34*cos(2*t/180*tau+pi)))
+              for t in range(181)],shade('#174e68','#10263e',j/8),3)
+    for sign in (-1,1):
+        cx=x+sign*131
+        for i in range(12,0,-1):
+            r=9+6*i
+            circle(cx,525,r,BG,shade(C,'#144966',i/13),3)
+        for r in range(21,0,-1):
+            circle(cx,525,r,shade(BG,C,exp(-(r/14)**2)))
+        circle(cx,525,7,W)
+        g.arrow(cx-sign*39,525,x+sign*16,525,W,7,21)
 
 def draw(zh):
     g.S=2
@@ -58,14 +64,14 @@ def draw(zh):
     for x in (665,1255):line(x,402,x,991,D,2)
     wave(370)
     core(960)
-    frames(1550)
+    attraction(1550)
     rows=[
         ('能从波中发现乘法吗？','How can waves reveal\nmultiplication?',
          '125 个探测器的读数\n让我们反推出乘法规则','Readings from 125 sensors\nrevealed the rule.'),
         ('粒子为什么能稳定存在？','What keeps particles\ntogether?',
          '守恒律能阻止波团\n彻底散成自由波','Conservation can prevent\ncomplete dispersal.'),
-        ('少拍几帧会怎样？','What if we take fewer\nsnapshots?',
-         '还能找出中间那一帧\n却选错了受力规律','We found the middle frame\nbut got the force law wrong.')]
+        ('物质为什么会互相吸引？','Why does matter\nattract matter?',
+         '波团改变了周围的场\n使另一个波团向它靠近','Each wave packet changes the field\nand draws the other closer.')]
     for i,(q,en,a,ans) in enumerate(rows):
         x=370+590*i
         txt(x,738,pick(q,en),55 if zh else 51,W,True,'mm',550)
