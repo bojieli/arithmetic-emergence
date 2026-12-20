@@ -14,7 +14,15 @@ I asked Astra to simulate a physical system that follows the same rule each time
 
 Later we turned the question around. We used a multiplication rule to build a simulated universe. Now imagine living inside it, able to do experiments but unable to read the source code. **Could we recover the multiplication rule we’d started with?**
 
-Over the next two days, Astra and I tried several models, using up to 32 GPUs at once to run the simulations.
+Over the next few days, Astra and I ran more than 10,000 simulations across several model universes, using up to 32 GPUs at once.
+
+I came away from those few days feeling I understood physics a lot better.
+
+In school, I learned many of the laws of physics by heart. I rarely stopped to wonder why they held.
+
+This time I could change the ground rules of a universe myself and see which laws still held and which ones changed.
+
+What surprised me was how much familiar physics I could derive from a few simple rules, even in a tiny universe where space consisted of discrete points on a grid.
 
 **Main findings**
 
@@ -135,7 +143,9 @@ I was used to doing multiplication to predict how a wave would move. Here I coul
 
 ### 3. Do emerging physical laws follow scaling laws?
 
-General relativity and many field theories treat space as continuous. I usually simulate fields on a grid. If a physical law holds only approximately, is the grid too coarse or is the discrepancy part of the model?
+In school, I memorized the laws of conservation of energy, momentum and angular momentum. Now I wanted to know what would happen if I changed the rules of a universe just a little. Would the same quantities still be conserved?
+
+General relativity and many field theories treat space as continuous. I usually simulate fields on a grid. If a quantity is only approximately conserved in a simulation, is the grid too coarse or is the discrepancy part of the model?
 
 In AI, [scaling laws](https://arxiv.org/abs/2001.08361) describe how prediction error varies with factors such as the amount of computation. Could a similar relationship predict how many decimal places of a conservation law would hold in a discrete world?
 
