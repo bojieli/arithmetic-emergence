@@ -679,7 +679,7 @@ OBSERVERS
   What remains open
     What could a wider view recover?
 
-At school I studied mechanics, heat and optics in separate chapters. I memorized the formulas that way too. Looking back at the experiments, I was struck by how closely those laws fit together.
+At school I learned the formulas for mechanics, heat and optics by rote, one subject at a time. Looking back at the experiments, I was struck by how closely those laws fit together.
 
 - We started with states and transformations and built addition and multiplication.
 - We used multiplication to decide which oscillators interacted.

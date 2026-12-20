@@ -643,7 +643,7 @@ This time I could open the source code and check. What had we put into each mode
 | Memory | A bit stored in rotation and a fixed read threshold. | The bit stayed readable in two and three dimensions. | Could this matter make a device that reads and writes? |
 | Observers | A window of three adjacent sites. | Wider time gaps hid the wiring but left the middle frame identifiable. | What could a wider view recover? |
 
-At school I studied mechanics, heat and optics in separate chapters. I memorized the formulas that way too. **Looking back at the experiments, I was struck by how closely those laws fit together.**
+At school I learned the formulas for mechanics, heat and optics by rote, one subject at a time. **Looking back at the experiments, I was struck by how closely those laws fit together.**
 
 - We started with states and transformations and built addition and multiplication.
 - We used multiplication to decide which oscillators interacted.
