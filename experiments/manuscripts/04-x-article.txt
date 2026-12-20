@@ -2,13 +2,19 @@ Is the Universe a Computation? I Simulated Several Universes with GPT-6.3 Astra 
 
 If the universe is a computation, could we discover its rules by doing physics?
 
-I wanted to try this somewhere I could check my answer. I’d do the experiments available to someone inside a simulation, then open the source code and see what I’d got right.
+Last Sunday, GPT-6.3 Astra and I were talking about Levent Alpöge’s proof of the Riemann hypothesis with Claude (https://alpo.ge/remark.pdf). The conversation turned to the relationship between addition and multiplication.
 
-GPT-6.3 Astra and I spent two days on these experiments, using up to 32 GPUs at once.
+Astra brought up the numbers eight and nine. Think of eight as two cubed. To multiply it by four, or two squared, just add the exponents. Three plus two gives us five, so the product is two to the fifth power.
 
-In each model we specified space, continuous time, real-valued fields and how neighbors interact.
+But what happens when we add one to eight? Nine is three squared. Even the prime has changed.
 
-Sometimes I went back to the code. Would a finer grid bring a measurement closer to a prediction? Would a law survive a change to the equations?
+In this representation, multiplication is easy and adding one is awkward. What if we started with just the operation of adding one?
+
+I asked Astra to simulate a physical system that follows the same rule each time it moves to the next state. Label the starting state 0. Take one step and label that state 1. Take another step and label it 2. Could we get addition and multiplication out of those transitions alone?
+
+Later we turned the question around. We used a multiplication rule to build a simulated universe. Now imagine living inside it, able to do experiments but unable to read the source code. Could we recover the multiplication rule we’d started with?
+
+Over the next two days, Astra and I tried several models, using up to 32 GPUs at once to run the simulations.
 
 Main findings
 
@@ -71,7 +77,19 @@ Part I — Discovering mathematics through physics
 
 1. How can simple arithmetic give us a physical world?
 
-Inspired by Stephen Wolfram’s work (https://wolframphysics.org/technical-introduction/potential-relation-to-physics/basic-concepts/index.html), I wanted to see how far we could get starting with a couple of elementary operations. Here’s a version you can run in your head.
+Suppose every step takes us to a state we’ve never visited. To add two to three, start at the third state after zero and take two more steps. To multiply three by two, take three steps twice from zero.
+
+What if we come back to a state we’ve seen before?
+
+In one of our earliest experiments, we simulated three dials with two, three and four positions. All three hands started at zero. Each step moved every hand forward one position, wrapping around to zero after a full turn.
+
+After seven steps the dials read 1, 1, 3. After nineteen steps they read 1, 1, 3 again. Every twelve steps all three hands returned to their previous positions.
+
+I knew how many steps had passed because I could check the program’s step counter. If all I could see were the dials, how would I tell step seven from step nineteen?
+
+To keep an exact count, I’d need somewhere to record the number of full turns. For now, I settled for a smaller problem. A five-position dial shows the remainder when you divide the step count by five. Could we use such dials to multiply two numbers and read off the remainder after division by five?
+
+Inspired by Stephen Wolfram’s work (https://wolframphysics.org/technical-introduction/potential-relation-to-physics/basic-concepts/index.html), we picked two simple rules.
 
 Imagine a piece of graph paper and a counter. Your horizontal position is x, your vertical position is y and the number on the counter is z. All three count from zero to four, then wrap around to zero.
 
@@ -93,6 +111,8 @@ There are 5 × 5 × 5 possible triples. Mathematicians call the structure genera
 To see where the last term comes from, join two walks. The second walk now starts x steps farther to the right. Each upward step adds an extra x to the counter, for a total of xb.
 
 How could we turn those moves into a physics experiment?
+
+So far we’ve only specified how to move on graph paper. For waves to travel, we also had to supply space, time and interactions. All our models used continuous time and real-valued fields.
 
 Imagine a row of identical boxes. Each box marks one location in space and contains 125 dials, one for each triple. A dial can show any real number. We choose its starting reading and how fast that reading is changing.
 
@@ -410,7 +430,9 @@ In my simulations, switching from three spatial dimensions to two or four took a
 
 In the gravity model, two terms scale together in three dimensions if the interaction is quartic. A sixth-power interaction picks out two dimensions. Why choose the fourth power?
 
-I tried a different starting point. Observers need to keep records. Could they do that in any other number of dimensions?
+I thought back to those three dials. Steps seven and nineteen looked identical. It had been easy to say I’d keep a separate record of the full turns. If I lived inside this universe, what could I make that record out of?
+
+Could three dimensions be the only setting in which matter can hold on to information?
 
 We stored a bit by setting a wave rotating one way or the other. A nearby detector had to read both directions reliably, even long after launch.
 
