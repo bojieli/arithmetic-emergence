@@ -1,45 +1,76 @@
-from kit import *
+"""Bilingual 16:9 editorial graphic for the X article."""
+from math import sin, cos, exp, pi, tau
+from functools import lru_cache
+from PIL import Image, ImageDraw, ImageFont
 import kit as g
-import random
-random.seed(10)
-def cover(height):
- g.S=1
- g.im=Image.new('RGB',(1920,height),BG);g.d=ImageDraw.Draw(g.im)
- x=1420;y=height/2
- glow(x,y,790,'#11578c',.8)
- for i in range(630):
-  xx=random.randint(0,1920);yy=random.randint(0,height)
-  if xx<925 and 105<yy<height-110:continue
-  circle(xx,yy,random.random()*2,shade(D,M,random.random()*.45))
- for j in range(2):
-  col=[C,A][j]
-  for b in range(27):
-   pts=[]
-   for n in range(240):
-    f=n/239
-    xx=805+f*1180;yy=y+(-1)**j*(95+math.sin(6.5*f-.54+b*.023)*(40+247*f)+b*4)
-    pts.append((xx,yy))
-   path(pts,shade(BG,col,.11+.26*b/26),2)
- for j in range(4):circle(x,y,303+18*j,None,shade(D,C,.5-.15*j),2)
- for j in range(60):
-  a=j*math.tau/60
-  def p(r):return (x+math.sin(a)*r,y-math.cos(a)*r)
-  line(*p(261 if j%5==0 else 279),*p(293),W if j%5==0 else C,6 if j%5==0 else 3)
- pts=[]
- for j in range(125):
-  a=math.tau*j/125
-  r=174+39*math.cos(5*a+1)
-  pts.append((x+r*math.cos(a),y+r*math.sin(a)))
- for j in range(125):
-  line(*pts[j],*pts[(j+25)%125],shade(BG,C,.22),2)
- for j,p in enumerate(pts):orb(*p,8,C)
- glow(x,y,198,A,.65)
- for angle,r in [(-2.4,140),(-.95,227)]:
-  u=x+r*math.cos(angle);v=y+r*math.sin(angle);line(x,y,u,v,A,15);orb(u,v,17,A)
- orb(x,y,32,A)
- txt(115,y-278,'GPT-6.3 ASTRA   /   32 GPUs',53,A,anchor='lm')
- txt(108,y-104,'Is the universe',105,W,anchor='lm')
- txt(108,y+21,'a computation?',105,W,anchor='lm')
- txt(110,y+172,'Simulating several universes',54,C,anchor='lm')
- return g.im
-cover(1080).save(folder.parents[1]/'cover.png')
+from kit import line, circle, path, shade, txt, W, C, A, BG, D, M
+
+root = g.folder.parents[1]
+latin = g.font
+
+@lru_cache(None)
+def han(s,b=True):
+    return ImageFont.truetype('/System/Library/Fonts/Hiragino Sans GB.ttc',int(s*g.S),index=2 if b else 0)
+
+def wave(x):
+    for j in range(20):
+        pts=[]
+        for i in range(421):
+            u=(i-210)/210
+            pts.append((x+i-210,525+107*exp(-2.7*u*u)*sin(8*u+j*.15)))
+        path(pts,shade('#0c314b',C,j/19),3)
+    for i in range(-6,7):
+        u=i/6
+        circle(x+210*u,525+107*exp(-2.7*u*u)*sin(8*u+2.85),6,W)
+
+def core(x):
+    for i in range(43):
+        r=54+i*3.85
+        pts=[]
+        for j in range(181):
+            a=tau*j/180
+            t=r*(1+.15*cos(3*a+i*.14))
+            pts.append((x+t*cos(a),525+t*.59*sin(a)))
+        path(pts,shade(A,'#472e28',i/45),2.8)
+    for r in range(37,0,-1):
+        circle(x,525,r,shade('#0b162b',A,exp(-(r/16)**2)))
+    circle(x,525,7,W)
+
+def frames(x):
+    for k in range(3):
+        cx=x+(k-1)*153
+        g.rect(cx-65,430,cx+65,620,'#0e263f','#46719b',2,10)
+        line(cx-54,552,cx+54,552,D,2)
+        path([(cx+i,552-78*exp(-((i-24*(k-1))/16)**2)) for i in range(-55,56)],C,4)
+        circle(cx+24*(k-1),474,6,W)
+        for j in range(6):
+            line(cx-48+j*19,599,cx-42+j*19,599,'#5484a2',4)
+
+def draw(zh):
+    g.S=2
+    g.im=Image.new('RGB',(3840,2160),BG)
+    g.d=ImageDraw.Draw(g.im)
+    g.font=han if zh else latin
+    def pick(a,b):return a if zh else b
+    txt(960,105,pick('用 GPT-6.3 Astra 和 32 张 GPU 模拟宇宙','Simulating universes with GPT-6.3 Astra and 32 GPUs'),47,A,True)
+    txt(960,242,pick('宇宙的本质是计算吗？','Is the universe a computation?'),122,W,True,'mm',1750)
+    line(86,361,1834,361,D,2)
+    for x in (665,1255):line(x,402,x,991,D,2)
+    wave(370)
+    core(960)
+    frames(1550)
+    rows=[
+        ('能从波中发现乘法吗？','How can waves reveal\nmultiplication?',
+         '125 个探测器的读数\n让我们反推出乘法规则','Readings from 125 sensors\nrevealed the rule.'),
+        ('粒子为什么能稳定存在？','What keeps particles\ntogether?',
+         '守恒律能阻止波团\n彻底散成自由波','Conservation can prevent\ncomplete dispersal.'),
+        ('少拍几帧会怎样？','What if we take fewer\nsnapshots?',
+         '还能找出中间那一帧\n却选错了受力规律','We found the middle frame\nbut got the force law wrong.')]
+    for i,(q,en,a,ans) in enumerate(rows):
+        x=370+590*i
+        txt(x,738,pick(q,en),55 if zh else 51,W,True,'mm',550)
+        line(x-29,822,x+29,822,[C,A,C][i],5)
+        for j,part in enumerate(pick(a,ans).split('\n')):
+            txt(x,896+j*62,part,46 if zh else 40,[C,A,C][i],True,'mm',540)
+    g.im.resize((1920,1080),Image.Resampling.LANCZOS).save(root/('cover-zh.png' if zh else 'cover.png'))
+for cn in (False,True): draw(cn)

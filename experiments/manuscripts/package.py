@@ -39,7 +39,7 @@ out=Path('visuals/wide/findings.png')
 render_table(tables[0],'Main findings',intro)
 render_table(tables[1],'What could we learn from inside the simulation?',out)
 media={'00-main-findings.png':intro,'28-findings.png':out}
-guide=['# Article media in reading order','Use cover.png for the article cover. Use the first line of 04-x-article.txt as the title. The text includes links inline. The closing table is also available as 28-findings.png. The numbered list gives the preceding text and a caption for each illustration. Each GIF has a still image in posters/. The optional video is a separate introduction.','']
+guide=['# Article media in reading order','Use cover.png for the English cover or cover-zh.png for the Chinese cover. Use the first line of 04-x-article.txt as the title. The text includes links inline. The closing table is also available as 28-findings.png. The numbered list gives the preceding text and a caption for each illustration. Each GIF has a still image in posters/. The optional video is a separate introduction.','']
 guide.extend(['## 00-main-findings.png','Optional opening table under Main findings. Replace the text from HOW DO ADDITION AND MULTIPLICATION through CAN WE INFER before Part I.',''])
 numbers=Path('visuals/wide/numbers.txt').read_text().split()
 for i,(cap,path) in enumerate(figures,1):
@@ -56,7 +56,7 @@ def pack(name,files):
   for arc,f in files.items():z.write(f,arc)
  with zipfile.ZipFile(name) as z:assert z.testzip() is None
  print(name,len(files),Path(name).stat().st_size)
-small={v:Path(v) for v in ['04-x-article.txt','UPLOAD.md','cover.png']}
+small={v:Path(v) for v in ['04-x-article.txt','UPLOAD.md','cover.png','cover-zh.png']}
 pack('x-ready.zip',{**small,**media})
-allfiles=[*Path('.').glob('0*.*'),*Path('figures').glob('*'),*Path('visuals').rglob('*'),*Path('video').rglob('*'),*[f for f in Path('film').glob('*') if f.suffix in ('.py','.md','.mp4','.srt','.sh','.txt') or f.name=='cover.png'],*[Path(v) for v in ['open-questions.md','zh/dials.png','clock-gallery.md','gallery.html','visual-index.jpg','cover.png','layout.css','build.py','package.py','README.md','UPLOAD.md']]]
+allfiles=[*Path('.').glob('0*.*'),*Path('figures').glob('*'),*Path('visuals').rglob('*'),*Path('video').rglob('*'),*[f for f in Path('film').glob('*') if f.suffix in ('.py','.md','.mp4','.srt','.sh','.txt') or f.name=='cover.png'],*[Path(v) for v in ['open-questions.md','zh/dials.png','clock-gallery.md','gallery.html','visual-index.jpg','cover.png','cover-zh.png','layout.css','build.py','package.py','README.md','UPLOAD.md']]]
 pack('arithmetic-and-physics.zip',{str(f):f for f in allfiles if f.is_file() and not f.stem.endswith('-review') and '__pycache__' not in f.parts and not f.name.startswith('.')})

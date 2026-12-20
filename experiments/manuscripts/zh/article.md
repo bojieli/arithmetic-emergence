@@ -2,7 +2,7 @@
 
 如果宇宙真是一个计算过程，我们能通过物理实验推断出它的运算规则吗？
 
-上周日，我和 GPT-6.3 Astra 聊起了数学家 Levent Alpöge 写的[一篇短文](https://alpo.ge/remark.pdf)。他在文中说，自己和 Claude 一起找到了黎曼猜想的证明。聊到加法和乘法的关系时，Astra 举了个例子。
+上周日，我和 GPT-6.3 Astra 聊起了数学家 Levent Alpöge 的[黎曼猜想证明](https://alpo.ge/remark.pdf)。聊到加法和乘法的关系时，Astra 举了个例子。
 
 8 是 2 的三次方，4 是 2 的平方。算 8 × 4，把指数 3 和 2 加起来就行了，结果是 2 的五次方。
 

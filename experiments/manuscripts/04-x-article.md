@@ -2,7 +2,7 @@
 
 If the universe is a computation, could we discover its rules by doing physics?
 
-Last Sunday, GPT-6.3 Astra and I were discussing [a short note by the mathematician Levent Alpöge](https://alpo.ge/remark.pdf). In it, he says he believes he and Claude found a proof of the Riemann hypothesis. We got to talking about addition and multiplication.
+Last Sunday, GPT-6.3 Astra and I were discussing [mathematician Levent Alpöge’s proof of the Riemann hypothesis](https://alpo.ge/remark.pdf). The conversation turned to the relationship between addition and multiplication.
 
 Astra picked two numbers, eight and nine. Eight is two cubed and four is two squared. To multiply eight by four, just add the exponents. You get two to the fifth power.
 

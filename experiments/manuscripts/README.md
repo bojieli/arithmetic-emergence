@@ -2,6 +2,8 @@
 
 [Browse 39 widescreen figures and seven earlier clock illustrations](gallery.html) · [View the article contact sheet](visual-index.jpg) · [Watch the narrated film](film/film.mp4)
 
+[中文 X 封面](cover-zh.png) · [English X cover](cover.png)
+
 ## Reading order
 
 [Research records and open questions · 实验记录与待解的问题](open-questions.md)
