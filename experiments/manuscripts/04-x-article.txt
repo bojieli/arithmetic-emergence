@@ -690,9 +690,9 @@ At school I studied mechanics, heat and optics in separate chapters. I memorized
 - With matter that could store a record and oscillations that could keep time, an observer could compare two experiments.
 - And from the readings of 125 detectors, an observer could recover the multiplication rule we’d started with.
 
-My physics knowledge is roughly at the undergraduate level. A few years ago, I’d probably have started with a few books on theoretical physics.
+My physics education went about as far as undergraduate courses. A few years ago, I’d have thought I needed to spend years studying group theory, partial differential equations, nonlinear dynamics, field theory, general relativity and numerical methods before I could tackle these questions myself.
 
-Now, with GPT-6.3 Astra, I can change the rules of a simulated universe, work through the equations and design experiments to see which laws still hold.
+This time, with GPT-6.3 Astra, I could start with a question I was curious about and learn what I needed along the way. I could change the equations, design experiments and test my hunches. Sometimes I could even pinpoint where my thinking had gone wrong.
 
 There’s a lot of debate about whose jobs AI will replace. I’m more interested in another question. What can we do and understand with AI that was once beyond our reach?
 
