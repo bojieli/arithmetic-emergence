@@ -20,9 +20,10 @@ nav{font-size:.85em;line-height:1.25;margin:1em 0}nav a{display:block;text-decor
 @media print{body{line-height:1.36}table{break-inside:avoid}p:has(+ ul),p:has(+ ol){break-after:avoid}li{margin:.38em 0}}
 
 /* Illustrated article. Keep the paper styles independent. */
-.article table col:first-child{width:18%!important}
-.article table col:nth-child(2){width:45%!important}
-.article table col:nth-child(3){width:37%!important}
+.article table:last-of-type col:first-child{width:16%!important}
+.article table:last-of-type col:nth-child(2){width:25%!important}
+.article table:last-of-type col:nth-child(3){width:32%!important}
+.article table:last-of-type col:nth-child(4){width:27%!important}
 .article th{text-align:left;color:#075b55}
 .article td{vertical-align:top}
 .article td:first-child{font-weight:650}

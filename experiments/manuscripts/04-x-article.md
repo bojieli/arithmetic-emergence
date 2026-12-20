@@ -4,13 +4,13 @@ If the universe is a computation, could we discover its rules by doing physics?
 
 Last Sunday, GPT-6.3 Astra and I were talking about [Levent Alpöge’s proof of the Riemann hypothesis with Claude](https://alpo.ge/remark.pdf). The conversation turned to the relationship between addition and multiplication.
 
-Astra brought up the numbers eight and nine. Think of eight as two cubed. To multiply it by four, or two squared, just add the exponents. Three plus two gives us five, so the product is two to the fifth power.
+Astra brought up eight and nine. Eight is two cubed. Multiply it by four, or two squared, and all you have to do is add the exponents. You get two to the fifth power.
 
 But what happens when we add one to eight? Nine is three squared. Even the prime has changed.
 
 In this representation, multiplication is easy and adding one is awkward. What if we started with just the operation of adding one?
 
-I asked Astra to simulate a physical system that follows the same rule each time it moves to the next state. Label the starting state 0. Take one step and label that state 1. Take another step and label it 2. Could we get addition and multiplication out of those transitions alone?
+I asked Astra to simulate a system that follows one rule from state to state. Call the initial state 0, the next 1, then 2. Could those transitions alone give us addition and multiplication?
 
 Later we turned the question around. We used a multiplication rule to build a simulated universe. Now imagine living inside it, able to do experiments but unable to read the source code. **Could we recover the multiplication rule we’d started with?**
 
@@ -22,11 +22,11 @@ Over the next few days, Astra and I ran more than 10,000 simulations across seve
 |---|---|
 | How can simple arithmetic give us a physical world? | Repeated addition gives a product modulo five. We used that arithmetic to decide which oscillators interact. |
 | Can physical measurements reveal the rules of arithmetic? | Given certain symmetries, comparing vibrations at one frequency revealed the multiplication rule. |
-| Do emerging physical laws follow scaling laws? | For weak waves, charge drift followed a power law. Its exponent depended on the ring size and the modes we excited. |
+| Do emerging physical laws follow scaling laws? | For weak waves, the fractional change in charge followed a power law. Its exponent depended on the ring size and the modes we excited. |
 | Why is there a speed limit for signals? | Energy had to pass between neighbors. Long waves approached the upper bound on energy transport. |
 | Do the laws of physics give time a direction? | The wave equation let us measure elapsed time. It allowed the same motion in reverse. |
-| What keeps a particle stable? | Some cores had too little energy to disperse into free waves while conserving charge. That rules out one decay route. |
-| Why should different clocks agree? | A symmetry built into the model made the same disturbance shift different clock rates by the same fraction. |
+| What keeps a particle stable? | In the modified model, some cores had too little energy to disperse into free waves carrying all their charge. |
+| Why should different clocks agree? | With a particular symmetry in the equations, a pulse changed four clock rates by nearly the same fraction. |
 | Why does matter attract matter? | Each core changed the surrounding field in a way that drew the other toward it. The attraction was nearly inverse square. |
 | Why do we live in three spatial dimensions? | A bit could survive in two dimensions as well as three. This simple memory requirement did not single out three. |
 | What kind of world lets an observer do experiments? | Observers could distinguish signals and infer forces even in worlds where wave speeds differed by more than 10%. |
@@ -36,9 +36,9 @@ I came away from those few days feeling I understood physics a lot better.
 
 In school, I learned many of the laws of physics by heart. I rarely stopped to wonder why they held.
 
-This time I could change the ground rules of a universe myself and see which laws still held and which ones changed.
+This time I could change the rules of a universe myself. I was surprised by how much familiar physics I could derive from a few simple rules, even on a small grid.
 
-What surprised me was how much familiar physics I could derive from a few simple rules, even in a tiny universe where space consisted of discrete points on a grid.
+Every time I recognized a law, I went back to the code. Had we put it into the equations ourselves? If we changed one rule, would the law survive?
 
 ## Part I — Discovering mathematics through physics
 
@@ -46,15 +46,15 @@ What surprised me was how much familiar physics I could derive from a few simple
 
 Suppose every step takes us to a state we’ve never visited. To add two to three, start at the third state after zero and take two more steps. To multiply three by two, take three steps twice from zero.
 
-What if we come back to a state we’ve seen before?
+What if a state repeats?
 
 In one of our earliest experiments, we simulated three dials with two, three and four positions. All three hands started at zero. Each step moved every hand forward one position, wrapping around to zero after a full turn.
 
 After seven steps the dials read 1, 1, 3. After nineteen steps they read 1, 1, 3 again. Every twelve steps all three hands returned to their previous positions.
 
-I knew how many steps had passed because I could check the program’s step counter. **If all I could see were the dials, how would I tell step seven from step nineteen?**
+I could check the program’s step counter. **How would someone who saw only the dials tell step seven from step nineteen?**
 
-To keep an exact count, I’d need somewhere to record the number of full turns. For now, I settled for a smaller problem. A five-position dial shows the remainder when you divide the step count by five. Could we use such dials to multiply two numbers and read off the remainder after division by five?
+An exact count would require a record of full turns. For now, could a dial with five positions show the remainder of a product after division by five?
 
 Inspired by [Stephen Wolfram’s work](https://wolframphysics.org/technical-introduction/potential-relation-to-physics/basic-concepts/index.html), we picked two simple rules.
 
@@ -107,25 +107,29 @@ Where did the multiplication rule go? It’s in the second sum. **Multiplication
 
 Scramble the labels on the 125 detectors and hide the wiring diagram. Tap one oscillator. Which measurements would give away the multiplication rule?
 
-Change the shape of a bell and you usually change its pitch. Would changing the wiring change the frequencies?
+Change the shape of a bell and its pitch usually changes. Could I deduce the wiring from all the frequencies the network could produce?
 
-Astra and I built a second network where the order of the moves made no difference. It had exactly the same set of frequencies as the first. Different networks can have [identical frequency spectra](https://doi.org/10.1016/S0024-3795%2803%2900483-X).
+Astra and I tried to fool an ideal spectrometer.
 
-We then measured how two waves interacted. That ruled out every candidate on our list in which the order of the moves didn’t matter.
+In our second network, X followed by Y gave the same result as Y followed by X. We chose the couplings to give both networks [identical frequency spectra](https://doi.org/10.1016/S0024-3795%2803%2900483-X).
 
-A third network had a carry rule. It took 25 X moves to return to the start instead of five. Even the interactions matched when both waves used the lowest nonzero frequency.
+What else could we measure?
 
-A higher frequency settled it. Then we found a way to stay at the original frequency and change what we measured.
+We excited two waves together. One measurement of how strongly they interacted ruled out every candidate in which the order of the moves made no difference.
 
-At each detector we isolated the lowest nonzero frequency. We set the tapped oscillator’s amplitude to one, expressed all the others relative to it and gave opposite phases a minus sign. Then we sorted the 125 numbers.
+Then we found a third network. Its multiplication rule included a carry, so it took 25 X moves to return home instead of five. When both waves had the lowest nonzero frequency, even their interaction matched the first network’s.
+
+A higher frequency distinguished the two. Then we found a way to do it without changing the frequency at all.
+
+We picked the lowest nonzero frequency and watched each of the 125 oscillators. We set the tapped oscillator’s amplitude to one, scaled the others accordingly and gave opposite phases a minus sign. Then we sorted the readings.
 
 ![Each step represents detectors with equal readings. The comparison here is with a third system, where X takes 25 steps to return home.](visuals/wide/detector.png)
 
-Counting the steps distinguishes these two examples. The full list does something stronger. For 125 sites we proved that only one group can produce it under our assumptions. You can rename the moves, but the way they combine is fixed.
+Counting the steps distinguishes the two networks in the figure. We proved something stronger. Given the number of modes at each frequency, the sorted list uniquely determines the group under three assumptions.
 
-We assumed symmetric couplings, one real value per site and exactly one symmetry in the group taking any given site to any other. We also knew how many modes shared each frequency.
+Each oscillator has one real variable. The couplings are symmetric. For any two oscillators, exactly one symmetry in the group takes the first to the second.
 
-The spectrum told us which notes the instrument could play. To learn how it was put together, we had to pick one note and listen to how each part vibrated.
+**I could lose track of which reading belonged to which oscillator and still recover how the operations combined.**
 
 #### What if some detectors break?
 
@@ -143,9 +147,9 @@ I was used to doing multiplication to predict how a wave would move. Here I coul
 
 ### 3. Do emerging physical laws follow scaling laws?
 
-In school, I memorized the laws of conservation of energy, momentum and angular momentum. Now I wanted to know what would happen if I changed the rules of a universe just a little. Would the same quantities still be conserved?
+If I replaced a continuous track with a row of discrete sites, would the same quantities still be conserved?
 
-General relativity and many field theories treat space as continuous. I usually simulate fields on a grid. If a quantity is only approximately conserved in a simulation, is the grid too coarse or is the discrepancy part of the model?
+General relativity and many field theories treat space as continuous. Our simulations used a finite grid. If a quantity drifted slightly, how could I tell whether the grid was too coarse or the equations allowed the drift?
 
 In AI, [scaling laws](https://arxiv.org/abs/2001.08361) describe how prediction error varies with factors such as the amount of computation. Could a similar relationship predict how many decimal places of a conservation law would hold in a discrete world?
 
@@ -183,35 +187,33 @@ An observer on the track could turn down the transmitter. With unequal link stif
 
 #### What scaling law could someone inside this world discover?
 
-We switched to uniform links and five oscillators per ring. On a fixed grid we excited one weak mode, a single cycle around the ring, and watched for 100 time units.
+We fixed the grid and used uniform links. On each five-site ring we excited a single weak mode, one cycle around the ring, and watched for 100 time units.
 
-Halving the amplitude cut the drift eightfold. Why eight?
+Halving the amplitude cut the fractional drift eightfold. Why eight?
 
-Astra worked out how the factor should depend on the number of oscillators. For rings of seven, nine and eleven, we recorded the predictions before running the simulations.
+Astra derived a prediction from the equations. We wrote down the factors for rings of seven, nine and eleven oscillators before running the simulations.
 
 ![The factors show how much smaller the drift got when we halved the amplitude. Each dot is a simulation. Both axes use logarithmic scales.](visuals/wide/scaling.gif)
 
-On the log-log plot, the points fall almost exactly on straight lines. **Two more oscillators added about two to the slope.**
+Each ring gave us an almost straight line on the log-log plot. **Adding two oscillators raised the exponent by about two.**
 
 #### Why should the number of oscillators affect the drift?
 
-Interactions generate new patterns of oscillation. Imagine a wave that makes five complete turns as you go around our five-position circle. By the time you reach the next detector, the wave has come all the way back to the same part of its cycle.
+Interacting waves generate new patterns. A wave that cycles five times around a five-site ring completes a full cycle between neighbors.
 
 ![The five gold samples all have the same height. At those positions a five-cycle wave looks exactly like a constant. The hollow dot repeats the first detector.](visuals/wide/sampling.png)
 
-Start with a weak wave of amplitude A that makes one cycle around a ring of N oscillators. Generating a pattern with N cycles through the wave’s own interactions takes at least N factors of A. On the odd rings we studied, the first term that can change the charge appears at precisely that order.
+Let the ring have N oscillators. Our initial wave of amplitude A makes one cycle around the ring. Generating N cycles through its own interactions takes at least N factors of A. On the odd rings we tested, the first term that changes the charge appears at that order.
 
-The initial charge is proportional to A squared. When we divide by it to get the fractional drift, we subtract two from the exponent. Over a fixed observation time, **the fractional drift scales as A to the power N − 2.**
+The initial charge scales as A squared. Dividing by it subtracts two from the exponent. For this single weak mode over a fixed time, **the peak fractional drift scales as A to the power N − 2.**
 
-Launching two patterns together changes the calculation. If the second pattern already makes several turns around the ring, fewer factors are needed.
+If we launch a second mode with several cycles, fewer factors can suffice.
 
 On a 15-site ring, adding a five-cycle wave meant that halving both amplitudes merely halved the drift. With a six-cycle wave, it cut the drift to a quarter.
 
-On the very same track, with the very same meter, a different choice of wave made the violation much easier to see.
+If my meter read 1.000000 throughout the experiment, I might conclude the charge was exactly conserved. Then one day I’d turn up the transmitter and see the last digit move.
 
-On the uniform track, we could use the same meter to see a violation of conservation simply by sending a stronger wave.
-
-That scaling law gave an observer a way to count oscillators they couldn’t see. **Excite the simplest rotating mode alone, measure the slope and add two.**
+That tiny drift could tell me how many oscillators were hidden in the ring. **For these odd rings, excite just the simplest weak mode, measure the exponent and add two.**
 
 ## Part II — How much familiar physics can emerge?
 
@@ -249,21 +251,19 @@ We replaced our arithmetic with two other systems where the order of moves made 
 
 #### Does speed depend on direction?
 
-In two dimensions we assigned independent patterns to neighboring lines. Long waves traveled equally fast in every direction we tested. We then gave the two directions a shared diagonal pattern.
+On a two-dimensional grid with independently arranged rows, long waves traveled equally fast in the directions we tested. Then we repeated the pattern along diagonals.
 
 ![Both fronts expand for the same length of time. Only the arrangement of the links changes.](visuals/wide/fronts.gif)
 
-The wavefront stretched along one axis. We could now distinguish directions by timing the wave.
+The wavefront became an ellipse. Travel time alone now gave away the direction.
 
 #### Can different modes converge on a common speed?
 
-On an unstretched track, we let the 125 links between adjacent sites exchange energy reversibly. Their stiffnesses varied around a fixed mean. We compared how long waves shifted the frequencies of all 125 modes.
+On an unstretched track, we let the 125 links between neighbors exchange energy reversibly at fixed mean stiffness. We compared the frequency shifts of all 125 modes in response to long waves.
 
 ![The dots show the largest disagreement among the 125 responses as we speed up the exchange. Both axes use logarithmic scales.](visuals/wide/exchange.png)
 
-Each doubling of the exchange rate roughly quartered the disagreement.
-
-Local energy transport limits the speed of a signal. In our original race, the two tracks also had the same effective stiffness. That’s why they shared **the same limit**.
+Doubling the exchange rate roughly quartered the largest discrepancy. **A speed limit tells us how fast energy can travel. Whether different waves approach the same speed is a separate question.**
 
 ### 5. Do the laws of physics give time a direction?
 
@@ -329,13 +329,11 @@ By the time the first cloud had lost nearly half its early core energy, the thir
 
 ![The orange dots mark 10 million and 100 million time units. Energy is measured against the core after it formed.](visuals/wide/survival.gif)
 
-The sharp drop came long after we’d planned to stop. Its timing shifted with the time step.
-
-For this long run we imposed spherical symmetry. The graph starts at 100% when the core forms. At ten million time units it still held over 99% of that energy, about four fifths of what we’d launched.
+In this spherically symmetric run, the core still held over 99% of its early energy at ten million time units, about four fifths of the launch energy. Then came a sharp drop. Its timing shifted with the time step.
 
 #### Could a conservation law keep the wave from dispersing completely?
 
-A tenfold extension let us catch a decay. If we’d seen none, how could we have told whether decay was possible?
+If we never saw a drop, could the equations tell us whether the core could disperse?
 
 We changed the interactions to give internal rotations continuous symmetry. The charge that drifted in Section 3 was now exactly conserved.
 
@@ -385,49 +383,51 @@ We changed which internal connections felt the push. The final speed barely chan
 
 ![We measured how much energy stayed near the center of a bound clock and a freely spreading wave.](visuals/wide/retention.png)
 
-In three dimensions a pulse passed through a clock. The core held together, but one reading gained time. A second pulse should have canceled the shift in the ideal calculation. Long afterward, the reading was still ahead.
+A pulse passed through a three-dimensional clock. The core held together but ran fast. A second pulse should have canceled the shift in our simplified model. One reading stayed ahead.
 
-Could we predict how far the clock would drift before sending the pulse?
+Could we predict the drift before sending the pulse?
 
-Astra made three forecasts with a simplified model. We’d set a 20% error limit. When we checked against the full simulation, the relative error exceeded 80% in all three cases.
+Astra’s first three forecasts all missed by over 80%. We’d set a 20% error limit.
 
-Astra tried two runs of the full model with a weak pulse, flipping the waveform upside down for the second run. Half the difference between the two timing errors isolated the part of the drift that reversed sign. That still left large errors for individual pulses.
+In the full model Astra sent a weak pulse, then repeated the run with the waveform upside down. Part of the drift reversed sign. Half the difference between timing errors gave us that part. Their average gave us the part that stayed the same.
 
-What if we averaged the two errors? That gave us precisely the part we’d canceled by subtracting. For three new waveforms we used both contributions, saved the forecasts, then ran the simulations with pulses **20 times stronger**.
+For three new waveforms Astra used both contributions to predict the effect of pulses **20 times stronger**. We saved the predictions before sending the stronger pulses.
 
 ![The turquoise curves predict the first rhythm’s timing error after two different disturbances. The gold dots show measurements. The full comparison used readings every half unit.](visuals/wide/drift.png)
 
-All six forecasts passed, with relative errors of about 1% to 17% on the finer grid. Yet none of the three waveforms passed our original test for accurate timekeeping. **We could predict how far the clocks would drift. They still drifted.**
+All six forecasts passed, with errors of about 1% to 17% on the finer grid. All three waveforms failed the original test of the clock itself. **We could predict how far the clocks would drift. They still drifted.**
 
-#### Does a common speed limit guarantee that clocks agree?
+#### What would keep different clocks in step?
 
 Suppose a clock ticking twice a second gains two ticks. Another ticking ten times a second gains ten. **Both have gained one second.**
 
-Could a pulse change the rates of different clocks by the same fraction? We used two clocks with two rhythms each. In one model we multiplied stiffness and inertia by the same factor. In the other we changed only inertia.
+What kind of interaction would change four different rates by the same fraction? We built a separate spherically symmetric model with two clocks, each with two rhythms.
 
-Scaling stiffness and inertia together preserves the local wave speed. In this spherical model the equations also admit a single change of time coordinate that describes the pulse’s effect on all four rhythms.
+Both models had the same stiffness law for the background field. In one, inertia varied in proportion to stiffness. In the other, inertia stayed fixed. The clocks behaved identically at rest.
 
-We compared the shifts in all four rates, taking the worst disagreement over intervals of at least 32 time units. Both models missed the target. We halved the grid spacing and kept the time step fixed.
+Keeping the ratio of stiffness to inertia fixed preserves the local wave speed. In the first model a symmetry also lets us describe the pulse’s effect on all four rhythms with a single change of time coordinate.
+
+After the pulse, both sets of clocks disagreed by more than our tolerance. We halved the grid spacing and kept the time step fixed.
 
 ![Each world gets the same finer grid. The numbers show the largest difference in rate changes between any two rhythms.](visuals/wide/symmetry.png)
 
-The clocks met our tolerance in the symmetric model. In the other model the disagreement barely changed. The longer GPU runs confirmed the shorter calculation.
+With the symmetry intact, the disagreement fell to a quarter of its previous value and passed our test. With fixed inertia it barely changed. Longer GPU runs confirmed the result.
 
-In a separate, shorter test we turned the inertia coupling down by a tenth. Could we predict the effect of turning it up by the same amount just by reversing the extra drift?
+In a shorter test we turned the inertia coupling down by 10%. Could we predict what a 10% increase would do by reversing the extra timing error?
 
 ![One clock pair from the shorter experiment. The line is the prediction from the opposite change in coupling. The dots are the new measurements at the outer sensor.](visuals/wide/reversal.png)
 
-Across all six pairs together the prediction missed by less than 0.6% on both grids. Reversing the change in coupling reversed the extra timing error while leaving its size almost unchanged.
+Across all six pairs, the prediction missed by less than 0.6% on both grids.
 
-One clock tells me how many times it oscillated. **When a different mechanism measures the same elapsed time along the same path, I have a reason to associate that time with the path itself.**
+I thought back to the conservation experiment. There a symmetry protected a quantity against change. Here a symmetry let four different rhythms share a single time coordinate.
+
+**When a different clock measures the same elapsed time along the same path, I have a reason to associate that time with the path itself.**
 
 ### 8. Why does matter attract matter?
 
-Imagine a universe with just two bodies, initially at rest relative to each other. What makes them start moving closer together?
+In general relativity, the geometry of spacetime affects both clocks and the motion of matter. Could a single field in a simpler model change the rate of a clock and pull two bodies together?
 
-Could the field that changed the rate of a clock also pull two bodies together? We added no separate force of gravity.
-
-We placed two wave concentrations side by side and let go.
+We used a different set of equations here. We placed two cores at rest some distance apart, with no separate force of gravity.
 
 ![The drawing magnifies the motion. The graph tracks the distance between the two centers.](visuals/wide/gravity.gif)
 
@@ -441,7 +441,7 @@ Far away, the departure from the background value falls approximately as the inv
 
 ![The dots show the runs. The dashed line uses an independently calculated strength for inverse-square attraction.](visuals/wide/inverse.png)
 
-Newton’s inverse-square law gives an exponent of two. We measured **2.016**. The fit covered a short range and assumed rotational symmetry around the line joining the bodies. The estimate also shifted with the measurement interval.
+Newton’s inverse-square law gives an exponent of two. We fitted **2.016** on the finer grid. The seven initial separations ranged from 200 to 320. We imposed axial symmetry, and the estimate varied with the measurement interval.
 
 For a periodic body with a static exterior field, its average strength as a source equals its total rest energy in our units, including binding energy and the exterior field’s energy.
 
@@ -499,17 +499,15 @@ It suggested leaving wave speed out of the test. Select worlds where observers c
 
 #### How often does an observer need to look?
 
-Our observer was a program. From three shuffled snapshots of three neighboring sites it had to find the middle frame, recover the wiring and choose between two force laws.
+Our program saw three shuffled snapshots of three adjacent sites. It knew the sampling interval. It had to find the middle frame, recover the wiring and choose between two force laws.
 
-We used 256 launches for training and 64 for testing. The scrambled labels stayed fixed and the sampling interval was known.
-
-With consecutive frames the program passed on all 32 tracks with varying stiffness. With the frames four steps apart, it still found the middle one every time.
+With consecutive frames it passed on all 32 tracks with varying stiffness. With frames four steps apart, it still found the middle one every time.
 
 ![The shaded window stays fixed. The lines show which sites could influence its center between observations. Passing requires all three tasks.](visuals/wide/window.gif)
 
-None of the 32 passed the wiring test or picked the right force law. Yet all 16 controls, where each channel’s links stayed constant along the track, still passed the whole test.
+On all 32 tracks it missed the wiring and picked the wrong force law. All 16 controls with constant stiffness along each channel still passed.
 
-Our method assumed the local readings were enough to explain changes at the center. Over four steps, disturbances from outside the window could reach it. The result tells us where this method fails. An observer with a wider window might do better.
+The program could see only three sites. In four steps a disturbance from outside that window could reach the center.
 
 #### Do these experiments require a common wave speed?
 
@@ -527,29 +525,27 @@ I’d spent a lot of time thinking about how to select observers. I’d hardly n
 
 When two theories fit the same observations, my first thought is to measure more precisely.
 
-Our two wave experiments convinced me that choosing what to measure can matter more than gaining a few decimal places.
+I’d now ask what to measure first. For two networks with identical spectra, watching each oscillator at a single frequency revealed the multiplication rule. Yet **even the hundredth decimal place of the speed limit couldn’t distinguish three rules.**
 
-In the first experiment, two networks had identical spectra. We picked one frequency and measured which oscillators moved together, which moved in opposition and by how much. Even after we scrambled the detector labels, we could recover the multiplication rule.
+On those tracks I could calculate the speed limit from the stiffnesses and their proportions. I never needed to know which individual links were stiff or soft. No wonder I couldn’t work out their order from the speed limit.
 
-Later, we measured the limiting wave speed. Three multiplication rules arranged the links in different orders, yet all three gave exactly the same limit. **Even the hundredth decimal place couldn’t tell the rules apart.**
+At school I thought the hard part of physics was remembering so many laws. Now I wonder how so few laws can explain so much when the microscopic details are so complicated.
 
-I used to wonder how we discovered such precise laws of physics when we still knew so little about the microscopic structure of matter.
+**Perhaps part of discovering a physical law is learning which details we can ignore and which ones change the answer.**
 
-Take our tracks. To calculate the speed limit, we needed to know the stiffness of each type of link and how often it occurred. We never needed to know which individual links were stiff and which were soft. No wonder we couldn’t work out their order from the speed limit.
+Looking back, I tried to separate what we’d put into each model from what we’d learned by running it.
 
-**Perhaps we can discover simple laws so early because so many microscopic details make no difference at the scales we can measure.**
-
-| Subject | What we learned | What remains open |
-|---|---|---|
-| Arithmetic | A vibration pattern revealed how operations combine. | Why should the assumed symmetry hold? |
-| Conservation | Discrete symmetry set the scaling exponent for a single weak mode. | Does drift accumulate over long times? |
-| Speed | Long waves approached the bound on energy transport. | Why would all matter share one limit in every direction? |
-| Time | The wave measured duration but gave no direction. | What else could we measure to tell which frame came first? |
-| Matter | In the modified model, some cores could not disperse into free waves. | Can they resist distortion and splitting? |
-| Clocks | A shared symmetry let different clocks measure the same time. | Could simpler interactions generate that symmetry? |
-| Gravity | A field gradient explained attraction. The neutral ray went straight. | What interaction could explain both attraction and bending? |
-| Dimensions | A readable bit did not require exactly three dimensions. | What else might constrain the number of dimensions? |
-| Observers | The sampling interval and field of view shaped what we could infer. | Which limits could better instruments or methods overcome? |
+| Subject | What we specified | What we learned | What remains open |
+|---|---|---|---|
+| Arithmetic | A group rule for wiring and a symmetry assumption. | One vibration pattern revealed a rule the spectrum hid. | Why should the network have that symmetry? |
+| Conservation | One weak, single-cycle wave on an odd ring. | The exponent of fractional charge drift was the ring size minus two. | Does drift accumulate over time? |
+| Speed | Local interactions and link stiffnesses. | Different link orders gave the same speed limit. | What could make all modes equally fast in every direction? |
+| Time | A force law and snapshots without timestamps. | We recovered intervals. Either direction fit the law. | What could tell us which frame came first? |
+| Matter | An interaction with continuous rotation symmetry. | Two cores lacked the energy to radiate all their charge as free waves. | Can the cores resist distortion and splitting? |
+| Clocks | Stiffness and inertia varying in proportion. | Four rhythms agreed within tolerance on the finer grid. | Could simpler interactions generate this symmetry? |
+| Gravity | Two cores coupled through a scalar field. | Attraction was nearly inverse square. A neutral ray went straight. | What field could also bend light? |
+| Dimensions | A bit stored in rotation and a fixed read threshold. | Both two and three dimensions kept the bit. | What else might constrain the number of dimensions? |
+| Observers | A window of three adjacent sites. | Wider time gaps hid the wiring but left the middle frame identifiable. | What could a wider view recover? |
 
 I keep coming back to those 125 detectors. We used a multiplication rule to decide how the oscillators would interact. Then we recovered that rule from the detector readings.
 

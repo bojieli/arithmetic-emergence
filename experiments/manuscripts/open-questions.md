@@ -1,16 +1,16 @@
 # What the experiments explain and what remains open
 
-| Subject | What we learned | What remains open |
-|---|---|---|
-| Arithmetic | A vibration pattern revealed how operations combine. | Why should the assumed symmetry hold? |
-| Conservation | Discrete symmetry set the scaling exponent for a single weak mode. | Does drift accumulate over long times? |
-| Speed | Long waves approached the bound on energy transport. | Why would all matter share one limit in every direction? |
-| Time | The wave measured duration but gave no direction. | What else could we measure to tell which frame came first? |
-| Matter | In the modified model, some cores could not disperse into free waves. | Can they resist distortion and splitting? |
-| Clocks | A shared symmetry let different clocks measure the same time. | Could simpler interactions generate that symmetry? |
-| Gravity | A field gradient explained attraction. The neutral ray went straight. | What interaction could explain both attraction and bending? |
-| Dimensions | A readable bit did not require exactly three dimensions. | What else might constrain the number of dimensions? |
-| Observers | The sampling interval and field of view shaped what we could infer. | Which limits could better instruments or methods overcome? |
+| Subject | What we specified | What we learned | What remains open |
+|---|---|---|---|
+| Arithmetic | A group rule for wiring and a symmetry assumption. | One vibration pattern revealed a rule the spectrum hid. | Why should the network have that symmetry? |
+| Conservation | One weak, single-cycle wave on an odd ring. | The exponent of fractional charge drift was the ring size minus two. | Does drift accumulate over time? |
+| Speed | Local interactions and link stiffnesses. | Different link orders gave the same speed limit. | What could make all modes equally fast in every direction? |
+| Time | A force law and snapshots without timestamps. | We recovered intervals. Either direction fit the law. | What could tell us which frame came first? |
+| Matter | An interaction with continuous rotation symmetry. | Two cores lacked the energy to radiate all their charge as free waves. | Can the cores resist distortion and splitting? |
+| Clocks | Stiffness and inertia varying in proportion. | Four rhythms agreed within tolerance on the finer grid. | Could simpler interactions generate this symmetry? |
+| Gravity | Two cores coupled through a scalar field. | Attraction was nearly inverse square. A neutral ray went straight. | What field could also bend light? |
+| Dimensions | A bit stored in rotation and a fixed read threshold. | Both two and three dimensions kept the bit. | What else might constrain the number of dimensions? |
+| Observers | A window of three adjacent sites. | Wider time gaps hid the wiring but left the middle frame identifiable. | What could a wider view recover? |
 
 ## Research records
 
@@ -20,14 +20,14 @@
 
 ## 实验结论与待解的问题
 
-| 研究对象 | 我们弄清了什么 | 还有哪些问题 |
-|---|---|---|
-| 算术 | 从各处的振动可以反推出乘法规则。 | 为什么系统具有我们假设的那种对称性？ |
-| 守恒律 | 在均匀轨道上只激发最简单的弱波时，环上的振子数决定了幂律指数。 | 在更长的时间里，微小的偏差会不会累积？ |
-| 速度上限 | 在这类介质中，长波的速度可以任意接近能量传递的速度上限。 | 为什么不同物质沿不同方向运动时，速度上限会相同？ |
-| 时间 | 从波的运动能推算时间间隔，却分不清过去和未来。 | 除了波形，还能测什么来判断哪一帧拍得更早？ |
-| 粒子的稳定性 | 在修改后的模型中，某些波团若要完全散开，就会违反能量守恒或荷守恒。 | 波团能否抵抗形变和分裂？ |
-| 时钟 | 在特定的对称性下，用不同的振动计时，测得的时长相同。 | 这种对称性能否从更简单的相互作用中自然产生？ |
-| 引力 | 场的空间变化能解释吸引力。这个模型里的中性类光信号却不偏折。 | 怎样的相互作用能同时解释物体的运动和光线的偏折？ |
-| 空间维数 | 在二维空间里也能可靠地保存一个比特。 | 还有哪些物理条件会限制空间维数？ |
-| 观测者 | 观测范围和采样间隔会限制我们能还原的局部规律。 | 哪些限制可以靠改进仪器或推断方法克服？ |
+| 研究对象 | 预先设定了什么 | 从中发现了什么 | 还有哪些问题 |
+|---|---|---|---|
+| 算术 | 用群的乘法规则连接振子，假定网络具有特定的对称性。 | 频谱相同，仍能从各处的振动反推出乘法规则。 | 网络为什么会有这种对称性？ |
+| 守恒律 | 在奇数个振子组成的环上，只激发最简单的弱波。 | 荷的相对变化量随振幅按幂律变化，指数等于振子数减 2。 | 时间足够长，偏差会累积吗？ |
+| 速度上限 | 只让相邻格点相互作用，给定连线的刚度。 | 不同的排列可以给出相同的极限波速。 | 什么条件能让各种波在各个方向上都一样快？ |
+| 时间 | 给出受力规律，隐去拍摄时间。 | 可以估算拍摄间隔，正放倒放都符合方程。 | 还要测什么才能分清先后？ |
+| 粒子 | 修改相互作用，让内部旋转具有连续对称性。 | 两个波团的能量都不足以让自由波带走全部的荷。 | 波团还会变形或分裂吗？ |
+| 时钟 | 让刚度和惯性按相同比例变化。 | 网格变细后，四种振动的计时速率偏差降到容许范围内。 | 这种对称性能从更简单的相互作用中产生吗？ |
+| 引力 | 让两个波团通过标量场相互作用。 | 吸引力近似服从平方反比律，外部的中性类光信号却不偏折。 | 什么样的场还能让光线偏折？ |
+| 空间维数 | 用旋转方向存一个比特，固定探测器的灵敏度。 | 二维和三维都能保存这个比特。 | 还有哪些物理条件会限制空间维数？ |
+| 观测者 | 只能观测三个相邻格点。 | 采样间隔一长，仍能认出中间帧，却推不出连线。 | 扩大观测范围能找回哪些信息？ |

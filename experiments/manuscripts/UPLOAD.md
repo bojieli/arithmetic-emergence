@@ -24,7 +24,7 @@ The white value has four internal neighbors in turquoise. The amber link goes to
 
 ## 04-detector.png
 2. Can physical measurements reveal the rules of arithmetic?  
-After “At each detector we isolated the lowest nonzero frequency. We set the tapped oscillator’s amplitude to one, expressed all the others relative to it and gave opposite phases a minus sign. Then we sorted the 125 numbers.”
+After “We picked the lowest nonzero frequency and watched each of the 125 oscillators. We set the tapped oscillator’s amplitude to one, scaled the others accordingly and gave opposite phases a minus sign. Then we sorted the readings.”
 
 Each step represents detectors with equal readings. The comparison here is with a third system, where X takes 25 steps to return home.
 
@@ -66,13 +66,13 @@ The programmer can add grid points. A physicist on the track can turn down the t
 
 ## 07-scaling.gif
 What scaling law could someone inside this world discover?  
-After “Astra worked out how the factor should depend on the number of oscillators. For rings of seven, nine and eleven, we recorded the predictions before running the simulations.”
+After “Astra derived a prediction from the equations. We wrote down the factors for rings of seven, nine and eleven oscillators before running the simulations.”
 
 The factors show how much smaller the drift got when we halved the amplitude. Each dot is a simulation. Both axes use logarithmic scales.
 
 ## 08-sampling.png
 Why should the number of oscillators affect the drift?  
-After “Interactions generate new patterns of oscillation. Imagine a wave that makes five complete turns as you go around our five-position circle. By the time you reach the next detector, the wave has come all the way back to the same part of its cycle.”
+After “Interacting waves generate new patterns. A wave that cycles five times around a five-site ring completes a full cycle between neighbors.”
 
 The five gold samples all have the same height. At those positions a five-cycle wave looks exactly like a constant. The hollow dot repeats the first detector.
 
@@ -96,13 +96,13 @@ The dashed line starts at the front of the pulse and travels slightly faster tha
 
 ## 10-fronts.gif
 Does speed depend on direction?  
-After “In two dimensions we assigned independent patterns to neighboring lines. Long waves traveled equally fast in every direction we tested. We then gave the two directions a shared diagonal pattern.”
+After “On a two-dimensional grid with independently arranged rows, long waves traveled equally fast in the directions we tested. Then we repeated the pattern along diagonals.”
 
 Both fronts expand for the same length of time. Only the arrangement of the links changes.
 
 ## 11-exchange.png
 Can different modes converge on a common speed?  
-After “On an unstretched track, we let the 125 links between adjacent sites exchange energy reversibly. Their stiffnesses varied around a fixed mean. We compared how long waves shifted the frequencies of all 125 modes.”
+After “On an unstretched track, we let the 125 links between neighbors exchange energy reversibly at fixed mean stiffness. We compared the frequency shifts of all 125 modes in response to long waves.”
 
 The dots show the largest disagreement among the 125 responses as we speed up the exchange. Both axes use logarithmic scales.
 
@@ -168,25 +168,25 @@ We measured how much energy stayed near the center of a bound clock and a freely
 
 ## 19-drift.png
 Does it matter how the clock accelerates?  
-After “What if we averaged the two errors? That gave us precisely the part we’d canceled by subtracting. For three new waveforms we used both contributions, saved the forecasts, then ran the simulations with pulses 20 times stronger.”
+After “For three new waveforms Astra used both contributions to predict the effect of pulses 20 times stronger. We saved the predictions before sending the stronger pulses.”
 
 The turquoise curves predict the first rhythm’s timing error after two different disturbances. The gold dots show measurements. The full comparison used readings every half unit.
 
 ## 20-symmetry.png
-Does a common speed limit guarantee that clocks agree?  
-After “We compared the shifts in all four rates, taking the worst disagreement over intervals of at least 32 time units. Both models missed the target. We halved the grid spacing and kept the time step fixed.”
+What would keep different clocks in step?  
+After “After the pulse, both sets of clocks disagreed by more than our tolerance. We halved the grid spacing and kept the time step fixed.”
 
 Each world gets the same finer grid. The numbers show the largest difference in rate changes between any two rhythms.
 
 ## 21-reversal.png
-Does a common speed limit guarantee that clocks agree?  
-After “In a separate, shorter test we turned the inertia coupling down by a tenth. Could we predict the effect of turning it up by the same amount just by reversing the extra drift?”
+What would keep different clocks in step?  
+After “In a shorter test we turned the inertia coupling down by 10%. Could we predict what a 10% increase would do by reversing the extra timing error?”
 
 One clock pair from the shorter experiment. The line is the prediction from the opposite change in coupling. The dots are the new measurements at the outer sensor.
 
 ## 22-gravity.gif
 8. Why does matter attract matter?  
-After “We placed two wave concentrations side by side and let go.”
+After “We used a different set of equations here. We placed two cores at rest some distance apart, with no separate force of gravity.”
 
 The drawing magnifies the motion. The graph tracks the distance between the two centers.
 
@@ -210,7 +210,7 @@ In these refined tests, two and three dimensions supported both preparations. Fo
 
 ## 26-window.gif
 How often does an observer need to look?  
-After “With consecutive frames the program passed on all 32 tracks with varying stiffness. With the frames four steps apart, it still found the middle one every time.”
+After “With consecutive frames it passed on all 32 tracks with varying stiffness. With frames four steps apart, it still found the middle one every time.”
 
 The shaded window stays fixed. The lines show which sites could influence its center between observations. Passing requires all three tasks.
 
