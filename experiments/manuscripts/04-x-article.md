@@ -16,14 +16,6 @@ Later we turned the question around. We used a multiplication rule to build a si
 
 Over the next few days, Astra and I ran more than 10,000 simulations across several model universes, using up to 32 GPUs at once.
 
-I came away from those few days feeling I understood physics a lot better.
-
-In school, I learned many of the laws of physics by heart. I rarely stopped to wonder why they held.
-
-This time I could change the ground rules of a universe myself and see which laws still held and which ones changed.
-
-What surprised me was how much familiar physics I could derive from a few simple rules, even in a tiny universe where space consisted of discrete points on a grid.
-
 **Main findings**
 
 | Research question | Main finding |
@@ -39,6 +31,14 @@ What surprised me was how much familiar physics I could derive from a few simple
 | Why do we live in three spatial dimensions? | A bit could survive in two dimensions as well as three. This simple memory requirement did not single out three. |
 | What kind of world lets an observer do experiments? | Observers could distinguish signals and infer forces even in worlds where wave speeds differed by more than 10%. |
 | Can we infer the rules of a universe from its physical laws? | Three multiplication rules gave exactly the same limiting speed. Averaging erased the differences between them. |
+
+I came away from those few days feeling I understood physics a lot better.
+
+In school, I learned many of the laws of physics by heart. I rarely stopped to wonder why they held.
+
+This time I could change the ground rules of a universe myself and see which laws still held and which ones changed.
+
+What surprised me was how much familiar physics I could derive from a few simple rules, even in a tiny universe where space consisted of discrete points on a grid.
 
 ## Part I — Discovering mathematics through physics
 
