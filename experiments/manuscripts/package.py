@@ -15,7 +15,7 @@ for f in Path('.').glob('0*.html'):
  if f.name.startswith('02'):assert '1.247' in pdf and '0.565%' in pdf
  if f.stem=='04-x-article':
   assert t.count('<h2 id=')==3 and t.count('<h3 id=')==12
-  assert 'Part III' in pdf and 'simplest set of rules that could give rise' in pdf
+  assert 'Part III' in pdf and 'How much can a universe understand about itself?' in pdf
   assert t.count('src="data:image/png')==len(figures) and t.count('data-src="data:image/gif')==sum(x.endswith('.gif') for _,x in figures)
   for v in ['77.920','20 times stronger','16 controls','2.016','four steps apart','increases y by one']:assert v in pdf,v
   for url in re.findall(r'\]\((https:.*?)\)',source):assert url in t,url

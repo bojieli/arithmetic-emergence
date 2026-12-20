@@ -616,19 +616,21 @@ I’d spent a lot of time thinking about how to select observers. I’d hardly n
 
 ### 12. Can we infer the rules of a universe from its physical laws?
 
-When two theories fit the same observations, my first thought is to measure more precisely.
+Suppose I lived in the simulated universe of Section 4 and had worked out how wave speed depends on the stiffness of the links. Could I work backward and figure out which multiplication rule the builder of my universe had used?
 
-In the experiment with the two networks, no improvement in precision could have helped. Their frequency spectra were identical. What finally gave away the multiplication rule was watching how the individual oscillators moved at a single frequency.
+We tried three rules. Each put the links in a different order, but all three tracks had the same proportion of each kind of link. To calculate the limiting speed, I needed only those proportions and the stiffnesses. The order never entered the calculation.
 
-The speed limit is another example. To calculate it for our tracks, I only needed to know how stiff the links were and what fraction of the links had each stiffness. Their order never entered the calculation.
+No increase in precision could tell me which rule we’d used.
 
-**Even if I could measure the speed limit to a hundred decimal places, I couldn’t tell which of the three multiplication rules we’d used.**
+Yet in Section 2 we’d recovered a multiplication rule by watching waves. What had we done differently?
 
-The same thing that made the law useful across so many different tracks made it useless for recovering the wiring. The order of the links had dropped out.
+We’d changed what we measured. At first we measured only frequencies and found that two networks with different wiring could have identical spectra. Then we picked one frequency and measured the amplitude and phase of each of the 125 oscillators. That was where the difference in wiring showed up.
 
-**Perhaps part of discovering a physical law is learning which details we can ignore and which ones change the answer.**
+**One reason a law can describe so many systems is that some details make no difference to its predictions. When we try to work backward, those may be the very details we need.**
 
-That brings me back to the question I kept asking as I read the code. Which laws had we put in ourselves, and which had we discovered?
+Running the simulations gave me an unusual advantage. As an observer, I had to infer the wiring from the vibrations. As one of the people who built the model, I could open the source code and check my answer.
+
+I went back through the experiments to see which assumptions we’d built in and which results we’d derived or discovered along the way.
 
 | Subject | What we specified | What we learned | What remains open |
 |---|---|---|---|
@@ -654,20 +656,16 @@ At school I studied mechanics, heat and optics in separate chapters. I memorized
 - With matter that could store a record and oscillations that could keep time, an observer could compare two experiments.
 - And from the readings of 125 detectors, an observer could recover the multiplication rule we’d started with.
 
-My physics is roughly at the undergraduate level. A few years ago, if I’d wanted to understand these questions, I probably would have started with a stack of theoretical physics textbooks.
+My physics knowledge is roughly at the undergraduate level. A few years ago, I’d probably have started with a few books on theoretical physics.
 
-With GPT-6.3 Astra, I could change the underlying rules of a simulated universe and see which laws still held. When I wondered whether a particle could hold together in an extra spatial dimension, Astra and I could work through the equations, design an experiment and compare the results in three and four dimensions side by side.
+Now, with GPT-6.3 Astra, I can change the rules of a simulated universe, work through the equations and design experiments to see which laws still hold.
 
-There’s a lot of debate about whose jobs AI will replace. I’m more interested in two other questions. **What can I do with AI that I couldn’t do on my own? What can I now understand that was beyond me before?**
+There’s a lot of debate about whose jobs AI will replace. I’m more interested in another question. **What can we do and understand with AI that was once beyond our reach?**
 
-As I write this, I keep thinking about the experiment in Section 11. Given snapshots of a wave taken too far apart, the observer picked the wrong force law. With more frequent snapshots of the same wave, it chose correctly.
+I spent the past few days studying how an observer’s abilities shape what they can learn about their universe. Looking back, I was one of those observers, and AI was expanding the limits of my own understanding.
 
-I’d been asking how much an observer’s abilities shape what it can discover. It took me a while to realize that I was an observer, too. **Over those few days, Astra had expanded the range of questions I could explore for myself.**
+If the universe is a computation, then the emergence of human beings, the invention of artificial intelligence and our efforts to understand the universe are all part of that computation.
 
-If the universe is a computation, then the evolution of human beings who can study its laws is part of that computation. So is our invention of an artificial intelligence that can study those laws with us.
-
-**What’s the simplest set of rules that could give rise to an intelligence capable of discovering those very rules?**
-
-**How much of the universe could such an intelligence eventually understand?**
+**How much can a universe understand about itself?**
 
 https://github.com/bojieli/arithmetic-emergence
