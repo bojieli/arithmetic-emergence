@@ -35,35 +35,15 @@ def article_img(match,interactive):
  assert struct.unpack('<HH',path.read_bytes()[6:10])==(width,height),path
  return (f'<div class="motion">{still}'
          f'<img class="moving" width="{width}" height="{height}" alt="" aria-hidden="true" data-src="{uri(path)}">'
-         '<button type="button" hidden>Play animation</button></div>')
+         '</div>')
 
 controls="""<script>
 (() => {
-  const quiz = document.querySelector('[data-quiz]');
-  if (quiz) {
-    const choices = quiz.querySelectorAll('button');
-    const answer = quiz.querySelector('output');
-    const result = document.getElementById('ordering');
-    result.hidden = true;
-    quiz.hidden = false;
-    choices.forEach(b => b.addEventListener('click', () => {
-      choices.forEach(other => other.setAttribute('aria-pressed',String(b===other)));
-      answer.textContent = b.value === 'A'
-        ? 'Yes. A sits between the two other crests.'
-        : b.value === 'skip' ? 'A is the middle frame.'
-        : 'The crest in '+b.value+' is at one extreme. A lies between B and C.';
-      result.hidden = false;
-    }));
-  }
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const items = [...document.querySelectorAll('.motion')];
   function render(box) {
-    const on = box.dataset.manual ? box.dataset.manual === 'play' : !reduce.matches;
-    const button = box.querySelector('button');
     const image = box.querySelector('.moving');
-    button.hidden = false;
-    button.textContent = on ? 'Show still image' : 'Play animation';
-    const play = on && box.dataset.near === 'true';
+    const play = !reduce.matches && box.dataset.near === 'true';
     box.classList.toggle('playing', play);
     if (play && !image.hasAttribute('src')) image.src = image.dataset.src;
     if (!play) image.removeAttribute('src');
@@ -77,16 +57,9 @@ controls="""<script>
   items.forEach(box => {
     box.dataset.near = String(!observer);
     if (observer) observer.observe(box);
-    box.querySelector('button').addEventListener('click', () => {
-      box.dataset.manual = box.classList.contains('playing') ? 'still' : 'play';
-      render(box);
-    });
     render(box);
   });
-  reduce.addEventListener('change', () => items.forEach(box => {
-    delete box.dataset.manual;
-    render(box);
-  }));
+  reduce.addEventListener('change', () => items.forEach(render));
 })();
 </script>"""
 
@@ -107,10 +80,6 @@ def article(f,md):
    return '<tr>'+''.join(f'<td data-column="{html.escape(name)}">{cell}</td>' for name,cell in zip(names,cells))+'</tr>'
   return re.sub('<tr>.*?</tr>',row,match[0],flags=re.S)
  body=re.sub('<table>.*?</table>',table,body,flags=re.S)
- quiz='<fieldset data-quiz hidden><legend>Which picture came second?</legend>'+''.join(f'<button type="button" value="{v}">{v}</button>' for v in 'ABC')+'<button type="button" value="skip">Show answer</button><output aria-live="polite"></output></fieldset>'
- start=body.index('<p>My eye follows the crest.')
- end=body.index('</p>',body.index('put A in the middle.',start))+4
- body=body[:start]+quiz+'<div id="ordering">'+body[start:end]+'</div>'+body[end:]
  title=html.escape(md.splitlines()[0][2:])
  css=Path('layout.css').read_text()
  def document(interactive):
@@ -146,10 +115,6 @@ for f in sorted(Path('.').glob('0*.md')):
  body=convert(md,'html5')
  for img in Path('figures').glob('*.png'):
   body=body.replace(f'src="{img}"','src="data:image/png;base64,'+base64.b64encode(img.read_bytes()).decode()+'"')
- quiz='<fieldset data-quiz hidden><legend>Which picture came second?</legend>'+''.join(f'<button type="button" value="{v}">{v}</button>' for v in 'ABC')+'<button type="button" value="skip">Show answer</button><output aria-live="polite"></output></fieldset>'
- start=body.index('<p>My eye follows the crest.')
- end=body.index('</p>',body.index('put A in the middle.',start))+4
- body=body[:start]+quiz+'<div id="ordering">'+body[start:end]+'</div>'+body[end:]
  title=html.escape(md.splitlines()[0][2:])
  label='Research paper '+f.stem[:2]
  doc=f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title}</title><style>{Path("layout.css").read_text()}</style><main><header><span>Arithmetic and physics</span><span>{label} · Draft</span></header>{body}</main></html>'

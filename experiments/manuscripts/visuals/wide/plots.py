@@ -87,20 +87,6 @@ def exchange():
  trace(X,Y,*np.array(p).T,C)
  for i,(x,y) in enumerate(p):label(X(x)+22,Y(y)-26,f'{y:.2f}',C,35)
  label(710,680,'Exchange rate',M,30,'mm');save('exchange')
-def snapshots():
- from timeplots import wave
- start(11,'Time','Which snapshot belongs in the middle?','One component is shown. The force test uses all the nearby values and also works in reverse.')
- for k,c in enumerate([C,A,V]):
-  x=272+448*k
-  rect(x-201,231,x+201,630,shade(BG,c,.05),D,2,22)
-  label(x,295,'ABC'[k],c,53,'mm')
-  u=wave[k,np.arange(-4,11)];xx=np.linspace(x-165,x+165,15)
-  yy=554-182*u/wave.max()
-  line(xx[0],554,xx[-1],554,D,3)
-  path(list(zip(xx,yy)),c,5)
-  for a,b in zip(xx,yy):circle(a,b,7,W)
-  orb(xx[u.argmax()],yy.min(),13,c)
- save('snapshots')
 from discovery import survival
 def entropy():
  import matter
@@ -156,4 +142,4 @@ def drift():
   for u,v in zip(x[::2],y[::2]):circle(u,base-v*1390,6,A)
  for x,v in [(157,'1,200'),(732,'Time'),(1307,'3,072')]:label(x,442,v,M,26,'mm')
  save('drift')
-if __name__=='__main__':run([network,detector,resolution,scaling,sampling,exchange,snapshots,survival,entropy,driven,retention,drift])
+if __name__=='__main__':run([network,detector,resolution,scaling,sampling,exchange,survival,entropy,driven,retention,drift])

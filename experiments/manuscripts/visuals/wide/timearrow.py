@@ -18,21 +18,25 @@ future=median_change('traces.csv')
 print(past,future)
 def draw(t):
     c.start(None,pick('时间方向','Time reversal'),
-            pick('从同一时刻出发，向两个方向演化','One starting point, two directions in time'),
-            pick('纵轴表示动能分配的统计熵相对初始值的变化。每个点是八次实验的中位数。','Change in entropy of the kinetic energy split. Each dot is the median of eight runs.'))
+            pick('从左往右看，统计熵先降后升','Read left to right. Entropy falls, then rises.'),
+            pick('纵轴表示动能分配的统计熵相对零时刻的变化。每个点是八次实验的中位数。','Change in entropy of the kinetic energy split. Each dot is the median of eight runs.'))
     X,Y=c.axes((-60,60),(-.10,2.85),list(range(-60,61,15)),[0,1,2,2.5],
                pick('统计熵的变化','Entropy change'),box=(122,252,1318,605))
     c.label(721,690,pick('模拟时间','Simulation time'),c.M,31,'mm')
-    c.label(510,198,pick('从零点倒推','Backward from zero'),c.A,33,'mm')
-    c.label(930,198,pick('从零点正推','Forward from zero'),c.C,33,'mm')
+    c.label(510,198,pick('零时刻之前','Before zero'),c.A,33,'mm')
+    c.label(930,198,pick('零时刻之后','After zero'),c.C,33,'mm')
     c.line(X(0),242,X(0),610,c.M,2)
-    n=round(t*12)
-    for sign,values,col in [(-1,past,c.A),(1,future,c.C)]:
-        for j in range(1,n+1):
-            c.line(X(sign*5*(j-1)),Y(values[j-1]),X(sign*5*j),Y(values[j]),col,5)
-            c.circle(X(sign*5*j),Y(values[j]),8,col)
-    c.circle(X(0),Y(0),10,c.W)
-    c.label(580,554,pick('初态','Initial state'),c.W,30,'mm')
+    values=np.r_[past[:0:-1],future]
+    n=round(t*24)
+    for j in range(n+1):
+        u,v=X((j-12)*5),Y(values[j])
+        col=c.A if j<=12 else c.C
+        if j:
+            c.line(X((j-13)*5),Y(values[j-1]),u,v,col,5)
+        c.circle(u,v,8,col)
+    if n>=12:
+        c.circle(X(0),Y(0),10,c.W)
+        c.label(540,554,pick('最低点','Minimum'),c.W,30,'mm')
 
 for zh in (False,True):
     def pick(z,e):return z if zh else e
@@ -42,4 +46,4 @@ for zh in (False,True):
         def font(size,bold=True):
             return ImageFont.truetype('/System/Library/Fonts/Hiragino Sans GB.ttc',int(size*c.g.S),index=2 if bold else 0)
         c.g.font=font
-    c.animate('timearrow',draw,13,280)
+    c.animate('timearrow',draw,25,165)

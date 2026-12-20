@@ -46,6 +46,6 @@ The [delayed-pulse prediction](../round1250/susceptibility/report.md) was tested
 
 [Earlier silent draft with the original visuals](video/intro.mp4) · [Subtitles](video/intro.srt) · [Transcript](video/transcript.md) · [Cover](video/cover.png)
 
-The HTML includes motion controls and respects reduced motion. The PDF uses still images. The separate x-ready.zip includes the copy text, summary table, numbered media, static alternatives and [placement guide](UPLOAD.md).
+The HTML plays animations as they enter view and respects reduced motion. The PDF uses still images. The separate x-ready.zip includes the copy text, summary table, numbered media, static alternatives and [placement guide](UPLOAD.md).
 
 From the experiments directory run `python3 manuscripts/build.py 04` and `python3 manuscripts/package.py` with Pandoc, macOS Chrome, Poppler and ImageMagick installed. The full archive includes the article, five working manuscripts, illustrations, video and generators. Links into experiment directories and some generator inputs require the complete research repository.

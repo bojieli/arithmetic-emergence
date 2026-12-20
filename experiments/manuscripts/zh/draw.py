@@ -150,4 +150,4 @@ def txt(x,y,s,size=38,color=c.W,bold=True,anchor='mm',maxw=None):
 g.txt=c.txt=txt
 c.start=start
 import plots, motion, discovery, tests
-c.run([motion.order,motion.product,plots.network,plots.detector,plots.resolution,discovery.controls,plots.scaling,plots.sampling,motion.race,motion.fronts,plots.exchange,plots.snapshots,motion.formation,discovery.survival,plots.entropy,motion.dilation,plots.driven,plots.retention,plots.drift,discovery.symmetry,tests.reversal,motion.gravity,tests.inverse,tests.memory,discovery.window,tests.observer])
+c.run([motion.order,motion.product,plots.network,plots.detector,plots.resolution,discovery.controls,plots.scaling,plots.sampling,motion.race,motion.fronts,plots.exchange,motion.formation,discovery.survival,plots.entropy,motion.dilation,plots.driven,plots.retention,plots.drift,discovery.symmetry,tests.reversal,motion.gravity,tests.inverse,tests.memory,discovery.window,tests.observer])

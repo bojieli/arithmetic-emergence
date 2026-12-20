@@ -107,34 +107,34 @@ After “On an unstretched track, we let the 125 links between neighbors exchang
 The dots show the largest disagreement among the 125 responses as we speed up the exchange. Both axes use logarithmic scales.
 
 ## 12-snapshots.png
-Which picture came first?  
-After “I took three equally spaced snapshots from a simulation, removed the timestamps and shuffled them. Which came second? Which came first?”
+Which picture came first? Which came last?  
+After “I took three snapshots from a simulation, removed the timestamps and shuffled the pictures. I’ve also left out the intervals between shots.”
 
-The bright dot marks the crest of the wave.
+All three pictures show the same stretch of track. The bright dots mark the crests.
 
-## 12b-duration.gif
-Which picture came first?  
-After “We had a program try each picture in the middle and use the equation of motion to account for the changes at every point. The forces vary from point to point, but the camera takes each picture at one instant. The same pair of intervals has to work for every point.”
+## 12b-sequences.png
+Which picture came first? Which came last?  
+After “Suppose A comes in the middle. Can we find two intervals that let the equations account for the motion of every nearby oscillator? Each oscillator feels a different force, but the camera captures them all at once. If no pair of intervals works for all of them, we can rule out both orders with A in the middle.”
 
-One pair of intervals has to explain the motion at all three sites.
+Each row pairs an order with its reverse. For these snapshots only B fits in the middle.
 
-## 12c-forceclock.gif
-How much time passed between pictures?  
-After “I showed them the same pictures and changed just the force law. At the same positions, the new formula gave four times the force. Both observers cut their time estimates in half.”
+## 12c-duration.gif
+Can we tell how long the intervals were in seconds?  
+After “I retrieved the timestamps for these three pictures to check the estimates.”
 
-The lower wave reaches the same three positions in half the time.
+The top row shows the inferred intervals. The bottom row shows the recorded intervals. Both use simulation time units.
 
-## 12d-entropy.png
-Could increasing entropy give the film away?  
-After “The more motions fit the record, the higher the entropy we calculate. This measure describes only how the kinetic energy is divided among the three groups.”
+## 12d-forceclock.gif
+Can we tell how long the intervals were in seconds?  
+After “Then I multiplied the forces in the equation by four without changing a single picture. Both observers halved their estimates.”
 
-The left panel tracks energy by location. The right tracks kinetic energy in three groups of vibrations. Time runs downward.
+An illustration using the recorded intervals above. Four times the force halves both intervals.
 
 ## 12e-timearrow.gif
-Could increasing entropy give the film away?  
-After “We called that instant zero. We used the same equations to calculate the next 60 time units and reconstruct the previous 60. Then we joined the two clips.”
+Could entropy tell us where the film begins?  
+After “But why start the film at that particular moment? We called it time zero, used the equations to reconstruct what came before it and added that footage to the film.”
 
-Start at zero in the middle. Orange shows the times before zero and turquoise the times after it. The vertical axis shows the change in entropy since time zero.
+From left to right, the entropy of the kinetic energy split falls and then rises. We chose the low-entropy state in the middle in advance.
 
 ## 13-formation.gif
 How long could a wave packet last?  

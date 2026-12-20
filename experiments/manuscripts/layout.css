@@ -35,8 +35,6 @@ nav{font-size:.85em;line-height:1.25;margin:1em 0}nav a{display:block;text-decor
 .article figcaption{margin:.65em auto 0;line-height:1.45}
 .article .motion .moving,.article .playing .poster{display:none}
 .article .playing .moving{display:block}
-.article button{margin:.55rem 0 0;min-height:44px;padding:.55em 1em;background:#fffefa;border:1px solid #087f76;border-radius:1.5em;color:#08655f;font:600 15px/1.25 'Avenir Next',Arial,sans-serif;cursor:pointer}
-.article button:hover{background:#dfede9}
 .article :focus-visible{outline:3px solid #ba4c2c;outline-offset:3px}
 .article h2{scroll-margin-top:.6em}
 @media screen and (max-width:640px){
@@ -56,7 +54,7 @@ nav{font-size:.85em;line-height:1.25;margin:1em 0}nav a{display:block;text-decor
  .article figcaption{font-size:.86em}
 }
 @media print{
- .article .motion .moving,.article button{display:none!important}
+ .article .motion .moving{display:none!important}
  .article .motion .poster{display:block}
  .article figure{margin:3mm 0;padding:0;border:0}
  .article figure img{margin:auto;width:auto;max-width:145mm;max-height:107mm;object-fit:contain}
@@ -71,7 +69,6 @@ nav{font-size:.85em;line-height:1.25;margin:1em 0}nav a{display:block;text-decor
 .article figure img{border-radius:14px}
 .article figcaption{font-size:.84em;text-align:left}
 .article .motion{position:relative}
-.article .motion button{display:block;margin:.55em auto 0}
 .article h3{font-size:1.23em}
 .article h2,.article h3{text-wrap:balance}
 }
@@ -101,11 +98,5 @@ nav{font-size:.85em;line-height:1.25;margin:1em 0}nav a{display:block;text-decor
 .article table:first-of-type col:first-child{width:34%!important}
 .article table:first-of-type col:nth-child(2){width:66%!important}
 @media print{.article table:first-of-type{break-inside:avoid}.article main>p:has(+ table){break-after:avoid}}
-.article [data-quiz]{text-align:center;border:1px solid #97c2bd;border-radius:15px;margin:1em 0;padding:.5em .2em 1em;min-width:0}
-.article [data-quiz] legend{color:#075b55;font:bold 1em 'Avenir Next',Arial,sans-serif}
-.article [data-quiz] button{display:inline-block;min-width:45px;margin:.25em}
-.article [data-quiz] button[aria-pressed=true]{color:white;background:#08655f}
-.article [data-quiz] output{display:block;font-weight:bold}
-@media print{.article [data-quiz]{display:none}.article #ordering[hidden]{display:block}}
 
 @media print{.article table:last-of-type + p{break-before:page}}

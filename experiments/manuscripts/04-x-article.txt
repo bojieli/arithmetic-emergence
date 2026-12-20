@@ -38,10 +38,10 @@ WHY IS THERE A SPEED LIMIT FOR SIGNALS?
     As the grid got finer, the energy beyond the limiting front tended to
     zero. Long waves could approach that limit.
 
-DO THE LAWS OF PHYSICS GIVE TIME A DIRECTION?
+CAN WE TELL TIME FROM MOTION?
   Main finding
-    We could infer the intervals between frames, yet the motion obeyed the
-    equations in either direction.
+    We could identify the middle frame and estimate the intervals. The
+    same equations also fit the entire film in reverse.
 
 WHAT KEEPS A PARTICLE STABLE?
   Main finding
@@ -286,69 +286,83 @@ Doubling the exchange rate roughly quartered the largest discrepancy.
 
 I’d set out to measure one speed. I ended up with three questions. How fast can energy travel? Does the answer depend on direction? Does it depend on the kind of wave?
 
-5. Do the laws of physics give time a direction?
+5. Can we tell time from motion?
 
-Drop a pebble into a pond and ripples spread outward. Play the film backward and the waves converge on a single point. I can tell at a glance that the film is running backward.
+To measure wave speed, I’d looked at a clock and worked out how fast the wave traveled. Could I turn that around? Take away the clock and watch the wave. How much time has passed?
 
-Could I still tell if I’d never seen a pebble hit water and all I knew was the wave equation?
+Which picture came first? Which came last?
 
-Which picture came first?
+I took three snapshots from a simulation, removed the timestamps and shuffled the pictures. I’ve also left out the intervals between shots.
 
-I took three equally spaced snapshots from a simulation, removed the timestamps and shuffled them. Which came second? Which came first?
+Follow the crest from left to right and the order is A, B, C. But who said the wave was traveling to the right? If it went left, the order would be C, B, A.
 
-My eye follows the crest. The crest in A lies between the crests in B and C. But the wave could travel either way. Both B → A → C and C → A → B put A in the middle.
+Both readings put B between A and C.
 
-What if the pictures are unevenly spaced and several waves overlap, making the crest hard to follow?
+What if several waves overlap and I lose track of the crest? We wrote a program that used the equation of motion to put the pictures in order.
 
-We had a program try each picture in the middle and use the equation of motion to account for the changes at every point. The forces vary from point to point, but the camera takes each picture at one instant. The same pair of intervals has to work for every point.
+There are six ways to arrange three pictures. Each order and its reverse have the same middle frame. That leaves three choices to test.
 
-With frequent, noise-free readings, the program found the middle frame in all 480 trials. When we spaced the pictures ten times farther apart, only 54 of 240 trials with overlapping waves gave a unique correct answer.
+Suppose A comes in the middle. Can we find two intervals that let the equations account for the motion of every nearby oscillator? Each oscillator feels a different force, but the camera captures them all at once. If no pair of intervals works for all of them, we can rule out both orders with A in the middle.
 
-How much time passed between pictures?
+The program had readings from nearby oscillators and knew how the forces depended on position. It ruled out four orders, leaving A → B → C and C → B → A.
 
-This time we put the pictures in order and told two observers how to calculate the force on each oscillator. Each observer estimated the intervals from nearby vibrations. They watched different parts of the same wave and agreed to within one part per million.
+We tried different waves and observation sites. With frequent, noise-free readings, the program found the right middle frame in all 480 trials. When we spaced the pictures ten times farther apart, only 54 of 240 trials with overlapping waves gave a unique correct answer.
 
-I showed them the same pictures and changed just the force law. At the same positions, the new formula gave four times the force. Both observers cut their time estimates in half.
+Can we tell how long the intervals were in seconds?
 
-Think of playing the film at double speed. Each oscillator covers the same distance twice as fast. Its velocity changes by twice as much in half the time, so the acceleration quadruples. For the same mass that takes four times the force.
+I retrieved the timestamps for these three pictures to check the estimates.
 
-Suppose the first calculation gave intervals of two seconds and four seconds. The second would give one second and two seconds. Both fit the pictures.
+The recorded gaps were one time unit between A and B and 0.875 between B and C. Their ratio was eight to seven. Even in reverse, A and B were farther apart in time than B and C.
 
-Either way, the second interval lasted twice as long as the first. To tell whether the first interval lasted one second or two, I’d need an independent measurement of the force or a calibrated clock in the picture.
+That gives us relative durations. But how could we tell eight seconds and seven seconds from four seconds and three and a half?
 
-If I know the frame rate, can I tell which way the film runs?
+In a separate experiment, I showed two observers the same three pictures. Each estimated the intervals from a different stretch of the track. Their answers agreed to within one part per million.
 
-Suppose I know how many frames the camera took per second. Could I check the film frame by frame to see which direction violates the equation of motion?
+Then I multiplied the forces in the equation by four without changing a single picture. Both observers halved their estimates.
+
+Play a film at twice the speed and velocity changes by twice as much in half the time. The acceleration quadruples. At the same mass, that takes four times the force.
+
+Quadrupling the forces halved both intervals, leaving their ratio at eight to seven. To infer absolute durations in seconds, we’d need to know the strength of the forces as well as the form of the force law. Here we’re assuming we know the masses and distances.
+
+Could we tell past from future if we kept every frame?
+
+I’d assumed that given enough frames I could eventually tell whether A or C came first.
 
 Think of a ball thrown straight up. Play the film forward and the ball rises and slows down. Play it backward and the ball falls and speeds up. The acceleration points down either way.
 
-Our simulated waves work the same way. Reversing the film reverses velocities but leaves accelerations unchanged. The forces depend only on the positions in each frame, so they stay the same too. Every frame satisfies the equation of motion in either direction.
+The same holds for our waves. Reversing the film reverses velocities but leaves accelerations unchanged. The positions in each frame stay the same, so the forces calculated from them stay the same too. Even with every frame in hand, the entire film fits the equation of motion in reverse.
 
-We even made the system retrace its steps. We let it run for 400 time units, reversed all the momenta at once and waited another 400. The oscillators returned almost exactly to their starting positions.
+We tried it in the simulation. We let the system run for 400 time units, reversed all the momenta at once and waited another 400. The oscillators returned almost exactly to their starting positions.
 
-Could increasing entropy give the film away?
+Could entropy tell us where the film begins?
 
-I had an idea. If entropy increases, couldn’t I just look for the end of the film with lower entropy and call it the beginning?
+I thought of the second law of thermodynamics. Film a drop of ink spreading through water and play it backward. I’d recognize the reversal immediately. Could I just pick the end with lower entropy and call it the beginning?
 
-We divided the vibrations on a track into three groups and recorded only the fraction of kinetic energy in each group. If almost all the energy is in one group, the other two must be nearly still. With energy in all three, many more microscopic motions can usually give the same readings.
+We tried a simple test. We divided the vibrations into three groups and recorded each group’s share of the kinetic energy. The more microscopic motions fit those readings, the higher the entropy we calculated. This measures only the division of kinetic energy, one small part of what we’d need to describe the thermodynamic entropy of the whole system.
 
-The more motions fit the record, the higher the entropy we calculate. This measure describes only how the kinetic energy is divided among the three groups.
+We put almost all the kinetic energy in one group. The other two soon picked up some of it, and the entropy rose sharply. Picking the end with lower entropy worked.
 
-Something curious happened. Energy gathered in a few places while kinetic energy spread from one group to three. By our measure, entropy rose.
+But why start the film at that particular moment? We called it time zero, used the equations to reconstruct what came before it and added that footage to the film.
 
-But we’d chosen to start filming with almost all the kinetic energy in one group. Was the lowest-entropy frame at the beginning simply because we’d started the film there?
+Now the lowest frame was in the middle. Even in reverse, entropy fell and then rose.
 
-We called that instant zero. We used the same equations to calculate the next 60 time units and reconstruct the previous 60. Then we joined the two clips.
+Entropy really did decrease on the left. Imagine stipulating that the ink must form a drop at noon, then working backward to find how every molecule had to move before noon. In an ordinary glass of well-mixed ink and water, the chances of finding that coordination by accident are negligible. This distinction is central to the statistical interpretation of the second law (https://plato.stanford.edu/entries/time-thermo/).
 
-The lowest-entropy frame was in the middle. From left to right, entropy fell and then rose. Play the film backward and it still fell and then rose. That couldn’t tell me which end came first.
+I thought entropy alone had told me where the film began. I’d also used something I knew about the experiment. We’d prepared a very unusual low-entropy state at the start.
 
-Back at the pond, I’ve seen countless pebbles hit still water and send out ripples. Getting waves from all sides to arrive at one point at exactly the same instant would take a very particular arrangement of waves and currents.
+Is the order of events just a convention?
 
-My guess about the film depended on what I knew about the pond before the pebble hit. The equation allows ripples to spread out or converge. It says nothing about how calm the water was to begin with.
+Draw A, B and C in a line on a sheet of paper. Look through the paper from the back. Left and right swap places, but B still lies between A and C.
+
+I can choose which direction to draw the time axis. The observations determine whether B belongs between A and C. And whichever way I draw the axis, ink routinely spreads and almost never gathers itself back into a drop.
+
+I’d always assumed that to describe motion I had to know the time. It turned out I could also work backward from motion.
+
+We could infer which event fell between the other two and even estimate how far apart they were. The equations alone still couldn’t tell us which end was the past and which was the future.
 
 6. What keeps a particle stable?
 
-After a clap of thunder, the sound spreads in all directions. Yet we’d just seen waves concentrate energy in a few places. If that energy stayed together, could we get something like a particle?
+We’ve been following a crest as it travels along a track. Could waves gather in one place and stay together long enough to behave like a particle?
 
 How long could a wave packet last?
 
@@ -382,9 +396,11 @@ In Section 3 I’d used symmetry to predict how far a meter reading could drift.
 
 7. Why do different clocks measure the same elapsed time?
 
+In Section 5 we inferred elapsed time from a wave. Would a different vibration give us the same answer?
+
 Suppose I set a mechanical watch and an atomic clock to the same time and take them on a spaceship. We accelerate, slow down and eventually come home. Will the clocks still agree?
 
-One counts the swings of a balance wheel. The other uses the frequency of an atomic transition. Why should such different processes give me the same duration for the trip?
+One counts the swings of a balance wheel. The other uses the frequency of an atomic transition.
 
 In the simulation we used two vibrations of the same wave packet as clocks. That way we knew they followed the same path.
 
@@ -554,7 +570,9 @@ We gave the same program two views of the simulated motion, one sampled less oft
 
 What do you miss between frames?
 
-Our program saw three shuffled snapshots of three adjacent sites. It knew the sampling interval. It had to find the middle frame, recover the wiring and choose between two force laws.
+In Section 5 we supplied the form of the force law and asked the program to infer the intervals between pictures. This time we supplied the interval and asked whether it could identify the force law.
+
+The program saw three shuffled snapshots of three adjacent sites. It had to find the middle frame, recover the wiring and choose between two force laws.
 
 With consecutive frames it passed on all 32 tracks with varying stiffness. With frames four steps apart, it still found the middle one every time.
 
@@ -622,12 +640,12 @@ SPEED
 
 TIME
   What we specified
-    Most kinetic energy in one group at time zero.
+    A known form of the force law and three shuffled snapshots.
   What we learned
-    Entropy was lowest in the middle of the film, whichever way we played
-    it.
+    We could estimate the intervals but could not distinguish the order
+    from its reverse.
   What remains open
-    What could produce that special state?
+    What else would tell us which end was the past?
 
 MATTER
   What we specified
