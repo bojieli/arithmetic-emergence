@@ -689,14 +689,20 @@ At school I studied mechanics, heat and optics in separate chapters. I memorized
 - With matter that could store a record and oscillations that could keep time, an observer could compare two experiments.
 - And from the readings of 125 detectors, an observer could recover the multiplication rule we’d started with.
 
-We used several different models along the way. We supplied the detectors, chose the vibrations that would keep time and wrote the observer’s procedure for inferring the multiplication rule.
+My physics is roughly at the undergraduate level. A few years ago, if I’d wanted to understand these questions, I probably would have started with a stack of theoretical physics textbooks.
 
-Where would the observer itself come from?
+With GPT-6.3 Astra, I could change the underlying rules of a simulated universe and see which laws still held. When I wondered whether a particle could hold together in an extra spatial dimension, Astra and I could work through the equations, design an experiment and compare the results in three and four dimensions side by side.
 
-In our own universe, the materials we use to build detectors, the atoms in atomic clocks, the brains of physicists and the 32 GPUs Astra used to run these simulations all obey the very laws we’re trying to discover.
+There’s a lot of debate about whose jobs AI will replace. I’m more interested in two other questions. What can I do with AI that I couldn’t do on my own? What can I now understand that was beyond me before?
 
-If the universe is a computation, then every experiment we do, every equation we derive and every law we discover is part of that computation.
+As I write this, I keep thinking about the experiment in Section 11. Given snapshots of a wave taken too far apart, the observer picked the wrong force law. With more frequent snapshots of the same wave, it chose correctly.
+
+I’d been asking how much an observer’s abilities shape what it can discover. It took me a while to realize that I was an observer, too. Over those few days, Astra had expanded the range of questions I could explore for myself.
+
+If the universe is a computation, then the evolution of human beings who can study its laws is part of that computation. So is our invention of an artificial intelligence that can study those laws with us.
 
 What’s the simplest set of rules that could give rise to an intelligence capable of discovering those very rules?
+
+How much of the universe could such an intelligence eventually understand?
 
 https://github.com/bojieli/arithmetic-emergence
