@@ -1,14 +1,18 @@
 Is the Universe a Computation? I Simulated Several Universes with GPT-6.3 Astra and 32 GPUs
 
-If the universe is a computation, could we discover its rules by doing physics?
+I changed the rule for multiplication and ran the simulation again. Every single frequency came out the same.
 
-I wanted to try this somewhere I could check my answer. I’d do the experiments available to someone inside a simulation, then open the source code and see what I’d got right.
+That surprised me. GPT-6.3 Astra and I had built a network of 125 oscillators in code. The multiplication rule determined which oscillators were connected. How could we change the wiring and still get exactly the same notes?
 
-GPT-6.3 Astra and I spent two days on these experiments, using up to 32 GPUs at once. I chose the questions and analyzed the results. Astra worked through the math, wrote the code and ran the simulations.
+I wondered if we could tell the two networks apart by picking a single note and watching which oscillators moved and by how much.
 
-In each model we specified space, continuous time, real-valued fields and how neighbors interact.
+I’d started with a question about our own universe. If the universe is a computation, could we discover its rules from the inside by doing physics?
 
-Sometimes I went back to the code. Would a finer grid bring a measurement closer to a prediction? Would a law survive a change to the equations?
+I wanted to try this somewhere I could check my answer. In a simulated universe I could work out a rule from the detector readings alone, then open the source code and see how much I’d got right.
+
+Over two days, Astra and I tried several simulated universes, using up to 32 GPUs at once to run the simulations. We looked for a speed limit, used oscillations to keep time and tried to store a bit in a wave.
+
+Whenever a familiar law of physics turned up, I went back to the code. How did that law follow from those few lines of arithmetic? Had I built it in from the start?
 
 Main findings
 
@@ -94,6 +98,8 @@ To see where the last term comes from, join two walks. The second walk now start
 
 How could we turn those moves into a physics experiment?
 
+Multiplication alone won’t make anything move. In each model we supplied space, continuous time and real-valued fields. We also had to decide how neighboring oscillators would interact.
+
 Imagine a row of identical boxes. Each box marks one location in space and contains 125 dials, one for each triple. A dial can show any real number. We choose its starting reading and how fast that reading is changing.
 
 Each dial interacts with the dial bearing the same label in each adjacent box. Within its own box it also interacts with the four dials reached by taking X, Y or their inverses.
@@ -112,11 +118,11 @@ Where did the multiplication rule go? It’s in the second sum. Multiplication t
 
 2. Can physical measurements reveal the rules of arithmetic?
 
-Scramble the labels on the 125 detectors and hide the wiring diagram. Tap one oscillator. Which measurements would give away the multiplication rule?
+Back to the experiment I opened with. We put a detector on each of the 125 oscillators, scrambled the labels, hid the wiring diagram and tapped one oscillator.
 
-Change the shape of a bell and you usually change its pitch. Would changing the wiring change the frequencies?
+I thought of measuring frequencies first because changing the shape of a bell usually changes its pitch.
 
-Astra and I built a second network where the order of the moves made no difference. It had exactly the same set of frequencies as the first. Different networks can have identical frequency spectra (https://doi.org/10.1016/S0024-3795%2803%2900483-X).
+We changed the multiplication rule so that doing X and then Y gave the same result as doing Y and then X. That gave us two networks with different wiring and identical frequency spectra (https://doi.org/10.1016/S0024-3795%2803%2900483-X).
 
 We then measured how two waves interacted. That ruled out every candidate on our list in which the order of the moves didn’t matter.
 
