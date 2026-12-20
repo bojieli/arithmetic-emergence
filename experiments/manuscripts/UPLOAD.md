@@ -56,7 +56,7 @@ The orange dot moves from the top to the next site. A uniform continuous ring lo
 Does a finer grid improve conservation?  
 After “We returned to the ring track with 125 oscillators per site and links of varying stiffness. We fixed the track length and initial wave and used the linearized equations for weak waves.”
 
-Each step right doubles the number of cells along the same length of track. Both axes use logarithmic scales.
+Each step right halves the grid spacing. We also shortened the time step as we refined the grid. Both axes use logarithmic scales.
 
 ## 06-controls.png
 Does a finer grid improve conservation?  
@@ -68,7 +68,7 @@ The programmer can add grid points. A physicist on the track can turn down the t
 What scaling law could someone inside this world discover?  
 After “Astra derived a prediction from the equations. We wrote down the factors for rings of seven, nine and eleven oscillators before running the simulations.”
 
-The factors show how much smaller the drift got when we halved the amplitude. Each dot is a simulation. Both axes use logarithmic scales.
+The factors show how much smaller the fractional drift became when we halved the amplitude. Each dot represents a run of 100 time units. Both axes use logarithmic scales.
 
 ## 08-sampling.png
 Why should the number of oscillators affect the drift?  
@@ -114,7 +114,7 @@ All three pictures show the same stretch of track. The bright dots mark the cres
 
 ## 12b-sequences.png
 Which picture came first? Which came last?  
-After “Suppose A comes in the middle. Can we find two intervals that let the equations account for the motion of every nearby oscillator? Each oscillator feels a different force, but the camera captures them all at once. If no pair of intervals works for all of them, we can rule out both orders with A in the middle.”
+After “Suppose A came in the middle. Each oscillator feels a different force, but the camera captures them all at once. Can we find a pair of intervals that fits every oscillator’s motion? If we can’t, we can rule out both B → A → C and C → A → B.”
 
 Each row pairs an order with its reverse. For these snapshots only B fits in the middle.
 
@@ -126,7 +126,7 @@ The top row shows the inferred intervals. The bottom row shows the recorded inte
 
 ## 12d-forceclock.gif
 Can we tell how long the intervals were in seconds?  
-After “Then I multiplied the forces in the equation by four without changing a single picture. Both observers halved their estimates.”
+After “I gave them the same pictures again, this time with forces four times as strong in their equations. Both observers halved their estimates.”
 
 An illustration using the recorded intervals above. Four times the force halves both intervals.
 
@@ -134,7 +134,7 @@ An illustration using the recorded intervals above. Four times the force halves 
 Could entropy tell us where the film begins?  
 After “But why start the film at that particular moment? We called it time zero, used the equations to reconstruct what came before it and added that footage to the film.”
 
-From left to right, the entropy of the kinetic energy split falls and then rises. We chose the low-entropy state in the middle in advance.
+The curve tracks the entropy of the kinetic energy distribution across three groups. We chose the low-entropy state in the middle and solved the equations in both directions.
 
 ## 13-formation.gif
 How long could a wave packet last?  
@@ -164,7 +164,7 @@ In the same laboratory interval the resting wave completes three cycles and the 
 Does it matter how the clock accelerates?  
 After “We calibrated two rhythms at rest and varied the interaction across space to push the clock. The equations determined its speed.”
 
-The two curves show the small errors relative to the elapsed time predicted from the path. The vertical unit is one thousandth of a time unit.
+The path gave a proper time of 77.924 units. The two rhythms recorded 77.920 and 77.919. The curves show the errors in thousandths of a time unit.
 
 ## 18-retention.png
 The clock still ticks. Does it keep good time?  
@@ -176,7 +176,7 @@ We measured how much energy stayed near the center of a bound clock and a freely
 The clock still ticks. Does it keep good time?  
 After “For three new waveforms, Astra measured both contributions with weak pulses and predicted the timing errors for pulses 20 times stronger. We saved the predictions before sending the strong pulses.”
 
-The turquoise curves predict the first rhythm’s timing error after two different disturbances. The gold dots show measurements. The full comparison used readings every half unit.
+The turquoise lines predict the first rhythm’s timing error. Gold dots show measurements. We sampled every half unit. On the finer grid the six predictions had relative errors of 1% to 17%.
 
 ## 20-symmetry.png
 What would keep different clocks in step?  
@@ -188,7 +188,7 @@ Each world gets the same finer grid. The numbers show the largest difference in 
 What would keep different clocks in step?  
 After “In a shorter test, we reduced the inertia coupling by 10% and measured the extra timing error. Suppose a clock gained one extra tick. Would it lose one tick if we set the coupling 10% above its original value?”
 
-One clock pair from the shorter experiment. The line is the prediction from the opposite change in coupling. The dots are the new measurements at the outer sensor.
+One pair at the outer sensor. The line shows the prediction and the dots show measurements. Across all six pairs the combined relative error was below 0.6% on each grid.
 
 ## 22-gravity.gif
 8. Why does matter attract matter?  
@@ -200,7 +200,7 @@ The drawing magnifies the motion. The graph tracks the distance between the two 
 What happens when we double the distance?  
 After “Far away, the departure from the background value falls approximately as the inverse of the distance. Acceleration depends on how rapidly that field changes with position. Doubling the distance should therefore cut the acceleration to about a quarter. We tested that prediction at seven initial separations.”
 
-The dots show the runs. The dashed line uses an independently calculated strength for inverse-square attraction.
+Dots show seven axially symmetric runs with starting separations from 200 to 320. The dashed inverse-square curve uses an independently calculated strength. The fit varies with the measurement interval.
 
 ## 23b-growth.gif
 How do you count dimensions without coordinates?  
@@ -212,19 +212,19 @@ Each step moves one site along a single axis in either direction. The count incl
 Could a wave packet hold together in another dimension?  
 After “In two dimensions the charge stayed put, but the surrounding field kept drifting.”
 
-We also solved for packets that hold their shape. A bound state keeps the wave localized. A static exterior means the field outside the packet stays constant in time.
+In one four-dimensional run, about 96% of the charge stayed within 30 units of the center on average over the second half. Separately, we solved for fixed shapes and checked whether the exterior field could stay static.
 
 ## 24-horizon.gif
 10. What kind of universe could produce an observer?  
-After “How far away would the boundary have to be before we could rule out its influence? We moved it to 44,000 units from the center and removed the absorbing layer.”
+After “Was the boundary helping us store the bit? We removed the absorbing layer and moved the boundary so far away that a wave traveling at the continuum speed would arrive after the last reading.”
 
-Time runs upward. The distance scales differ. At the continuum wave speed, a signal from the boundary on the right cannot reach the detector before the experiment ends.
+Time runs upward. The distance scales differ. The bit was readable with the boundary 800 or 1,600 units away and unreadable at 3,200. At right the boundary is 44,000 units away. The cone uses the continuum wave speed.
 
 ## 25-memory.png
 10. What kind of universe could produce an observer?  
 After “Four dimensions gave us a different surprise. A wave that passed on a coarse grid failed on a finer one. Then we adjusted the starting width so the energy distribution had the same characteristic radius across dimensions. Four dimensions passed again.”
 
-In these refined tests, two and three dimensions supported both preparations. Four supported one. Five supported neither. A pass requires both rotation directions to remain readable.
+Tests on the finer grid. Each direction had to give at least 96 correct readings in 101 late observations, with no reversals. Neither preparation passed in five dimensions.
 
 ## 26-window.gif
 What do you miss between frames?  

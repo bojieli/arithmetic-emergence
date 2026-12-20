@@ -82,7 +82,7 @@ To see where the last term comes from, join two walks. The second walk now start
 
 #### How could we turn those moves into a physics experiment?
 
-So far we’ve only specified how to move on graph paper. For waves to travel, we also had to supply space, time and interactions. All our models used continuous time and real-valued fields.
+We had a rule for moving on graph paper. Now we could use it to wire up oscillators and watch a wave travel.
 
 Imagine a row of identical boxes. Each box marks one location in space and contains 125 dials, one for each triple. A dial can show any real number. We choose its starting reading and how fast that reading is changing.
 
@@ -98,7 +98,7 @@ Set every reading to one and every initial velocity to zero, and the system stay
 
 The first sum compares the readings directly. The second compares their squares. Doubling a disturbance doubles the first term, but the second can respond differently. This distinction matters when we vary the strength of a wave.
 
-Time is continuous in the equations. We solve them in discrete steps. All times and speeds below are in simulation units.
+Time runs continuously in the equations. The computer updates the readings in discrete steps. We use simulation units for time and speed throughout.
 
 Where did the multiplication rule go? It’s in the second sum. **Multiplication tells us which oscillators are neighbors. The equation of motion tells us how those neighbors affect one another.**
 
@@ -122,11 +122,11 @@ At the lowest nonzero frequency, we measured all 125 amplitudes relative to the 
 
 ![Each step represents detectors with equal readings. The comparison here is with a third system, where X takes 25 steps to return home.](visuals/wide/detector.png)
 
-Counting the steps distinguishes the two networks in the figure. We proved something stronger. Given the number of modes at each frequency, the sorted list uniquely determines the group under three assumptions.
+Counting the steps tells the two networks apart. What if nobody gave us a list of networks to choose from?
 
-Each oscillator has one real variable. The couplings are symmetric. For any two oscillators, exactly one symmetry in the group takes the first to the second.
+We studied networks with one real variable per oscillator and symmetric couplings. For any two oscillators, exactly one symmetry in the group takes the first to the second.
 
-**I could lose track of which reading belonged to which oscillator and still recover how the operations combined.**
+We proved that **the sorted readings and the number of modes at each frequency together determine the group up to isomorphism.** I could forget which reading came from which oscillator and still recover the multiplication rule.
 
 #### What if some detectors break?
 
@@ -176,9 +176,9 @@ With only discrete symmetry, how much would the charge change? We divided its la
 
 We returned to the ring track with 125 oscillators per site and links of varying stiffness. We fixed the track length and initial wave and used the linearized equations for weak waves.
 
-![Each step right doubles the number of cells along the same length of track. Both axes use logarithmic scales.](visuals/wide/resolution.png)
+![Each step right halves the grid spacing. We also shortened the time step as we refined the grid. Both axes use logarithmic scales.](visuals/wide/resolution.png)
 
-A finer grid fit more repeats of the link pattern into the track. We also shortened the time step. The fractional drift fell more than **400-fold**.
+As the grid got finer, more repeats of the link pattern fit into the same length of track. From the coarsest grid to the finest, the largest fractional change in charge fell more than **400-fold**.
 
 An observer on the track could turn down the transmitter. With unequal link stiffnesses, the fractional drift eventually stopped shrinking as we weakened the wave.
 
@@ -186,13 +186,13 @@ An observer on the track could turn down the transmitter. With unequal link stif
 
 #### What scaling law could someone inside this world discover?
 
-We fixed the grid and used uniform links. On each five-site ring we excited a single weak mode, one cycle around the ring, and watched for 100 time units.
+We kept the grid fixed and gave every link the same stiffness. On each ring of five oscillators we excited a single mode with one cycle around the ring.
 
 Halving the amplitude cut the fractional drift eightfold. Why eight?
 
 Astra derived a prediction from the equations. We wrote down the factors for rings of seven, nine and eleven oscillators before running the simulations.
 
-![The factors show how much smaller the drift got when we halved the amplitude. Each dot is a simulation. Both axes use logarithmic scales.](visuals/wide/scaling.png)
+![The factors show how much smaller the fractional drift became when we halved the amplitude. Each dot represents a run of 100 time units. Both axes use logarithmic scales.](visuals/wide/scaling.png)
 
 Each ring gave us an almost straight line on the log-log plot. **Adding two oscillators raised the exponent by about two.**
 
@@ -248,7 +248,7 @@ On a grid with finite spacing it could. We drew a line starting at the leading e
 
 This was the same question we’d asked about conservation. Would the discrepancy vanish on a finer grid?
 
-We compared the energy in each frequency with the rate at which it could cross a point. For these tracks and initial conditions, **if the line moves even slightly faster than a long wave, the energy beyond it tends to zero as the grid spacing tends to zero.**
+We calculated how fast energy at each frequency could cross a point on the track. For the pulses we launched, **even a line just barely faster than a long wave leaves vanishingly little energy ahead of it as the grid spacing tends to zero.**
 
 Slow the line down just below the long-wave speed and a sufficiently broad pulse can overtake it. The two calculations pin down the same limit.
 
@@ -286,19 +286,17 @@ I took three snapshots from a simulation, removed the timestamps and shuffled th
 
 Follow the crest from left to right and the order is A, B, C. But who said the wave was traveling to the right? If it went left, the order would be C, B, A.
 
-**Both readings put B between A and C.**
+**Either way, B falls between A and C.**
 
 What if several waves overlap and I lose track of the crest? We wrote a program that used the equation of motion to put the pictures in order.
 
-There are six ways to arrange three pictures. Each order and its reverse have the same middle frame. That leaves three choices to test.
-
-Suppose A comes in the middle. Can we find two intervals that let the equations account for the motion of every nearby oscillator? Each oscillator feels a different force, but the camera captures them all at once. **If no pair of intervals works for all of them, we can rule out both orders with A in the middle.**
+Suppose A came in the middle. Each oscillator feels a different force, but the camera captures them all at once. Can we find a pair of intervals that fits every oscillator’s motion? If we can’t, we can rule out both B → A → C and C → A → B.
 
 ![Each row pairs an order with its reverse. For these snapshots only B fits in the middle.](visuals/wide/sequences.png)
 
-The program had readings from nearby oscillators and knew how the forces depended on position. It ruled out four orders, leaving **A → B → C and C → B → A**.
+Of the six possible orders, two survived, **A → B → C and C → B → A**.
 
-We tried different waves and observation sites. With frequent, noise-free readings, the program found the right middle frame in all 480 trials. When we spaced the pictures ten times farther apart, only 54 of 240 trials with overlapping waves gave a unique correct answer.
+With frequent, noise-free readings, the program found the middle frame in all 480 trials. When we spaced the pictures ten times farther apart, only 54 of 240 trials with overlapping waves gave a unique correct answer.
 
 #### Can we tell how long the intervals were in seconds?
 
@@ -306,19 +304,21 @@ I retrieved the timestamps for these three pictures to check the estimates.
 
 ![The top row shows the inferred intervals. The bottom row shows the recorded intervals. Both use simulation time units.](visuals/wide/duration.gif)
 
-The recorded gaps were one time unit between A and B and 0.875 between B and C. **Their ratio was eight to seven.** Even in reverse, A and B were farther apart in time than B and C.
+**The two intervals were in the ratio 8 to 7.** Even in reverse, A and B were farther apart in time.
 
-That gives us relative durations. But how could we tell eight seconds and seven seconds from four seconds and three and a half?
+But were the gaps eight seconds and seven seconds, or four seconds and three and a half?
 
-In a separate experiment, I showed two observers the same three pictures. Each estimated the intervals from a different stretch of the track. Their answers agreed to within one part per million.
+In another experiment, two observers each studied a different stretch of track in the same three pictures. Their estimates of the intervals agreed to within one part per million.
 
-Then I multiplied the forces in the equation by four without changing a single picture. Both observers halved their estimates.
+I gave them the same pictures again, this time with forces four times as strong in their equations. Both observers halved their estimates.
 
 ![An illustration using the recorded intervals above. Four times the force halves both intervals.](visuals/wide/forceclock.gif)
 
-Play a film at twice the speed and velocity changes by twice as much in half the time. The acceleration quadruples. At the same mass, that takes four times the force.
+Play the film at double speed. The velocity changes by twice as much in half the time. That takes four times the acceleration and four times the force.
 
-**Quadrupling the forces halved both intervals, leaving their ratio at eight to seven.** To infer absolute durations in seconds, we’d need to know the strength of the forces as well as the form of the force law. Here we’re assuming we know the masses and distances.
+**The force changed, but the ratio stayed at 8 to 7.** To find out how many seconds elapsed, the simplest thing would be to put a clock in the picture.
+
+Suppose I switched computers and ran the same simulation in one hour instead of two. Would anyone inside notice? Between snapshots A and B the clock in the picture would tick just as many times as before. The hour I saved would show up on my wristwatch.
 
 #### Could we tell past from future if we kept every frame?
 
@@ -334,29 +334,21 @@ We tried it in the simulation. We let the system run for 400 time units, reverse
 
 I thought of the second law of thermodynamics. Film a drop of ink spreading through water and play it backward. I’d recognize the reversal immediately. Could I just pick the end with lower entropy and call it the beginning?
 
-We tried a simple test. We divided the vibrations into three groups and recorded each group’s share of the kinetic energy. The more microscopic motions fit those readings, the higher the entropy we calculated. This measures only the division of kinetic energy, one small part of what we’d need to describe the thermodynamic entropy of the whole system.
+We split the vibrations into three groups and recorded each group’s share of the kinetic energy. The more microscopic motions could give us the same three readings, the higher the statistical entropy we assigned to that division of energy.
 
 We put almost all the kinetic energy in one group. The other two soon picked up some of it, and the entropy rose sharply. Picking the end with lower entropy worked.
 
 But why start the film at that particular moment? We called it time zero, used the equations to reconstruct what came before it and added that footage to the film.
 
-![From left to right, the entropy of the kinetic energy split falls and then rises. We chose the low-entropy state in the middle in advance.](visuals/wide/timearrow.gif)
+![The curve tracks the entropy of the kinetic energy distribution across three groups. We chose the low-entropy state in the middle and solved the equations in both directions.](visuals/wide/timearrow.gif)
 
 Now the lowest frame was in the middle. Even in reverse, entropy fell and then rose.
 
-Entropy really did decrease on the left. Imagine stipulating that the ink must form a drop at noon, then working backward to find how every molecule had to move before noon. In an ordinary glass of well-mixed ink and water, the chances of finding that coordination by accident are negligible. This distinction is central to the [statistical interpretation of the second law](https://plato.stanford.edu/entries/time-thermo/).
+This fits the [statistical interpretation of the second law](https://plato.stanford.edu/entries/time-thermo/). Imagine requiring the ink to form a drop at noon, then working backward to find how each molecule had to move that morning. The chances of finding that precise coordination in an ordinary glass of well-mixed ink and water are negligible.
 
-**I thought entropy alone had told me where the film began. I’d also used something I knew about the experiment. We’d prepared a very unusual low-entropy state at the start.**
+I could pick the beginning of the first film because I knew we’d started from that unusual low-entropy state.
 
-#### Is the order of events just a convention?
-
-Draw A, B and C in a line on a sheet of paper. Look through the paper from the back. Left and right swap places, but B still lies between A and C.
-
-I can choose which direction to draw the time axis. The observations determine whether B belongs between A and C. And whichever way I draw the axis, ink routinely spreads and almost never gathers itself back into a drop.
-
-I’d always assumed that to describe motion I had to know the time. It turned out I could also work backward from motion.
-
-**We could infer which event fell between the other two and even estimate how far apart they were. The equations alone still couldn’t tell us which end was the past and which was the future.**
+**B came in the middle, and the intervals AB and BC stood in a ratio of eight to seven. Either A or C could have come first.**
 
 ### 6. What keeps a particle stable?
 
@@ -372,7 +364,7 @@ We started with a smooth cloud of waves and set the internal values rotating. We
 
 Some energy escaped. The rest gathered into a small oscillating core.
 
-We launched three wave packets with the same energy. One began at rest, one rotated in a random internal direction, and one used the pattern we expected to last longest.
+We ran three spherically symmetric simulations with the same starting energy. One packet began at rest, one rotated in a random internal direction, and one used the pattern we expected to last longest.
 
 By the time the first core had lost nearly half its energy, the third looked almost unchanged.
 
@@ -382,11 +374,11 @@ We let the simulation run ten times as long.
 
 ![The orange dots mark 10 million and 100 million time units. Energy is measured against the core after it formed.](visuals/wide/survival.gif)
 
-The energy dropped sharply. At a hundred million time units the core held about 78% of its early energy. The drop shifted when we changed the time step, so this spherically symmetric simulation gave us no precise lifetime.
+By a hundred million time units the core held about 78% of its early energy. Much of the loss came in a sudden drop. When we changed the time step, the drop shifted in time.
 
 #### Could the equations rule out complete dispersal?
 
-Even if the core survived another tenfold increase, we’d still have only a lower bound on its lifetime. I thought back to the nearly conserved charge in Section 3. If we made it exactly conserved and the packet dispersed, where would the charge go?
+That made it hard to pin down a lifetime. But if the packet did disperse, where would all that nearly conserved charge from Section 3 go?
 
 We changed the interactions to give internal rotations continuous symmetry. The charge that drifted in Section 3 was now exactly conserved.
 
@@ -400,7 +392,7 @@ In Section 3 I’d used symmetry to predict how far a meter reading could drift.
 
 ### 7. Why do different clocks measure the same elapsed time?
 
-In Section 5 we inferred elapsed time from a wave. Would a different vibration give us the same answer?
+In Section 5 I imagined putting a clock in the picture. What if I put two different clocks side by side?
 
 Suppose I set a mechanical watch and an atomic clock to the same time and take them on a spaceship. We accelerate, slow down and eventually come home. Will the clocks still agree?
 
@@ -422,9 +414,9 @@ The moving clock slowed by the expected amount. Since we had used relativity to 
 
 We calibrated two rhythms at rest and varied the interaction across space to push the clock. The equations determined its speed.
 
-![The two curves show the small errors relative to the elapsed time predicted from the path. The vertical unit is one thousandth of a time unit.](visuals/wide/driven.png)
+![The path gave a proper time of 77.924 units. The two rhythms recorded 77.920 and 77.919. The curves show the errors in thousandths of a time unit.](visuals/wide/driven.png)
 
-Relativity predicted **77.924** time units. The rhythms recorded **77.920** and **77.919**.
+After nearly 78 time units, the two clocks differed by just one thousandth of a unit.
 
 We applied the push to a different set of internal connections. The final speed barely changed, but the largest disagreement between the clocks grew nearly a hundredfold.
 
@@ -444,9 +436,9 @@ Astra went back to the full equations and sent a weak pulse twice, flipping the 
 
 For three new waveforms, Astra measured both contributions with weak pulses and predicted the timing errors for pulses **20 times stronger**. We saved the predictions before sending the strong pulses.
 
-![The turquoise curves predict the first rhythm’s timing error after two different disturbances. The gold dots show measurements. The full comparison used readings every half unit.](visuals/wide/drift.png)
+![The turquoise lines predict the first rhythm’s timing error. Gold dots show measurements. We sampled every half unit. On the finer grid the six predictions had relative errors of 1% to 17%.](visuals/wide/drift.png)
 
-All six forecasts passed, with errors of about 1% to 17% on the finer grid. All three waveforms failed the original test of the clock itself. **We’d learned to predict the error in a clock that still kept poor time.**
+We tried each of the three waveforms with both signs. All six predictions passed. The clock itself failed its timing test on all three waveforms. **We could now predict how far a clock would drift even when it kept poor time.**
 
 #### What would keep different clocks in step?
 
@@ -466,11 +458,9 @@ With the symmetry intact, the disagreement fell to a quarter of its previous val
 
 In a shorter test, we reduced the inertia coupling by 10% and measured the extra timing error. Suppose a clock gained one extra tick. Would it lose one tick if we set the coupling 10% above its original value?
 
-![One clock pair from the shorter experiment. The line is the prediction from the opposite change in coupling. The dots are the new measurements at the outer sensor.](visuals/wide/reversal.png)
+![One pair at the outer sensor. The line shows the prediction and the dots show measurements. Across all six pairs the combined relative error was below 0.6% on each grid.](visuals/wide/reversal.png)
 
-We used that sign change to predict the timing differences for all six pairs of rhythms. The combined relative error was below 0.6% on each grid.
-
-Back on the spaceship, if my watch fell a minute behind the atomic clock, I’d know at least one clock had drifted. If every process I could use to tell time slowed by exactly the same fraction, what could I compare it with?
+The prediction held up. A clock that gained on its partner when we turned the coupling down fell behind by almost the same amount when we turned it up.
 
 In Section 3 a symmetry gave us a conserved quantity. Here a symmetry let four rhythms share a time coordinate. **When the duration of a trip no longer depends on which clock I take along, I can start to think of it as a property of the journey itself.**
 
@@ -492,9 +482,9 @@ In a static field, the equation of motion tells us that a slow-moving probe acce
 
 Far away, the departure from the background value falls approximately as the inverse of the distance. Acceleration depends on how rapidly that field changes with position. Doubling the distance should therefore cut the acceleration to about a quarter. We tested that prediction at seven initial separations.
 
-![The dots show the runs. The dashed line uses an independently calculated strength for inverse-square attraction.](visuals/wide/inverse.png)
+![Dots show seven axially symmetric runs with starting separations from 200 to 320. The dashed inverse-square curve uses an independently calculated strength. The fit varies with the measurement interval.](visuals/wide/inverse.png)
 
-Newton’s inverse-square law gives an exponent of two. We fitted **2.016** on the finer grid. The seven initial separations ranged from 200 to 320. We imposed axial symmetry, and the estimate varied with the measurement interval.
+Newton’s inverse-square law gives an exponent of two. We fitted **2.016** on the finer grid.
 
 #### How much gravity does a body produce?
 
@@ -512,7 +502,7 @@ I could learn how much energy a body held at rest just by measuring the field it
 
 In the smooth scalar model the field magnitude sets the scale of both rulers and clocks. [Girelli, Liberati and Sindoni](https://arxiv.org/abs/0806.4239) derived a related geometry.
 
-In the aligned exterior field the length and time factors cancel. The neutral signal obeys the free wave equation. **Zero deflection follows from the equations.** No finer simulation could bend that ray.
+In the aligned exterior field the length and time factors cancel. The neutral signal obeys the free wave equation. **Zero deflection follows from the equations.**
 
 If I could only follow the two bodies, I might have been quite pleased with 2.016. To distinguish this theory from general relativity, I’d learn more by watching a single beam of light pass one of them.
 
@@ -542,11 +532,11 @@ We chose a simplified model with an exactly conserved charge. We assumed the pac
 
 Does conservation of charge keep a packet together? Think of a drop of ink in water. The amount of ink stays the same as it spreads. We wanted to know how much charge would stay close to the center.
 
-In four dimensions our first packets dispersed. Then we increased the starting charge and saw a packet hold together. In one run, an average of about 96% of the charge stayed within 30 units of the center over the second half of the simulation.
+In four dimensions the first packet dispersed. When we gave it a larger initial charge, it held together.
 
 In two dimensions the charge stayed put, but the surrounding field kept drifting.
 
-![We also solved for packets that hold their shape. A bound state keeps the wave localized. A static exterior means the field outside the packet stays constant in time.](visuals/wide/binding.png)
+![In one four-dimensional run, about 96% of the charge stayed within 30 units of the center on average over the second half. Separately, we solved for fixed shapes and checked whether the exterior field could stay static.](visuals/wide/binding.png)
 
 Only when we looked at the packet and its surroundings together did three dimensions stand out. **Of the integer dimensions we studied, three alone allowed both a static exterior field of finite energy and bound states carrying arbitrarily little charge.** That result depends on the interaction we chose.
 
@@ -564,27 +554,27 @@ To use that argument to explain a particular law, we’d have to ask whether obs
 
 ### 10. What kind of universe could produce an observer?
 
-I don’t know how to turn a collection of particles into someone who can do experiments. So I started with an ordinary part of doing science. To compare two measurements, you have to keep the first result until you make the second.
+To compare two measurements, I have to keep the first result long enough to make the second.
 
-I’d been saving the readings on my computer. Inside the simulation I’d have to store them in whatever matter that universe could supply.
+I’d been saving the results on my computer. If I lived inside the simulation, could I build a memory out of the matter I found there?
 
 We went back to the original model with 125 oscillators at each site. We stored a bit by setting a wave rotating one way or the other. A nearby detector had to read both directions reliably, even long after launch.
 
-For each direction we required at least 96 correct readings out of 101 late observations and no reversals. Faint signals counted as blanks.
+If the signal was too faint, the detector left the reading blank.
 
-In one dimension we could read the bit with a boundary 800 or 1,600 units away. At 3,200 we couldn’t.
+In one dimension, something strange happened. When we made the track longer, we lost a bit we’d been able to read.
 
-How far away would the boundary have to be before we could rule out its influence? We moved it to 44,000 units from the center and removed the absorbing layer.
+Was the boundary helping us store the bit? We removed the absorbing layer and moved the boundary so far away that a wave traveling at the continuum speed would arrive after the last reading.
 
-![Time runs upward. The distance scales differ. At the continuum wave speed, a signal from the boundary on the right cannot reach the detector before the experiment ends.](visuals/wide/horizon.gif)
+![Time runs upward. The distance scales differ. The bit was readable with the boundary 800 or 1,600 units away and unreadable at 3,200. At right the boundary is 44,000 units away. The cone uses the continuum wave speed.](visuals/wide/horizon.gif)
 
-Every late reading came back blank. The nearby boundary had helped keep the bit readable.
+Every late reading came back blank.
 
 Two and three dimensions gave the most consistent results. For both ways of preparing the wave, we could still read the bit late in the experiment.
 
 Four dimensions gave us a different surprise. A wave that passed on a coarse grid failed on a finer one. Then we adjusted the starting width so the energy distribution had the same characteristic radius across dimensions. Four dimensions passed again.
 
-![In these refined tests, two and three dimensions supported both preparations. Four supported one. Five supported neither. A pass requires both rotation directions to remain readable.](visuals/wide/memory.png)
+![Tests on the finer grid. Each direction had to give at least 96 correct readings in 101 late observations, with no reversals. Neither preparation passed in five dimensions.](visuals/wide/memory.png)
 
 Then we took away the minimum signal strength. The detector could now read the direction of rotation however faint the signal became. Even a freely spreading wave passed in all five dimensions.
 
@@ -614,7 +604,7 @@ At every step the program could use the two neighbors to account for what happen
 
 #### Could we still do these experiments if waves traveled at different speeds?
 
-Back in Section 4, we’d struggled to get all the waves to travel at the same speed. Could observers distinguish signals and infer forces only in worlds where wave speeds were nearly equal?
+In Section 4 some waves traveled much faster than others. Could an observer in such a world still distinguish signals and infer a force law?
 
 Astra suggested leaving speed out of the selection process. First pick the worlds in which an observer could do both tasks. Then compare the wave speeds.
 
@@ -622,29 +612,23 @@ We restored frequent observations and added a second task. Could a detector tell
 
 ![Each point is a track. The farther right it sits, the more its wave speeds differ. Compare which tracks pass as the noise falls.](visuals/wide/observer.png)
 
-Thirteen passed both tests. Some had nearly equal speeds. Others had gaps above 10%. We compared the average speed gap before and after selection. Leaving out one family of tracks could reverse the result.
+Thirteen tracks passed both tests. **Even on some tracks where wave speeds differed by more than 10%, the observer could distinguish signals and infer the force law.**
 
-An observer could do both tasks without a common wave speed. Whether the successful worlds tended to have more similar speeds was a different question.
+Were wave speeds closer together on average among the tracks that passed? Leaving out one family of tracks could reverse the answer.
 
-I’d spent a lot of time thinking about how to select observers. I’d hardly noticed that I’d already made a selection when I chose which universes to simulate.
+I’d spent a lot of time thinking about how to select observers. I’d already made one selection when I chose which universes to simulate.
 
 ### 12. Can we infer the rules of a universe from its physical laws?
 
-Suppose I lived in the simulated universe of Section 4 and had worked out how wave speed depends on the stiffness of the links. Could I work backward and figure out which multiplication rule the builder of my universe had used?
+Three multiplication rules gave us the same limiting wave speed in Section 4. Why could I recover the arithmetic from waves in Section 2 and lose it here?
 
-We tried three rules. Each put the links in a different order, but all three tracks had the same proportion of each kind of link. To calculate the limiting speed, I needed only those proportions and the stiffnesses. The order never entered the calculation.
+Changing the multiplication rule rearranged the links. The calculation of the limiting speed used only the stiffness of each kind of link and its share of the total. Both stayed the same.
 
-No increase in precision could tell me which rule we’d used.
-
-Yet in Section 2 we’d recovered a multiplication rule by watching waves. What had we done differently?
-
-We’d changed what we measured. At first we measured only frequencies and found that two networks with different wiring could have identical spectra. Then we picked one frequency and measured the amplitude and phase of each of the 125 oscillators. That was where the difference in wiring showed up.
+The two networks in Section 2 also had identical spectra. What gave the wiring away was the pattern of amplitudes and phases across all 125 oscillators at one frequency.
 
 **One reason a law can describe so many systems is that some details make no difference to its predictions. When we try to work backward, those may be the very details we need.**
 
-Running the simulations gave me an unusual advantage. As an observer, I had to infer the wiring from the vibrations. As one of the people who built the model, I could open the source code and check my answer.
-
-I went back through the experiments to see which assumptions we’d built in and which results we’d derived or discovered along the way.
+This time I could open the source code and check. What had we put into each model, and what had we worked out or measured?
 
 | Subject | What we specified | What we learned | What remains open |
 |---|---|---|---|
