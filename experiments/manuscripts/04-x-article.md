@@ -652,7 +652,6 @@ At school I learned the formulas for mechanics, heat and optics by rote, one sub
 - Whether a particle could hold together also depended on the dimension of space.
 - When we built clocks out of matter, the equations governing that matter determined whether the clocks agreed.
 - With matter that could store a record and oscillations that could keep time, an observer could compare two experiments.
-- And from the readings of 125 detectors, an observer could recover the multiplication rule we’d started with.
 
 My physics education went about as far as undergraduate courses. A few years ago, I’d have thought I needed to spend years studying group theory, partial differential equations, nonlinear dynamics, field theory, general relativity and numerical methods before I could tackle these questions myself.
 
