@@ -69,6 +69,6 @@ def attach(m):
  return f'<div class="motion">{still}<img class="moving" width="1440" height="810" alt="" aria-hidden="true" data-src="{uri(p)}"><button type="button" hidden>播放动图</button></div>'
 assert '**' not in body, [s for s in body.splitlines() if '**' in s]
 body=re.sub(r'<img src="([^"]+)"([^>]*?)\s*/?>',attach,body)
-assert body.count('data:image/png')==39 and body.count('data:image/gif')==21
+assert body.count('data:image/png')==39 and body.count('data:image/gif')==20
 doc=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{html.escape(md.splitlines()[0][2:])}</title><style>{css}</style></head><body class="article"><main><header><span>算术与物理</span><span>模拟实验笔记</span></header>{body}</main>{js}</body></html>'''
 (root.parent/'04-x-article-zh.html').write_text(doc)

@@ -24,7 +24,7 @@ Over the next few days, Astra and I ran more than 10,000 simulations across seve
 | Can physical measurements reveal the rules of arithmetic? | Given certain symmetries, comparing vibrations at one frequency revealed the multiplication rule. |
 | Does the emergence of physical laws follow a scaling law? | For weak waves, the fractional change in charge followed a power law. Its exponent depended on the ring size and the modes we excited. |
 | Why is there a speed limit for signals? | As the grid got finer, the energy beyond the limiting front tended to zero. Long waves could approach that limit. |
-| Do the laws of physics give time a direction? | The equations were reversible. From a specially prepared state, the entropy of the kinetic energy split rose in both time directions. |
+| Do the laws of physics give time a direction? | We could infer the intervals between frames, yet the motion obeyed the equations in either direction. |
 | What keeps a particle stable? | In the modified model, some cores had too little energy to disperse into free waves carrying all their charge. |
 | Why do different clocks measure the same elapsed time? | With a particular symmetry in the equations, a pulse changed four clock rates by nearly the same fraction. |
 | Why does matter attract matter? | Each core changed the field and drew the other closer. The attraction was nearly inverse square, yet a neutral light ray went straight. |
@@ -192,7 +192,7 @@ Halving the amplitude cut the fractional drift eightfold. Why eight?
 
 Astra derived a prediction from the equations. We wrote down the factors for rings of seven, nine and eleven oscillators before running the simulations.
 
-![The factors show how much smaller the drift got when we halved the amplitude. Each dot is a simulation. Both axes use logarithmic scales.](visuals/wide/scaling.gif)
+![The factors show how much smaller the drift got when we halved the amplitude. Each dot is a simulation. Both axes use logarithmic scales.](visuals/wide/scaling.png)
 
 Each ring gave us an almost straight line on the log-log plot. **Adding two oscillators raised the exponent by about two.**
 
@@ -276,77 +276,73 @@ I’d set out to measure one speed. I ended up with three questions. **How fast 
 
 ### 5. Do the laws of physics give time a direction?
 
-Drop a pebble into a pond and ripples spread outward. Play the film backward and waves come in from all sides, meeting at precisely the same spot.
+Drop a pebble into a pond and ripples spread outward. Play the film backward and the waves converge on a single point. I can tell at a glance that the film is running backward.
 
-Even if I couldn’t see the pebble, I’d guess the film was running forward when the ripples spread out. What gave it away? Do converging waves violate a law of physics, or do I happen to know how the ripples got there?
+Could I still tell if I’d never seen a pebble hit water and all I knew was the wave equation?
 
-When we measured wave speeds, we used the simulation’s clock. Here are three equally spaced snapshots of a wave, shuffled and stripped of timestamps. Which came second? Which came first?
+#### Which picture came first?
 
-![The dots show a single component of the wave. The highlighted dot marks its crest.](visuals/wide/snapshots.png)
+I took three equally spaced snapshots from a simulation, removed the timestamps and shuffled them. Which came second? Which came first?
 
-My eye follows the crest. **The crest in A lies between the crests in B and C.** But the wave could be traveling either way. Both B → A → C and C → A → B put A in the middle.
+![The bright dot marks the crest of the wave.](visuals/wide/snapshots.png)
 
-#### Can we tell how much time has passed without a clock?
+My eye follows the crest. **The crest in A lies between the crests in B and C.** But the wave could travel either way. Both B → A → C and C → A → B put A in the middle.
 
-Watch a single point move and it’s hard to tell whether a large force acted on it or a long time passed. But a snapshot gives us many points. The forces vary from place to place. The time between photographs is the same for all of them.
+What if the pictures are unevenly spaced and several waves overlap, making the crest hard to follow?
 
-We gave the program the form of the two terms in the force law and let it estimate their relative strength. It tried each frame in the middle, looking for a pair of time intervals that could account for the motion at all the neighboring sites at once. The two intervals could differ.
+We had a program try each picture in the middle and use the equation of motion to account for the changes at every point. The forces vary from point to point, but the camera takes each picture at one instant. The same pair of intervals has to work for every point.
 
-![A traveling wave illustrates how readings at three sites constrain the gaps between frames. Times are in relative units.](visuals/wide/duration.gif)
+![One pair of intervals has to explain the motion at all three sites.](visuals/wide/duration.gif)
 
-With closely spaced, noise-free observations, the program found the middle frame in all 480 trials. We then spaced the shots ten times farther apart. In the field with many oscillations superimposed, only 54 of 240 trials gave a unique correct answer.
+With frequent, noise-free readings, the program found the middle frame in all 480 trials. When we spaced the pictures ten times farther apart, only 54 of 240 trials with overlapping waves gave a unique correct answer.
 
-Once we knew which frame came second, could we tell how far apart the shots were?
+#### How much time passed between pictures?
 
-In a separate experiment we supplied the full force law and the order of the frames. Two observers at different sites estimated the intervals independently from their local readings. For a coherent wave, their estimates agreed to within one part per million.
+This time we put the pictures in order and told two observers how to calculate the force on each oscillator. Each observer estimated the intervals from nearby vibrations. They watched different parts of the same wave and agreed to within one part per million.
 
-I gave them the same pictures and quadrupled the force in the equation. **Both observers now said that half as much time had passed.**
+I showed them the same pictures and changed just the force law. At the same positions, the new formula gave four times the force. **Both observers cut their time estimates in half.**
 
-![The lower wave reaches the third position in half the time.](visuals/wide/forceclock.gif)
+![The lower wave reaches the same three positions in half the time.](visuals/wide/forceclock.gif)
 
-At twice the speed, the velocity changes by twice as much in half the time. That gives us four times the acceleration.
+Think of playing the film at double speed. Each oscillator covers the same distance twice as fast. Its velocity changes by twice as much in half the time, so the acceleration quadruples. For the same mass that takes four times the force.
 
-The ratio of the two intervals stayed exactly the same. The pictures could tell us how many times longer one interval was than the other. To express either one in seconds, we needed a time standard.
+Suppose the first calculation gave intervals of two seconds and four seconds. The second would give one second and two seconds. Both fit the pictures.
 
-#### What if we kept every frame?
+**Either way, the second interval lasted twice as long as the first. To tell whether the first interval lasted one second or two, I’d need an independent measurement of the force or a calibrated clock in the picture.**
 
-Play a film backward and velocities reverse, but accelerations stay the same. Think of a ball thrown straight up. In one direction it rises and slows down. In the other it falls and speeds up. Either way, the acceleration points down.
+#### If I know the frame rate, can I tell which way the film runs?
 
-In this simulated universe the field at any instant determines the forces at that instant. Reverse the film and each frame still has the same field, the same forces and the same accelerations. **Even with every frame in hand, we could play the film either way and satisfy the equation of motion throughout.**
+Suppose I know how many frames the camera took per second. Could I check the film frame by frame to see which direction violates the equation of motion?
 
-#### Could we make the waves retrace their steps?
+Think of a ball thrown straight up. Play the film forward and the ball rises and slows down. Play it backward and the ball falls and speeds up. The acceleration points down either way.
 
-At the pond I can’t reverse every current at once. In the simulation I could multiply every oscillator’s momentum by −1.
+Our simulated waves work the same way. Reversing the film reverses velocities but leaves accelerations unchanged. The forces depend only on the positions in each frame, so they stay the same too. **Every frame satisfies the equation of motion in either direction.**
 
-We let the system evolve for 400 time units, reversed all the momenta and waited another 400. The oscillators returned almost exactly to their starting positions, moving in the opposite directions.
+We even made the system retrace its steps. We let it run for 400 time units, reversed all the momenta at once and waited another 400. The oscillators returned almost exactly to their starting positions.
 
-Then we made one extra change at the turnaround. We flipped an internal component of the motion in a way that left the kinetic energy at every site unchanged. This time the system missed its starting point by a wide margin.
+#### Could increasing entropy give the film away?
 
-**Knowing how much energy there is at every point on a pond wouldn’t tell me how to send a ripple back to the pebble.** I’d also need to know how all the currents fit together.
+I had an idea. If entropy increases, couldn’t I just look for the end of the film with lower entropy and call it the beginning?
 
-#### Can entropy tell us which way time runs?
+We divided the vibrations on a track into three groups and recorded only the fraction of kinetic energy in each group. If almost all the energy is in one group, the other two must be nearly still. With energy in all three, many more microscopic motions can usually give the same readings.
 
-In school I learned to associate the direction of time with increasing entropy. If the equations work equally well backward, how does entropy know which way to increase?
+The more motions fit the record, the higher the entropy we calculate. This measure describes only how the kinetic energy is divided among the three groups.
 
-On a track of 128 sites, we divided the internal vibrations into three groups. Suppose I tell you only how much kinetic energy each group has. How many different microscopic motions would fit that description?
+![The left panel tracks energy by location. The right tracks kinetic energy in three groups of vibrations. Time runs downward.](visuals/wide/entropy.png)
 
-Put almost all the energy in one group and the other two have to be nearly still. Share it among the three and there are usually far more ways to arrange the motion.
+Something curious happened. Energy gathered in a few places while kinetic energy spread from one group to three. By our measure, entropy rose.
 
-We used this count to define an entropy for the division of kinetic energy among the three groups. It leaves out much of what we’d need to know about the thermodynamic entropy of the whole system.
+But we’d chosen to start filming with almost all the kinetic energy in one group. Was the lowest-entropy frame at the beginning simply because we’d started the film there?
 
-We put almost all the kinetic energy into one group and called that instant zero. From this one state we calculated what would happen next and what would have happened before.
+We called that instant zero. We used the same equations to calculate the next 60 time units and reconstruct the previous 60. Then we joined the two clips.
 
-![We calculated the two sides independently. The curves show changes from the starting value over the first 60 time units in each direction.](visuals/wide/timearrow.gif)
+![Start at zero in the middle. Orange shows the times before zero and turquoise the times after it. The vertical axis shows the change in entropy since time zero.](visuals/wide/timearrow.gif)
 
-**Moving away from zero in either direction, the entropy rose sharply.** When we chose the initial momenta in random directions instead, we saw almost no such change.
+**The lowest-entropy frame was in the middle.** From left to right, entropy fell and then rose. Play the film backward and it still fell and then rose. That couldn’t tell me which end came first.
 
-We also tried starting with the kinetic energy spread evenly along the track. Energy gathered in a few places even as the motion spread across more kinds of vibration.
+Back at the pond, I’ve seen countless pebbles hit still water and send out ripples. Getting waves from all sides to arrive at one point at exactly the same instant would take a very particular arrangement of waves and currents.
 
-![Read downward through time. The left panel tracks energy by location. The right tracks how motion is shared among internal patterns.](visuals/wide/entropy.png)
-
-Back at the pond, a single pebble can start an expanding ripple. To get the waves to meet at one point I’d have to arrange the initial water level and currents with extraordinary care.
-
-I could guess which way the film was running because I knew how ripples usually start. Look again at the two curves. **In both directions entropy rose as we moved away from the state we’d carefully prepared. The equations alone couldn’t tell us which way was the future.**
+**My guess about the film depended on what I knew about the pond before the pebble hit.** The equation allows ripples to spread out or converge. It says nothing about how calm the water was to begin with.
 
 ### 6. What keeps a particle stable?
 
@@ -637,7 +633,7 @@ I went back through the experiments to see which assumptions we’d built in and
 | Arithmetic | A group rule for wiring and a symmetry assumption. | One vibration pattern revealed a rule the spectrum hid. | Why should the network have that symmetry? |
 | Conservation | One weak, single-cycle wave on an odd ring. | The exponent of fractional charge drift was the ring size minus two. | Does drift accumulate over time? |
 | Speed | Local interactions and link stiffnesses. | Different link orders gave the same speed limit. | What could make all modes equally fast in every direction? |
-| Time | Most kinetic energy in one group of modes. | The entropy of the energy split rose in both time directions. | What could produce that initial state? |
+| Time | Most kinetic energy in one group at time zero. | Entropy was lowest in the middle of the film, whichever way we played it. | What could produce that special state? |
 | Matter | An interaction with continuous rotation symmetry. | Two cores lacked the energy to radiate all their charge as free waves. | Can the cores resist distortion and splitting? |
 | Clocks | Stiffness and inertia varying in proportion. | Four rhythms agreed within tolerance on the finer grid. | Could simpler interactions generate this symmetry? |
 | Gravity | Two cores coupled through a scalar field. | Attraction was nearly inverse square. A neutral ray went straight. | What field could also bend light? |

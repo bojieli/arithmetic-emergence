@@ -23,8 +23,8 @@ def draw(t):
     X,Y=c.axes((-60,60),(-.10,2.85),list(range(-60,61,15)),[0,1,2,2.5],
                pick('统计熵的变化','Entropy change'),box=(122,252,1318,605))
     c.label(721,690,pick('模拟时间','Simulation time'),c.M,31,'mm')
-    c.label(510,198,pick('向过去','Toward the past'),c.A,33,'mm')
-    c.label(930,198,pick('向未来','Toward the future'),c.C,33,'mm')
+    c.label(510,198,pick('从零点倒推','Backward from zero'),c.A,33,'mm')
+    c.label(930,198,pick('从零点正推','Forward from zero'),c.C,33,'mm')
     c.line(X(0),242,X(0),610,c.M,2)
     n=round(t*12)
     for sign,values,col in [(-1,past,c.A),(1,future,c.C)]:

@@ -64,7 +64,7 @@ After “An observer on the track could turn down the transmitter. With unequal 
 
 The programmer can add grid points. A physicist on the track can turn down the transmitter.
 
-## 07-scaling.gif
+## 07-scaling.png
 What scaling law could someone inside this world discover?  
 After “Astra derived a prediction from the equations. We wrote down the factors for rings of seven, nine and eleven oscillators before running the simulations.”
 
@@ -107,34 +107,34 @@ After “On an unstretched track, we let the 125 links between neighbors exchang
 The dots show the largest disagreement among the 125 responses as we speed up the exchange. Both axes use logarithmic scales.
 
 ## 12-snapshots.png
-5. Do the laws of physics give time a direction?  
-After “When we measured wave speeds, we used the simulation’s clock. Here are three equally spaced snapshots of a wave, shuffled and stripped of timestamps. Which came second? Which came first?”
+Which picture came first?  
+After “I took three equally spaced snapshots from a simulation, removed the timestamps and shuffled them. Which came second? Which came first?”
 
-The dots show a single component of the wave. The highlighted dot marks its crest.
+The bright dot marks the crest of the wave.
 
 ## 12b-duration.gif
-Can we tell how much time has passed without a clock?  
-After “We gave the program the form of the two terms in the force law and let it estimate their relative strength. It tried each frame in the middle, looking for a pair of time intervals that could account for the motion at all the neighboring sites at once. The two intervals could differ.”
+Which picture came first?  
+After “We had a program try each picture in the middle and use the equation of motion to account for the changes at every point. The forces vary from point to point, but the camera takes each picture at one instant. The same pair of intervals has to work for every point.”
 
-A traveling wave illustrates how readings at three sites constrain the gaps between frames. Times are in relative units.
+One pair of intervals has to explain the motion at all three sites.
 
 ## 12c-forceclock.gif
-Can we tell how much time has passed without a clock?  
-After “I gave them the same pictures and quadrupled the force in the equation. Both observers now said that half as much time had passed.”
+How much time passed between pictures?  
+After “I showed them the same pictures and changed just the force law. At the same positions, the new formula gave four times the force. Both observers cut their time estimates in half.”
 
-The lower wave reaches the third position in half the time.
+The lower wave reaches the same three positions in half the time.
 
-## 12d-timearrow.gif
-Can entropy tell us which way time runs?  
-After “We put almost all the kinetic energy into one group and called that instant zero. From this one state we calculated what would happen next and what would have happened before.”
+## 12d-entropy.png
+Could increasing entropy give the film away?  
+After “The more motions fit the record, the higher the entropy we calculate. This measure describes only how the kinetic energy is divided among the three groups.”
 
-We calculated the two sides independently. The curves show changes from the starting value over the first 60 time units in each direction.
+The left panel tracks energy by location. The right tracks kinetic energy in three groups of vibrations. Time runs downward.
 
-## 12e-entropy.png
-Can entropy tell us which way time runs?  
-After “We also tried starting with the kinetic energy spread evenly along the track. Energy gathered in a few places even as the motion spread across more kinds of vibration.”
+## 12e-timearrow.gif
+Could increasing entropy give the film away?  
+After “We called that instant zero. We used the same equations to calculate the next 60 time units and reconstruct the previous 60. Then we joined the two clips.”
 
-Read downward through time. The left panel tracks energy by location. The right tracks how motion is shared among internal patterns.
+Start at zero in the middle. Orange shows the times before zero and turquoise the times after it. The vertical axis shows the change in entropy since time zero.
 
 ## 13-formation.gif
 How long could a wave packet last?  

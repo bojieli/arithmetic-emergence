@@ -5,7 +5,7 @@
 | Arithmetic | A group rule for wiring and a symmetry assumption. | One vibration pattern revealed a rule the spectrum hid. | Why should the network have that symmetry? |
 | Conservation | One weak, single-cycle wave on an odd ring. | The exponent of fractional charge drift was the ring size minus two. | Does drift accumulate over time? |
 | Speed | Local interactions and link stiffnesses. | Different link orders gave the same speed limit. | What could make all modes equally fast in every direction? |
-| Time | Most kinetic energy in one group of modes. | The entropy of the energy split rose in both time directions. | What could produce that initial state? |
+| Time | Most kinetic energy in one group at time zero. | Entropy was lowest in the middle of the film, whichever way we played it. | What could produce that special state? |
 | Matter | An interaction with continuous rotation symmetry. | Two cores lacked the energy to radiate all their charge as free waves. | Can the cores resist distortion and splitting? |
 | Clocks | Stiffness and inertia varying in proportion. | Four rhythms agreed within tolerance on the finer grid. | Could simpler interactions generate this symmetry? |
 | Gravity | Two cores coupled through a scalar field. | Attraction was nearly inverse square. A neutral ray went straight. | What field could also bend light? |
@@ -28,7 +28,7 @@
 | 算术 | 用群的乘法规则连接振子，假定网络具有特定的对称性。 | 频谱相同，仍能从各处的振动反推出乘法规则。 | 网络为什么会有这种对称性？ |
 | 守恒律 | 在奇数个振子组成的环上，只激发最简单的弱波。 | 荷的相对变化量随振幅按幂律变化，指数等于振子数减 2。 | 时间足够长，偏差会累积吗？ |
 | 速度上限 | 只让相邻格点相互作用，给定连线的刚度。 | 不同的排列可以给出相同的极限波速。 | 什么条件能让各种波在各个方向上都一样快？ |
-| 时间 | 让动能起初集中在一组振动里。 | 从初态向前或向后推算，动能分配的统计熵都升高了。 | 为什么会有这样的初态？ |
+| 时间 | 把动能集中在一组振动里，从这一刻向两边推算。 | 统计熵最低的一帧在中间，正放倒放都是先降后升。 | 为什么系统会处于这样特殊的状态？ |
 | 粒子 | 修改相互作用，让内部旋转具有连续对称性。 | 两个波团的能量都不足以让自由波带走全部的荷。 | 波团还会变形或分裂吗？ |
 | 时钟 | 让刚度和惯性按相同比例变化。 | 网格变细后，四种振动的计时速率偏差降到容许范围内。 | 这种对称性能从更简单的相互作用中产生吗？ |
 | 引力 | 让两个波团通过标量场相互作用。 | 吸引力近似服从平方反比律，外部的中性类光信号却不偏折。 | 什么样的场还能让光线偏折？ |

@@ -47,26 +47,21 @@ def scaling():
  colors=(C,A,V,R)
  measured=[f'{data[n,16]/data[n,32]:.3f}×' for n in ns]
  assert measured==['8.005×','31.970×','127.945×','512.969×'],measured
- def draw(t):
-  start(6,'Halving the wave amplitude','How much smaller did the drift get?','Each step right halves the amplitude. The factors compare the final two points.')
-  X,Y=axes((0,5),(1e-27,1e-5),list(enumerate(['1','½','¼','1/8','1/16','1/32'])),[(10.**-i,'') for i in range(5,26,5)],'Peak fractional charge change',(150,248,702,592),ly=True,sz=29)
-  for m in range(5,26,5):
-   label(77,Y(10.**-m),'10',M,34,'rm')
-   label(78,Y(10.**-m)-13,'−'+str(m),M,23)
-  label(426,687,'Relative wave amplitude',M,29,'mm')
-  for x,s in zip([826,1026,1260],['Dials','Predicted','Measured']):label(x,240,s,M,34,'mm')
-  for i,(n,c) in enumerate(zip(ns,colors)):
-   z=[data[n,2**j] for j in range(6)]
-   u=min(5,max(0,(t*4-i)*5))
-   if u>0:
-    j=int(u)
-    xs=list(range(j+1))
-    path([(X(q),Y(z[q])) for q in xs]+[(X(u),Y(10**np.interp(u,np.arange(6),np.log10(z))))],c,6)
-    for q in xs:circle(X(q),Y(z[q]),10,BG,c,5)
-   y=326+94*i
-   line(764,y-47,1378,y-47,D,2)
-   for x,s in zip([826,1026,1260],[str(n),f'{2**(n-2)}×',measured[i] if u==5 else '?']):label(x,y,s,c,42,'mm')
- animate('scaling',draw,65,105)
+ start(6,'Halving the wave amplitude','How much smaller did the drift get?','Each step right halves the amplitude. The factors compare the final two points.')
+ X,Y=axes((0,5),(1e-27,1e-5),list(enumerate(['1','½','¼','1/8','1/16','1/32'])),[(10.**-i,'') for i in range(5,26,5)],'Peak fractional charge change',(150,248,702,592),ly=True,sz=29)
+ for m in range(5,26,5):
+  label(77,Y(10.**-m),'10',M,34,'rm')
+  label(78,Y(10.**-m)-13,'−'+str(m),M,23)
+ label(426,687,'Relative wave amplitude',M,29,'mm')
+ for x,s in zip([826,1026,1260],['Dials','Predicted','Measured']):label(x,240,s,M,34,'mm')
+ for i,(n,c) in enumerate(zip(ns,colors)):
+  z=[data[n,2**j] for j in range(6)]
+  path([(X(q),Y(val)) for q,val in enumerate(z)],c,6)
+  for q,val in enumerate(z):circle(X(q),Y(val),10,BG,c,5)
+  y=326+94*i
+  line(764,y-47,1378,y-47,D,2)
+  for x,s in zip([826,1026,1260],[str(n),f'{2**(n-2)}×',measured[i]]):label(x,y,s,c,42,'mm')
+ save('scaling')
 def sampling():
  start(7,'Discrete symmetry','Five samples can hide five oscillations','The curve completes a full turn between adjacent detectors. All five readings are identical.')
  th=np.linspace(0,tau,501)
